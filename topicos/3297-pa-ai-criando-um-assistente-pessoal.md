@@ -1,54 +1,54 @@
 # PA AI - Criando um Assistente Pessoal
 
-> Tópico 3297 · 5 mensagens úteis de 31 totais
+> TÃ³pico 3297 Â· 5 mensagens Ãºteis de 31 totais
 
 ---
 
-**INEMA** · 2026-02-23
+**ARCKHÉ** Â· 2026-02-23
 
-Construa seu próprio assistente de IA “Claw” + teaser do Claude Code CLI 🦂
+Construa seu prÃ³prio assistente de IA â€œClawâ€ + teaser do Claude Code CLI ðŸ¦‚
 
-Tenho trabalhado em algo que estou animado para compartilhar com vocês, exclusivamente antes de qualquer outra pessoa ver.
+Tenho trabalhado em algo que estou animado para compartilhar com vocÃªs, exclusivamente antes de qualquer outra pessoa ver.
 
-Descobri como transformar o Claude Code em um assistente pessoal de IA com o qual você pode conversar pelo Telegram.
-→ sem precisar criar sua própria versão derivada do OpenClaw
-→ ele simplesmente usa o CLI que você já tem no seu computador
+Descobri como transformar o Claude Code em um assistente pessoal de IA com o qual vocÃª pode conversar pelo Telegram.
+â†’ sem precisar criar sua prÃ³pria versÃ£o derivada do OpenClaw
+â†’ ele simplesmente usa o CLI que vocÃª jÃ¡ tem no seu computador
 
-Como o Claude Code já tem acesso aos seus aplicativos autenticados, ao seu navegador e ao seu sistema de arquivos:
-→ você evita todas as dores de cabeça com segurança e o trabalho duplicado de integração que surgem ao criar um framework de assistente separado
+Como o Claude Code jÃ¡ tem acesso aos seus aplicativos autenticados, ao seu navegador e ao seu sistema de arquivos:
+â†’ vocÃª evita todas as dores de cabeÃ§a com seguranÃ§a e o trabalho duplicado de integraÃ§Ã£o que surgem ao criar um framework de assistente separado
 
-Eu construí isso em uma manhã (das 6h30 às 8h45) e agora posso mandar mensagem para meu assistente até do banho para registrar algo no Obsidian — e ele simplesmente resolve.
+Eu construÃ­ isso em uma manhÃ£ (das 6h30 Ã s 8h45) e agora posso mandar mensagem para meu assistente atÃ© do banho para registrar algo no Obsidian â€” e ele simplesmente resolve.
 
-Para quem QUER seguir o caminho da versão derivada do OpenClaw, eu criei um mega prompt que orienta você em todo o processo:
-→ ele inicia um questionário interativo perguntando sobre suas ferramentas, nível técnico e caso de uso
-→ depois cria automaticamente uma equipe de agentes (arquitetura, CLI, memória, habilidades, integrações) que constrói sua versão personalizada em cerca de 20 minutos
+Para quem QUER seguir o caminho da versÃ£o derivada do OpenClaw, eu criei um mega prompt que orienta vocÃª em todo o processo:
+â†’ ele inicia um questionÃ¡rio interativo perguntando sobre suas ferramentas, nÃ­vel tÃ©cnico e caso de uso
+â†’ depois cria automaticamente uma equipe de agentes (arquitetura, CLI, memÃ³ria, habilidades, integraÃ§Ãµes) que constrÃ³i sua versÃ£o personalizada em cerca de 20 minutos
 
-Dica profissional: clonei mais de 17 repositórios open source (OpenClaw, NanoClaw, PicoClaw, além de repositórios de memória como OpenMemory e Engram)
-→ depois pedi ao Claude Code para analisar todos em paralelo usando subagentes para extrair os melhores recursos de cada um
+Dica profissional: clonei mais de 17 repositÃ³rios open source (OpenClaw, NanoClaw, PicoClaw, alÃ©m de repositÃ³rios de memÃ³ria como OpenMemory e Engram)
+â†’ depois pedi ao Claude Code para analisar todos em paralelo usando subagentes para extrair os melhores recursos de cada um
 
-⚠️ O repositório da versão Claude Code + Telegram será compartilhado depois que eu o tiver rodando de forma estável por 24–48 horas.
-→ o mega prompt da versão derivada do OpenClaw e os arquivos de síntese dos repositórios já estão disponíveis
-
----
-
-**INEMA** · 2026-02-23
-
-assim cria um produto com Solução de Devenvolvimento Derivado, que vem de outros
+âš ï¸ O repositÃ³rio da versÃ£o Claude Code + Telegram serÃ¡ compartilhado depois que eu o tiver rodando de forma estÃ¡vel por 24â€“48 horas.
+â†’ o mega prompt da versÃ£o derivada do OpenClaw e os arquivos de sÃ­ntese dos repositÃ³rios jÃ¡ estÃ£o disponÃ­veis
 
 ---
 
-**INEMA** · 2026-02-23
+**ARCKHÉ** Â· 2026-02-23
+
+assim cria um produto com SoluÃ§Ã£o de Devenvolvimento Derivado, que vem de outros
+
+---
+
+**ARCKHÉ** Â· 2026-02-23
 
 https://youtu.be/4-FFcW2IjTk
 
 ---
 
-**INEMA** · 2026-02-23
+**ARCKHÉ** Â· 2026-02-23
 
-Isso é um furo , consegui um video do Mark sobre um projeto novo dele. APCC ou como ele chama PA AI
+Isso Ã© um furo , consegui um video do Mark sobre um projeto novo dele. APCC ou como ele chama PA AI
 
 ---
 
-**INEMA** · 2026-02-23
+**ARCKHÉ** Â· 2026-02-23
 
 https://chatgpt.com/c/699b850c-556c-832c-86c4-647a785feda2

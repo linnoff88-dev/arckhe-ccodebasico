@@ -1,167 +1,167 @@
 # Dia 9 - Claude Code 21st.dev MCP
 
-> Tópico 809 · 6 mensagens úteis de 20 totais
+> TÃ³pico 809 Â· 6 mensagens Ãºteis de 20 totais
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
 ## Hacks do Magic MCP
 
-1. **Instalação instantânea com API Key embutida**
+1. **InstalaÃ§Ã£o instantÃ¢nea com API Key embutida**
 
-   * O comando copiado do site já inclui a chave de API.
-   * Evita ter que configurar manualmente ou salvar variáveis de ambiente.
+   * O comando copiado do site jÃ¡ inclui a chave de API.
+   * Evita ter que configurar manualmente ou salvar variÃ¡veis de ambiente.
 
-2. **Multitarefa com sessões paralelas**
+2. **Multitarefa com sessÃµes paralelas**
 
-   * Enquanto uma sessão gera o mockup inicial, você pode abrir outra para instalar/testar o MCP.
+   * Enquanto uma sessÃ£o gera o mockup inicial, vocÃª pode abrir outra para instalar/testar o MCP.
    * Acelera o fluxo sem precisar esperar cada etapa.
 
-3. **Teste rápido do MCP**
+3. **Teste rÃ¡pido do MCP**
 
-   * Perguntar diretamente: *“Quais ferramentas do Magic MCP estão disponíveis agora?”*
-   * É a forma mais simples de verificar se o servidor está de fato ativo (às vezes o `mcp list` engana).
+   * Perguntar diretamente: *â€œQuais ferramentas do Magic MCP estÃ£o disponÃ­veis agora?â€*
+   * Ã‰ a forma mais simples de verificar se o servidor estÃ¡ de fato ativo (Ã s vezes o `mcp list` engana).
 
-4. **Inspiração vs. Builder**
+4. **InspiraÃ§Ã£o vs. Builder**
 
-   * Component Inspiration → gera HTML leve e direto para auditoria, fácil de reverter.
-   * Component Builder → gera múltiplas variantes completas que podem ser aplicadas de imediato.
-   * Hack: use Inspiration quando quiser testar rápido sem arriscar quebrar seu projeto.
+   * Component Inspiration â†’ gera HTML leve e direto para auditoria, fÃ¡cil de reverter.
+   * Component Builder â†’ gera mÃºltiplas variantes completas que podem ser aplicadas de imediato.
+   * Hack: use Inspiration quando quiser testar rÃ¡pido sem arriscar quebrar seu projeto.
 
 5. **Chat with Variant**
 
-   * Em vez de editar código, você conversa com cada variante e pede ajustes (cores, espaçamentos, fontes).
+   * Em vez de editar cÃ³digo, vocÃª conversa com cada variante e pede ajustes (cores, espaÃ§amentos, fontes).
    * Funciona como um mini-Figma dentro do terminal.
 
 6. **Open in MCP = aplicar sem copiar/colar**
 
-   * Elimina o fluxo antigo (copiar → colar → depurar).
-   * Um clique aplica as mudanças direto no seu projeto.
+   * Elimina o fluxo antigo (copiar â†’ colar â†’ depurar).
+   * Um clique aplica as mudanÃ§as direto no seu projeto.
 
-7. **Refiner para ajustes cirúrgicos**
+7. **Refiner para ajustes cirÃºrgicos**
 
-   * Se só quer mudar detalhes (ex.: bordas, padding, tipografia), use o `component_refiner`.
+   * Se sÃ³ quer mudar detalhes (ex.: bordas, padding, tipografia), use o `component_refiner`.
    * Evita ter que refazer toda a tela.
 
-8. **Logo Search automático**
+8. **Logo Search automÃ¡tico**
 
-   * Permite adicionar logos reais de empresas só digitando os nomes.
-   * Hack prático para simular “clientes parceiros” ou criar páginas de credibilidade.
+   * Permite adicionar logos reais de empresas sÃ³ digitando os nomes.
+   * Hack prÃ¡tico para simular â€œclientes parceirosâ€ ou criar pÃ¡ginas de credibilidade.
 
-9. **Resiliência ao primeiro erro**
+9. **ResiliÃªncia ao primeiro erro**
 
-   * Primeiro redirecionamento muitas vezes falha — repetir o comando costuma resolver.
-   * Saber disso evita perder tempo achando que está quebrado.
+   * Primeiro redirecionamento muitas vezes falha â€” repetir o comando costuma resolver.
+   * Saber disso evita perder tempo achando que estÃ¡ quebrado.
 
 10. **Stack alignment**
 
-* Informe no prompt qual framework você está usando (React, Next.js, Tailwind).
-* Hack: isso reduz conflitos de código e retrabalho.
+* Informe no prompt qual framework vocÃª estÃ¡ usando (React, Next.js, Tailwind).
+* Hack: isso reduz conflitos de cÃ³digo e retrabalho.
 
 ---
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
-vier fora do meu padrão?
+vier fora do meu padrÃ£o?
 
-* Peça realinhamento: “converter para meu stack X”, “padronizar tokens de design”, “remover CSS inline”, etc.
+* PeÃ§a realinhamento: â€œconverter para meu stack Xâ€, â€œpadronizar tokens de designâ€, â€œremover CSS inlineâ€, etc.
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
 Segue um passo a passo direto para usar o 21st.dev Magic MCP com Claude Code e refazer sua UI em minutos.
 
-# Resumo rápido
+# Resumo rÃ¡pido
 
-Você vai instalar o Magic MCP, confirmar que o servidor está ativo, pedir variantes de UI, pré-visualizar no navegador e aplicar no projeto com um clique. Se algo falhar, reinicie a sessão e tente de novo.
+VocÃª vai instalar o Magic MCP, confirmar que o servidor estÃ¡ ativo, pedir variantes de UI, prÃ©-visualizar no navegador e aplicar no projeto com um clique. Se algo falhar, reinicie a sessÃ£o e tente de novo.
 
 # Passo a passo
 
 1. Preparar o projeto
 
 * Crie/abra seu projeto no Claude Code.
-* Se quiser, peça um mockup inicial: descreva a página, elementos e interações que deseja.
+* Se quiser, peÃ§a um mockup inicial: descreva a pÃ¡gina, elementos e interaÃ§Ãµes que deseja.
 
 2. Instalar o Magic MCP
 
 * Acesse 21st.dev/mcp e escolha sua IDE/ferramenta.
-* Copie o comando de instalação que o site gera.
+* Copie o comando de instalaÃ§Ã£o que o site gera.
 * Abra um terminal novo e cole o comando.
-* Reinicie a sessão do terminal quando terminar.
+* Reinicie a sessÃ£o do terminal quando terminar.
 
-3. Verificar se o MCP está conectado
+3. Verificar se o MCP estÃ¡ conectado
 
 * Rode: claude mcp list
 * Confirme que o servidor magic-mcp (21st.dev) aparece como conectado.
 
-4. Conferir as ferramentas disponíveis
+4. Conferir as ferramentas disponÃ­veis
 
-* Pergunte ao Claude: “Liste as ferramentas do Magic MCP e o que cada uma faz.”
-* Você deve ver: component\_builder, logo\_search, component\_inspiration, component\_refiner.
+* Pergunte ao Claude: â€œListe as ferramentas do Magic MCP e o que cada uma faz.â€
+* VocÃª deve ver: component\_builder, logo\_search, component\_inspiration, component\_refiner.
 
-5. Gerar inspirações rápidas de layout
+5. Gerar inspiraÃ§Ãµes rÃ¡pidas de layout
 
-* Peça: “Use component\_inspiration para trazer variações modernas desta página de coleta de ideias com barra de busca, elementos flutuantes e feedback visual.”
-* O MCP retornará múltiplas propostas e/ou links de preview.
+* PeÃ§a: â€œUse component\_inspiration para trazer variaÃ§Ãµes modernas desta pÃ¡gina de coleta de ideias com barra de busca, elementos flutuantes e feedback visual.â€
+* O MCP retornarÃ¡ mÃºltiplas propostas e/ou links de preview.
 
 6. Criar variantes com o Component Builder
 
-* Peça: “Use component\_builder para gerar 5 variantes completas desta tela.”
-* Aguarde a geração; normalmente surgem 5 versões diferentes.
+* PeÃ§a: â€œUse component\_builder para gerar 5 variantes completas desta tela.â€
+* Aguarde a geraÃ§Ã£o; normalmente surgem 5 versÃµes diferentes.
 
-7. Pré-visualizar e ajustar
+7. PrÃ©-visualizar e ajustar
 
 * Abra cada variante no navegador.
-* Se quiser refinar sem mexer em código, clique em “Chat with variant” e peça ajustes de espaçamento, tipografia, cores, animações, etc.
+* Se quiser refinar sem mexer em cÃ³digo, clique em â€œChat with variantâ€ e peÃ§a ajustes de espaÃ§amento, tipografia, cores, animaÃ§Ãµes, etc.
 
 8. Aplicar no projeto
 
-* Quando escolher uma, clique em “Open in MCP”.
-* O Magic MCP aplica as mudanças no seu projeto (por exemplo, atualizando index.html ou componentes).
+* Quando escolher uma, clique em â€œOpen in MCPâ€.
+* O Magic MCP aplica as mudanÃ§as no seu projeto (por exemplo, atualizando index.html ou componentes).
 
 9. Validar localmente
 
 * Suba o servidor local do projeto.
 * Revise acessibilidade, responsividade e pequenos detalhes.
-* Se algo destoar do seu stack, peça ao MCP para alinhar ao framework usado.
+* Se algo destoar do seu stack, peÃ§a ao MCP para alinhar ao framework usado.
 
-10. Iterar rápido
+10. Iterar rÃ¡pido
 
-* Se uma variante perdeu contexto, peça outra rodada (builder ou inspiration).
-* Use o component\_refiner para melhorar elementos específicos sem trocar tudo.
+* Se uma variante perdeu contexto, peÃ§a outra rodada (builder ou inspiration).
+* Use o component\_refiner para melhorar elementos especÃ­ficos sem trocar tudo.
 
-# Exemplos de prompts úteis
+# Exemplos de prompts Ãºteis
 
-* “Use component\_inspiration para buscar 4 referências de UI para uma página de sugestões com barra de busca em gradiente, cartões flutuantes e microinterações de foco/clique.”
-* “Use component\_builder para gerar 5 variantes do layout com header compacto, grid de cartões, dark mode opcional e botão primário destacado.”
-* “Refine com component\_refiner: reduzir padding do header, aumentar contraste dos cards, suavizar sombras e padronizar raio de borda em 12px.”
-* “Aplique esta variante no projeto com Open in MCP e mantenha meu framework atual.”
-* “Adapte tudo para Tailwind, preservando semântica e acessibilidade ARIA.”
+* â€œUse component\_inspiration para buscar 4 referÃªncias de UI para uma pÃ¡gina de sugestÃµes com barra de busca em gradiente, cartÃµes flutuantes e microinteraÃ§Ãµes de foco/clique.â€
+* â€œUse component\_builder para gerar 5 variantes do layout com header compacto, grid de cartÃµes, dark mode opcional e botÃ£o primÃ¡rio destacado.â€
+* â€œRefine com component\_refiner: reduzir padding do header, aumentar contraste dos cards, suavizar sombras e padronizar raio de borda em 12px.â€
+* â€œAplique esta variante no projeto com Open in MCP e mantenha meu framework atual.â€
+* â€œAdapte tudo para Tailwind, preservando semÃ¢ntica e acessibilidade ARIA.â€
 
-# Dicas e solução de problemas
+# Dicas e soluÃ§Ã£o de problemas
 
-* Reinício de sessão: depois da instalação, crie uma nova sessão do terminal para o MCP de fato responder.
-* Verificação rápida: se desconfiar, pergunte “quais ferramentas do Magic MCP estão disponíveis agora?” Se não listar, reinicie.
-* Limite do plano: se atingir o free tier, faça upgrade ou reduza o número de variantes por rodada.
-* Conflitos de framework: informe o stack no prompt (“projeto com React + Vite” ou “Next.js + Tailwind”) e peça para remover resíduos do layout anterior.
-* Link/redirect falhou: repita o comando/ação; na segunda tentativa costuma funcionar.
-* Controle de mudanças: antes de aplicar, peça “mostre o diff proposto” ou “aplique em branch separada”.
+* ReinÃ­cio de sessÃ£o: depois da instalaÃ§Ã£o, crie uma nova sessÃ£o do terminal para o MCP de fato responder.
+* VerificaÃ§Ã£o rÃ¡pida: se desconfiar, pergunte â€œquais ferramentas do Magic MCP estÃ£o disponÃ­veis agora?â€ Se nÃ£o listar, reinicie.
+* Limite do plano: se atingir o free tier, faÃ§a upgrade ou reduza o nÃºmero de variantes por rodada.
+* Conflitos de framework: informe o stack no prompt (â€œprojeto com React + Viteâ€ ou â€œNext.js + Tailwindâ€) e peÃ§a para remover resÃ­duos do layout anterior.
+* Link/redirect falhou: repita o comando/aÃ§Ã£o; na segunda tentativa costuma funcionar.
+* Controle de mudanÃ§as: antes de aplicar, peÃ§a â€œmostre o diff propostoâ€ ou â€œaplique em branch separadaâ€.
 
-# Perguntas rápidas
+# Perguntas rÃ¡pidas
 
-O que é melhor usar primeiro?
+O que Ã© melhor usar primeiro?
 
-* component\_inspiration para ver direções de design; depois component\_builder para variantes completas.
+* component\_inspiration para ver direÃ§Ãµes de design; depois component\_builder para variantes completas.
 
-Como edito sem copiar/colar código?
+Como edito sem copiar/colar cÃ³digo?
 
-* Use “Chat with variant” para ajustes e “Open in MCP” para aplicar direto no projeto.
+* Use â€œChat with variantâ€ para ajustes e â€œOpen in MCPâ€ para aplicar direto no projeto.
 
-Posso manter minha barra de busca e só melhorar o resto?
+Posso manter minha barra de busca e sÃ³ melhorar o resto?
 
 * Sim. Diga explicitamente para preservar a search bar e usar o refiner para o restante.
 
@@ -169,104 +169,104 @@ E se a variante
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
 ### Resumo
 
-O vídeo mostra como usar o **21st.dev**** Magic MCP** para transformar rapidamente um projeto simples e “feio” em algo mais bonito e funcional, sem precisar copiar e colar código manualmente.
+O vÃ­deo mostra como usar o **21st.dev**** Magic MCP** para transformar rapidamente um projeto simples e â€œfeioâ€ em algo mais bonito e funcional, sem precisar copiar e colar cÃ³digo manualmente.
 
-1. **Criação do projeto**
+1. **CriaÃ§Ã£o do projeto**
 
    * Novo projeto no Cloud Code.
-   * Pedido para gerar um mockup de aplicação web de coleta de ideias, com interface atraente (barra com gradiente, elementos flutuantes, feedback visual).
+   * Pedido para gerar um mockup de aplicaÃ§Ã£o web de coleta de ideias, com interface atraente (barra com gradiente, elementos flutuantes, feedback visual).
 
-2. **Instalação do Magic MCP**
+2. **InstalaÃ§Ã£o do Magic MCP**
 
    * Acesso ao site 21st.dev/mcp.
-   * Copiar comando de instalação (já inclui chave API).
-   * Reiniciar sessão do terminal e verificar com `claude mcp list`.
+   * Copiar comando de instalaÃ§Ã£o (jÃ¡ inclui chave API).
+   * Reiniciar sessÃ£o do terminal e verificar com `claude mcp list`.
 
 3. **Ferramentas do Magic MCP**
 
-   * Component Builder: cria novos componentes de UI com múltiplas variantes.
+   * Component Builder: cria novos componentes de UI com mÃºltiplas variantes.
    * Logo Search: adiciona logotipos de empresas.
-   * Component Inspiration: busca componentes prontos para inspiração.
+   * Component Inspiration: busca componentes prontos para inspiraÃ§Ã£o.
    * Component Refiner: refina e melhora componentes existentes.
 
 4. **Primeiros testes**
 
-   * Usando Component Inspiration, gerou múltiplas variações de interface.
+   * Usando Component Inspiration, gerou mÃºltiplas variaÃ§Ãµes de interface.
    * Resultados: design minimalista, neon escuro, clean e outros.
    * Cada variante pode ser visualizada e aberta no navegador.
 
 5. **Uso do Component Builder**
 
-   * Após limite do plano gratuito, fez upgrade.
+   * ApÃ³s limite do plano gratuito, fez upgrade.
    * Gerou 5 variantes diferentes de interface.
-   * Cada variante pode ser editada (“chat with variant”) ou aplicada diretamente em “Open in MCP”.
-   * Diferença: Inspiration gera HTML leve para auditoria; Builder aplica direto no projeto principal.
+   * Cada variante pode ser editada (â€œchat with variantâ€) ou aplicada diretamente em â€œOpen in MCPâ€.
+   * DiferenÃ§a: Inspiration gera HTML leve para auditoria; Builder aplica direto no projeto principal.
 
-6. **Conclusão**
+6. **ConclusÃ£o**
 
-   * Com Magic MCP, o processo de redesign é interativo e rápido.
-   * Fluxo final: pedir redesign → ver variantes → escolher → aplicar → ajustar no editor.
+   * Com Magic MCP, o processo de redesign Ã© interativo e rÃ¡pido.
+   * Fluxo final: pedir redesign â†’ ver variantes â†’ escolher â†’ aplicar â†’ ajustar no editor.
 
 -
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
-Claude Code Dia 9: 21st.dev Magic MCP - UI em Minutos 🪄
+Claude Code Dia 9: 21st.dev Magic MCP - UI em Minutos ðŸª„
 
-Este super truque prático funciona em qualquer lugar que aceite um servidor MCP.
+Este super truque prÃ¡tico funciona em qualquer lugar que aceite um servidor MCP.
 
-Em cerca de 10 minutos você vai de feio para bonito usando o servidor Magic MCP do 21st.dev – o mais próximo que existe de ter um designer dentro do seu terminal.
+Em cerca de 10 minutos vocÃª vai de feio para bonito usando o servidor Magic MCP do 21st.dev â€“ o mais prÃ³ximo que existe de ter um designer dentro do seu terminal.
 
-O que você vai ver: geração de UI ao vivo com mockups movidos por IA, incluindo:
+O que vocÃª vai ver: geraÃ§Ã£o de UI ao vivo com mockups movidos por IA, incluindo:
 
-* Instalação e configuração do Magic MCP
-* Uso do Component Builder para múltiplas variantes
-* Component Inspiration para pré-visualizações rápidas
-* Iteração em tempo real sem precisar copiar código
+* InstalaÃ§Ã£o e configuraÃ§Ã£o do Magic MCP
+* Uso do Component Builder para mÃºltiplas variantes
+* Component Inspiration para prÃ©-visualizaÃ§Ãµes rÃ¡pidas
+* IteraÃ§Ã£o em tempo real sem precisar copiar cÃ³digo
 
 Ferramentas do Magic MCP explicadas:
 
-* Component Builder: cria 5-6 variantes de UI para você visualizar
+* Component Builder: cria 5-6 variantes de UI para vocÃª visualizar
 * Logo Search: adiciona logotipos de empresas automaticamente
 * Component Inspiration: busca designs no 21st.dev
-* Component Refiner: melhora componentes de UI já existentes
+* Component Refiner: melhora componentes de UI jÃ¡ existentes
 
-Processo de configuração mostrado:
+Processo de configuraÃ§Ã£o mostrado:
 
-* Copiar o comando de instalação do 21st.dev/mcp
-* Já inclui a chave de API automaticamente
-* Reiniciar a sessão do terminal após a instalação
+* Copiar o comando de instalaÃ§Ã£o do 21st.dev/mcp
+* JÃ¡ inclui a chave de API automaticamente
+* Reiniciar a sessÃ£o do terminal apÃ³s a instalaÃ§Ã£o
 * Verificar com: claude mcp list
 
-Diferença no fluxo de trabalho:
-Ontem: Copiar código → Colar → Depurar → Chorar
-Hoje: Pedir redesign → Pré-visualizar 5 variantes → Escolher uma → Aplicar
+DiferenÃ§a no fluxo de trabalho:
+Ontem: Copiar cÃ³digo â†’ Colar â†’ Depurar â†’ Chorar
+Hoje: Pedir redesign â†’ PrÃ©-visualizar 5 variantes â†’ Escolher uma â†’ Aplicar
 
 Resultados de um Demo:
 
-* Começou com um app de ideias “feio” e confuso
+* ComeÃ§ou com um app de ideias â€œfeioâ€ e confuso
 * Gerou 5 designs completamente diferentes
 * Cada variante podia ser visualizada no navegador
-* “Open in MCP” aplicava as mudanças instantaneamente
+* â€œOpen in MCPâ€ aplicava as mudanÃ§as instantaneamente
 
 Problemas comuns abordados:
 
 * Primeiro redirecionamento pode falhar (mas retry funciona)
-* Conflitos de framework são possíveis (mas raros)
+* Conflitos de framework sÃ£o possÃ­veis (mas raros)
 * Algumas variantes podem perder contexto (basta iterar)
 
 Por que isso importa:
-Nada mais de copiar código de sites de design. Nada mais de limites de tokens.
-Basta descrever o que você quer, visualizar opções e aplicar.
+Nada mais de copiar cÃ³digo de sites de design. Nada mais de limites de tokens.
+Basta descrever o que vocÃª quer, visualizar opÃ§Ãµes e aplicar.
 
 ---
 
-**INEMA** · 2025-09-08
+**ARCKHÉ** Â· 2025-09-08
 
 Dia 9 - Claude Code 21st.dev MCP

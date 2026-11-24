@@ -1,28 +1,28 @@
 # Comando Basicos
 
-> Tópico 1051 · 41 mensagens úteis de 78 totais
+> TÃ³pico 1051 Â· 41 mensagens Ãºteis de 78 totais
 
 ---
 
-**INEMA** · 2026-04-25
+**ARCKHÉ** Â· 2026-04-25
 
 /model opusplan
 
 ---
 
-**INEMA** · 2026-04-18
+**ARCKHÉ** Â· 2026-04-18
 
 https://github.com/Luispitik/cognito
 
 ---
 
-**INEMA** · 2026-04-07
+**ARCKHÉ** Â· 2026-04-07
 
 usar os comandos acima ao usar o claude code
 
 ---
 
-**INEMA** · 2026-04-07
+**ARCKHÉ** Â· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -31,21 +31,21 @@ claude
 
 ---
 
-**INEMA** · 2026-04-07
+**ARCKHÉ** Â· 2026-04-07
 
 Claude Code 99% Free
 https://t.me/c/3012468959/4594
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-Claude Code - Permissões
+Claude Code - PermissÃµes
 https://t.me/c/3012468959/4678
 
 ---
 
-**INEMA** · 2026-04-03
+**ARCKHÉ** Â· 2026-04-03
 
 @"claude-code-guide (agent)" qual diferenca entre agentes e subagentes 
 
@@ -53,61 +53,61 @@ use o  @claude-code-guide
 
 ---
 
-**INEMA** · 2026-04-03
+**ARCKHÉ** Â· 2026-04-03
 
-**/insights** gera um relatório dos últimos 30 dias de uso, em forma de página HTML, mostrando pontos fortes, gargalos, padrões de trabalho e oportunidades de melhoria. Esse relatório analisa sessões, tipos de tarefa, ferramentas mais usadas, linguagens, erros recorrentes e recursos que valeria testar. Também sugere ações práticas, como hooks, regras e automações adaptadas ao jeito da pessoa usar o Claude Code.
-
----
-
-**INEMA** · 2026-04-03
-
-O /powerup funciona como um guia rápido de aprendizado, ensinando os fundamentos mais importantes, como conversar com a base de código, usar modos diferentes, automatizar fluxos e entender skills e agentes. A ideia é levar a pessoa de iniciante até um nível bem sólido de uso.
+**/insights** gera um relatÃ³rio dos Ãºltimos 30 dias de uso, em forma de pÃ¡gina HTML, mostrando pontos fortes, gargalos, padrÃµes de trabalho e oportunidades de melhoria. Esse relatÃ³rio analisa sessÃµes, tipos de tarefa, ferramentas mais usadas, linguagens, erros recorrentes e recursos que valeria testar. TambÃ©m sugere aÃ§Ãµes prÃ¡ticas, como hooks, regras e automaÃ§Ãµes adaptadas ao jeito da pessoa usar o Claude Code.
 
 ---
 
-**Jefferson** · 2026-04-01
+**ARCKHÉ** Â· 2026-04-03
+
+O /powerup funciona como um guia rÃ¡pido de aprendizado, ensinando os fundamentos mais importantes, como conversar com a base de cÃ³digo, usar modos diferentes, automatizar fluxos e entender skills e agentes. A ideia Ã© levar a pessoa de iniciante atÃ© um nÃ­vel bem sÃ³lido de uso.
+
+---
+
+**Jefferson** Â· 2026-04-01
 
 /status
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
 permite rodar no claude mais de 1 llms
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
 https://github.com/musistudio/claude-code-router
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
 https://github.com/anthropics/claude-plugins-official
 
 ---
 
-**INEMA** · 2026-03-23
+**ARCKHÉ** Â· 2026-03-23
 
 Recursos novos ou recentemente fortalecidos no Claude Code:
 
 * **subagentes mais poderosos**, com mais controle e uso mais amplo
-* **memória persistente para subagentes**
+* **memÃ³ria persistente para subagentes**
 * **hooks por subagente**, em vez de regras globais para todos
-* **auto memory**, para o Claude acumular aprendizados entre sessões
-* **/btw**, para conversas paralelas rápidas sem poluir o contexto principal
+* **auto memory**, para o Claude acumular aprendizados entre sessÃµes
+* **/btw**, para conversas paralelas rÃ¡pidas sem poluir o contexto principal
 * **/loop**, para repetir prompts periodicamente
 * **/voice**, para usar voz nativamente
-* **ajuste de nível de effort**, controlando quanto raciocínio/tokens o modelo usa
-* **scheduled tasks e cron jobs**, para automações e tarefas recorrentes
+* **ajuste de nÃ­vel de effort**, controlando quanto raciocÃ­nio/tokens o modelo usa
+* **scheduled tasks e cron jobs**, para automaÃ§Ãµes e tarefas recorrentes
 
-Então, além de **1M de contexto**, **agent teams**, **git worktrees**, **/simplify**, **/batch** e **remote control**, ele também falou desses recursos mais “menores”, mas bem úteis no dia a dia.
+EntÃ£o, alÃ©m de **1M de contexto**, **agent teams**, **git worktrees**, **/simplify**, **/batch** e **remote control**, ele tambÃ©m falou desses recursos mais â€œmenoresâ€, mas bem Ãºteis no dia a dia.
 
 ---
 
-**INEMA** · 2026-03-21
+**ARCKHÉ** Â· 2026-03-21
 
 1. **`**[**/by**](tg://bot_command?command=by)**-the-way`**
 2. **`**[**/fork**](tg://bot_command?command=fork)**`**
@@ -115,146 +115,146 @@ Então, além de **1M de contexto**, **agent teams**, **git worktrees**, **/simp
 
 ---
 
-**INEMA** · 2026-03-19
+**ARCKHÉ** Â· 2026-03-19
 
 Dispacht - Novo Recuros do Cowork
 https://t.me/c/3012468959/3996
 
 ---
 
-**INEMA** · 2026-03-11
+**ARCKHÉ** Â· 2026-03-11
 
-💎Claude Hack:
-Use /btw para fazer uma pergunta rápida sem interromper o trabalho que Claude está fazendo.
+ðŸ’ŽClaude Hack:
+Use /btw para fazer uma pergunta rÃ¡pida sem interromper o trabalho que Claude estÃ¡ fazendo.
 
 ---
 
-**INEMA** · 2026-03-07
+**ARCKHÉ** Â· 2026-03-07
 
 /loop - Novo Comando do CC2
 https://t.me/c/3012468959/3614
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 WAT Framework
 https://t.me/c/3012468959/3442
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
-⎿  Tip: Working with HTML/CSS? Add the frontend-design plugin:
+âŽ¿  Tip: Working with HTML/CSS? Add the frontend-design plugin:
      /plugin marketplace add anthropics/claude-code                                                                                                                                
      /plugin install frontend-design@claude-code-plugins
 
 ---
 
-**Carlos** · 2026-02-16
+**Carlos** Â· 2026-02-16
 
 /init
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
 Basico de usar o Claude Code
 https://t.me/c/3012468959/2934
 
 ---
 
-**INEMA** · 2026-02-07
+**ARCKHÉ** Â· 2026-02-07
 
 **claude --model "opus[1m]"**
 
 ---
 
-**INEMA** · 2026-01-22
+**ARCKHÉ** Â· 2026-01-22
 
 ap91 - Domine **95% do Claude Code 30min
 ****https://t.me/c/3012468959/2729**
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHÉ** Â· 2026-01-18
 
 https://mcpmarket.com/tools/skills
 
 ---
 
-**INEMA** · 2026-01-18
+**ARCKHÉ** Â· 2026-01-18
 
 https://mcpmarket.com/server
 
 ---
 
-**INEMA** · 2026-01-16
+**ARCKHÉ** Â· 2026-01-16
 
 **1. Usando o comando ****/context**** (principal)**Digite no Cloud Code:
 `
 /contex
 `
-Você verá a lista de:
+VocÃª verÃ¡ a lista de:
 
 MCP servers
 skills
 plugins
 **
-🔹 Como interpretar**:
-**Cinza (grayed out)** → ❌ **NÃO carregado** (dormente, lazy loading ativo)
-**Branco / ativo** → ✅ **Carregado no contexto** (consumindo tokens)
+ðŸ”¹ Como interpretar**:
+**Cinza (grayed out)** â†’ âŒ **NÃƒO carregado** (dormente, lazy loading ativo)
+**Branco / ativo** â†’ âœ… **Carregado no contexto** (consumindo tokens)
 
-Se a maioria dos MCP servers aparecer **acinzentada**, o lazy loading está funcionando.
-
----
-
-**INEMA** · 2026-01-16
-
-Se o lazy loading não ativar automaticamente:
-
-Defina a variável **enable tool search = true** ao iniciar o Cloud Code para garantir o uso da versão atualizada.
+Se a maioria dos MCP servers aparecer **acinzentada**, o lazy loading estÃ¡ funcionando.
 
 ---
 
-**INEMA** · 2026-01-16
+**ARCKHÉ** Â· 2026-01-16
+
+Se o lazy loading nÃ£o ativar automaticamente:
+
+Defina a variÃ¡vel **enable tool search = true** ao iniciar o Cloud Code para garantir o uso da versÃ£o atualizada.
+
+---
+
+**ARCKHÉ** Â· 2026-01-16
 
 Crie QQ App com CCode N8N
 https://t.me/c/3012468959/2477
 
 ---
 
-**INEMA** · 2026-01-08
+**ARCKHÉ** Â· 2026-01-08
 
-**Código Oculto Claude Comando Dourado que você talvez ainda não saiba (ainda)
+**CÃ³digo Oculto Claude Comando Dourado que vocÃª talvez ainda nÃ£o saiba (ainda)
 
 AskUserQuestionTool
 **
-Alguém ficou impressionado quando mostrei esse truque que achei conhecimento comum
-O Claude Code às vezes oferece opções de múltipla escolha quando seu prompt é vago → mas normalmente só no início de sessões novas
-Quando você está no meio da conversa, ele para de reagir e simplesmente segue o que você der
-Aqui está o truque: adicione "AskUserQuestionTool" a qualquer prompt e ele força Claude a gerar opções em vez de adivinhar
-Esse é exatamente o comando que Claude Code usa internamente quando decide que precisa de esclarecimento
+AlguÃ©m ficou impressionado quando mostrei esse truque que achei conhecimento comum
+O Claude Code Ã s vezes oferece opÃ§Ãµes de mÃºltipla escolha quando seu prompt Ã© vago â†’ mas normalmente sÃ³ no inÃ­cio de sessÃµes novas
+Quando vocÃª estÃ¡ no meio da conversa, ele para de reagir e simplesmente segue o que vocÃª der
+Aqui estÃ¡ o truque: adicione "AskUserQuestionTool" a qualquer prompt e ele forÃ§a Claude a gerar opÃ§Ãµes em vez de adivinhar
+Esse Ã© exatamente o comando que Claude Code usa internamente quando decide que precisa de esclarecimento
 Testei com um pedido simples de piada
-→ disse "me diga outro" com o comando
-→ instantaneamente ganhou opções para piadas de programação, piadas de pai, frases curtas
-Você pode ir mais fundo com opções aninhadas em cada etapa
-Isso é perfeito se você for menos técnico e não souber quais caminhos são possíveis de escolher
-Em vez de Claude adivinhar errado e você corrigir o curso
-→ você recebe um menu de instruções antes de começar a se formar
-Funciona no terminal ou em qualquer outro lugar onde você esteja rodando o Claude Code
+â†’ disse "me diga outro" com o comando
+â†’ instantaneamente ganhou opÃ§Ãµes para piadas de programaÃ§Ã£o, piadas de pai, frases curtas
+VocÃª pode ir mais fundo com opÃ§Ãµes aninhadas em cada etapa
+Isso Ã© perfeito se vocÃª for menos tÃ©cnico e nÃ£o souber quais caminhos sÃ£o possÃ­veis de escolher
+Em vez de Claude adivinhar errado e vocÃª corrigir o curso
+â†’ vocÃª recebe um menu de instruÃ§Ãµes antes de comeÃ§ar a se formar
+Funciona no terminal ou em qualquer outro lugar onde vocÃª esteja rodando o Claude Code
 Adicione isso ao seu arsenal quando quiser que Claude pense antes de agir
 
 ---
 
-**INEMA** · 2026-01-06
+**ARCKHÉ** Â· 2026-01-06
 
 UDPC - Prompt Avancado de Depuracao Claude
 https://t.me/c/3012468959/2404
 
 ---
 
-**Carlos** · 2025-12-28
+**Carlos** Â· 2025-12-28
 
 # Resumo: CLAUDE_CODE_MAX_OUTPUT_TOKENS
 
@@ -270,17 +270,17 @@ Linux:
 ```
 ## Limites: 32000 vs 64000
 
-O valor máximo permitido depende do** modelo Claude:**
+O valor mÃ¡ximo permitido depende do** modelo Claude:**
 
-| Modelo | Limite Máximo |
+| Modelo | Limite MÃ¡ximo |
 |--------|---------------|
 | Claude Sonnet 4 | 64.000 tokens |
 | Claude Opus | 32.000 tokens |
 | Claude Haiku | 8.192 tokens |
 
-## Temporário vs Permanente
+## TemporÃ¡rio vs Permanente
 
-### Temporário (perdido ao fechar terminal ou reiniciar)
+### TemporÃ¡rio (perdido ao fechar terminal ou reiniciar)
 **
 Windows CMD:
 **```set CLAUDE_CODE_MAX_OUTPUT_TOKENS=64000
@@ -291,7 +291,7 @@ Windows PowerShell:
 Linux:
 **```export CLAUDE_CODE_MAX_OUTPUT_TOKENS=64000
 ```
-### Permanente (sobrevive a reinicializações)
+### Permanente (sobrevive a reinicializaÃ§Ãµes)
 **
 Windows:
 **```setx CLAUDE_CODE_MAX_OUTPUT_TOKENS "64000"
@@ -302,16 +302,16 @@ Linux:
 ```
 ---
 
-## Observações Importantes
+## ObservaÃ§Ãµes Importantes
 
-- A configuração permanente no Windows com` setx `só terá efeito em novas janelas de terminal abertas após o comando
-- O limite máximo depende do modelo Claude configurado no Claude Code
-- Se tentar usar um valor acima do limite do modelo, receberá um erro de validação
-- Esta variável controla o limite de tokens de** saída **(resposta), não de entrada (prompt)
+- A configuraÃ§Ã£o permanente no Windows com` setx `sÃ³ terÃ¡ efeito em novas janelas de terminal abertas apÃ³s o comando
+- O limite mÃ¡ximo depende do modelo Claude configurado no Claude Code
+- Se tentar usar um valor acima do limite do modelo, receberÃ¡ um erro de validaÃ§Ã£o
+- Esta variÃ¡vel controla o limite de tokens de** saÃ­da **(resposta), nÃ£o de entrada (prompt)
 
 ---
 
-**INEMA** · 2025-12-28
+**ARCKHÉ** Â· 2025-12-28
 
 Linux
 
@@ -320,7 +320,7 @@ claude --dangerously-skip-permissions
 
 ---
 
-**INEMA** · 2025-12-28
+**ARCKHÉ** Â· 2025-12-28
 
 Windows (PS)
 
@@ -338,7 +338,7 @@ claude
 
 ---
 
-**INEMA** · 2025-12-28
+**ARCKHÉ** Â· 2025-12-28
 
 Linux
 
@@ -347,117 +347,117 @@ claude
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
-Aqui está a lista dos arquivos , organizados por função:
+Aqui estÃ¡ a lista dos arquivos , organizados por funÃ§Ã£o:
 
-### Arquivos de configuração
+### Arquivos de configuraÃ§Ã£o
 
-* **claw\.md** → arquivo principal de regras globais (system prompt do projeto).
-* **settings.local.json** → define permissões, hooks e configurações locais dentro da pasta `.claw/`.
+* **claw\.md** â†’ arquivo principal de regras globais (system prompt do projeto).
+* **settings.local.json** â†’ define permissÃµes, hooks e configuraÃ§Ãµes locais dentro da pasta `.claw/`.
 
 ### Arquivos de comandos (slash commands)
 
-* **primer.md** → instruções para preparar o contexto (ler código, claw\.md, readme).
-* **fixGithubIssue.md** → fluxo para pegar issue no GitHub, corrigir e abrir PR.
-* **prep-parallel.md** → prepara execução paralela criando branches/worktrees.
-* **execute-parallel.md** → roda as instâncias paralelas seguindo um plano.
-* **plan.md** → documento onde você descreve a feature que quer implementar.
+* **primer.md** â†’ instruÃ§Ãµes para preparar o contexto (ler cÃ³digo, claw\.md, readme).
+* **fixGithubIssue.md** â†’ fluxo para pegar issue no GitHub, corrigir e abrir PR.
+* **prep-parallel.md** â†’ prepara execuÃ§Ã£o paralela criando branches/worktrees.
+* **execute-parallel.md** â†’ roda as instÃ¢ncias paralelas seguindo um plano.
+* **plan.md** â†’ documento onde vocÃª descreve a feature que quer implementar.
 
 ### Arquivos do framework PRP
 
-* **initial.md** → descrição inicial da feature ou agente a ser criado.
-* **PRP.md** (gerado) → Product Requirement Prompt, com todo o contexto detalhado.
-* **results.md** (gerado) → resumo dos resultados das execuções paralelas.
+* **initial.md** â†’ descriÃ§Ã£o inicial da feature ou agente a ser criado.
+* **PRP.md** (gerado) â†’ Product Requirement Prompt, com todo o contexto detalhado.
+* **results.md** (gerado) â†’ resumo dos resultados das execuÃ§Ãµes paralelas.
 
 ### Arquivos de agentes (sub-agents)
 
-* **validation-gates.md** → sub-agente especializado em rodar testes e validar código.
-* **outros agentes em `.claw/agents/`** → cada um em seu próprio `.md` com sistema e descrição.
+* **validation-gates.md** â†’ sub-agente especializado em rodar testes e validar cÃ³digo.
+* **outros agentes em `.claw/agents/`** â†’ cada um em seu prÃ³prio `.md` com sistema e descriÃ§Ã£o.
 
 ### Arquivos de hooks
 
-* **hooks.json** → define quais ganchos (ações automáticas) serão rodados em certos momentos.
-* **log-tool-usage.sh** → script bash que registra logs cada vez que o Claude edita algo.
+* **hooks.json** â†’ define quais ganchos (aÃ§Ãµes automÃ¡ticas) serÃ£o rodados em certos momentos.
+* **log-tool-usage.sh** â†’ script bash que registra logs cada vez que o Claude edita algo.
 
 ### Dev Containers
 
-* **Dockerfile / devcontainer.json** (no template do Anthropic) → definem o container isolado para rodar Claude Code em YOLO mode.
+* **Dockerfile / devcontainer.json** (no template do Anthropic) â†’ definem o container isolado para rodar Claude Code em YOLO mode.
 
-### Arquivos comuns do repositório
+### Arquivos comuns do repositÃ³rio
 
-* **README.md** → guia/documentação do projeto, usado como referência pelo Claude.
+* **README.md** â†’ guia/documentaÃ§Ã£o do projeto, usado como referÃªncia pelo Claude.
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
-Aqui está a explicação simples de cada comando :
+Aqui estÃ¡ a explicaÃ§Ã£o simples de cada comando :
 
 ### Comandos do Claude Code
 
-* **claude** → abre uma sessão do Claude Code no terminal.
-* **cloud** → comando principal (CLI) para rodar todas as funções do Claude Code.
-* **/init** → cria e configura os arquivos básicos do projeto, incluindo o `claw.md`.
-* **/clear** → limpa a conversa atual e inicia o contexto do zero.
-* **/agents** → guia você para criar um sub-agente (um arquivo de agente).
-* **dangerously skip permissions** → executa ações sem pedir permissão (só seguro em ambiente isolado).
-* **permissions** → menu interno para configurar lista de comandos permitidos ou bloqueados.
+* **claude** â†’ abre uma sessÃ£o do Claude Code no terminal.
+* **cloud** â†’ comando principal (CLI) para rodar todas as funÃ§Ãµes do Claude Code.
+* **/init** â†’ cria e configura os arquivos bÃ¡sicos do projeto, incluindo o `claw.md`.
+* **/clear** â†’ limpa a conversa atual e inicia o contexto do zero.
+* **/agents** â†’ guia vocÃª para criar um sub-agente (um arquivo de agente).
+* **dangerously skip permissions** â†’ executa aÃ§Ãµes sem pedir permissÃ£o (sÃ³ seguro em ambiente isolado).
+* **permissions** â†’ menu interno para configurar lista de comandos permitidos ou bloqueados.
 
 ### Slash commands (exemplos)
 
-* **/primer** → “aquece” o contexto: faz Claude mapear e entender o código e arquivos antes de trabalhar.
-* **/generate**** PRP** → gera o Product Requirement Prompt (documento longo com instruções detalhadas).
-* **/execute**** PRP** → executa o PRP para gerar código ou implementar a feature.
-* **/fixGithubIssue** → lê um número de issue no GitHub, corrige o problema, testa e abre um PR automaticamente.
-* **/prep****-parallel** → prepara múltiplas instâncias/branches para rodar agentes em paralelo.
-* **/execute****-parallel** → executa as várias instâncias do Claude Code em paralelo com base num plano.
-* **/analyze**** performance \$arguments** → comando parametrizado que recebe argumentos para análise (ex.: nome de função).
+* **/primer** â†’ â€œaqueceâ€ o contexto: faz Claude mapear e entender o cÃ³digo e arquivos antes de trabalhar.
+* **/generate**** PRP** â†’ gera o Product Requirement Prompt (documento longo com instruÃ§Ãµes detalhadas).
+* **/execute**** PRP** â†’ executa o PRP para gerar cÃ³digo ou implementar a feature.
+* **/fixGithubIssue** â†’ lÃª um nÃºmero de issue no GitHub, corrige o problema, testa e abre um PR automaticamente.
+* **/prep****-parallel** â†’ prepara mÃºltiplas instÃ¢ncias/branches para rodar agentes em paralelo.
+* **/execute****-parallel** â†’ executa as vÃ¡rias instÃ¢ncias do Claude Code em paralelo com base num plano.
+* **/analyze**** performance \$arguments** â†’ comando parametrizado que recebe argumentos para anÃ¡lise (ex.: nome de funÃ§Ã£o).
 
 ### MCP (gerenciamento)
 
-* **claude mcp list** → lista os MCP servers conectados (como Serena, Archon).
-* **cloud mcp remove serena** → remove um MCP server (no caso, Serena).
+* **claude mcp list** â†’ lista os MCP servers conectados (como Serena, Archon).
+* **cloud mcp remove serena** â†’ remove um MCP server (no caso, Serena).
 
 ### Comandos de terminal usados pelo Claude
 
-* **tree** → mostra a estrutura de pastas e arquivos do projeto.
-* **ls** → lista arquivos do diretório atual.
-* **cd** → muda de pasta no terminal.
-* **mkdir** → cria uma nova pasta.
-* **grep** → procura por palavras/frases em arquivos.
-* **python** → executa código Python.
-* **rm** → apaga arquivos (recomendado sempre pedir confirmação manual).
+* **tree** â†’ mostra a estrutura de pastas e arquivos do projeto.
+* **ls** â†’ lista arquivos do diretÃ³rio atual.
+* **cd** â†’ muda de pasta no terminal.
+* **mkdir** â†’ cria uma nova pasta.
+* **grep** â†’ procura por palavras/frases em arquivos.
+* **python** â†’ executa cÃ³digo Python.
+* **rm** â†’ apaga arquivos (recomendado sempre pedir confirmaÃ§Ã£o manual).
 
 ### Git e Worktrees
 
-* **git worktree add** → cria uma cópia isolada do repositório em outro diretório.
-* **git worktree list** → mostra todas as cópias (worktrees) existentes.
-* **git checkout main** → volta para a branch principal do Git.
-* **git merge** → junta alterações de uma branch no código principal.
+* **git worktree add** â†’ cria uma cÃ³pia isolada do repositÃ³rio em outro diretÃ³rio.
+* **git worktree list** â†’ mostra todas as cÃ³pias (worktrees) existentes.
+* **git checkout main** â†’ volta para a branch principal do Git.
+* **git merge** â†’ junta alteraÃ§Ãµes de uma branch no cÃ³digo principal.
 
 ### GitHub CLI
 
-* **gh auth login** → autentica no GitHub pelo terminal.
-* **gh repo list** → lista seus repositórios do GitHub.
-* **gh issue view** → mostra detalhes de uma issue do GitHub.
+* **gh auth login** â†’ autentica no GitHub pelo terminal.
+* **gh repo list** â†’ lista seus repositÃ³rios do GitHub.
+* **gh issue view** â†’ mostra detalhes de uma issue do GitHub.
 
 ### Dev Containers / VS Code
 
-* **Reopen in Container** → comando do VS Code para abrir o projeto em um Dev Container (ambiente isolado com Docker).
+* **Reopen in Container** â†’ comando do VS Code para abrir o projeto em um Dev Container (ambiente isolado com Docker).
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
-● Para obter ajuda com o Claude Code, você pode usar os seguintes recursos:
+â— Para obter ajuda com o Claude Code, vocÃª pode usar os seguintes recursos:
 
   - /help: Comando para obter ajuda dentro do Claude Code
   - Reportar problemas: Se encontrar bugs ou tiver feedback, reporte em
   https://github.com/anthropics/claude-code/issues
 
-  Se tiver dúvidas específicas sobre como usar alguma funcionalidade do Claude Code, posso ajudar consultando a
-  documentação oficial.
+  Se tiver dÃºvidas especÃ­ficas sobre como usar alguma funcionalidade do Claude Code, posso ajudar consultando a
+  documentaÃ§Ã£o oficial.
 
 > /help
 
@@ -467,17 +467,17 @@ Aqui está a explicação simples de cada comando :
  directory and can run commands and edit files with your permission.
 
  Usage Modes:
- • REPL: claude (interactive session)
- • Non-interactive: claude -p "question"
+ â€¢ REPL: claude (interactive session)
+ â€¢ Non-interactive: claude -p "question"
 
  Run claude -h for all command line options
 
  Common Tasks:
- • Ask questions about your codebase > How does foo.py work?
- • Edit files > Update bar.ts to...
- • Fix errors > cargo build
- • Run commands > /help
- • Run bash commands > !ls
+ â€¢ Ask questions about your codebase > How does foo.py work?
+ â€¢ Edit files > Update bar.ts to...
+ â€¢ Fix errors > cargo build
+ â€¢ Run commands > /help
+ â€¢ Run bash commands > !ls
 
  Interactive Mode Commands:
   /add-dir - Add a new working directory
@@ -522,46 +522,46 @@ Aqui está a explicação simples de cada comando :
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
-**comandos exatos de instalação e configuração** são:
+**comandos exatos de instalaÃ§Ã£o e configuraÃ§Ã£o** sÃ£o:
 
-* Verificação do Node.js:
+* VerificaÃ§Ã£o do Node.js:
 
   ```  node -v
   npm -v
   ```
 
-* Instalação global via npm:
+* InstalaÃ§Ã£o global via npm:
 
    ``` npm install -g @anthropic-ai/claude-code
   
 ```
-* Iniciar no diretório do projeto:
+* Iniciar no diretÃ³rio do projeto:
 
     ```cd nome-do-seu-projeto
   claude
   
 
-```* Login manual dentro da sessão (se necessário):
+```* Login manual dentro da sessÃ£o (se necessÃ¡rio):
 
     /`login
   
 
-*` Verificação da instalação (comando de diagnóstico):
+*` VerificaÃ§Ã£o da instalaÃ§Ã£o (comando de diagnÃ³stico):
 
     cl`aude doctor
   
 
-* `Atualização da instalação:
+* `AtualizaÃ§Ã£o da instalaÃ§Ã£o:
 
     cla`ude update`
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
-Aqui está a lista simples,  com cada comando seguido da explicação:
+Aqui estÃ¡ a lista simples,  com cada comando seguido da explicaÃ§Ã£o:
 
 ---
 
@@ -577,7 +577,7 @@ Executa o Cloud CLI, base para todos os subcomandos.
 Inicializa um novo projeto Claude Code, criando a estrutura de pastas e arquivos.
 
 `cloud plan`
-Entra em modo de planejamento, onde Claude pesquisa e organiza ideias antes de escrever código.
+Entra em modo de planejamento, onde Claude pesquisa e organiza ideias antes de escrever cÃ³digo.
 
 `cloud chat`
 Abre um chat com o Claude diretamente no terminal.
@@ -586,16 +586,16 @@ Abre um chat com o Claude diretamente no terminal.
 Faz login na conta Claude para autenticar o uso.
 
 `cc`
-Alias personalizado para rodar `cloud` em modo de permissão total.
+Alias personalizado para rodar `cloud` em modo de permissÃ£o total.
 
 `cloud run dangerously` ou `dangerously skip permissions`
-Executa tudo sem pedir confirmação. É arriscado, recomendado apenas para quem sabe o que está fazendo.
+Executa tudo sem pedir confirmaÃ§Ã£o. Ã‰ arriscado, recomendado apenas para quem sabe o que estÃ¡ fazendo.
 
 `cloud --model opus`
-Força o uso manual do modelo Opus em vez do padrão.
+ForÃ§a o uso manual do modelo Opus em vez do padrÃ£o.
 
 `@caminho-do-arquivo`
-Inclui diretamente um arquivo no contexto do Claude usando o símbolo `@`.
+Inclui diretamente um arquivo no contexto do Claude usando o sÃ­mbolo `@`.
 
 ---
 
@@ -605,41 +605,41 @@ Inclui diretamente um arquivo no contexto do Claude usando o símbolo `@`.
 Cria issues a partir de uma ideia ou tarefa.
 
 `/plan`
-Inicia um plano de ação detalhado.
+Inicia um plano de aÃ§Ã£o detalhado.
 
 `/review`
-Revisa código ou conteúdo (muito usado em pull requests).
+Revisa cÃ³digo ou conteÃºdo (muito usado em pull requests).
 
 `/research`
-Pede pesquisa de melhores práticas antes de começar a programar.
+Pede pesquisa de melhores prÃ¡ticas antes de comeÃ§ar a programar.
 
 `/proofread`
-Analisa e corrige estilo de textos e cópias.
+Analisa e corrige estilo de textos e cÃ³pias.
 
 `/fix_critical`
-Faz revisões em pontos críticos, com foco em segurança.
+Faz revisÃµes em pontos crÃ­ticos, com foco em seguranÃ§a.
 
 `/best_practices`
-Confere se o código segue boas práticas do framework usado.
+Confere se o cÃ³digo segue boas prÃ¡ticas do framework usado.
 
 `/pr_comments`
-Coleta e organiza comentários de um pull request para análise.
+Coleta e organiza comentÃ¡rios de um pull request para anÃ¡lise.
 
 ---
 
 ### Palavras-chave de gatilho em prompts
 
 `think ultra hard`
-Pede ao Claude um raciocínio mais profundo e detalhado.
+Pede ao Claude um raciocÃ­nio mais profundo e detalhado.
 
 `create to-dos`
-Transforma uma solicitação em lista de tarefas.
+Transforma uma solicitaÃ§Ã£o em lista de tarefas.
 
 `think deeply` ou `think hard`
-Alternativas para pedir um raciocínio mais estruturado.
+Alternativas para pedir um raciocÃ­nio mais estruturado.
 
 `yolo`
-Ativa execução sem confirmações, equivalente ao modo perigoso.
+Ativa execuÃ§Ã£o sem confirmaÃ§Ãµes, equivalente ao modo perigoso.
 
 ---
 
@@ -649,7 +649,7 @@ Ativa execução sem confirmações, equivalente ao modo perigoso.
 Cria uma nova pasta com outra branch paralela do projeto.
 
 `wt`
-Alias usado para simplificar a criação de worktree com o nome do recurso.
+Alias usado para simplificar a criaÃ§Ã£o de worktree com o nome do recurso.
 
 `get worktrees`
 Lista todas as worktrees existentes.
@@ -658,26 +658,26 @@ Lista todas as worktrees existentes.
 Troca para a branch desejada.
 
 `git commit`
-Confirma as alterações feitas nos arquivos.
+Confirma as alteraÃ§Ãµes feitas nos arquivos.
 
 `git push`
-Envia as alterações confirmadas para o repositório remoto.
+Envia as alteraÃ§Ãµes confirmadas para o repositÃ³rio remoto.
 
 `create pull request`
 Cria uma pull request, seja via Claude ou GitHub CLI.
 
 ---
 
-### Outros comandos e práticas citadas
+### Outros comandos e prÃ¡ticas citadas
 
 `slash command folder: cloud/commands`
 Indica a pasta onde ficam os comandos `.md` personalizados.
 
 `use starter projects`
-Sugestão de usar projetos base prontos, como Jumpstart Pro, para começar mais rápido.
+SugestÃ£o de usar projetos base prontos, como Jumpstart Pro, para comeÃ§ar mais rÃ¡pido.
 
 `reference blog posts`
-Claude pode usar links de blogs ou artigos como referência de contexto.
+Claude pode usar links de blogs ou artigos como referÃªncia de contexto.
 
 `context7 (MCP)`
 Fonte de contexto curado para pesquisas mais precisas dentro do Claude.
@@ -686,6 +686,6 @@ Fonte de contexto curado para pesquisas mais precisas dentro do Claude.
 
 ---
 
-**INEMA** · 2025-09-16
+**ARCKHÉ** Â· 2025-09-16
 
 https://chatgpt.com/c/68c9c2d6-8168-8333-be34-928eb22b07cd

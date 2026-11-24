@@ -1,43 +1,43 @@
 # 10x Melhor Claude AIOS 2.1
 
-> Tópico 6063 · 7 mensagens úteis de 20 totais
+> TÃ³pico 6063 Â· 7 mensagens Ãºteis de 20 totais
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
-O `/goal` é o comando que **aciona uma meta curta**.
+O `/goal` Ã© o comando que **aciona uma meta curta**.
 
-Então fica assim:
+EntÃ£o fica assim:
 
-```/goal Mission: Criar landing page. Outcome: A página /landing existe, carrega sem erro e contém título, oferta, formulário e botão de envio.```
+```/goal Mission: Criar landing page. Outcome: A pÃ¡gina /landing existe, carrega sem erro e contÃ©m tÃ­tulo, oferta, formulÃ¡rio e botÃ£o de envio.```
 
-Você cola isso no Claude Code, Hermes ou agente compatível. O importante é começar exatamente com:
+VocÃª cola isso no Claude Code, Hermes ou agente compatÃ­vel. O importante Ã© comeÃ§ar exatamente com:
 
 ```/goal ```
 
-com a barra, a palavra `goal` e um espaço depois.
+com a barra, a palavra `goal` e um espaÃ§o depois.
 
-Já o **SuperGoal** normalmente não é acionado com `/goal`. Ele é uma **camada acima**:
+JÃ¡ o **SuperGoal** normalmente nÃ£o Ã© acionado com `/goal`. Ele Ã© uma **camada acima**:
 
-1. Você define o **SuperGoal**
-   Exemplo: “Lançar meu produto em 4 semanas”.
+1. VocÃª define o **SuperGoal**
+   Exemplo: â€œLanÃ§ar meu produto em 4 semanasâ€.
 
-2. O agente usa o prompt de **Long-Term Goal** para transformar isso em uma missão.
+2. O agente usa o prompt de **Long-Term Goal** para transformar isso em uma missÃ£o.
 
-3. Essa missão vira vários cards no **Mission Control**.
+3. Essa missÃ£o vira vÃ¡rios cards no **Mission Control**.
 
 4. Cada card de agente gera um `/goal`.
 
-Então a sequência é:
+EntÃ£o a sequÃªncia Ã©:
 
 ```SuperGoal
-↓
+â†“
 Long-Term Goal
-↓
+â†“
 Mission Control
-↓
-vários /goal```
+â†“
+vÃ¡rios /goal```
 
 Em outras palavras:
 
@@ -46,102 +46,102 @@ Em outras palavras:
 
 Exemplo:
 
-```SuperGoal: Lançar meu curso em 4 semanas```
+```SuperGoal: LanÃ§ar meu curso em 4 semanas```
 
 vira mini-metas como:
 
-```/goal Mission: Criar página de vendas...
-/goal Mission: Preparar sequência de emails...
-/goal Mission: Gerar roteiro do vídeo...
-/goal Mission: Criar posts de lançamento...```
+```/goal Mission: Criar pÃ¡gina de vendas...
+/goal Mission: Preparar sequÃªncia de emails...
+/goal Mission: Gerar roteiro do vÃ­deo...
+/goal Mission: Criar posts de lanÃ§amento...```
 
-Então, para acionar mesmo, você usa `/goal` nas tarefas pequenas. Para SuperGoal, você usa o prompt de **Long-Term Goal**, que cria a missão completa.
+EntÃ£o, para acionar mesmo, vocÃª usa `/goal` nas tarefas pequenas. Para SuperGoal, vocÃª usa o prompt de **Long-Term Goal**, que cria a missÃ£o completa.
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
-A finalidade do **Long-Term Goal** é transformar uma meta grande, de até **4 semanas**, em uma missão organizada com várias mini-metas no **Mission Control**.
+A finalidade do **Long-Term Goal** Ã© transformar uma meta grande, de atÃ© **4 semanas**, em uma missÃ£o organizada com vÃ¡rias mini-metas no **Mission Control**.
 
-Ele é diferente do **Short-Term Goal** porque não serve para executar uma tarefa única agora. Ele serve para **planejar, dividir e acompanhar uma missão maior**.
+Ele Ã© diferente do **Short-Term Goal** porque nÃ£o serve para executar uma tarefa Ãºnica agora. Ele serve para **planejar, dividir e acompanhar uma missÃ£o maior**.
 
 ## Finalidade do Long-Term Goal
 
-Ele ajuda você a pegar uma ideia grande, por exemplo:
+Ele ajuda vocÃª a pegar uma ideia grande, por exemplo:
 
-> “Quero lançar um produto em 4 semanas.”
+> â€œQuero lanÃ§ar um produto em 4 semanas.â€
 
-E transformar isso em uma missão com 4 a 10 etapas menores, como:
+E transformar isso em uma missÃ£o com 4 a 10 etapas menores, como:
 
 1. Definir oferta
-2. Criar página
+2. Criar pÃ¡gina
 3. Preparar emails
-4. Gravar vídeo
-5. Fazer divulgação
+4. Gravar vÃ­deo
+5. Fazer divulgaÃ§Ã£o
 6. Acompanhar respostas
-7. Ajustar lançamento
+7. Ajustar lanÃ§amento
 
-Algumas etapas podem ser feitas por IA. Outras precisam de você, como gravar vídeo, participar de uma reunião, assinar algo ou fazer uma ação física fora do chat.
+Algumas etapas podem ser feitas por IA. Outras precisam de vocÃª, como gravar vÃ­deo, participar de uma reuniÃ£o, assinar algo ou fazer uma aÃ§Ã£o fÃ­sica fora do chat.
 
-## Diferença principal
+## DiferenÃ§a principal
 
-| Tipo                             | Serve para                          |                            Duração | Resultado                       |
+| Tipo                             | Serve para                          |                            DuraÃ§Ã£o | Resultado                       |
 | -------------------------------- | ----------------------------------- | ---------------------------------: | ------------------------------- |
-| **Short-Term Goal**              | Uma tarefa única e objetiva         |     Uma sessão, cerca de 20 turnos | Um `/goal` pronto para executar |
-| **Long-Term Goal**               | Uma missão maior dividida em partes | 7 a 42 dias, normalmente 4 semanas | Um plano com 4 a 10 mini-metas  |
+| **Short-Term Goal**              | Uma tarefa Ãºnica e objetiva         |     Uma sessÃ£o, cerca de 20 turnos | Um `/goal` pronto para executar |
+| **Long-Term Goal**               | Uma missÃ£o maior dividida em partes | 7 a 42 dias, normalmente 4 semanas | Um plano com 4 a 10 mini-metas  |
 | **SuperGoals / Mission Control** | Organizar tarefas humanas + IA      |                   Projeto completo | Painel de acompanhamento        |
 
 ## Exemplo simples
 
 **Short-Term Goal:**
 
-> Criar uma landing page com formulário funcionando.
+> Criar uma landing page com formulÃ¡rio funcionando.
 
-Isso cabe em uma sessão.
+Isso cabe em uma sessÃ£o.
 
 **Long-Term Goal:**
 
-> Lançar um curso online em 4 semanas.
+> LanÃ§ar um curso online em 4 semanas.
 
-Isso é grande demais para uma sessão, então precisa virar várias mini-metas:
+Isso Ã© grande demais para uma sessÃ£o, entÃ£o precisa virar vÃ¡rias mini-metas:
 
-* IA pesquisa o público
-* IA cria a copy da página
-* IA prepara sequência de emails
-* Você grava as aulas
+* IA pesquisa o pÃºblico
+* IA cria a copy da pÃ¡gina
+* IA prepara sequÃªncia de emails
+* VocÃª grava as aulas
 * IA organiza os materiais
-* Você publica
-* IA ajuda no lançamento
+* VocÃª publica
+* IA ajuda no lanÃ§amento
 
 ## Em resumo
 
-O **Short-Term Goal** é para **executar uma tarefa agora**.
+O **Short-Term Goal** Ã© para **executar uma tarefa agora**.
 
-O **Long-Term Goal** é para **organizar uma missão maior em etapas**, separando o que a IA pode fazer e o que você precisa fazer pessoalmente.
+O **Long-Term Goal** Ã© para **organizar uma missÃ£o maior em etapas**, separando o que a IA pode fazer e o que vocÃª precisa fazer pessoalmente.
 
-A grande vantagem é evitar que o agente se perca em um prompt gigante. Em vez disso, ele cria um plano controlado, com metas menores, verificáveis e acompanháveis.
+A grande vantagem Ã© evitar que o agente se perca em um prompt gigante. Em vez disso, ele cria um plano controlado, com metas menores, verificÃ¡veis e acompanhÃ¡veis.
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
-A função desse prompt é **transformar uma ideia vaga em uma meta executável para um agente de IA**, usando o comando `/goal`.
+A funÃ§Ã£o desse prompt Ã© **transformar uma ideia vaga em uma meta executÃ¡vel para um agente de IA**, usando o comando `/goal`.
 
-Ele serve como uma “skill” ou instrução-mestre para ensinar o agente a criar metas curtas, bem definidas e prontas para execução em ferramentas como Claude Code, Codex CLI ou Hermes Agent.
+Ele serve como uma â€œskillâ€ ou instruÃ§Ã£o-mestre para ensinar o agente a criar metas curtas, bem definidas e prontas para execuÃ§Ã£o em ferramentas como Claude Code, Codex CLI ou Hermes Agent.
 
-Na prática, ele faz o agente:
+Na prÃ¡tica, ele faz o agente:
 
-1. **Perguntar o que você quer entregar em uma sessão**
+1. **Perguntar o que vocÃª quer entregar em uma sessÃ£o**
 
-   Exemplo: “Quero criar uma página de captura”, “Quero arrumar o checkout”, “Quero gerar um relatório”.
+   Exemplo: â€œQuero criar uma pÃ¡gina de capturaâ€, â€œQuero arrumar o checkoutâ€, â€œQuero gerar um relatÃ³rioâ€.
 
-2. **Verificar se a meta é clara o suficiente**
+2. **Verificar se a meta Ã© clara o suficiente**
 
-   Ele checa se o objetivo é:
+   Ele checa se o objetivo Ã©:
 
-   * mensurável;
+   * mensurÃ¡vel;
    * pequeno o bastante para caber em cerca de 20 turnos;
-   * possível de executar com os arquivos, acessos e informações disponíveis.
+   * possÃ­vel de executar com os arquivos, acessos e informaÃ§Ãµes disponÃ­veis.
 
 3. **Fazer perguntas se estiver faltando algo**
 
@@ -149,74 +149,74 @@ Na prática, ele faz o agente:
 
 4. **Gerar um prompt final pronto para copiar e colar**
 
-   O resultado começa obrigatoriamente com `/goal`, por exemplo:
+   O resultado comeÃ§a obrigatoriamente com `/goal`, por exemplo:
 
-```/goal Mission: Criar página de captura. Outcome: A página /captura existe, carrega corretamente e contém título, formulário de email e botão de envio funcional.```
+```/goal Mission: Criar pÃ¡gina de captura. Outcome: A pÃ¡gina /captura existe, carrega corretamente e contÃ©m tÃ­tulo, formulÃ¡rio de email e botÃ£o de envio funcional.```
 
 5. **Evitar que o agente trabalhe no escuro**
 
-   O prompt manda o agente pausar e perguntar quando precisar de decisão humana, ajuste de gosto, tom, escolha visual ou informação faltante.
+   O prompt manda o agente pausar e perguntar quando precisar de decisÃ£o humana, ajuste de gosto, tom, escolha visual ou informaÃ§Ã£o faltante.
 
 6. **Limitar o trabalho**
 
    Ele define um limite de 20 turnos e manda salvar um resumo final em um arquivo.
 
-Em resumo: **esse prompt cria metas curtas, objetivas e verificáveis para agentes autônomos executarem sem se perderem no meio do caminho**. Ele não executa a tarefa diretamente; ele cria o comando `/goal` ideal para outro agente executar.
+Em resumo: **esse prompt cria metas curtas, objetivas e verificÃ¡veis para agentes autÃ´nomos executarem sem se perderem no meio do caminho**. Ele nÃ£o executa a tarefa diretamente; ele cria o comando `/goal` ideal para outro agente executar.
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
 O Claude Code ficou 10 vezes melhor (Agentic OS)
 
-Claude Code acaba de lançar o recurso de metas.
-Hermes também.
+Claude Code acaba de lanÃ§ar o recurso de metas.
+Hermes tambÃ©m.
 
-Vou mostrar a vocês como dominá-lo e qual é a sua maior limitação.
-E não é só isso, vou te mostrar como multiplicar por 10 com o SuperGoals.
+Vou mostrar a vocÃªs como dominÃ¡-lo e qual Ã© a sua maior limitaÃ§Ã£o.
+E nÃ£o Ã© sÃ³ isso, vou te mostrar como multiplicar por 10 com o SuperGoals.
 Essas metas abrangentes combinam tarefas humanas e de IA.
-Este é o Chief Wigum 2.0: o sistema para criar metas que realmente importam.
-⚡ Metas de curto prazo
-📅 Metas de longo prazo divididas em sprints de 3 a 4 semanas
-🤝 Aperto de mãos entre humanos e IA para que você saiba exatamente o que fazer
-💼 Painel de controle da missão que monitora tudo
-Também abordo como criar metas que não falham.
+Este Ã© o Chief Wigum 2.0: o sistema para criar metas que realmente importam.
+âš¡ Metas de curto prazo
+ðŸ“… Metas de longo prazo divididas em sprints de 3 a 4 semanas
+ðŸ¤ Aperto de mÃ£os entre humanos e IA para que vocÃª saiba exatamente o que fazer
+ðŸ’¼ Painel de controle da missÃ£o que monitora tudo
+TambÃ©m abordo como criar metas que nÃ£o falham.
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
 Resumindo, temos **dois tipos de prompts/metas**:
 
-## 1. Short-Term Goal — Meta de curto prazo
+## 1. Short-Term Goal â€” Meta de curto prazo
 
-Serve para **uma tarefa específica**, feita em uma única sessão com o agente.
+Serve para **uma tarefa especÃ­fica**, feita em uma Ãºnica sessÃ£o com o agente.
 
 Exemplo:
 
-> Criar uma landing page, corrigir um bug, gerar um relatório, configurar checkout, criar um formulário.
+> Criar uma landing page, corrigir um bug, gerar um relatÃ³rio, configurar checkout, criar um formulÃ¡rio.
 
-Características:
+CaracterÃ­sticas:
 
 * dura cerca de **20 turnos**;
-* precisa ter resultado **sim/não**;
+* precisa ter resultado **sim/nÃ£o**;
 * o agente precisa ter tudo que precisa para executar;
-* começa com `/goal`;
-* é para **fazer uma entrega agora**.
+* comeÃ§a com `/goal`;
+* Ã© para **fazer uma entrega agora**.
 
-Em resumo: **uma tarefa fechada para executar em uma sessão.**
+Em resumo: **uma tarefa fechada para executar em uma sessÃ£o.**
 
 ---
 
-## 2. Long-Term Goal — Meta de longo prazo
+## 2. Long-Term Goal â€” Meta de longo prazo
 
-Serve para **uma missão maior**, normalmente de até 4 semanas, que não cabe em uma sessão só.
+Serve para **uma missÃ£o maior**, normalmente de atÃ© 4 semanas, que nÃ£o cabe em uma sessÃ£o sÃ³.
 
 Exemplo:
 
-> Lançar um produto, criar um curso, montar uma campanha, validar uma oferta, organizar um projeto completo.
+> LanÃ§ar um produto, criar um curso, montar uma campanha, validar uma oferta, organizar um projeto completo.
 
-Características:
+CaracterÃ­sticas:
 
 * dura de **7 a 42 dias**;
 * vira **4 a 10 mini-metas**;
@@ -224,40 +224,40 @@ Características:
 * usa o **Mission Control** para acompanhar;
 * cada mini-meta pode virar um `/goal`.
 
-Em resumo: **um projeto grande dividido em etapas controláveis.**
+Em resumo: **um projeto grande dividido em etapas controlÃ¡veis.**
 
 ---
 
-## A lógica completa
+## A lÃ³gica completa
 
-Você tem um sistema em camadas:
+VocÃª tem um sistema em camadas:
 
 **Long-Term Goal**
-→ quebra uma missão grande em várias partes.
+â†’ quebra uma missÃ£o grande em vÃ¡rias partes.
 
 **Mission Control**
-→ mostra essas partes em um painel.
+â†’ mostra essas partes em um painel.
 
 **Short-Term Goal `****/goal****`**
-→ executa cada parte pequena com o agente.
+â†’ executa cada parte pequena com o agente.
 
 **Humano + IA**
-→ a IA faz o que dá para fazer no chat; você faz o que exige presença, decisão real, gravação, reunião, assinatura ou ação fora do chat.
+â†’ a IA faz o que dÃ¡ para fazer no chat; vocÃª faz o que exige presenÃ§a, decisÃ£o real, gravaÃ§Ã£o, reuniÃ£o, assinatura ou aÃ§Ã£o fora do chat.
 
 ## Frase simples
 
-O **Long-Term Goal planeja a missão**.
+O **Long-Term Goal planeja a missÃ£o**.
 O **Short-Term Goal executa uma tarefa**.
 O **Mission Control acompanha tudo**.
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
 10x Melhor Claude AIOS 2.1
 
 ---
 
-**INEMA** · 2026-05-23
+**ARCKHÉ** Â· 2026-05-23
 
 https://chatgpt.com/c/6a121cd5-ce94-8325-a86c-9087dd850c7a

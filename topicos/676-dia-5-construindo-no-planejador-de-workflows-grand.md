@@ -1,104 +1,104 @@
-# Dia 5: Construindo no Planejador de Workflows (Grandes Atualizações)
+# Dia 5: Construindo no Planejador de Workflows (Grandes AtualizaÃ§Ãµes)
 
-> Tópico 676 · 14 mensagens úteis de 35 totais
+> TÃ³pico 676 Â· 14 mensagens Ãºteis de 35 totais
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
 primeiros caracteres do body e stack do erro.
 
 Onde guardar chaves?
-Em .env local e variáveis no painel do Vercel; nunca commitar.
+Em .env local e variÃ¡veis no painel do Vercel; nunca commitar.
 
 # Checklist final para replicar
 
-1. Planeje 30–40 min: objetivos, critérios de sucesso, erros esperados.
-2. Corrija UI base: botões, paddings, estados de carregamento.
+1. Planeje 30â€“40 min: objetivos, critÃ©rios de sucesso, erros esperados.
+2. Corrija UI base: botÃµes, paddings, estados de carregamento.
 3. Adicione auto-healing do Mermaid.
 4. Configure GitHub + Vercel + Supabase; crie .env e ignore no Git.
 5. Integre Web Speech API: microfone, parar, Esc para cancelar.
 6. Separe modelos: GPT-5 Nano (texto/UX) e Claude Sonnet (JSON).
-7. Crie o botão Let’s Build It e o fluxo de validação e download do JSON.
-8. Suba função serverless no Vercel para chamadas à Anthropic.
+7. Crie o botÃ£o Letâ€™s Build It e o fluxo de validaÃ§Ã£o e download do JSON.
+8. Suba funÃ§Ã£o serverless no Vercel para chamadas Ã  Anthropic.
 9. Aumente max tokens e trate parsing de respostas.
-10. Instrumente logs, teste em aba anônima e faça commits pequenos.
+10. Instrumente logs, teste em aba anÃ´nima e faÃ§a commits pequenos.
 11. Limpe arquivos legados e padronize a estrutura do repo.
 12. Teste ponta a ponta e publique no Vercel.
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-# Passo a passo do que ele fez no vídeo (didático e claro)
+# Passo a passo do que ele fez no vÃ­deo (didÃ¡tico e claro)
 
 1. Alinhou objetivos do dia
-   Definiu que iria evoluir do Planejador (Dia 4) para algo mais usável:
-   planejar → gerar diagrama Mermaid com auto-correção → botão para gerar JSON importável no n8n → ditado por voz → deploy.
+   Definiu que iria evoluir do Planejador (Dia 4) para algo mais usÃ¡vel:
+   planejar â†’ gerar diagrama Mermaid com auto-correÃ§Ã£o â†’ botÃ£o para gerar JSON importÃ¡vel no n8n â†’ ditado por voz â†’ deploy.
 
 2. Ajustou rapidamente a UI inicial
-   Corrigiu sobreposição de botões no topo do diagrama e melhorou o espaçamento/padding para leitura do usuário.
+   Corrigiu sobreposiÃ§Ã£o de botÃµes no topo do diagrama e melhorou o espaÃ§amento/padding para leitura do usuÃ¡rio.
 
 3. Detectou e tratou erros do Mermaid
-   Percebeu que às vezes o LLM gerava sintaxe inválida.
-   Criou um ciclo de validação: se o diagrama falhar, capturar o erro, reenviar ao LLM com o erro e tentar até renderizar (self-healing).
+   Percebeu que Ã s vezes o LLM gerava sintaxe invÃ¡lida.
+   Criou um ciclo de validaÃ§Ã£o: se o diagrama falhar, capturar o erro, reenviar ao LLM com o erro e tentar atÃ© renderizar (self-healing).
 
-4. Separou “planejamento” de “execução”
-   Abriu uma nova sessão só para mudanças maiores.
-   Usou modo de planejamento: listar tarefas, dependências e critérios de sucesso antes de escrever/alterar código.
+4. Separou â€œplanejamentoâ€ de â€œexecuÃ§Ã£oâ€
+   Abriu uma nova sessÃ£o sÃ³ para mudanÃ§as maiores.
+   Usou modo de planejamento: listar tarefas, dependÃªncias e critÃ©rios de sucesso antes de escrever/alterar cÃ³digo.
 
 5. Preparou infraestrutura e versionamento
-   Criou/ligou repositório no GitHub.
+   Criou/ligou repositÃ³rio no GitHub.
    Configurou deploy no Vercel.
-   Conectou Supabase e registrou MCPs (Vercel e Supabase) para facilitar operações.
-   Definiu .env e garantiu que chaves não fossem commitadas.
+   Conectou Supabase e registrou MCPs (Vercel e Supabase) para facilitar operaÃ§Ãµes.
+   Definiu .env e garantiu que chaves nÃ£o fossem commitadas.
 
 6. Implementou entrada de voz
-   Reaproveitou uma implementação anterior.
-   Confirmou que o projeto usava Web Speech API do navegador (não Whisper).
-   Documentou o passo a passo em um arquivo .md e integrou: botão de microfone ao lado do enviar, iniciar/parar, cancelar com Esc.
+   Reaproveitou uma implementaÃ§Ã£o anterior.
+   Confirmou que o projeto usava Web Speech API do navegador (nÃ£o Whisper).
+   Documentou o passo a passo em um arquivo .md e integrou: botÃ£o de microfone ao lado do enviar, iniciar/parar, cancelar com Esc.
 
-7. Definiu os modelos por função
+7. Definiu os modelos por funÃ§Ã£o
    Usou GPT-5 Nano para planejamento/respostas longas e UX.
    Usou Claude 4 Sonnet para gerar o JSON final do workflow, por ser mais robusto em estruturas.
 
-8. Criou o botão Let’s Build It
-   Após o plano e o diagrama, adicionou um botão que:
-   envia o plano ao Claude 4 Sonnet → recebe somente JSON → remove marcas indesejadas → valida JSON → oferece download para importar no n8n.
+8. Criou o botÃ£o Letâ€™s Build It
+   ApÃ³s o plano e o diagrama, adicionou um botÃ£o que:
+   envia o plano ao Claude 4 Sonnet â†’ recebe somente JSON â†’ remove marcas indesejadas â†’ valida JSON â†’ oferece download para importar no n8n.
 
 9. Aumentou limites de tokens e saneou parsing
    Evitou respostas truncadas ajustando o max output tokens.
-   Tratou as respostas removendo aspas triplas, trechos extras e só então validando o JSON.
+   Tratou as respostas removendo aspas triplas, trechos extras e sÃ³ entÃ£o validando o JSON.
 
 10. Contornou CORS com backend
-    Viu que chamadas à Anthropic direto do browser falhavam por CORS.
-    Moveu a chamada para uma função serverless no Vercel, usando a chave no servidor e retornando apenas o resultado ao frontend.
+    Viu que chamadas Ã  Anthropic direto do browser falhavam por CORS.
+    Moveu a chamada para uma funÃ§Ã£o serverless no Vercel, usando a chave no servidor e retornando apenas o resultado ao frontend.
 
 11. Instrumentou logs e testou corretamente
     Ligou logs detalhados de request/response/erros no Console.
-    Testou em aba anônima para evitar cache e service workers atrapalhando.
+    Testou em aba anÃ´nima para evitar cache e service workers atrapalhando.
     Fez commits pequenos e frequentes como checkpoints.
 
-12. Limpou o repositório e consolidou a entrega
+12. Limpou o repositÃ³rio e consolidou a entrega
     Removeu arquivos legados/rascunhos.
     Padronizou estrutura e manteve .env fora do Git.
-    Verificou: diagrama com auto-healing, explicação em primeira pessoa, voz funcionando, botão Let’s Build It gerando JSON válido, deploy no Vercel.
+    Verificou: diagrama com auto-healing, explicaÃ§Ã£o em primeira pessoa, voz funcionando, botÃ£o Letâ€™s Build It gerando JSON vÃ¡lido, deploy no Vercel.
 
-# Exemplos rápidos por etapa
+# Exemplos rÃ¡pidos por etapa
 
-Etapa 3 – Auto-healing Mermaid
-Exemplo: capturar “Mermaid syntax error at line 23”, reenviar o trecho com erro ao LLM e tentar até renderizar.
-Resultado: o usuário não fica preso em tela vazia; vê o diagrama final.
+Etapa 3 â€“ Auto-healing Mermaid
+Exemplo: capturar â€œMermaid syntax error at line 23â€, reenviar o trecho com erro ao LLM e tentar atÃ© renderizar.
+Resultado: o usuÃ¡rio nÃ£o fica preso em tela vazia; vÃª o diagrama final.
 
-Etapa 6 – Voz com Web Speech API
-Exemplo: botão microfone do lado do enviar; segurar para gravar, soltar para enviar; pressionar Esc para cancelar.
-Resultado: experiência sem fricção e sem dependência de serviços pagos.
+Etapa 6 â€“ Voz com Web Speech API
+Exemplo: botÃ£o microfone do lado do enviar; segurar para gravar, soltar para enviar; pressionar Esc para cancelar.
+Resultado: experiÃªncia sem fricÃ§Ã£o e sem dependÃªncia de serviÃ§os pagos.
 
-Etapa 8 – Let’s Build It → JSON n8n
-Exemplo: enviar o plano da automação para o Claude, exigir só JSON, validar e oferecer o download.
+Etapa 8 â€“ Letâ€™s Build It â†’ JSON n8n
+Exemplo: enviar o plano da automaÃ§Ã£o para o Claude, exigir sÃ³ JSON, validar e oferecer o download.
 Resultado: arquivo pronto para importar no n8n em um clique.
 
-Etapa 10 – Função serverless
+Etapa 10 â€“ FunÃ§Ã£o serverless
 Exemplo: criar endpoint /api/generate-json no Vercel, chamar a Anthropic com a key do servidor e devolver JSON.
 Resultado: sem CORS e sem expor credenciais no cliente.
 
@@ -107,51 +107,51 @@ Resultado: sem CORS e sem expor credenciais no cliente.
 Por que separar modelos?
 Para maximizar qualidade: GPT-5 Nano no texto/UX; Claude Sonnet no JSON estruturado.
 
-Como garantir JSON válido?
-Sanitizar saída, validar com parser; se falhar, reenviar com o erro até passar.
+Como garantir JSON vÃ¡lido?
+Sanitizar saÃ­da, validar com parser; se falhar, reenviar com o erro atÃ© passar.
 
-Como evitar “não atualiza na tela”?
-Aba anônima, limpar cache/service worker e versionar assets corretamente.
+Como evitar â€œnÃ£o atualiza na telaâ€?
+Aba anÃ´nima, limpar cache/service worker e versionar assets corretamente.
 
 O que logar no Console?
 Endpoint, status, tempo,
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-offscreen/try-catch e só mostrar se ok.
+offscreen/try-catch e sÃ³ mostrar se ok.
     Pergunta comum: e se o LLM insistir errado?
-    Resposta: reduza temperatura, forneça contraexemplos, aplique regex sanitizadora e adicione “respond only with JSON”.
+    Resposta: reduza temperatura, forneÃ§a contraexemplos, aplique regex sanitizadora e adicione â€œrespond only with JSONâ€.
 
-12. Estados de UI explícitos
-    O que é: loading, corrigindo, pronto, erro; sempre mostrar o que está acontecendo.
-    Exemplo: “Gerando diagrama…”, “Corrigindo sintaxe… tentativa 2/4”, “JSON validado. Baixar”.
-    Pergunta comum: isso não polui?
-    Resposta: use toasts discretos/inline; melhora percepção de qualidade.
+12. Estados de UI explÃ­citos
+    O que Ã©: loading, corrigindo, pronto, erro; sempre mostrar o que estÃ¡ acontecendo.
+    Exemplo: â€œGerando diagramaâ€¦â€, â€œCorrigindo sintaxeâ€¦ tentativa 2/4â€, â€œJSON validado. Baixarâ€.
+    Pergunta comum: isso nÃ£o polui?
+    Resposta: use toasts discretos/inline; melhora percepÃ§Ã£o de qualidade.
 
-13. Botão de voz com controle de fluxo
-    O que é: iniciar/parar gravação, enviar automático opcional, tecla Esc para sair.
+13. BotÃ£o de voz com controle de fluxo
+    O que Ã©: iniciar/parar gravaÃ§Ã£o, enviar automÃ¡tico opcional, tecla Esc para sair.
     Exemplo: segurar para gravar; soltar para enviar; Esc para cancelar sem enviar.
     Pergunta comum: e acessibilidade?
     Resposta: adicione atalhos de teclado e aria-labels.
 
 14. Backoff e limites de token
-    O que é: aumentar max output tokens quando truncar; usar retries com backoff para APIs.
-    Exemplo: setar 10k–50k tokens de saída nos prompts longos; retries 3–5 com 250ms→2s.
+    O que Ã©: aumentar max output tokens quando truncar; usar retries com backoff para APIs.
+    Exemplo: setar 10kâ€“50k tokens de saÃ­da nos prompts longos; retries 3â€“5 com 250msâ†’2s.
     Pergunta comum: como detectar truncamento?
-    Resposta: padrões como “…”/corte abrupto; some com verificação de JSON incompleto.
+    Resposta: padrÃµes como â€œâ€¦â€/corte abrupto; some com verificaÃ§Ã£o de JSON incompleto.
 
-15. Documentação mínima viva
-    O que é: criar .md curto com como instalar, rodar e onde estão os pontos críticos.
-    Exemplo: CLOUD\_WEB\_SPEECH.md com snippet, dependências e “erros comuns e correções”.
-    Pergunta comum: o time lê?
-    Resposta: sim, se curto e ligado a tarefas: “1 min de leitura, salva 1 hora de debug”.
+15. DocumentaÃ§Ã£o mÃ­nima viva
+    O que Ã©: criar .md curto com como instalar, rodar e onde estÃ£o os pontos crÃ­ticos.
+    Exemplo: CLOUD\_WEB\_SPEECH.md com snippet, dependÃªncias e â€œerros comuns e correÃ§Ãµesâ€.
+    Pergunta comum: o time lÃª?
+    Resposta: sim, se curto e ligado a tarefas: â€œ1 min de leitura, salva 1 hora de debugâ€.
 
 Lista curtinha dos hacks em 2 palavras cada
 Planejamento primeiro
-Reuso código
-Aba anônima
+Reuso cÃ³digo
+Aba anÃ´nima
 Logs completos
 Auto-healing
 Proxy serverless
@@ -159,107 +159,107 @@ Commits micro
 Segredos .env
 Triple quotes
 Modelos divididos
-Validação saída
+ValidaÃ§Ã£o saÃ­da
 UI estados
 Voz com Esc
 Backoff/tokens
-Doc mínima
+Doc mÃ­nima
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Aqui vão hacks detalhados, cada um com exemplo aplicado e perguntas/respostas rápidas.
+Aqui vÃ£o hacks detalhados, cada um com exemplo aplicado e perguntas/respostas rÃ¡pidas.
 
 1. Planejar antes de codar
-   O que é: 30–40 min de planejamento claro (objetivo, entradas, saídas, erros esperados, checkpoints).
-   Exemplo: antes de implementar voz e JSON, escrever “checklist de sucesso”: diagrama rende sem erro; JSON baixa e importa no n8n; botão de voz inicia/para com Esc; logs aparecem no Console.
-   Pergunta comum: isso não atrasa?
-   Resposta: reduz retrabalho. No vídeo, o plano evitou horas perdidas em bugs de CORS e parsing.
+   O que Ã©: 30â€“40 min de planejamento claro (objetivo, entradas, saÃ­das, erros esperados, checkpoints).
+   Exemplo: antes de implementar voz e JSON, escrever â€œchecklist de sucessoâ€: diagrama rende sem erro; JSON baixa e importa no n8n; botÃ£o de voz inicia/para com Esc; logs aparecem no Console.
+   Pergunta comum: isso nÃ£o atrasa?
+   Resposta: reduz retrabalho. No vÃ­deo, o plano evitou horas perdidas em bugs de CORS e parsing.
 
-2. Reaproveitar código como “cheat code”
-   O que é: copiar trechos testados de projetos anteriores e adaptar.
-   Exemplo: portar a lógica do botão de ditado baseada em Web Speech API de um app anterior; documentar num .md para reuso.
-   Pergunta comum: não carrega dívidas técnicas?
-   Resposta: só se copiar “às cegas”. Padronize, isole em função e teste em sandbox.
+2. Reaproveitar cÃ³digo como â€œcheat codeâ€
+   O que Ã©: copiar trechos testados de projetos anteriores e adaptar.
+   Exemplo: portar a lÃ³gica do botÃ£o de ditado baseada em Web Speech API de um app anterior; documentar num .md para reuso.
+   Pergunta comum: nÃ£o carrega dÃ­vidas tÃ©cnicas?
+   Resposta: sÃ³ se copiar â€œÃ s cegasâ€. Padronize, isole em funÃ§Ã£o e teste em sandbox.
 
-3. Testar em aba anônima para matar cache
-   O que é: sempre abrir a versão local/produção em janela anônima quando a UI “não muda”.
-   Exemplo: ícone de microfone “feio e travado” funcionou na aba anônima; na aba normal, o cache segurava CSS/JS antigo.
+3. Testar em aba anÃ´nima para matar cache
+   O que Ã©: sempre abrir a versÃ£o local/produÃ§Ã£o em janela anÃ´nima quando a UI â€œnÃ£o mudaâ€.
+   Exemplo: Ã­cone de microfone â€œfeio e travadoâ€ funcionou na aba anÃ´nima; na aba normal, o cache segurava CSS/JS antigo.
    Pergunta comum: quando usar?
-   Resposta: toda vez que “eu mudei, mas não apareceu”. Também limpe Service Workers quando houver.
+   Resposta: toda vez que â€œeu mudei, mas nÃ£o apareceuâ€. TambÃ©m limpe Service Workers quando houver.
 
 4. Logar tudo no Console
-   O que é: instrumentar prints claros do ciclo completo: request, payload, response, erros.
+   O que Ã©: instrumentar prints claros do ciclo completo: request, payload, response, erros.
    Exemplo: logar status e body da resposta do GPT-5 Nano e do Claude; copiar todo o Console quando quebrar e colar no prompt do agente.
    Pergunta comum: o que logar?
-   Resposta: endpoint, parâmetros essenciais, tempo da chamada, código de status, primeiros 200–500 chars do body e stack do erro.
+   Resposta: endpoint, parÃ¢metros essenciais, tempo da chamada, cÃ³digo de status, primeiros 200â€“500 chars do body e stack do erro.
 
 5. Auto-healing de Mermaid e JSON
-   O que é: validar saída; se falhar, reenviar com o erro e tentar novamente até render/parsear.
-   Exemplo: ao detectar “Mermaid syntax error at line X”, reenviar ao LLM com o trecho problemático; para JSON, remover aspas triplas, validar com JSON.parse e refazer em caso de falha.
+   O que Ã©: validar saÃ­da; se falhar, reenviar com o erro e tentar novamente atÃ© render/parsear.
+   Exemplo: ao detectar â€œMermaid syntax error at line Xâ€, reenviar ao LLM com o trecho problemÃ¡tico; para JSON, remover aspas triplas, validar com JSON.parse e refazer em caso de falha.
    Pergunta comum: quantas tentativas?
-   Resposta: 3–6 com backoff exponencial; mostre estado “corrigindo diagrama…” para não parecer travado.
+   Resposta: 3â€“6 com backoff exponencial; mostre estado â€œcorrigindo diagramaâ€¦â€ para nÃ£o parecer travado.
 
 6. Proxy serverless para contornar CORS
-   O que é: nunca chamar Anthropic/OpenAI direto do browser quando CORS bloquear; use função serverless (Vercel/Netlify).
-   Exemplo: criar /api/generate-json no Vercel que recebe o plano, chama Claude Sonnet com a key do servidor e devolve o JSON válido.
-   Pergunta comum: é seguro?
+   O que Ã©: nunca chamar Anthropic/OpenAI direto do browser quando CORS bloquear; use funÃ§Ã£o serverless (Vercel/Netlify).
+   Exemplo: criar /api/generate-json no Vercel que recebe o plano, chama Claude Sonnet com a key do servidor e devolve o JSON vÃ¡lido.
+   Pergunta comum: Ã© seguro?
    Resposta: muito mais seguro que expor chave no cliente. Combine com .env e rate limit.
 
 7. Commits pequenos e frequentes como checkpoints
-   O que é: granularidade de commit por feature/fix, com mensagens claras.
-   Exemplo: “feat(voice): adiciona Web Speech API + Esc para parar”; “fix(mermaid): auto-heal em 3 tentativas”.
+   O que Ã©: granularidade de commit por feature/fix, com mensagens claras.
+   Exemplo: â€œfeat(voice): adiciona Web Speech API + Esc para pararâ€; â€œfix(mermaid): auto-heal em 3 tentativasâ€.
    Pergunta comum: quando versionar .env?
    Resposta: nunca. Use .env.example sem chaves reais.
 
-8. .env e separação de segredos
-   O que é: variáveis em .env; Git ignora; app lê via process.env; em produção, usar painel de env do Vercel.
+8. .env e separaÃ§Ã£o de segredos
+   O que Ã©: variÃ¡veis em .env; Git ignora; app lÃª via process.env; em produÃ§Ã£o, usar painel de env do Vercel.
    Exemplo: CLAUDE\_API\_KEY, OPENAI\_API\_KEY, SUPABASE\_URL, SUPABASE\_ANON\_KEY.
    Pergunta comum: como compartilhar?
-   Resposta: entregue .env.example e docs curtos “onde colar as chaves”.
+   Resposta: entregue .env.example e docs curtos â€œonde colar as chavesâ€.
 
 9. Triple quotes em prompts no Python
-   O que é: strings multilinha com """ … """ para evitar quebrar aspas ao editar.
-   Exemplo: system\_prompt = """regras…"""; user\_prompt = """conteúdo…""".
+   O que Ã©: strings multilinha com """ â€¦ """ para evitar quebrar aspas ao editar.
+   Exemplo: system\_prompt = """regrasâ€¦"""; user\_prompt = """conteÃºdoâ€¦""".
    Pergunta comum: e performance?
-   Resposta: nenhuma diferença; só evita bugs de sintaxe e facilita manutenção.
+   Resposta: nenhuma diferenÃ§a; sÃ³ evita bugs de sintaxe e facilita manutenÃ§Ã£o.
 
-10. Divisão de modelos por tarefa
-    O que é: usar um modelo para raciocínio/UX e outro para saída estruturada.
-    Exemplo: GPT-5 Nano para planejar e redigir explicações; Claude 4 Sonnet para gerar JSON do n8n.
+10. DivisÃ£o de modelos por tarefa
+    O que Ã©: usar um modelo para raciocÃ­nio/UX e outro para saÃ­da estruturada.
+    Exemplo: GPT-5 Nano para planejar e redigir explicaÃ§Ãµes; Claude 4 Sonnet para gerar JSON do n8n.
     Pergunta comum: por que separar?
-    Resposta: maximiza qualidade de JSON e reduz alucinação em estruturas.
+    Resposta: maximiza qualidade de JSON e reduz alucinaÃ§Ã£o em estruturas.
 
-11. Validação de saída antes de exibir
-    O que é: nunca renderizar direto; validar primeiro.
+11. ValidaÃ§Ã£o de saÃ­da antes de exibir
+    O que Ã©: nunca renderizar direto; validar primeiro.
     Exemplo: para JSON, tentar JSON.parse e schema opcional; para Mermaid, renderizar em
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Aqui estão os principais hacks que ele usou no processo:
+Aqui estÃ£o os principais hacks que ele usou no processo:
 
-1. Planejar antes – gastar \~40 min planejando economiza horas de correção.
-2. Reaproveitar código – usar implementações antigas como “cheat code”.
-3. Testar em aba anônima – evita cache e erros invisíveis.
-4. Logar tudo – console como “raio-x” do app.
-5. Auto-healing – diagramas/JSON se corrigem sozinhos.
-6. Proxy serverless – contornar CORS com Vercel functions.
-7. Commits frequentes – checkpoints para não perder progresso.
-8. .env seguro – nunca versionar chaves de API.
-9. Simplificar prompts – usar GPT-5 Nano para texto e Claude Sonnet só para JSON.
-10. Triple quotes – evitar erros ao editar prompts longos no Python.
+1. Planejar antes â€“ gastar \~40 min planejando economiza horas de correÃ§Ã£o.
+2. Reaproveitar cÃ³digo â€“ usar implementaÃ§Ãµes antigas como â€œcheat codeâ€.
+3. Testar em aba anÃ´nima â€“ evita cache e erros invisÃ­veis.
+4. Logar tudo â€“ console como â€œraio-xâ€ do app.
+5. Auto-healing â€“ diagramas/JSON se corrigem sozinhos.
+6. Proxy serverless â€“ contornar CORS com Vercel functions.
+7. Commits frequentes â€“ checkpoints para nÃ£o perder progresso.
+8. .env seguro â€“ nunca versionar chaves de API.
+9. Simplificar prompts â€“ usar GPT-5 Nano para texto e Claude Sonnet sÃ³ para JSON.
+10. Triple quotes â€“ evitar erros ao editar prompts longos no Python.
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-1. Botões/espaço
-2. Auto-correção Mermaid
+1. BotÃµes/espacÌ§o
+2. Auto-correÃ§Ã£o Mermaid
 3. Voz/WebSpeech
-4. Botão/JSON
+4. BotÃ£o/JSON
 5. GPT-5 Nano
 6. Tokens/limite
 7. CORS/backend
@@ -269,294 +269,294 @@ Aqui estão os principais hacks que ele usou no processo:
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
 Lista simples do que ele fez:
 
-1. Corrigiu botões sobrepostos e ajustou espaçamento no diagrama.
-2. Criou sistema de auto-correção (self-healing) para diagramas Mermaid.
+1. Corrigiu botÃµes sobrepostos e ajustou espaÃ§amento no diagrama.
+2. Criou sistema de auto-correÃ§Ã£o (self-healing) para diagramas Mermaid.
 3. Adicionou entrada de voz com Web Speech API (microfone, parar com Esc).
-4. Implementou botão “Let’s Build It” que gera e baixa JSON válido para n8n.
+4. Implementou botÃ£o â€œLetâ€™s Build Itâ€ que gera e baixa JSON vÃ¡lido para n8n.
 5. Usou GPT-5 Nano para texto/planejamento e Claude 4 Sonnet para JSON.
-6. Aumentou limite de tokens de saída para evitar cortes nas respostas.
+6. Aumentou limite de tokens de saÃ­da para evitar cortes nas respostas.
 7. Resolveu erro de CORS movendo chamadas da API para backend/Vercel.
-8. Ativou logs completos no Console para depuração.
-9. Criou repositório GitHub, integrou Vercel e Supabase.
-10. Organizou repositório: limpou arquivos antigos e criou .env para chaves.
+8. Ativou logs completos no Console para depuraÃ§Ã£o.
+9. Criou repositÃ³rio GitHub, integrou Vercel e Supabase.
+10. Organizou repositÃ³rio: limpou arquivos antigos e criou .env para chaves.
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
 frequentes.
 
-Higiene do repositório
-Exemplo: remoção de app-old.js, testes/rascunhos; .env ignorado; estrutura limpa para clonar/deploy.
-Pergunta: como compartilhar com segurança?
+Higiene do repositÃ³rio
+Exemplo: remoÃ§Ã£o de app-old.js, testes/rascunhos; .env ignorado; estrutura limpa para clonar/deploy.
+Pergunta: como compartilhar com seguranÃ§a?
 Resposta: nunca commitar chaves; documentar onde colocar credenciais localmente.
 
 Modelos e limites
-Exemplo: GPT-5 Nano para texto/planejamento; Claude 4 Sonnet para JSON; ajuste de tokens para não truncar.
+Exemplo: GPT-5 Nano para texto/planejamento; Claude 4 Sonnet para JSON; ajuste de tokens para nÃ£o truncar.
 Pergunta: quando trocar de modelo?
-Resposta: usar Claude para saídas estruturadas (JSON/diagramas) e manter Nano para UI/razão longa.
+Resposta: usar Claude para saÃ­das estruturadas (JSON/diagramas) e manter Nano para UI/razÃ£o longa.
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Transformou o protótipo do Dia 4 em uma ferramenta mais usável para planejar e começar a “construir” workflows, adicionando voz, diagrama Mermaid com auto-correção, geração e download de JSON para importar no n8n, e um fluxo de depuração/logs bem mais robusto. Também preparou o ambiente com GitHub, Vercel e Supabase, organizou o repositório e resolveu bloqueios de CORS via backend.
+Transformou o protÃ³tipo do Dia 4 em uma ferramenta mais usÃ¡vel para planejar e comeÃ§ar a â€œconstruirâ€ workflows, adicionando voz, diagrama Mermaid com auto-correÃ§Ã£o, geraÃ§Ã£o e download de JSON para importar no n8n, e um fluxo de depuraÃ§Ã£o/logs bem mais robusto. TambÃ©m preparou o ambiente com GitHub, Vercel e Supabase, organizou o repositÃ³rio e resolveu bloqueios de CORS via backend.
 
 Resumo do que ele fez
 
-1. Melhorias de UI e experiência
-   • Corrigiu sobreposição e espaçamento dos botões sobre o diagrama.
-   • Alinhou o botão de microfone ao botão enviar e colocou ao lado do campo de mensagem.
-   • Evitou explicações repetitivas: agora a explicação detalhada do diagrama é opcional.
+1. Melhorias de UI e experiÃªncia
+   â€¢ Corrigiu sobreposiÃ§Ã£o e espaÃ§amento dos botÃµes sobre o diagrama.
+   â€¢ Alinhou o botÃ£o de microfone ao botÃ£o enviar e colocou ao lado do campo de mensagem.
+   â€¢ Evitou explicaÃ§Ãµes repetitivas: agora a explicaÃ§Ã£o detalhada do diagrama Ã© opcional.
 
 2. Diagrama Mermaid com auto-healing
-   • Detecta erro de sintaxe ao renderizar.
-   • Reenvia automaticamente para o LLM com a mensagem de erro até corrigir e renderizar.
-   • Adicionou sinais de estado para o usuário entender que está “corrigindo em silêncio”.
+   â€¢ Detecta erro de sintaxe ao renderizar.
+   â€¢ Reenvia automaticamente para o LLM com a mensagem de erro atÃ© corrigir e renderizar.
+   â€¢ Adicionou sinais de estado para o usuÃ¡rio entender que estÃ¡ â€œcorrigindo em silÃªncioâ€.
 
-3. Entrada de voz sem fricção
-   • Implementou ditado via Web Speech API (nativa do navegador).
-   • Permitiu interromper com Esc e evitou envio automático indesejado.
-   • Reaproveitou lógica de um projeto anterior, documentando o passo a passo em .md.
+3. Entrada de voz sem fricÃ§Ã£o
+   â€¢ Implementou ditado via Web Speech API (nativa do navegador).
+   â€¢ Permitiu interromper com Esc e evitou envio automÃ¡tico indesejado.
+   â€¢ Reaproveitou lÃ³gica de um projeto anterior, documentando o passo a passo em .md.
 
-4. Geração de JSON para n8n
-   • Criou o botão Let’s Build It após o diagrama/explicação.
-   • Envia o plano do workflow para o Claude 4 Sonnet, que retorna apenas JSON.
-   • Limpa marcas não-JSON (p.ex., aspas triplas), valida e, se inválido, refaz até ficar parseável.
-   • Disponibiliza o JSON para download e importação direta no n8n.
+4. GeraÃ§Ã£o de JSON para n8n
+   â€¢ Criou o botÃ£o Letâ€™s Build It apÃ³s o diagrama/explicaÃ§Ã£o.
+   â€¢ Envia o plano do workflow para o Claude 4 Sonnet, que retorna apenas JSON.
+   â€¢ Limpa marcas nÃ£o-JSON (p.ex., aspas triplas), valida e, se invÃ¡lido, refaz atÃ© ficar parseÃ¡vel.
+   â€¢ Disponibiliza o JSON para download e importaÃ§Ã£o direta no n8n.
 
 5. Modelos e limites de tokens
-   • Usou GPT-5 Nano para raciocínio de interface/planejamento e textos longos.
-   • Usou Claude 4 Sonnet para gerar o JSON final.
-   • Ajustou max output tokens para evitar respostas cortadas.
+   â€¢ Usou GPT-5 Nano para raciocÃ­nio de interface/planejamento e textos longos.
+   â€¢ Usou Claude 4 Sonnet para gerar o JSON final.
+   â€¢ Ajustou max output tokens para evitar respostas cortadas.
 
 6. Infra/DevOps e CORS
-   • Criou repositório GitHub, integrou Vercel para deploy contínuo e conectou Supabase.
-   • Configurou MCPs (Vercel e Supabase) no ambiente.
-   • Moveu chamadas à Anthropic para backend/serverless (Vercel functions) para contornar CORS.
-   • Criou .env e garantiu que chaves não vão para o Git.
+   â€¢ Criou repositÃ³rio GitHub, integrou Vercel para deploy contÃ­nuo e conectou Supabase.
+   â€¢ Configurou MCPs (Vercel e Supabase) no ambiente.
+   â€¢ Moveu chamadas Ã  Anthropic para backend/serverless (Vercel functions) para contornar CORS.
+   â€¢ Criou .env e garantiu que chaves nÃ£o vÃ£o para o Git.
 
-7. Depuração e observabilidade
-   • Ligou logs detalhados no Console do navegador e do servidor.
-   • Passou a testar em janela anônima para eliminar cache/estado.
-   • Fez commits frequentes como checkpoints e limpou arquivos legados do repo.
+7. DepuraÃ§Ã£o e observabilidade
+   â€¢ Ligou logs detalhados no Console do navegador e do servidor.
+   â€¢ Passou a testar em janela anÃ´nima para eliminar cache/estado.
+   â€¢ Fez commits frequentes como checkpoints e limpou arquivos legados do repo.
 
 8. Entrega final
-   • App planejador com: perguntas de refinamento, diagrama Mermaid auto-corretivo, explicação em primeira pessoa, ditado por voz, botão Let’s Build It e download de JSON válido.
-   • Deploy no Vercel funcionando; repositório limpo e documentado.
+   â€¢ App planejador com: perguntas de refinamento, diagrama Mermaid auto-corretivo, explicaÃ§Ã£o em primeira pessoa, ditado por voz, botÃ£o Letâ€™s Build It e download de JSON vÃ¡lido.
+   â€¢ Deploy no Vercel funcionando; repositÃ³rio limpo e documentado.
 
-Tópicos com exemplos e respostas objetivas
+TÃ³picos com exemplos e respostas objetivas
 
 Planejamento e checkpoints
-Exemplo: 40 min de planejamento antes de escrever código, definindo tarefas, estados e validações.
+Exemplo: 40 min de planejamento antes de escrever cÃ³digo, definindo tarefas, estados e validaÃ§Ãµes.
 Pergunta: por que investir tanto em planejamento?
-Resposta: reduz retrabalho, antecipa erros de integração e acelera a implementação.
+Resposta: reduz retrabalho, antecipa erros de integraÃ§Ã£o e acelera a implementaÃ§Ã£o.
 
-Auto-correção de Mermaid
-Exemplo: ao falhar o render, capturar o erro, reenviar para o LLM e repetir até renderizar.
-Pergunta: como evitar tela “vazia” quando falha?
-Resposta: mostrar estado de processamento e mensagem discreta de auto-correção.
+Auto-correÃ§Ã£o de Mermaid
+Exemplo: ao falhar o render, capturar o erro, reenviar para o LLM e repetir atÃ© renderizar.
+Pergunta: como evitar tela â€œvaziaâ€ quando falha?
+Resposta: mostrar estado de processamento e mensagem discreta de auto-correÃ§Ã£o.
 
 Entrada de voz
-Exemplo: botão de microfone do lado do enviar, interrompível com Esc, sem envio automático involuntário.
+Exemplo: botÃ£o de microfone do lado do enviar, interrompÃ­vel com Esc, sem envio automÃ¡tico involuntÃ¡rio.
 Pergunta: precisa de Whisper?
-Resposta: não; Web Speech API resolve no cliente e simplifica o stack.
+Resposta: nÃ£o; Web Speech API resolve no cliente e simplifica o stack.
 
 JSON para n8n
-Exemplo: Let’s Build It envia o plano ao Claude 4 Sonnet, retorna JSON limpo e validado para download.
-Pergunta: como garantir JSON válido?
-Resposta: sanitizar resposta, validar JSON; se inválido, refazer pedindo correção com o erro.
+Exemplo: Letâ€™s Build It envia o plano ao Claude 4 Sonnet, retorna JSON limpo e validado para download.
+Pergunta: como garantir JSON vÃ¡lido?
+Resposta: sanitizar resposta, validar JSON; se invÃ¡lido, refazer pedindo correÃ§Ã£o com o erro.
 
 CORS e chamadas de API
-Exemplo: chamadas diretas à Anthropic no browser falharam; passou por função serverless.
-Pergunta: qual o padrão recomendado?
+Exemplo: chamadas diretas Ã  Anthropic no browser falharam; passou por funÃ§Ã£o serverless.
+Pergunta: qual o padrÃ£o recomendado?
 Resposta: proxy/backend (Vercel functions) para chamadas a provedores que bloqueiam CORS.
 
 Logs e debugging
-Exemplo: copiar todo o Console quando algo quebra e anexar ao pedido de correção do agente.
-Pergunta: como acelerar diagnóstico?
-Resposta: logar tudo, testar em aba anônima e versionar com commits pequenos e
+Exemplo: copiar todo o Console quando algo quebra e anexar ao pedido de correÃ§Ã£o do agente.
+Pergunta: como acelerar diagnÃ³stico?
+Resposta: logar tudo, testar em aba anÃ´nima e versionar com commits pequenos e
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-estrutura; se inválido, reenviar com o erro até gerar JSON parseável.
+estrutura; se invÃ¡lido, reenviar com o erro atÃ© gerar JSON parseÃ¡vel.
 
 Modelos e tokens
-Exemplo: GPT-5 Nano para raciocínio de interface e textos; Claude 4 Sonnet para o JSON final.
+Exemplo: GPT-5 Nano para raciocÃ­nio de interface e textos; Claude 4 Sonnet para o JSON final.
 Pergunta: e se cortar a resposta?
-Resposta: aumentar max output tokens e dividir em partes quando necessário.
+Resposta: aumentar max output tokens e dividir em partes quando necessÃ¡rio.
 
 CORS e Anthropic
-Exemplo: chamadas diretas do browser falham por CORS; mover para função serverless no Vercel.
+Exemplo: chamadas diretas do browser falham por CORS; mover para funÃ§Ã£o serverless no Vercel.
 Pergunta: como contornar CORS?
-Resposta: criar endpoint proxy no backend que faz a chamada à API e retorna ao frontend.
+Resposta: criar endpoint proxy no backend que faz a chamada Ã  API e retorna ao frontend.
 
-Depuração e observabilidade
-Exemplo: copiar o Console completo quando algo quebra e anexar ao pedido de correção do agente.
-Pergunta: quais práticas ajudam mais?
-Resposta: logar tudo, testar em aba anônima, commits frequentes, checkpoints claros.
+DepuraÃ§Ã£o e observabilidade
+Exemplo: copiar o Console completo quando algo quebra e anexar ao pedido de correÃ§Ã£o do agente.
+Pergunta: quais prÃ¡ticas ajudam mais?
+Resposta: logar tudo, testar em aba anÃ´nima, commits frequentes, checkpoints claros.
 
 UI e UX
-Exemplo: alinhar altura do botão de voz e enviar; evitar loops de explicação repetitiva; sinalizar estados de processamento.
-Pergunta: como reduzir frustração do usuário?
-Resposta: feedback visual claro, cancelamento fácil do ditado, botões coerentes e discretos.
+Exemplo: alinhar altura do botÃ£o de voz e enviar; evitar loops de explicaÃ§Ã£o repetitiva; sinalizar estados de processamento.
+Pergunta: como reduzir frustraÃ§Ã£o do usuÃ¡rio?
+Resposta: feedback visual claro, cancelamento fÃ¡cil do ditado, botÃµes coerentes e discretos.
 
-Versionamento e segurança
-Exemplo: .env ignorado no Git; integração GitHub+Vercel com deploy só após teste local.
-Pergunta: como compartilhar o projeto com segurança?
-Resposta: nunca versionar chaves; fornecer instruções para o usuário inserir suas credenciais localmente.
+Versionamento e seguranÃ§a
+Exemplo: .env ignorado no Git; integraÃ§Ã£o GitHub+Vercel com deploy sÃ³ apÃ³s teste local.
+Pergunta: como compartilhar o projeto com seguranÃ§a?
+Resposta: nunca versionar chaves; fornecer instruÃ§Ãµes para o usuÃ¡rio inserir suas credenciais localmente.
 
-Reaproveitamento de código
-Exemplo: importar a lógica de ditado de outro app; converter em guia .md para replicar.
+Reaproveitamento de cÃ³digo
+Exemplo: importar a lÃ³gica de ditado de outro app; converter em guia .md para replicar.
 Pergunta: quando vale reaproveitar?
-Resposta: quando economiza tempo sem introduzir dependências desnecessárias; sempre revisar diferenças de contexto.
+Resposta: quando economiza tempo sem introduzir dependÃªncias desnecessÃ¡rias; sempre revisar diferenÃ§as de contexto.
 
-Boas práticas consolidadas do vídeo
+Boas prÃ¡ticas consolidadas do vÃ­deo
 
-• Planeje primeiro, execute depois; 40 minutos de plano economizam horas de correção.
-• Logue tudo e use o Console como verdade operacional.
-• Não deixe uma IA ditar arquitetura para outra; prefira contratos simples e funções mínimas.
-• Use proxy serverless para chamadas de APIs que bloqueiam CORS.
-• Valide e auto-corrija outputs do LLM (Mermaid e JSON).
-• Teste em janela anônima e faça commits frequentes como checkpoints.
-• Mantenha o repositório limpo, com .env e estrutura previsível para clonar e publicar.
+â€¢ Planeje primeiro, execute depois; 40 minutos de plano economizam horas de correÃ§Ã£o.
+â€¢ Logue tudo e use o Console como verdade operacional.
+â€¢ NÃ£o deixe uma IA ditar arquitetura para outra; prefira contratos simples e funÃ§Ãµes mÃ­nimas.
+â€¢ Use proxy serverless para chamadas de APIs que bloqueiam CORS.
+â€¢ Valide e auto-corrija outputs do LLM (Mermaid e JSON).
+â€¢ Teste em janela anÃ´nima e faÃ§a commits frequentes como checkpoints.
+â€¢ Mantenha o repositÃ³rio limpo, com .env e estrutura previsÃ­vel para clonar e publicar.
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Resumo completo e direto do conteúdo
+Resumo completo e direto do conteÃºdo
 
-Visão geral
+VisÃ£o geral
 
-A evolução do Planejador de Workflows do Dia 4 para um protótipo mais usável: planejamento, geração de diagrama Mermaid com auto-correção, botão “Let’s Build It” para gerar um JSON importável no n8n e entrada de voz via Web Speech API. O autor prioriza planejamento longo, logs detalhados e ciclos de depuração rápidos para superar falhas de UI, erros de sintaxe no Mermaid, CORS para chamadas da API da Anthropic e parsing de respostas de modelos.
+A evoluÃ§Ã£o do Planejador de Workflows do Dia 4 para um protÃ³tipo mais usÃ¡vel: planejamento, geraÃ§Ã£o de diagrama Mermaid com auto-correÃ§Ã£o, botÃ£o â€œLetâ€™s Build Itâ€ para gerar um JSON importÃ¡vel no n8n e entrada de voz via Web Speech API. O autor prioriza planejamento longo, logs detalhados e ciclos de depuraÃ§Ã£o rÃ¡pidos para superar falhas de UI, erros de sintaxe no Mermaid, CORS para chamadas da API da Anthropic e parsing de respostas de modelos.
 
 Linha do tempo e o que foi feito
 
-1. Ajustes rápidos de UI e sintaxe
-   – Espaçamento e sobreposição de botões no topo do diagrama foram corrigidos.
-   – Erros de sintaxe do Mermaid surgiram; criou-se um loop de validação e auto-correção silenciosa do diagrama.
-   – Evitou-se excesso de explicações repetitivas: a explicação detalhada só aparece quando o usuário quer.
+1. Ajustes rÃ¡pidos de UI e sintaxe
+   â€“ EspaÃ§amento e sobreposiÃ§Ã£o de botÃµes no topo do diagrama foram corrigidos.
+   â€“ Erros de sintaxe do Mermaid surgiram; criou-se um loop de validaÃ§Ã£o e auto-correÃ§Ã£o silenciosa do diagrama.
+   â€“ Evitou-se excesso de explicaÃ§Ãµes repetitivas: a explicaÃ§Ã£o detalhada sÃ³ aparece quando o usuÃ¡rio quer.
 
-2. Preparação de ambiente e planejamento
-   – Adoção de modo de planejamento antes de executar: definição de tarefas, revisão de premissas e checkpoints de commit.
-   – Criação/integração do repositório GitHub; Vercel para deploy; Supabase para dados; MCPs de Vercel e Supabase configurados.
-   – Organização de prompts e documentação em arquivos .md para orientar o Claude 4 Sonnet na geração de JSON.
+2. PreparaÃ§Ã£o de ambiente e planejamento
+   â€“ AdoÃ§Ã£o de modo de planejamento antes de executar: definiÃ§Ã£o de tarefas, revisÃ£o de premissas e checkpoints de commit.
+   â€“ CriaÃ§Ã£o/integraÃ§Ã£o do repositÃ³rio GitHub; Vercel para deploy; Supabase para dados; MCPs de Vercel e Supabase configurados.
+   â€“ OrganizaÃ§Ã£o de prompts e documentaÃ§Ã£o em arquivos .md para orientar o Claude 4 Sonnet na geraÃ§Ã£o de JSON.
 
 3. Entrada de voz
-   – Reaproveitamento de implementação anterior; descoberta de que o projeto usa Web Speech API nativa do navegador (não Whisper).
-   – Melhoria da usabilidade do microfone: tamanho alinhado ao botão enviar, posicionamento ao lado, possibilidade de parar/gravar e evitar “envio forçado”.
+   â€“ Reaproveitamento de implementaÃ§Ã£o anterior; descoberta de que o projeto usa Web Speech API nativa do navegador (nÃ£o Whisper).
+   â€“ Melhoria da usabilidade do microfone: tamanho alinhado ao botÃ£o enviar, posicionamento ao lado, possibilidade de parar/gravar e evitar â€œenvio forÃ§adoâ€.
 
 4. Modelos e limites
-   – Frontend usa GPT-5 Nano para planejamento/razão e geração de texto com janela grande de saída; JSON final é gerado pelo Claude 4 Sonnet.
-   – Ajuste de tokens de saída para evitar truncamentos.
-   – Resolução de parsing: extração do JSON puro das respostas, removendo aspas/triple-quotes e validando antes de disponibilizar.
+   â€“ Frontend usa GPT-5 Nano para planejamento/razÃ£o e geraÃ§Ã£o de texto com janela grande de saÃ­da; JSON final Ã© gerado pelo Claude 4 Sonnet.
+   â€“ Ajuste de tokens de saÃ­da para evitar truncamentos.
+   â€“ ResoluÃ§Ã£o de parsing: extraÃ§Ã£o do JSON puro das respostas, removendo aspas/triple-quotes e validando antes de disponibilizar.
 
 5. CORS e chamadas de API
-   – Detecção de bloqueio CORS nas chamadas diretas do navegador para a Anthropic.
-   – Orientação para intermediar chamadas via serverless/proxy (Vercel functions) em vez de chamar a API diretamente no cliente.
+   â€“ DetecÃ§Ã£o de bloqueio CORS nas chamadas diretas do navegador para a Anthropic.
+   â€“ OrientaÃ§Ã£o para intermediar chamadas via serverless/proxy (Vercel functions) em vez de chamar a API diretamente no cliente.
 
-6. Telemetria e depuração
-   – Logar tudo no console e inspecionar a aba Console do navegador sistematicamente.
-   – Testar em janela anônima para evitar cache e estados antigos.
-   – Commits frequentes como pontos de restauração.
+6. Telemetria e depuraÃ§Ã£o
+   â€“ Logar tudo no console e inspecionar a aba Console do navegador sistematicamente.
+   â€“ Testar em janela anÃ´nima para evitar cache e estados antigos.
+   â€“ Commits frequentes como pontos de restauraÃ§Ã£o.
 
-7. Limpeza e padronização do repositório
-   – Remoção de arquivos antigos e experimentais; criação de .env ignorado pelo Git.
-   – Estrutura simplificada para clonagem e deploy contínuo no Vercel.
+7. Limpeza e padronizaÃ§Ã£o do repositÃ³rio
+   â€“ RemoÃ§Ã£o de arquivos antigos e experimentais; criaÃ§Ã£o de .env ignorado pelo Git.
+   â€“ Estrutura simplificada para clonagem e deploy contÃ­nuo no Vercel.
 
 8. Resultado final
-   – Planejamento guiado por perguntas, diagrama Mermaid com auto-healing, explicação em primeira pessoa, botão “Let’s Build It” que gera e baixa JSON válido para importação no n8n, ditado por voz funcional, deploy no Vercel.
-   – Pendências menores: feedback visual mais claro durante o auto-healing e ajustes finos no fluxo de explicações.
+   â€“ Planejamento guiado por perguntas, diagrama Mermaid com auto-healing, explicaÃ§Ã£o em primeira pessoa, botÃ£o â€œLetâ€™s Build Itâ€ que gera e baixa JSON vÃ¡lido para importaÃ§Ã£o no n8n, ditado por voz funcional, deploy no Vercel.
+   â€“ PendÃªncias menores: feedback visual mais claro durante o auto-healing e ajustes finos no fluxo de explicaÃ§Ãµes.
 
-Tópicos com exemplos e respostas objetivas
+TÃ³picos com exemplos e respostas objetivas
 
 Planejamento antes de codar
-Exemplo: gastar 40 minutos detalhando tarefas, dependências e checagens de erro.
+Exemplo: gastar 40 minutos detalhando tarefas, dependÃªncias e checagens de erro.
 Pergunta: por que planejar longo?
-Resposta: reduz retrabalho e acelera implementação; define critérios de validação e pontos de rollback.
+Resposta: reduz retrabalho e acelera implementaÃ§Ã£o; define critÃ©rios de validaÃ§Ã£o e pontos de rollback.
 
-Auto-correção de diagramas Mermaid
-Exemplo: ao falhar o render, capturar o erro, reenviar para o LLM com o erro e reprocessar até renderizar.
-Pergunta: como evitar que o usuário fique sem diagrama?
-Resposta: implementar um estado de carregamento e uma rotina silenciosa de correção, exibindo aviso discreto de “corrigindo sintaxe”.
+Auto-correÃ§Ã£o de diagramas Mermaid
+Exemplo: ao falhar o render, capturar o erro, reenviar para o LLM com o erro e reprocessar atÃ© renderizar.
+Pergunta: como evitar que o usuÃ¡rio fique sem diagrama?
+Resposta: implementar um estado de carregamento e uma rotina silenciosa de correÃ§Ã£o, exibindo aviso discreto de â€œcorrigindo sintaxeâ€.
 
 Entrada de voz com Web Speech API
-Exemplo: botão de microfone ao lado do enviar, transcrevendo em tempo real e permitindo cancelar com Esc.
-Pergunta: é preciso Whisper?
-Resposta: não necessariamente; a Web Speech API resolve no navegador e reduz custo/complexidade.
+Exemplo: botÃ£o de microfone ao lado do enviar, transcrevendo em tempo real e permitindo cancelar com Esc.
+Pergunta: Ã© preciso Whisper?
+Resposta: nÃ£o necessariamente; a Web Speech API resolve no navegador e reduz custo/complexidade.
 
-Geração de JSON para n8n
-Exemplo: após o diagrama e a explicação, o botão “Let’s Build It” chama Claude 4 Sonnet com o plano e retorna apenas JSON válido.
-Pergunta: como garantir JSON válido?
-Resposta: limpar trechos não-JSON, validar
+GeraÃ§Ã£o de JSON para n8n
+Exemplo: apÃ³s o diagrama e a explicaÃ§Ã£o, o botÃ£o â€œLetâ€™s Build Itâ€ chama Claude 4 Sonnet com o plano e retorna apenas JSON vÃ¡lido.
+Pergunta: como garantir JSON vÃ¡lido?
+Resposta: limpar trechos nÃ£o-JSON, validar
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Claude Code Dia 5: Construindo no Planejador de Workflows (Grandes Atualizações)
+Claude Code Dia 5: Construindo no Planejador de Workflows (Grandes AtualizaÃ§Ãµes)
 
-Esta é a sessão maratona. 1 hora e 16 minutos de desenvolvimento real para você, mas 4 horas nos bastidores – do tipo em que nada funciona até que, de repente, tudo funciona.
+Esta Ã© a sessÃ£o maratona. 1 hora e 16 minutos de desenvolvimento real para vocÃª, mas 4 horas nos bastidores â€“ do tipo em que nada funciona atÃ© que, de repente, tudo funciona.
 
-Se você quer ver como realmente é construir com Claude Code quando as coisas dão errado, é aqui.
+Se vocÃª quer ver como realmente Ã© construir com Claude Code quando as coisas dÃ£o errado, Ã© aqui.
 
-Publiquei este repositório para todos clonarem e desenvolverem: Repositório no GitHub.
+Publiquei este repositÃ³rio para todos clonarem e desenvolverem: RepositÃ³rio no GitHub.
 
-O que você vai assistir: construção de uma ferramenta completa de planejamento de workflow com exportação em JSON, incluindo:
+O que vocÃª vai assistir: construÃ§Ã£o de uma ferramenta completa de planejamento de workflow com exportaÃ§Ã£o em JSON, incluindo:
 
 * Mais de 4 horas de desenvolvimento real comprimidas em 76 minutos
-* Implementação do Claude 4 Sonnet para geração de JSON
-* Adição da Web Speech API para entrada de voz
-* Diagramas Mermaid AUTO-CORRETIVOS e validação de JSON
+* ImplementaÃ§Ã£o do Claude 4 Sonnet para geraÃ§Ã£o de JSON
+* AdiÃ§Ã£o da Web Speech API para entrada de voz
+* Diagramas Mermaid AUTO-CORRETIVOS e validaÃ§Ã£o de JSON
 * Falhas de API e como corrigi-las
 * O momento em que tudo finalmente se encaixa
 
-A jornada da construção:
- – Fase de planejamento (sim, 40 minutos só de planejamento)
+A jornada da construÃ§Ã£o:
+ â€“ Fase de planejamento (sim, 40 minutos sÃ³ de planejamento)
 
 * Configurando Supabase e Vercel MCPs
-* Criando arquivos de documentação para APIs
-* Reaproveitando implementação de voz de projetos anteriores
-* Configurando variáveis de ambiente
+* Criando arquivos de documentaÃ§Ã£o para APIs
+* Reaproveitando implementaÃ§Ã£o de voz de projetos anteriores
+* Configurando variÃ¡veis de ambiente
 
- – Fase da luta
+ â€“ Fase da luta
 
-* Botão de voz “feio pra caramba” e não funcionando
-* Falhas em requisições de API mesmo com chaves corretas
-* Política de CORS bloqueando chamadas da API do Claude
-* Depuração no console para achar os erros reais
+* BotÃ£o de voz â€œfeio pra carambaâ€ e nÃ£o funcionando
+* Falhas em requisiÃ§Ãµes de API mesmo com chaves corretas
+* PolÃ­tica de CORS bloqueando chamadas da API do Claude
+* DepuraÃ§Ã£o no console para achar os erros reais
 
- – O avanço
+ â€“ O avanÃ§o
 
 * Finalmente interpretando corretamente as respostas da API
 * Diagramas auto-corretivos funcionando silenciosamente
-* Exportação JSON com o botão “Let’s Build It”
-* Repositório limpo e implantação em produção
+* ExportaÃ§Ã£o JSON com o botÃ£o â€œLetâ€™s Build Itâ€
+* RepositÃ³rio limpo e implantaÃ§Ã£o em produÃ§Ã£o
 
-Lições críticas aprendidas:
+LiÃ§Ãµes crÃ­ticas aprendidas:
 
-* Registre TUDO no console para depuração
-* Planejar 40 minutos economiza 4 horas de correção
-* Não deixe a IA ditar para outra IA (classes/funções)
-* Teste no modo anônimo para eliminar problemas de cache
-* Faça commits com frequência – você vai precisar desses pontos de restauração
+* Registre TUDO no console para depuraÃ§Ã£o
+* Planejar 40 minutos economiza 4 horas de correÃ§Ã£o
+* NÃ£o deixe a IA ditar para outra IA (classes/funÃ§Ãµes)
+* Teste no modo anÃ´nimo para eliminar problemas de cache
+* FaÃ§a commits com frequÃªncia â€“ vocÃª vai precisar desses pontos de restauraÃ§Ã£o
 
 Funcionalidades finais entregues:
 
 * Entrada de voz com Web Speech API
-* Geração de diagramas de workflow com auto-correção
-* Exportação JSON para importação no N8N
-* Explicações em primeira pessoa da lógica do workflow
-* Implantado no Vercel com integração ao GitHub
+* GeraÃ§Ã£o de diagramas de workflow com auto-correÃ§Ã£o
+* ExportaÃ§Ã£o JSON para importaÃ§Ã£o no N8N
+* ExplicaÃ§Ãµes em primeira pessoa da lÃ³gica do workflow
+* Implantado no Vercel com integraÃ§Ã£o ao GitHub
 
-Estrutura do repositório (organizada):
+Estrutura do repositÃ³rio (organizada):
 
 * Removidos: app-old.js, testAPI.py, test-improvements.md
 * Adicionado: arquivo .env para chaves de API
@@ -564,12 +564,12 @@ Estrutura do repositório (organizada):
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
-Dia 5: Construindo no Planejador de Workflows (Grandes Atualizações)
+Dia 5: Construindo no Planejador de Workflows (Grandes AtualizaÃ§Ãµes)
 
 ---
 
-**INEMA** · 2025-09-03
+**ARCKHÉ** Â· 2025-09-03
 
 https://chatgpt.com/c/68b65e7f-00c8-832a-aa00-fc79705471f4

@@ -1,48 +1,48 @@
 # /buddy e os Tamagochis
 
-> Tópico 4478 · 2 mensagens úteis de 13 totais
+> TÃ³pico 4478 Â· 2 mensagens Ãºteis de 13 totais
 
 ---
 
-**INEMA** · 2026-04-02
+**ARCKHÉ** Â· 2026-04-02
 
-## 🚀 Como tirar proveito do `/buddy`
+## ðŸš€ Como tirar proveito do `/buddy`
 
-Pense nele como um **modo “trabalhar junto”**, não só “executar”.
+Pense nele como um **modo â€œtrabalhar juntoâ€**, nÃ£o sÃ³ â€œexecutarâ€.
 
 ### 1. Use como pair programming de verdade
 
-Em vez de dar comandos secos, faça coisas como:
+Em vez de dar comandos secos, faÃ§a coisas como:
 
-* “buddy, vamos refatorar esse código?”
-* “buddy, qual a melhor forma de estruturar isso?”
-* “buddy, explica antes de mudar”
+* â€œbuddy, vamos refatorar esse cÃ³digo?â€
+* â€œbuddy, qual a melhor forma de estruturar isso?â€
+* â€œbuddy, explica antes de mudarâ€
 
-👉 Isso força o Claude a:
+ðŸ‘‰ Isso forÃ§a o Claude a:
 
-* Raciocinar com você
-* Não sair executando direto
+* Raciocinar com vocÃª
+* NÃ£o sair executando direto
 * Te ensinar no processo
 
 ---
 
-### 2. Peça planos antes de executar
+### 2. PeÃ§a planos antes de executar
 
 Exemplo:
 
-* “buddy, me mostra o plano antes de rodar”
-* “buddy, quais são os riscos disso?”
+* â€œbuddy, me mostra o plano antes de rodarâ€
+* â€œbuddy, quais sÃ£o os riscos disso?â€
 
-👉 Isso evita cagadas (principalmente com arquivos e git)
+ðŸ‘‰ Isso evita cagadas (principalmente com arquivos e git)
 
 ---
 
 ### 3. Use para debugging guiado
 
-* “buddy, vamos debuggar isso juntos”
-* “buddy, o que você acha que está errado?”
+* â€œbuddy, vamos debuggar isso juntosâ€
+* â€œbuddy, o que vocÃª acha que estÃ¡ errado?â€
 
-👉 Ele começa a investigar contigo, não só dar resposta final
+ðŸ‘‰ Ele comeÃ§a a investigar contigo, nÃ£o sÃ³ dar resposta final
 
 ---
 
@@ -50,39 +50,39 @@ Exemplo:
 
 Funciona muito bem para:
 
-* Refatoração grande
+* RefatoraÃ§Ã£o grande
 * Arquitetura de projeto
-* Migração (ex: JS → TS)
+* MigraÃ§Ã£o (ex: JS â†’ TS)
 * Setup de ambiente
 
 ---
 
-## 🧸 Sobre “tamagotchis” no Claude Code
+## ðŸ§¸ Sobre â€œtamagotchisâ€ no Claude Code
 
-Esse termo não é oficial da Anthropic — normalmente a galera usa isso pra se referir a:
+Esse termo nÃ£o Ã© oficial da Anthropic â€” normalmente a galera usa isso pra se referir a:
 
-👉 **personas / modos de comportamento do agente**
+ðŸ‘‰ **personas / modos de comportamento do agente**
 
 No caso do Claude Code, isso inclui:
 
 * `/buddy` (colaborativo)
-* modo padrão (mais executor)
-* possivelmente outros modos dependendo da versão/CLI
+* modo padrÃ£o (mais executor)
+* possivelmente outros modos dependendo da versÃ£o/CLI
 
 ---
 
-## 🔄 Como “mudar os tamagotchis”
+## ðŸ”„ Como â€œmudar os tamagotchisâ€
 
-Depende da versão do Claude Code, mas geralmente:
+Depende da versÃ£o do Claude Code, mas geralmente:
 
-### ✔️ Você troca via comandos
+### âœ”ï¸ VocÃª troca via comandos
 
 Exemplo:
 
-* `/buddy` → ativa modo colaborativo
-* sair dele → volta ao modo normal
+* `/buddy` â†’ ativa modo colaborativo
+* sair dele â†’ volta ao modo normal
 
-Em algumas versões:
+Em algumas versÃµes:
 
 * `/mode`
 * `/persona`
@@ -90,100 +90,100 @@ Em algumas versões:
 
 ---
 
-## 🧩 Como acessar “outros”
+## ðŸ§© Como acessar â€œoutrosâ€
 
-Hoje, oficialmente, o principal é:
+Hoje, oficialmente, o principal Ã©:
 
 * `/buddy`
 
-Outros “modos” podem aparecer como:
+Outros â€œmodosâ€ podem aparecer como:
 
 * flags na CLI
-* configurações no config
-* atualizações do cc
+* configuraÃ§Ãµes no config
+* atualizaÃ§Ãµes do cc
 
-👉 Não existe ainda (oficialmente) um sistema tipo “escolher personagem” completo
+ðŸ‘‰ NÃ£o existe ainda (oficialmente) um sistema tipo â€œescolher personagemâ€ completo
 
 ---
 
-## ⚠️ Dica importante
+## âš ï¸ Dica importante
 
-Se você quer “simular outros tamagotchis”, dá pra fazer assim:
+Se vocÃª quer â€œsimular outros tamagotchisâ€, dÃ¡ pra fazer assim:
 
 Exemplo:
 
-* “buddy, aja como um arquiteto sênior”
-* “buddy, seja crítico e questione tudo”
-* “buddy, só sugira, não execute nada”
+* â€œbuddy, aja como um arquiteto sÃªniorâ€
+* â€œbuddy, seja crÃ­tico e questione tudoâ€
+* â€œbuddy, sÃ³ sugira, nÃ£o execute nadaâ€
 
-👉 Isso muda MUITO o comportamento
+ðŸ‘‰ Isso muda MUITO o comportamento
 
 ---
 
-## ⚡ Resumão
+## âš¡ ResumÃ£o
 
 * `/buddy` = modo colaborativo (pair programming)
 * Melhor uso = pedir plano, discutir, iterar
-* “Tamagotchis” = basicamente modos/personas
+* â€œTamagotchisâ€ = basicamente modos/personas
 * Troca = via comandos tipo `/buddy` ou reset
-* Dá pra customizar comportamento via prompt
+* DÃ¡ pra customizar comportamento via prompt
 
 ---
 
-**INEMA** · 2026-04-02
+**ARCKHÉ** Â· 2026-04-02
 
-O `/buddy` no **Claude Code (cc)** da Anthropic é basicamente um **modo de colaboração assistida** — como se você tivesse um “par-programador” ativo dentro do terminal.
+O `/buddy` no **Claude Code (cc)** da Anthropic Ã© basicamente um **modo de colaboraÃ§Ã£o assistida** â€” como se vocÃª tivesse um â€œpar-programadorâ€ ativo dentro do terminal.
 
-### 💡 Propósito principal
+### ðŸ’¡ PropÃ³sito principal
 
 O `/buddy` serve para:
 
-* **Guiar você passo a passo** em tarefas de código
-* **Explicar decisões enquanto trabalha**
+* **Guiar vocÃª passo a passo** em tarefas de cÃ³digo
+* **Explicar decisÃµes enquanto trabalha**
 * **Sugerir melhorias em tempo real**
 * **Ajudar a depurar (debug) de forma interativa**
 
 ---
 
-### 🧠 Como ele funciona na prática
+### ðŸ§  Como ele funciona na prÃ¡tica
 
-Quando você ativa o `/buddy`, o Claude deixa de ser só reativo e passa a agir mais como:
+Quando vocÃª ativa o `/buddy`, o Claude deixa de ser sÃ³ reativo e passa a agir mais como:
 
-> “um colega de equipe que pensa junto com você”
+> â€œum colega de equipe que pensa junto com vocÃªâ€
 
 Ele pode:
 
 * Fazer perguntas antes de executar algo
-* Explicar o que vai fazer e por quê
-* Propor alternativas (“quer fazer assim ou assado?”)
+* Explicar o que vai fazer e por quÃª
+* Propor alternativas (â€œquer fazer assim ou assado?â€)
 * Ajudar a evitar erros antes de rodar comandos perigosos
 
 ---
 
-### 🆚 Diferença para o modo normal
+### ðŸ†š DiferenÃ§a para o modo normal
 
-* **Modo normal:** você pede → ele executa/responde
-* **/buddy****:** ele colabora → discute → sugere → executa com você
+* **Modo normal:** vocÃª pede â†’ ele executa/responde
+* **/buddy****:** ele colabora â†’ discute â†’ sugere â†’ executa com vocÃª
 
-É mais **interativo e pedagógico**, menos “automático”.
+Ã‰ mais **interativo e pedagÃ³gico**, menos â€œautomÃ¡ticoâ€.
 
 ---
 
-### 🧑‍💻 Quando usar
+### ðŸ§‘â€ðŸ’» Quando usar
 
 Use `/buddy` quando:
 
-* Está aprendendo algo novo
-* Quer entender melhor o código (não só gerar)
-* Está fazendo refatoração ou arquitetura
-* Quer mais segurança antes de rodar comandos
+* EstÃ¡ aprendendo algo novo
+* Quer entender melhor o cÃ³digo (nÃ£o sÃ³ gerar)
+* EstÃ¡ fazendo refatoraÃ§Ã£o ou arquitetura
+* Quer mais seguranÃ§a antes de rodar comandos
 
 Evite se:
 
-* Só quer executar algo rápido e direto
+* SÃ³ quer executar algo rÃ¡pido e direto
 
 ---
 
-### ⚡ Resumindo
+### âš¡ Resumindo
 
-O `/buddy` transforma o Claude Code em um **pair programmer ativo**, focado em **colaboração, explicação e decisões conscientes**, em vez de só execução.
+O `/buddy` transforma o Claude Code em um **pair programmer ativo**, focado em **colaboraÃ§Ã£o, explicaÃ§Ã£o e decisÃµes conscientes**, em vez de sÃ³ execuÃ§Ã£o.

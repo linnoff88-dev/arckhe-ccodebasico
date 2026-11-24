@@ -1,27 +1,27 @@
 # CLAUDE CODE - CCR - FREE
 
-> Tópico 3767 · 9 mensagens úteis de 26 totais
+> TÃ³pico 3767 Â· 9 mensagens Ãºteis de 26 totais
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
 https://github.com/musistudio/claude-code-router
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
-Se você quiser usar **API Key do Claude (Anthropic)** em vez de login OAuth, o **Claude Code não guarda a chave em arquivo próprio**.
-Ele espera que a chave esteja em **variável de ambiente**.
+Se vocÃª quiser usar **API Key do Claude (Anthropic)** em vez de login OAuth, o **Claude Code nÃ£o guarda a chave em arquivo prÃ³prio**.
+Ele espera que a chave esteja em **variÃ¡vel de ambiente**.
 
-Ou seja: **você coloca a chave no sistema**, não dentro do Claude Code.
+Ou seja: **vocÃª coloca a chave no sistema**, nÃ£o dentro do Claude Code.
 
 ---
 
-# ✅ Forma correta (recomendado)
+# âœ… Forma correta (recomendado)
 
-Definir a variável:
+Definir a variÃ¡vel:
 
 ```export ANTHROPIC_API_KEY=sk-ant-xxxx```
 
@@ -29,13 +29,13 @@ Depois rodar:
 
 ```claude code```
 
-O Claude Code automaticamente lê:
+O Claude Code automaticamente lÃª:
 
 ```ANTHROPIC_API_KEY```
 
 ---
 
-# 📍 Onde colocar essa variável
+# ðŸ“ Onde colocar essa variÃ¡vel
 
 ## Mac / Linux (mais comum)
 
@@ -57,7 +57,7 @@ Depois recarregar:
 
 ---
 
-# 📦 Alternativa: usar `.env`
+# ðŸ“¦ Alternativa: usar `.env`
 
 Se estiver em um projeto:
 
@@ -65,44 +65,44 @@ Arquivo:
 
 ```.env```
 
-Conteúdo:
+ConteÃºdo:
 
 ```ANTHROPIC_API_KEY=sk-ant-xxxx```
 
-Mas o Claude Code só verá isso se você carregar o `.env`.
+Mas o Claude Code sÃ³ verÃ¡ isso se vocÃª carregar o `.env`.
 
 ---
 
-# 📊 Como o Claude Code encontra a chave
+# ðŸ“Š Como o Claude Code encontra a chave
 
 Fluxo interno:
 
 ```Claude Code
-     ↓
-procura variável ANTHROPIC_API_KEY
-     ↓
+     â†“
+procura variÃ¡vel ANTHROPIC_API_KEY
+     â†“
 usa chave na API Anthropic
-     ↓
+     â†“
 Claude model```
 
 ---
 
-# 🔐 Dica de segurança
+# ðŸ” Dica de seguranÃ§a
 
 Nunca coloque chave em:
 
-* código
+* cÃ³digo
 * GitHub
 * README
 * prints
 
 Sempre usar:
 
-```variável de ambiente```
+```variÃ¡vel de ambiente```
 
 ---
 
-# 🧠 Exemplo completo
+# ðŸ§  Exemplo completo
 
 ```export ANTHROPIC_API_KEY=sk-ant-123456
 export ANTHROPIC_BASE_URL=https://api.anthropic.com
@@ -111,27 +111,27 @@ claude code```
 
 ---
 
-✅ **Resumo simples**
+âœ… **Resumo simples**
 
 Se usar **API key do Claude**, coloque em:
 
 ```ANTHROPIC_API_KEY```
 
-como **variável de ambiente do sistema**.
+como **variÃ¡vel de ambiente do sistema**.
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
-Segurança das **API keys** é muito importante quando você usa ferramentas como **Claude Code**. Vou explicar de forma simples e prática. 🔐
+SeguranÃ§a das **API keys** Ã© muito importante quando vocÃª usa ferramentas como **Claude Code**. Vou explicar de forma simples e prÃ¡tica. ðŸ”
 
 ---
 
-# 🧠 Regra principal
+# ðŸ§  Regra principal
 
-**Nunca coloque API keys direto no código.**
+**Nunca coloque API keys direto no cÃ³digo.**
 
-Errado ❌
+Errado âŒ
 
 ```api_key = "sk-123456789"```
 
@@ -143,9 +143,9 @@ Porque:
 
 ---
 
-# ✅ Método 1 — Variáveis de ambiente (mais comum)
+# âœ… MÃ©todo 1 â€” VariÃ¡veis de ambiente (mais comum)
 
-Você guarda a chave no sistema, não no código.
+VocÃª guarda a chave no sistema, nÃ£o no cÃ³digo.
 
 Exemplo:
 
@@ -155,9 +155,9 @@ ou
 
 ```export OPENROUTER_API_KEY=sk-xxxx```
 
-Depois o programa lê automaticamente.
+Depois o programa lÃª automaticamente.
 
-📍 Onde fica armazenado?
+ðŸ“ Onde fica armazenado?
 
 Depende do sistema:
 
@@ -177,7 +177,7 @@ Adicionar:
 
 ---
 
-# 📦 Método 2 — arquivo `.env`
+# ðŸ“¦ MÃ©todo 2 â€” arquivo `.env`
 
 Muito usado em projetos.
 
@@ -190,11 +190,11 @@ Exemplo:
 ```ANTHROPIC_API_KEY=sk-xxxx
 OPENROUTER_API_KEY=sk-xxxx```
 
-E no código você carrega:
+E no cÃ³digo vocÃª carrega:
 
 ```from dotenv import load_dotenv```
 
-⚠️ importante:
+âš ï¸ importante:
 
 Sempre colocar no `.gitignore`
 
@@ -202,7 +202,7 @@ Sempre colocar no `.gitignore`
 
 ---
 
-# 🔐 Método 3 — Secret Manager (produção)
+# ðŸ” MÃ©todo 3 â€” Secret Manager (produÃ§Ã£o)
 
 Usado em servidores e empresas.
 
@@ -215,19 +215,19 @@ Exemplos:
 
 Fluxo:
 
-```app → secret manager → API key```
+```app â†’ secret manager â†’ API key```
 
 Vantagens:
 
 * criptografia
-* rotação de chave
+* rotaÃ§Ã£o de chave
 * controle de acesso
 
 ---
 
-# 🧩 Para Claude Code especificamente
+# ðŸ§© Para Claude Code especificamente
 
-O jeito mais simples é **variável de ambiente**.
+O jeito mais simples Ã© **variÃ¡vel de ambiente**.
 
 Exemplo:
 
@@ -238,28 +238,28 @@ Se usar **Claude Code Router**:
 
 ```~/.claude-code-router/config.json```
 
-Mas esse arquivo deve ter **permissão privada**:
+Mas esse arquivo deve ter **permissÃ£o privada**:
 
 ```chmod 600 ~/.claude-code-router/config.json```
 
 ---
 
-# 📊 Comparação
+# ðŸ“Š ComparaÃ§Ã£o
 
-| método            | segurança | uso         |
+| mÃ©todo            | seguranÃ§a | uso         |
 | ----------------- | --------- | ----------- |
-| variável ambiente | ⭐⭐⭐       | CLI / local |
-| .env              | ⭐⭐        | projetos    |
-| secret manager    | ⭐⭐⭐⭐      | produção    |
+| variÃ¡vel ambiente | â­â­â­       | CLI / local |
+| .env              | â­â­        | projetos    |
+| secret manager    | â­â­â­â­      | produÃ§Ã£o    |
 
 ---
 
-# ⚠️ Erros comuns
+# âš ï¸ Erros comuns
 
-Nunca faça:
+Nunca faÃ§a:
 
 * subir `.env` no GitHub
-* colocar chave em código
+* colocar chave em cÃ³digo
 * mandar chave em screenshot
 * deixar chave em README
 
@@ -267,37 +267,37 @@ Bots escaneiam GitHub **em segundos**.
 
 ---
 
-# 🎯 Regra simples
+# ðŸŽ¯ Regra simples
 
 Use:
 
-```local → variáveis ambiente
-projeto → .env
-produção → secret manager```
+```local â†’ variÃ¡veis ambiente
+projeto â†’ .env
+produÃ§Ã£o â†’ secret manager```
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
 USAR O CLAUDE CODE - BASICO
 
 
-# 🧠 Regra básica do Claude Code
+# ðŸ§  Regra bÃ¡sica do Claude Code
 
-Ele sempre usa **duas variáveis**:
+Ele sempre usa **duas variÃ¡veis**:
 
 ```API KEY
 API URL```
 
 Ou seja:
 
-```Claude Code → URL da API → modelo```
+```Claude Code â†’ URL da API â†’ modelo```
 
 ---
 
-# 📦 Caso 1 — usar Claude (Anthropic)
+# ðŸ“¦ Caso 1 â€” usar Claude (Anthropic)
 
-Você configura:
+VocÃª configura:
 
 ```export ANTHROPIC_API_KEY=sua_chave
 export ANTHROPIC_BASE_URL=https://api.anthropic.com```
@@ -305,16 +305,16 @@ export ANTHROPIC_BASE_URL=https://api.anthropic.com```
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 Anthropic API
-     ↓
+     â†“
 Claude model```
 
 ---
 
-# 📦 Caso 2 — usar OpenRouter
+# ðŸ“¦ Caso 2 â€” usar OpenRouter
 
-Você muda **apenas a URL e a chave**.
+VocÃª muda **apenas a URL e a chave**.
 
 ```export ANTHROPIC_API_KEY=sua_chave_openrouter
 export ANTHROPIC_BASE_URL=https://openrouter.ai/api```
@@ -322,24 +322,24 @@ export ANTHROPIC_BASE_URL=https://openrouter.ai/api```
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 OpenRouter
-     ↓
+     â†“
 GPT / Gemini / DeepSeek```
 
 ---
 
-# 📦 Caso 3 — usar Router (melhor)
+# ðŸ“¦ Caso 3 â€” usar Router (melhor)
 
 Aqui o Claude Code fala com **um servidor local**.
 
 ```Claude Code
-     ↓
+     â†“
 localhost router
-     ↓
+     â†“
 Anthropic ou OpenRouter```
 
-Configuração:
+ConfiguraÃ§Ã£o:
 
 ```export ANTHROPIC_BASE_URL=http://localhost:3456```
 
@@ -347,12 +347,12 @@ E o router decide qual API usar.
 
 ---
 
-# 🔑 Em resumo
+# ðŸ”‘ Em resumo
 
-Claude Code só precisa saber:
+Claude Code sÃ³ precisa saber:
 
-```1️⃣ qual chave usar
-2️⃣ qual URL da API usar```
+```1ï¸âƒ£ qual chave usar
+2ï¸âƒ£ qual URL da API usar```
 
 Exemplo mental:
 
@@ -360,16 +360,16 @@ Exemplo mental:
    |
    | chave API
    |
-   ↓
+   â†“
 API endpoint
-   ↓
+   â†“
 modelo```
 
 ---
 
-# ⚡ Regra universal
+# âš¡ Regra universal
 
-Qualquer serviço que seja **compatível com API da Anthropic** funciona.
+Qualquer serviÃ§o que seja **compatÃ­vel com API da Anthropic** funciona.
 
 Exemplos:
 
@@ -380,43 +380,43 @@ Exemplos:
 
 ---
 
-✅ **Resumo em uma frase**
+âœ… **Resumo em uma frase**
 
-> Para qualquer API falar com Claude Code você só precisa definir **a chave da API e o endpoint da API**.
-
----
-
-**INEMA** · 2026-03-12
-
-Você pode **continuar usando sua assinatura do Claude normalmente** e também **usar modelos do OpenRouter**, trocando com o comando `/model`.
-
-O jeito mais limpo de fazer isso é **usar o Claude Code Router (CCR)**, porque ele permite **alternar provedores**.
+> Para qualquer API falar com Claude Code vocÃª sÃ³ precisa definir **a chave da API e o endpoint da API**.
 
 ---
 
-# 🧠 Como fica o funcionamento
+**ARCKHÉ** Â· 2026-03-12
 
-Você terá **dois provedores**:
+VocÃª pode **continuar usando sua assinatura do Claude normalmente** e tambÃ©m **usar modelos do OpenRouter**, trocando com o comando `/model`.
 
-* **Anthropic** → usa sua assinatura Claude
-* **OpenRouter** → usa créditos do OpenRouter
+O jeito mais limpo de fazer isso Ã© **usar o Claude Code Router (CCR)**, porque ele permite **alternar provedores**.
+
+---
+
+# ðŸ§  Como fica o funcionamento
+
+VocÃª terÃ¡ **dois provedores**:
+
+* **Anthropic** â†’ usa sua assinatura Claude
+* **OpenRouter** â†’ usa crÃ©ditos do OpenRouter
 
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 Claude Code Router
-     ↓
-┌───────────────┬───────────────┐
-│ Anthropic     │ OpenRouter    │
-│ Claude models │ outros modelos│
-└───────────────┴───────────────┘```
+     â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚ Anthropic     â”‚ OpenRouter    â”‚
+â”‚ Claude models â”‚ outros modelosâ”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜```
 
-Assim você pode trocar o modelo **em tempo real**.
+Assim vocÃª pode trocar o modelo **em tempo real**.
 
 ---
 
-# ⚙️ Passo 1 — instalar Claude Code Router
+# âš™ï¸ Passo 1 â€” instalar Claude Code Router
 
 ```brew install claude-code-router```
 
@@ -426,7 +426,7 @@ ou
 
 ---
 
-# ⚙️ Passo 2 — criar API key no OpenRouter
+# âš™ï¸ Passo 2 â€” criar API key no OpenRouter
 
 [https://openrouter.ai/settings/keys](https://openrouter.ai/settings/keys)
 
@@ -434,7 +434,7 @@ Copie a key.
 
 ---
 
-# ⚙️ Passo 3 — criar config
+# âš™ï¸ Passo 3 â€” criar config
 
 Arquivo:
 
@@ -456,16 +456,16 @@ Exemplo:
 
 ---
 
-# ⚙️ Passo 4 — ativar router
+# âš™ï¸ Passo 4 â€” ativar router
 
 ```ccr start
 eval "$(ccr activate)"```
 
 ---
 
-# 🚀 Passo 5 — usar no Claude Code
+# ðŸš€ Passo 5 â€” usar no Claude Code
 
-Agora você pode alternar modelos.
+Agora vocÃª pode alternar modelos.
 
 ### Claude (sua assinatura)
 
@@ -493,74 +493,74 @@ ou
 
 ---
 
-# 🔥 Exemplo de workflow real
+# ðŸ”¥ Exemplo de workflow real
 
 Coding pesado:
 
 ```/model claude-3-7-sonnet```
 
-Debug rápido:
+Debug rÃ¡pido:
 
 ```/model openrouter,deepseek-chat```
 
-Explicação barata:
+ExplicaÃ§Ã£o barata:
 
 ```/model openrouter,gpt-4o-mini```
 
 ---
 
-# 💰 Vantagem enorme
+# ðŸ’° Vantagem enorme
 
 Claude Code fica **muito mais barato**.
 
-Exemplo típico:
+Exemplo tÃ­pico:
 
 | tarefa        | modelo        |
 | ------------- | ------------- |
 | arquitetura   | Claude Sonnet |
 | coding grande | Claude        |
-| refatoração   | DeepSeek      |
-| explicação    | Gemini        |
+| refatoraÃ§Ã£o   | DeepSeek      |
+| explicaÃ§Ã£o    | Gemini        |
 
-Você economiza **70–90%**.
-
----
-
-**INEMA** · 2026-03-12
+VocÃª economiza **70â€“90%**.
 
 ---
 
-# 🔎 Comparação dos 3 métodos
+**ARCKHÉ** Â· 2026-03-12
+
+---
+
+# ðŸ”Ž ComparaÃ§Ã£o dos 3 mÃ©todos
 
 
-# 1️⃣ Método oficial (OpenRouter docs)
+# 1ï¸âƒ£ MÃ©todo oficial (OpenRouter docs)
 
 ### Como funciona
 
-Você **só muda o endpoint da API**.
+VocÃª **sÃ³ muda o endpoint da API**.
 
 ```export ANTHROPIC_BASE_URL=https://openrouter.ai/api
 export ANTHROPIC_API_KEY=OPENROUTER_KEY```
 
-Claude Code continua achando que está falando com **Anthropic**, mas na verdade fala com **OpenRouter**.
+Claude Code continua achando que estÃ¡ falando com **Anthropic**, mas na verdade fala com **OpenRouter**.
 
 ### Fluxo
 
 ```Claude Code
-     ↓
+     â†“
 OpenRouter
-     ↓
+     â†“
 Modelo escolhido```
 
 ### Quando usar
 
-✅ setup rápido
-✅ uso pessoal
-✅ testes simples
+âœ… setup rÃ¡pido
+âœ… uso pessoal
+âœ… testes simples
 
 ---
 
-# 2️⃣ Método Hypereal (proxy)
+# 2ï¸âƒ£ MÃ©todo Hypereal (proxy)
 
 ### Como funciona
 
@@ -569,49 +569,49 @@ Um **proxy/roteador de API** intercepta as chamadas.
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 Proxy
-     ↓
+     â†“
 OpenRouter
-     ↓
+     â†“
 Modelo```
 
 ### Vantagens
 
 * mais controle
 * pode mudar comportamento da API
-* pode adicionar lógica
+* pode adicionar lÃ³gica
 
 ### Quando usar
 
-✅ automações
-✅ pipelines
-✅ uso com agentes
+âœ… automaÃ§Ãµes
+âœ… pipelines
+âœ… uso com agentes
 
 ---
 
-# 3️⃣ Método CCR (Claude Code Router)
+# 3ï¸âƒ£ MÃ©todo CCR (Claude Code Router)
 
-Esse é o **mais poderoso**.
+Esse Ã© o **mais poderoso**.
 
 Ele instala um **router local chamado CCR**.
 
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 Claude Code Router (local)
-     ↓
+     â†“
 OpenRouter
-     ↓
+     â†“
 Modelo```
 
 ### O router permite
 
 * trocar modelo no comando
-* fallback automático
+* fallback automÃ¡tico
 * roteamento inteligente
-* múltiplos provedores
+* mÃºltiplos provedores
 
 Exemplo:
 
@@ -619,56 +619,56 @@ Exemplo:
 
 ### Quando usar
 
-✅ dev avançado
-✅ usar muitos modelos
-✅ custo otimizado
-✅ agentes de código
+âœ… dev avanÃ§ado
+âœ… usar muitos modelos
+âœ… custo otimizado
+âœ… agentes de cÃ³digo
 
 ---
 
-# ⚡ Diferença prática usando Claude Code
+# âš¡ DiferenÃ§a prÃ¡tica usando Claude Code
 
-| Situação                | Melhor método      |
+| SituaÃ§Ã£o                | Melhor mÃ©todo      |
 | ----------------------- | ------------------ |
-| só quer usar OpenRouter | **método oficial** |
+| sÃ³ quer usar OpenRouter | **mÃ©todo oficial** |
 | quer flexibilidade      | **proxy**          |
 | quer sistema completo   | **CCR router**     |
 
 ---
 
-# 🧠 Resumo simples
+# ðŸ§  Resumo simples
 
 **OpenRouter docs**
-→ muda endpoint (mais simples)
+â†’ muda endpoint (mais simples)
 
 **Hypereal**
-→ usa proxy intermediário
+â†’ usa proxy intermediÃ¡rio
 
 **Bossolani**
-→ usa router local completo
+â†’ usa router local completo
 
 ---
 
-✅ **Conclusão:**
-Todos fazem o Claude Code usar outros modelos, mas o **CCR (Bossolani)** é o que transforma o Claude Code em **uma plataforma multi-modelo completa**.
+âœ… **ConclusÃ£o:**
+Todos fazem o Claude Code usar outros modelos, mas o **CCR (Bossolani)** Ã© o que transforma o Claude Code em **uma plataforma multi-modelo completa**.
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
-# 🧠 Como o Claude Code funciona normalmente
+# ðŸ§  Como o Claude Code funciona normalmente
 
 O **Claude Code CLI** conversa com a **API da Anthropic** usando **uma chave API**.
 
 Fluxo normal:
 
 ```Claude Code
-     ↓
+     â†“
 Anthropic API
-     ↓
+     â†“
 Claude model (Sonnet / Opus / etc)```
 
-Ele usa geralmente duas variáveis de ambiente:
+Ele usa geralmente duas variÃ¡veis de ambiente:
 
 ```ANTHROPIC_API_KEY
 ANTHROPIC_BASE_URL```
@@ -679,7 +679,7 @@ Normalmente:
 
 ---
 
-# 🔑 Então o Claude Code sempre fala com uma chave?
+# ðŸ”‘ EntÃ£o o Claude Code sempre fala com uma chave?
 
 Sim.
 
@@ -691,65 +691,65 @@ Para o endpoint da API.
 
 ---
 
-# ⚙️ O que muda quando usamos OpenRouter
+# âš™ï¸ O que muda quando usamos OpenRouter
 
-O OpenRouter cria **uma API compatível com Anthropic**.
+O OpenRouter cria **uma API compatÃ­vel com Anthropic**.
 
-Então você pode fazer o Claude Code pensar que ainda está falando com Anthropic.
+EntÃ£o vocÃª pode fazer o Claude Code pensar que ainda estÃ¡ falando com Anthropic.
 
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 OpenRouter API
-     ↓
+     â†“
 modelo escolhido```
 
-Configuração:
+ConfiguraÃ§Ã£o:
 
 ```ANTHROPIC_BASE_URL=https://openrouter.ai/api
 ANTHROPIC_API_KEY=OPENROUTER_KEY```
 
 Agora:
 
-* Claude Code manda requisição
+* Claude Code manda requisiÃ§Ã£o
 * OpenRouter recebe
 * OpenRouter decide qual modelo usar
 
 ---
 
-# 🔀 O problema disso
+# ðŸ”€ O problema disso
 
-Se você fizer isso, o Claude Code **não usa mais sua conta Claude**.
+Se vocÃª fizer isso, o Claude Code **nÃ£o usa mais sua conta Claude**.
 
-Ele passa a usar **só o OpenRouter**.
+Ele passa a usar **sÃ³ o OpenRouter**.
 
 Por isso precisamos de algo melhor.
 
 ---
 
-# 🧩 Como funciona o Claude Code Router (CCR)
+# ðŸ§© Como funciona o Claude Code Router (CCR)
 
-O CCR cria **um servidor local intermediário**.
+O CCR cria **um servidor local intermediÃ¡rio**.
 
 Fluxo:
 
 ```Claude Code
-     ↓
+     â†“
 localhost (Claude Code Router)
-     ↓
-┌───────────────┬───────────────┐
-│ Anthropic     │ OpenRouter    │
-│ Claude models │ outros modelos│
-└───────────────┴───────────────┘```
+     â†“
+â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+â”‚ Anthropic     â”‚ OpenRouter    â”‚
+â”‚ Claude models â”‚ outros modelosâ”‚
+â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜```
 
-O Claude Code **acha que está falando com Anthropic**, mas na verdade fala com o router.
+O Claude Code **acha que estÃ¡ falando com Anthropic**, mas na verdade fala com o router.
 
 ---
 
-# 📡 O router decide para onde mandar
+# ðŸ“¡ O router decide para onde mandar
 
-Quando você muda modelo:
+Quando vocÃª muda modelo:
 
 ```/model claude-3-7-sonnet```
 
@@ -757,7 +757,7 @@ Router envia para:
 
 ```Anthropic API```
 
-Quando você faz:
+Quando vocÃª faz:
 
 ```/model openrouter,deepseek/deepseek-reasoner```
 
@@ -767,7 +767,7 @@ Router envia para:
 
 ---
 
-# 🔑 Então existem duas chaves
+# ðŸ”‘ EntÃ£o existem duas chaves
 
 No router:
 
@@ -778,9 +778,9 @@ E ele usa a certa dependendo do modelo.
 
 ---
 
-# 📦 Exemplo real de requisição
+# ðŸ“¦ Exemplo real de requisiÃ§Ã£o
 
-Se você usar:
+Se vocÃª usar:
 
 ```/model claude-3-7-sonnet```
 
@@ -802,24 +802,24 @@ Authorization: OPENROUTER_API_KEY```
 
 ---
 
-# 🎯 Resumo simples
+# ðŸŽ¯ Resumo simples
 
 Claude Code **sempre fala com uma API**.
 
-| situação          | para quem fala                   |
+| situaÃ§Ã£o          | para quem fala                   |
 | ----------------- | -------------------------------- |
 | normal            | Anthropic                        |
 | OpenRouter direto | OpenRouter                       |
-| com router        | Router → Anthropic ou OpenRouter |
+| com router        | Router â†’ Anthropic ou OpenRouter |
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
 CLAUDE CODE - CCR  - FREE
 
 ---
 
-**INEMA** · 2026-03-12
+**ARCKHÉ** Â· 2026-03-12
 
 https://chatgpt.com/c/69b25908-0dbc-832f-8dd2-aa5e067f02ac

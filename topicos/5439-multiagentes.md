@@ -1,41 +1,41 @@
 # MultiAgentes
 
-> Tópico 5439 · 4 mensagens úteis de 27 totais
+> TÃ³pico 5439 Â· 4 mensagens Ãºteis de 27 totais
 
 ---
 
-**Lu** · 2026-05-05
+**Lu** Â· 2026-05-05
 
-Estou montando a minha equipe multiagentica com a composição de Ruflo, Obsidian, graphify, skills do claude para MKT/design e o bot do telegram pro maestro. Mas ta demorando mais do que eu gostaria. Alguma dica?
+Estou montando a minha equipe multiagentica com a composiÃ§Ã£o de Ruflo, Obsidian, graphify, skills do claude para MKT/design e o bot do telegram pro maestro. Mas ta demorando mais do que eu gostaria. Alguma dica?
 
 ---
 
-**INEMA** · 2026-05-03
+**ARCKHÉ** Â· 2026-05-03
 
-**3 prompts/modelos de prompt** no vídeo:
+**3 prompts/modelos de prompt** no vÃ­deo:
 
 ## 1. Prompt da demo inicial: criar uma equipe para uma landing page
 
 Algo como:
 
 > Crie uma equipe chamada **Neuroflow** com **3 teammates usando Sonnet**.
-> O primeiro é um **front-end developer**.
-> O segundo é um **backend developer**.
-> O terceiro é um **QA agent**.
-> Construa uma **landing page para uma startup fictícia de IA**.
+> O primeiro Ã© um **front-end developer**.
+> O segundo Ã© um **backend developer**.
+> O terceiro Ã© um **QA agent**.
+> Construa uma **landing page para uma startup fictÃ­cia de IA**.
 
-O resultado foi uma equipe em que front-end e back-end trabalharam, depois mandaram para o QA, o QA encontrou problemas e devolveu para correção.
+O resultado foi uma equipe em que front-end e back-end trabalharam, depois mandaram para o QA, o QA encontrou problemas e devolveu para correÃ§Ã£o.
 
 ---
 
-## 2. Prompt para criar documentação local sobre agent teams
+## 2. Prompt para criar documentaÃ§Ã£o local sobre agent teams
 
-Depois de habilitar o recurso, ele recomenda “treinar” o projeto com a documentação oficial. O prompt foi mais ou menos:
+Depois de habilitar o recurso, ele recomenda â€œtreinarâ€ o projeto com a documentaÃ§Ã£o oficial. O prompt foi mais ou menos:
 
 > Crie para mim um **master reference guide** para **agent teams** em uma pasta chamada `docs`.
-> Isso será usado para ajudar você a construir agentes melhores e mais eficazes no futuro.
+> Isso serÃ¡ usado para ajudar vocÃª a construir agentes melhores e mais eficazes no futuro.
 
-A ideia era fazer o Claude ler a documentação e criar um guia local em Markdown com instruções, melhores práticas, hooks, modos de exibição, gerenciamento de tarefas etc.
+A ideia era fazer o Claude ler a documentaÃ§Ã£o e criar um guia local em Markdown com instruÃ§Ãµes, melhores prÃ¡ticas, hooks, modos de exibiÃ§Ã£o, gerenciamento de tarefas etc.
 
 ---
 
@@ -53,7 +53,7 @@ Exemplo mais estruturado. A estrutura:
 > It should build the REST API, data model, endpoints, and backend logic.
 >
 > The second teammate is a **frontend developer**.
-> It should wait for the backend developer’s message, then build the React frontend that connects to the API.
+> It should wait for the backend developerâ€™s message, then build the React frontend that connects to the API.
 >
 > The third teammate is a **QA agent**.
 > It should test the completed app, check whether the front end and backend work together, identify bugs, and produce a QA report.
@@ -80,10 +80,10 @@ Um exemplo com uma equipe chamada **research team**:
 > It should read through the project and create a structured inventory of what exists.
 >
 > The second agent is a **strategist**.
-> It should use the researcher’s findings to identify what should be improved, reorganized, or documented.
+> It should use the researcherâ€™s findings to identify what should be improved, reorganized, or documented.
 >
 > The third agent is a **critic**.
-> It should review the researcher and strategist’s work, check for gaps, and challenge anything inaccurate or incomplete.
+> It should review the researcher and strategistâ€™s work, check for gaps, and challenge anything inaccurate or incomplete.
 >
 > The researcher should send its inventory to both the strategist and critic.
 > The strategist should send its recommendations to the critic.
@@ -93,62 +93,62 @@ Um exemplo com uma equipe chamada **research team**:
 
 ## Modelo geral recomendado
 
-O formato é este:
+O formato Ã© este:
 
 ```Goal: [explique o objetivo final e o resultado esperado]
 
-Create a team of [número] teammates using [modelo].
+Create a team of [nÃºmero] teammates using [modelo].
 
 Teammate 1 is [papel].
 It should [responsabilidades].
-It owns [arquivos/áreas].
+It owns [arquivos/Ã¡reas].
 When done, message [outro agente].
 
 Teammate 2 is [papel].
 It should [responsabilidades].
-It should wait for [dependência] before starting/finishing.
+It should wait for [dependÃªncia] before starting/finishing.
 
 Teammate 3 is [papel].
 It should [responsabilidades].
 It should review/test/critique the work from the other teammates.
 
 Final deliverables:
-- [entregável 1]
-- [entregável 2]
-- [relatório ou documentação final]```
+- [entregÃ¡vel 1]
+- [entregÃ¡vel 2]
+- [relatÃ³rio ou documentaÃ§Ã£o final]```
 
-O ponto principal é: não usar prompts vagos. Ele define **objetivo, papéis, comunicação entre agentes, donos de arquivos e entregáveis finais**.
+O ponto principal Ã©: nÃ£o usar prompts vagos. Ele define **objetivo, papÃ©is, comunicaÃ§Ã£o entre agentes, donos de arquivos e entregÃ¡veis finais**.
 
 ---
 
-**INEMA** · 2026-05-03
+**ARCKHÉ** Â· 2026-05-03
 
 Como usar **equipes de agentes no Claude Code** para criar resultados melhores em tarefas complexas.
 
-A ideia principal é que, em vez de usar um único agente ou subagentes isolados, você cria uma **equipe com papéis especializados**, como desenvolvedor front-end, desenvolvedor back-end e agente de QA. Esses agentes trabalham em paralelo, compartilham uma lista de tarefas e conseguem conversar entre si. Isso permite ciclos de revisão, correção e melhoria, como quando o QA encontra problemas e devolve o trabalho para os outros agentes ajustarem.
+A ideia principal Ã© que, em vez de usar um Ãºnico agente ou subagentes isolados, vocÃª cria uma **equipe com papÃ©is especializados**, como desenvolvedor front-end, desenvolvedor back-end e agente de QA. Esses agentes trabalham em paralelo, compartilham uma lista de tarefas e conseguem conversar entre si. Isso permite ciclos de revisÃ£o, correÃ§Ã£o e melhoria, como quando o QA encontra problemas e devolve o trabalho para os outros agentes ajustarem.
 
-Para usar esse recurso, é preciso habilitar uma variável de configuração no projeto, pois a funcionalidade ainda é experimental. Recomendo criar uma documentação local sobre “agent teams” dentro do projeto, para que o Claude tenha uma referência rápida e use o recurso com mais eficiência.
+Para usar esse recurso, Ã© preciso habilitar uma variÃ¡vel de configuraÃ§Ã£o no projeto, pois a funcionalidade ainda Ã© experimental. Recomendo criar uma documentaÃ§Ã£o local sobre â€œagent teamsâ€ dentro do projeto, para que o Claude tenha uma referÃªncia rÃ¡pida e use o recurso com mais eficiÃªncia.
 
-Bons prompts são essenciais. Um prompt eficaz deve incluir:
+Bons prompts sÃ£o essenciais. Um prompt eficaz deve incluir:
 
 * o objetivo final do projeto;
-* quantos agentes serão criados;
-* qual modelo cada agente usará;
-* o papel específico de cada agente;
-* quais arquivos ou entregáveis cada um deve produzir;
+* quantos agentes serÃ£o criados;
+* qual modelo cada agente usarÃ¡;
+* o papel especÃ­fico de cada agente;
+* quais arquivos ou entregÃ¡veis cada um deve produzir;
 * com quem cada agente deve se comunicar;
-* quais são os resultados finais esperados.
+* quais sÃ£o os resultados finais esperados.
 
-Também são apresentados cuidados importantes. Cada agente deve ter uma área clara de responsabilidade para evitar que um sobrescreva o trabalho do outro. É melhor usar de **2 a 5 agentes**, não grandes “enxames”, porque isso aumenta muito o custo e a complexidade. Recomenda-se usar equipes apenas quando a tarefa realmente exige colaboração paralela, especialização e revisão de qualidade.
+TambÃ©m sÃ£o apresentados cuidados importantes. Cada agente deve ter uma Ã¡rea clara de responsabilidade para evitar que um sobrescreva o trabalho do outro. Ã‰ melhor usar de **2 a 5 agentes**, nÃ£o grandes â€œenxamesâ€, porque isso aumenta muito o custo e a complexidade. Recomenda-se usar equipes apenas quando a tarefa realmente exige colaboraÃ§Ã£o paralela, especializaÃ§Ã£o e revisÃ£o de qualidade.
 
-Diferença entre **agent teams** de **subagentes**. Subagentes funcionam melhor para tarefas independentes e sequenciais. Já equipes de agentes são mais úteis quando há dependências entre partes do trabalho, necessidade de comunicação constante e validação cruzada.
+DiferenÃ§a entre **agent teams** de **subagentes**. Subagentes funcionam melhor para tarefas independentes e sequenciais. JÃ¡ equipes de agentes sÃ£o mais Ãºteis quando hÃ¡ dependÃªncias entre partes do trabalho, necessidade de comunicaÃ§Ã£o constante e validaÃ§Ã£o cruzada.
 
-Também que, usando o Claude Code no terminal com tmux, é possível ver os agentes trabalhando em painéis separados e até interagir diretamente com cada um. Isso ajuda a acompanhar melhor o processo e corrigir agentes que estejam indo na direção errada.
+TambÃ©m que, usando o Claude Code no terminal com tmux, Ã© possÃ­vel ver os agentes trabalhando em painÃ©is separados e atÃ© interagir diretamente com cada um. Isso ajuda a acompanhar melhor o processo e corrigir agentes que estejam indo na direÃ§Ã£o errada.
 
-A conclusão é que equipes de agentes são muito poderosas, mas devem ser usadas com critério. Elas são mais lentas e mais caras, então fazem sentido principalmente para projetos complexos, com várias áreas especializadas, onde qualidade e colaboração importam mais do que velocidade ou economia de tokens.
+A conclusÃ£o Ã© que equipes de agentes sÃ£o muito poderosas, mas devem ser usadas com critÃ©rio. Elas sÃ£o mais lentas e mais caras, entÃ£o fazem sentido principalmente para projetos complexos, com vÃ¡rias Ã¡reas especializadas, onde qualidade e colaboraÃ§Ã£o importam mais do que velocidade ou economia de tokens.
 
 ---
 
-**INEMA** · 2026-05-03
+**ARCKHÉ** Â· 2026-05-03
 
 https://chatgpt.com/c/69f6c421-9854-832c-b6ad-24afdf6cde38

@@ -1,38 +1,38 @@
 # Claude Design
 
-> Tópico 5142 · 10 mensagens úteis de 28 totais
+> TÃ³pico 5142 Â· 10 mensagens Ãºteis de 28 totais
 
 ---
 
-**INEMA** · 2026-04-19
+**ARCKHÉ** Â· 2026-04-19
 
-https://github.com/inematds/cchyperframes
+https://github.com/linnoff88-dev/cchyperframes
 
 ---
 
-**INEMA** · 2026-04-18
+**ARCKHÉ** Â· 2026-04-18
 
 https://youtu.be/ZABi6f0OgaA
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
-## 🎬 Prompt ideal (ultra realista + alta resolução)
+## ðŸŽ¬ Prompt ideal (ultra realista + alta resoluÃ§Ã£o)
 
-```Create an ultra-realistic cinematic animation in 4K resolution.
+```Create an ultra-realistic cARCKHÉtic animation in 4K resolution.
 
 Start with a view of planet Earth from space, with highly detailed textures, realistic lighting, clouds, and atmosphere.
 
 Slowly rotate the Earth smoothly until South America becomes centered. Then transition into a fast, seamless zoom toward Brazil.
 
-Continue zooming into the southern region until reaching the city of Florianópolis.
+Continue zooming into the southern region until reaching the city of FlorianÃ³polis.
 
-End the animation focusing on Florianópolis, showing a realistic aerial view of the island with the iconic bridge (Hercílio Luz Bridge) in the foreground and the island landscape in the background.
+End the animation focusing on FlorianÃ³polis, showing a realistic aerial view of the island with the iconic bridge (HercÃ­lio Luz Bridge) in the foreground and the island landscape in the background.
 
 Style:
 - Hyper-realistic
-- Cinematic lighting
+- CARCKHÉtic lighting
 - Smooth camera movement
 - High detail and realism (satellite-level detail)
 
@@ -47,23 +47,23 @@ Quality:
 
 ---
 
-## 🔥 Versão mais “Hollywood” (ainda mais impactante)
+## ðŸ”¥ VersÃ£o mais â€œHollywoodâ€ (ainda mais impactante)
 
-```Create a cinematic, ultra-realistic space-to-earth zoom animation in 4K.
+```Create a cARCKHÉtic, ultra-realistic space-to-earth zoom animation in 4K.
 
 Begin in deep space with a dramatic view of Earth, glowing atmosphere, dynamic clouds, and realistic sunlight.
 
 Slowly rotate the planet toward South America, then accelerate into a rapid, seamless zoom into Brazil.
 
-Continue zooming into Florianópolis, revealing a detailed aerial perspective of the island.
+Continue zooming into FlorianÃ³polis, revealing a detailed aerial perspective of the island.
 
-Finish with a stunning shot of the Hercílio Luz Bridge, with the ocean, city, and island visible in the background.
+Finish with a stunning shot of the HercÃ­lio Luz Bridge, with the ocean, city, and island visible in the background.
 
 Make it feel like a scene from a high-end documentary or movie.
 
 Style:
 - Photorealistic
-- Epic cinematic tone
+- Epic cARCKHÉtic tone
 - High contrast lighting
 - Atmospheric depth
 
@@ -74,7 +74,7 @@ Motion:
 
 ---
 
-## ⚡ Dica de ouro
+## âš¡ Dica de ouro
 
 Se quiser ainda mais qualidade, adicione:
 
@@ -85,11 +85,11 @@ Se quiser ainda mais qualidade, adicione:
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
-# 🚀 PROMPTS PODEROSOS
+# ðŸš€ PROMPTS PODEROSOS
 
-## 1. 🎯 Pitch deck (rápido e profissional)
+## 1. ðŸŽ¯ Pitch deck (rÃ¡pido e profissional)
 
 ```Create a high-quality pitch deck based on this content.
 
@@ -110,11 +110,11 @@ Structure:
 Use clear storytelling and avoid generic slides.
 Make it feel like a top startup presentation.```
 
-💡 Hack: anexe um PDF ou texto bruto junto
+ðŸ’¡ Hack: anexe um PDF ou texto bruto junto
 
 ---
 
-## 2. 🌐 Landing page (conversão alta)
+## 2. ðŸŒ Landing page (conversÃ£o alta)
 
 ```Create a high-converting landing page for this offer.
 
@@ -138,11 +138,11 @@ Tone:
 
 Ask me questions before generating if needed.```
 
-💡 Hack: deixa ele perguntar → resultado melhora MUITO
+ðŸ’¡ Hack: deixa ele perguntar â†’ resultado melhora MUITO
 
 ---
 
-## 3. 🎨 Design system (consistência total)
+## 3. ðŸŽ¨ Design system (consistÃªncia total)
 
 ```Create a complete design system for my brand.
 
@@ -161,11 +161,11 @@ Include:
 
 Ensure everything feels cohesive and scalable.```
 
-💡 Hack: adicionar site + logo + guideline = nível profissional
+ðŸ’¡ Hack: adicionar site + logo + guideline = nÃ­vel profissional
 
 ---
 
-## 4. 📊 Transformar conteúdo em slides
+## 4. ðŸ“Š Transformar conteÃºdo em slides
 
 ```Turn this document into a structured presentation.
 
@@ -178,11 +178,11 @@ Rules:
 Each slide should communicate ONE clear idea.
 Make it visually appealing and easy to present.```
 
-💡 Hack: funciona MUITO bem com PDFs longos
+ðŸ’¡ Hack: funciona MUITO bem com PDFs longos
 
 ---
 
-## 5. 🧠 Protótipo de app (UX pensado)
+## 5. ðŸ§  ProtÃ³tipo de app (UX pensado)
 
 ```Create a high-fidelity prototype for this product.
 
@@ -202,7 +202,7 @@ Make it intuitive and production-ready.```
 
 ---
 
-## 6. 🔥 Prompt “hacker master” (combinação)
+## 6. ðŸ”¥ Prompt â€œhacker masterâ€ (combinaÃ§Ã£o)
 
 ```Use my design system and create a complete project.
 
@@ -225,9 +225,9 @@ Avoid generic layouts. Make it feel premium.```
 
 ---
 
-# ⚡ SUPER HACKS (nível avançado)
+# âš¡ SUPER HACKS (nÃ­vel avanÃ§ado)
 
-### 🧩 Hack 1: “Context stacking”
+### ðŸ§© Hack 1: â€œContext stackingâ€
 
 Junte tudo:
 
@@ -236,80 +236,80 @@ Junte tudo:
 * texto
 * ideias soltas
 
-👉 Quanto mais contexto → melhor o resultado
+ðŸ‘‰ Quanto mais contexto â†’ melhor o resultado
 
 ---
 
-### 🎯 Hack 2: “Prompt ruim + refinamento”
+### ðŸŽ¯ Hack 2: â€œPrompt ruim + refinamentoâ€
 
-Não precisa caprichar:
+NÃ£o precisa caprichar:
 
-👉 manda algo simples:
+ðŸ‘‰ manda algo simples:
 
-> “make a landing page for this”
+> â€œmake a landing page for thisâ€
 
 E depois refine no canvas
 
 ---
 
-### 🧠 Hack 3: “Use como planejador”
+### ðŸ§  Hack 3: â€œUse como planejadorâ€
 
 Antes de codar:
 
-👉 peça:
+ðŸ‘‰ peÃ§a:
 
 ```Plan the structure before generating```
 
 ---
 
-### ⚡ Hack 4: “Feedback visual”
+### âš¡ Hack 4: â€œFeedback visualâ€
 
 Desenha + escreve:
 
-> “this part is confusing”
+> â€œthis part is confusingâ€
 
-👉 isso é MUITO poderoso
-
----
-
-### 🔁 Hack 5: Iteração rápida
-
-Não recomece, apenas diga:
-
-* “make it more minimal”
-* “more premium”
-* “reduce clutter”
-* “stronger hierarchy”
+ðŸ‘‰ isso Ã© MUITO poderoso
 
 ---
 
-# 💥 Insight final (o mais importante)
+### ðŸ” Hack 5: IteraÃ§Ã£o rÃ¡pida
 
-👉 O melhor prompt é:
+NÃ£o recomece, apenas diga:
 
-**contexto + intenção + iteração**
-
-Não é sobre acertar de primeira —
-é sobre ajustar rápido.
+* â€œmake it more minimalâ€
+* â€œmore premiumâ€
+* â€œreduce clutterâ€
+* â€œstronger hierarchyâ€
 
 ---
 
-**INEMA** · 2026-04-17
+# ðŸ’¥ Insight final (o mais importante)
 
-## 🔥 Hacks / Dicas importantes
+ðŸ‘‰ O melhor prompt Ã©:
+
+**contexto + intenÃ§Ã£o + iteraÃ§Ã£o**
+
+NÃ£o Ã© sobre acertar de primeira â€”
+Ã© sobre ajustar rÃ¡pido.
+
+---
+
+**ARCKHÉ** Â· 2026-04-17
+
+## ðŸ”¥ Hacks / Dicas importantes
 
 ### 1. Use um **design system completo**
 
-Não é só colocar logo.
+NÃ£o Ã© sÃ³ colocar logo.
 
-👉 Inclua:
+ðŸ‘‰ Inclua:
 
 * Brand guidelines
-* Repositório (GitHub)
-* Exemplos de páginas reais
-* Descrição do estilo (“tech, moderno, profissional”)
+* RepositÃ³rio (GitHub)
+* Exemplos de pÃ¡ginas reais
+* DescriÃ§Ã£o do estilo (â€œtech, moderno, profissionalâ€)
 
-💡 Resultado: tudo que você gerar já sai consistente automaticamente.
+ðŸ’¡ Resultado: tudo que vocÃª gerar jÃ¡ sai consistente automaticamente.
 
 ---
 
@@ -317,34 +317,34 @@ Não é só colocar logo.
 
 Quanto mais contexto, melhor o resultado.
 
-👉 Exemplo:
+ðŸ‘‰ Exemplo:
 
 * PDF longo
 * Documentos internos
-* Transcrições
-* Conteúdo bruto
+* TranscriÃ§Ãµes
+* ConteÃºdo bruto
 
-💡 Hack:
-Jogar um PDF e pedir “transforma isso em slides” funciona muito bem.
+ðŸ’¡ Hack:
+Jogar um PDF e pedir â€œtransforma isso em slidesâ€ funciona muito bem.
 
 ---
 
 ### 3. Deixe a IA fazer perguntas
 
-Ele não só executa — ele pergunta antes.
+Ele nÃ£o sÃ³ executa â€” ele pergunta antes.
 
-👉 Isso melhora:
+ðŸ‘‰ Isso melhora:
 
 * Landing pages
-* Protótipos
-* Estrutura de conteúdo
+* ProtÃ³tipos
+* Estrutura de conteÃºdo
 
-💡 Hack:
-Responda tudo → resultado final fica MUITO melhor.
+ðŸ’¡ Hack:
+Responda tudo â†’ resultado final fica MUITO melhor.
 
 ---
 
-### 4. Itere direto no canvas (não re-prompt)
+### 4. Itere direto no canvas (nÃ£o re-prompt)
 
 Em vez de escrever tudo de novo:
 
@@ -352,14 +352,14 @@ Em vez de escrever tudo de novo:
 * Desenhe na tela
 * Edite manualmente
 
-💡 Hack:
-Use comentários específicos tipo:
+ðŸ’¡ Hack:
+Use comentÃ¡rios especÃ­ficos tipo:
 
-> “isso aqui tá estranho” + desenho
+> â€œisso aqui tÃ¡ estranhoâ€ + desenho
 
 ---
 
-### 5. Use os **tweaks rápidos**
+### 5. Use os **tweaks rÃ¡pidos**
 
 Tem controles prontos como:
 
@@ -368,51 +368,51 @@ Tem controles prontos como:
 * Contagem regressiva
 * Datas
 
-💡 Hack:
-Ajustar isso é muito mais rápido do que pedir no chat.
+ðŸ’¡ Hack:
+Ajustar isso Ã© muito mais rÃ¡pido do que pedir no chat.
 
 ---
 
 ### 6. Gere primeiro, refine depois
 
-Não tente acertar no prompt.
+NÃ£o tente acertar no prompt.
 
-💡 Estratégia:
+ðŸ’¡ EstratÃ©gia:
 
 1. Prompt simples
 2. Deixa gerar
 3. Ajusta depois
 
-Isso economiza tempo e esforço.
+Isso economiza tempo e esforÃ§o.
 
 ---
 
-### 7. Use para **planejamento antes do código**
+### 7. Use para **planejamento antes do cÃ³digo**
 
-Grande insight do vídeo:
+Grande insight do vÃ­deo:
 
-👉 Fazer design primeiro economiza tokens e retrabalho depois.
+ðŸ‘‰ Fazer design primeiro economiza tokens e retrabalho depois.
 
-💡 Hack:
+ðŸ’¡ Hack:
 
 * Planeja tudo no Claude Design
 * Depois manda pro Claude Code
 
 ---
 
-### 8. Crie múltiplos design systems
+### 8. Crie mÃºltiplos design systems
 
 Se tiver:
 
 * marcas diferentes
 * projetos diferentes
 
-💡 Hack:
-Crie vários sistemas e selecione no dropdown.
+ðŸ’¡ Hack:
+Crie vÃ¡rios sistemas e selecione no dropdown.
 
 ---
 
-### 9. Use como substituto de ferramentas específicas
+### 9. Use como substituto de ferramentas especÃ­ficas
 
 Ele comenta que pode reduzir uso de:
 
@@ -420,8 +420,8 @@ Ele comenta que pode reduzir uso de:
 * Canva
 * outras ferramentas
 
-💡 Hack:
-Centralizar tudo em um só lugar com contexto.
+ðŸ’¡ Hack:
+Centralizar tudo em um sÃ³ lugar com contexto.
 
 ---
 
@@ -429,130 +429,130 @@ Centralizar tudo em um só lugar com contexto.
 
 Fluxo poderoso:
 
-👉 Design → Export → Claude Code → Deploy
+ðŸ‘‰ Design â†’ Export â†’ Claude Code â†’ Deploy
 
-💡 Hack:
-Você praticamente pula etapas tradicionais de design + handoff.
-
----
-
-## 🧠 Insight principal
-
-O maior hack não é técnico — é mental:
-
-👉 **Pare de “desenhar” e comece a “conversar + iterar”**
+ðŸ’¡ Hack:
+VocÃª praticamente pula etapas tradicionais de design + handoff.
 
 ---
 
-**INEMA** · 2026-04-17
+## ðŸ§  Insight principal
+
+O maior hack nÃ£o Ã© tÃ©cnico â€” Ã© mental:
+
+ðŸ‘‰ **Pare de â€œdesenharâ€ e comece a â€œconversar + iterarâ€**
+
+---
+
+**ARCKHÉ** Â· 2026-04-17
 
 ## Como funciona o Claude Design
 
 ### 1. Acesso
 
-Você entra em **claude.ai/design**.
-A interface combina **chat + canvas visual lado a lado**, permitindo conversar enquanto o design é criado em tempo real.
+VocÃª entra em **claude.ai/design**.
+A interface combina **chat + canvas visual lado a lado**, permitindo conversar enquanto o design Ã© criado em tempo real.
 
 ---
 
-### 2. Inserção de conteúdo
+### 2. InserÃ§Ã£o de conteÃºdo
 
-Você pode fornecer input de várias formas:
+VocÃª pode fornecer input de vÃ¡rias formas:
 
-* **Texto:** exemplo — “crie um pitch deck sobre X”
+* **Texto:** exemplo â€” â€œcrie um pitch deck sobre Xâ€
 * **Upload de arquivos:** DOCX, PPTX, XLSX, imagens
 * **Captura de site:** basta inserir uma URL para extrair estilo e elementos
-* **Marca:** conexão com código ou arquivos de design da equipe, aplicando automaticamente cores, fontes e componentes
+* **Marca:** conexÃ£o com cÃ³digo ou arquivos de design da equipe, aplicando automaticamente cores, fontes e componentes
 
 ---
 
-### 3. Geração do design
+### 3. GeraÃ§Ã£o do design
 
-O modelo (Opus 4.7) cria uma primeira versão completa, como:
+O modelo (Opus 4.7) cria uma primeira versÃ£o completa, como:
 
 * Slides
 * Wireframes
-* Protótipos
-* Peças de marketing
+* ProtÃ³tipos
+* PeÃ§as de marketing
 
 ---
 
 ### 4. Refinamento
 
-Você pode ajustar sem precisar reescrever tudo:
+VocÃª pode ajustar sem precisar reescrever tudo:
 
-* Comentários diretos em elementos (ex: “esse botão maior”)
-* Edição de texto no próprio canvas
-* Ajustes com sliders (espaçamento, cor, layout)
-* Novos pedidos via chat (ex: “versão mais séria”)
-
----
-
-### 5. Compartilhamento e exportação
-
-* Link interno para equipe (visualização ou edição)
-* Exportação para: **Canva, PDF, PPTX, HTML**
-* Integração com desenvolvimento: envio direto para implementação
+* ComentÃ¡rios diretos em elementos (ex: â€œesse botÃ£o maiorâ€)
+* EdiÃ§Ã£o de texto no prÃ³prio canvas
+* Ajustes com sliders (espaÃ§amento, cor, layout)
+* Novos pedidos via chat (ex: â€œversÃ£o mais sÃ©riaâ€)
 
 ---
 
-### Fluxo típico
+### 5. Compartilhamento e exportaÃ§Ã£o
 
-**Ideia → Prompt → Primeira versão → Ajustes → Compartilhamento → Exportação/Implementação**
+* Link interno para equipe (visualizaÃ§Ã£o ou ediÃ§Ã£o)
+* ExportaÃ§Ã£o para: **Canva, PDF, PPTX, HTML**
+* IntegraÃ§Ã£o com desenvolvimento: envio direto para implementaÃ§Ã£o
+
+---
+
+### Fluxo tÃ­pico
+
+**Ideia â†’ Prompt â†’ Primeira versÃ£o â†’ Ajustes â†’ Compartilhamento â†’ ExportaÃ§Ã£o/ImplementaÃ§Ã£o**
 
 ---
 
 ### Diferencial
 
-Ao contrário de ferramentas como Figma ou Canva:
-você **não desenha — você conversa**, e a identidade da marca é aplicada automaticamente.
+Ao contrÃ¡rio de ferramentas como Figma ou Canva:
+vocÃª **nÃ£o desenha â€” vocÃª conversa**, e a identidade da marca Ã© aplicada automaticamente.
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
-Pro, Max, Team e Enterprise — incluso nos limites do plano, uso extra pago. Enterprise habilita via Organization settings. Rollout gradual hoje.
+Pro, Max, Team e Enterprise â€” incluso nos limites do plano, uso extra pago. Enterprise habilita via Organization settings. Rollout gradual hoje.
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
-● Claude Design — Anthropic Labs (17/04/2026)                                                                                                                                                 
+â— Claude Design â€” Anthropic Labs (17/04/2026)                                                                                                                                                 
                                                       
-  Ferramenta colaborativa de criação visual sobre Claude Opus 4.7, disponível em claude.ai/design.                                                                                            
+  Ferramenta colaborativa de criaÃ§Ã£o visual sobre Claude Opus 4.7, disponÃ­vel em claude.ai/design.                                                                                            
                                                                                                                                                                                               
   O que faz                                                                                                                                                                                   
                                                                                                                                                                                               
-  Cria designs, protótipos, slides e material de marketing via conversa, puxando cores/tipografia/componentes do código e arquivos de design da equipe.                                       
+  Cria designs, protÃ³tipos, slides e material de marketing via conversa, puxando cores/tipografia/componentes do cÃ³digo e arquivos de design da equipe.                                       
                                                                                                                                                                                               
   Principais recursos                                                                                                                                                                         
                                                           
   - Entradas: texto, imagens, DOCX/PPTX/XLSX, captura de site                                                                                                                                 
-  - Refinamento: comentários inline, edição direta, sliders de espaçamento/cor/layout
-  - Colaboração: compartilhamento por organização (view/edit)                                                                                                                                 
+  - Refinamento: comentÃ¡rios inline, ediÃ§Ã£o direta, sliders de espaÃ§amento/cor/layout
+  - ColaboraÃ§Ã£o: compartilhamento por organizaÃ§Ã£o (view/edit)                                                                                                                                 
   - Export: Canva, PDF, PPTX, HTML, URL interna           
-  - Handoff p/ dev: transferência direta ao Claude Code com specs empacotadas                                                                                                                 
+  - Handoff p/ dev: transferÃªncia direta ao Claude Code com specs empacotadas                                                                                                                 
                                                                                                                                                                                               
   Casos de uso                                                                                                                                                                                
                                                                                                                                                                                               
-  Protótipos interativos, wireframes, pitch decks, marketing, protótipos com voz/vídeo/3D.                                                                                                    
+  ProtÃ³tipos interativos, wireframes, pitch decks, marketing, protÃ³tipos com voz/vÃ­deo/3D.                                                                                                    
                                                
   Destaques                                                                                                                                                                                   
                                                           
-  - Canva (Melanie Perkins): integração oficial anunciada                                                                                                                                     
-  - Brilliant: páginas complexas que exigiam 20+ prompts agora saem em 2
+  - Canva (Melanie Perkins): integraÃ§Ã£o oficial anunciada                                                                                                                                     
+  - Brilliant: pÃ¡ginas complexas que exigiam 20+ prompts agora saem em 2
   - Datadog: ciclo de uma semana reduzido a uma conversa                                                                                                                                      
                                                                                                                                                                                               
   Disponibilidade
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
 https://www.anthropic.com/news/claude-design-anthropic-labs
 
 ---
 
-**INEMA** · 2026-04-17
+**ARCKHÉ** Â· 2026-04-17
 
 Claude Design

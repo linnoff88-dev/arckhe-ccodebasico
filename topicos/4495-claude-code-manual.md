@@ -1,21 +1,21 @@
 # CLAUDE-CODE Manual
 
-> Tópico 4495 · 3 mensagens úteis de 11 totais
+> TÃ³pico 4495 Â· 3 mensagens Ãºteis de 11 totais
 
 ---
 
-**Rob** · 2026-04-03
+**Rob** Â· 2026-04-03
 
-@INEMAtds , la dentro do Inema club, ta tudo muito bem organizado , muito obrigado...
-
----
-
-**INEMA** · 2026-04-02
-
-https://inematds.github.io/claudecode-manual/
+@linnoff88-dev , la dentro do ARCKHÉ club, ta tudo muito bem organizado , muito obrigado...
 
 ---
 
-**INEMA** · 2026-04-02
+**ARCKHÉ** Â· 2026-04-02
+
+https://linnoff88-dev.github.io/
+
+---
+
+**ARCKHÉ** Â· 2026-04-02
 
 CLAUDE-CODE Manual

@@ -1,82 +1,82 @@
 # Universal Prompt Claude.md
 
-> Tópico 5772 · 8 mensagens úteis de 19 totais
+> TÃ³pico 5772 Â· 8 mensagens Ãºteis de 19 totais
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 Para Entender Diferenca no Agente e Skill
 
-**Agente** = sistema que tem objetivo, contexto, memória, ferramentas e um loop de decisão/ação.
-Ele executa uma tarefa de ponta a ponta, tomando decisões ao longo do caminho.
+**Agente** = sistema que tem objetivo, contexto, memÃ³ria, ferramentas e um loop de decisÃ£o/aÃ§Ã£o.
+Ele executa uma tarefa de ponta a ponta, tomando decisÃµes ao longo do caminho.
 
-**Skill** = uma capacidade reutilizável, empacotada como um procedimento ou módulo.
-Ela não é “o agente inteiro” no sentido completo; é mais como uma competência que pode ser chamada de novo.
+**Skill** = uma capacidade reutilizÃ¡vel, empacotada como um procedimento ou mÃ³dulo.
+Ela nÃ£o Ã© â€œo agente inteiroâ€ no sentido completo; Ã© mais como uma competÃªncia que pode ser chamada de novo.
 
-Então, quando diz que “o agente pode virar uma skill”, o sentido mais preciso é:
+EntÃ£o, quando diz que â€œo agente pode virar uma skillâ€, o sentido mais preciso Ã©:
 
-> Depois que você constrói um fluxo de agente que funciona bem, você pode transformar esse processo em uma skill reutilizável.
+> Depois que vocÃª constrÃ³i um fluxo de agente que funciona bem, vocÃª pode transformar esse processo em uma skill reutilizÃ¡vel.
 
 Por exemplo:
 
-Um **agente de prospecção** faz:
+Um **agente de prospecÃ§Ã£o** faz:
 
 1. pesquisa leads;
 2. coleta contatos;
 3. gera mensagens;
 4. monta dashboard;
-5. agenda blocos no calendário.
+5. agenda blocos no calendÃ¡rio.
 
-Depois de validado, esse fluxo pode virar uma **skill de prospecção**, chamada sempre que você quiser rodar o mesmo processo de novo.
+Depois de validado, esse fluxo pode virar uma **skill de prospecÃ§Ã£o**, chamada sempre que vocÃª quiser rodar o mesmo processo de novo.
 
-O que seria errado é dizer que uma skill, sozinha, é sempre um agente completo. Ela pode ser apenas uma função especializada. O agente é quem pode usar essa skill dentro de um fluxo maior.
+O que seria errado Ã© dizer que uma skill, sozinha, Ã© sempre um agente completo. Ela pode ser apenas uma funÃ§Ã£o especializada. O agente Ã© quem pode usar essa skill dentro de um fluxo maior.
 
 Uma forma mais clara de resumir seria:
 
-> Um agente bem construído pode ser convertido em uma skill reutilizável, ou seja, um processo validado que pode ser chamado novamente por Claude Code para repetir aquela capacidade com consistência.
+> Um agente bem construÃ­do pode ser convertido em uma skill reutilizÃ¡vel, ou seja, um processo validado que pode ser chamado novamente por Claude Code para repetir aquela capacidade com consistÃªncia.
 
 Ou ainda mais simples:
 
-> Agente é o operador. Skill é uma habilidade que o operador aprende e reutiliza.
+> Agente Ã© o operador. Skill Ã© uma habilidade que o operador aprende e reutiliza.
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 um **dashboard HTML** com:
 
 Lista de leads.
 
-Informações de contato.
+InformaÃ§Ãµes de contato.
 
 Mensagens prontas.
 
 Status de cada oportunidade.
 
-Agenda de execução.
+Agenda de execuÃ§Ã£o.
 
-A ideia é transformar dados soltos em uma interface clara e acionável.
+A ideia Ã© transformar dados soltos em uma interface clara e acionÃ¡vel.
 
 ---
 
 ### 10. Transformar o agente em uma skill
 
-Depois que o agente funciona bem, ele pode ser transformado em uma **skill reutilizável**.
+Depois que o agente funciona bem, ele pode ser transformado em uma **skill reutilizÃ¡vel**.
 
-Assim, sempre que o usuário quiser rodar o mesmo processo novamente, basta chamar a skill. Ela pode também evitar duplicação de leads e manter um banco de dados local com os contatos já encontrados.
+Assim, sempre que o usuÃ¡rio quiser rodar o mesmo processo novamente, basta chamar a skill. Ela pode tambÃ©m evitar duplicaÃ§Ã£o de leads e manter um banco de dados local com os contatos jÃ¡ encontrados.
 
 ---
 
-### 11. Princípios operacionais
+### 11. PrincÃ­pios operacionais
 
-O processo segue alguns princípios importantes:
+O processo segue alguns princÃ­pios importantes:
 
-**Data-first:** definir entrada e saída antes de construir.
+**Data-first:** definir entrada e saÃ­da antes de construir.
 
-**Mudanças cirúrgicas:** alterar apenas o necessário.
+**MudanÃ§as cirÃºrgicas:** alterar apenas o necessÃ¡rio.
 
-**Simplicidade primeiro:** evitar lógica desnecessária.
+**Simplicidade primeiro:** evitar lÃ³gica desnecessÃ¡ria.
 
 **Orientado ao objetivo:** tudo deve apontar para o resultado final.
 
@@ -86,69 +86,69 @@ O processo segue alguns princípios importantes:
 
 ### 12. Ideia central
 
-O ponto principal é que criar um agente de IA não começa com código, mas com **estrutura**.
+O ponto principal Ã© que criar um agente de IA nÃ£o comeÃ§a com cÃ³digo, mas com **estrutura**.
 
 Um bom agente precisa de:
 
-Memória para aprender.
+MemÃ³ria para aprender.
 
-Loop para agir de forma contínua.
+Loop para agir de forma contÃ­nua.
 
 Ferramentas para executar tarefas reais.
 
 Contexto para seguir regras.
 
-E um arquivo como `CLAUDE.md` para servir como constituição do projeto.
+E um arquivo como `CLAUDE.md` para servir como constituiÃ§Ã£o do projeto.
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
-### 1. O que é um agente de IA
+### 1. O que Ã© um agente de IA
 
-Um agente de IA é apresentado como um sistema com **quatro partes essenciais**:
+Um agente de IA Ã© apresentado como um sistema com **quatro partes essenciais**:
 
-**Memória:** tudo o que o agente aprende e mantém registrado, como fatos, decisões, informações anteriores, clientes, reuniões e lições.
+**MemÃ³ria:** tudo o que o agente aprende e mantÃ©m registrado, como fatos, decisÃµes, informaÃ§Ãµes anteriores, clientes, reuniÃµes e liÃ§Ãµes.
 
-**Loop:** o ciclo de ação do agente. Diferente de um chatbot, que espera comandos, o agente observa o estado atual, decide a próxima ação, executa, avalia o resultado e continua até cumprir o objetivo.
+**Loop:** o ciclo de aÃ§Ã£o do agente. Diferente de um chatbot, que espera comandos, o agente observa o estado atual, decide a prÃ³xima aÃ§Ã£o, executa, avalia o resultado e continua atÃ© cumprir o objetivo.
 
-**Ferramentas:** são as capacidades externas do agente, como acessar Gmail, calendário, internet, planilhas, APIs, CRM, LinkedIn, Notion ou sistemas de scraping.
+**Ferramentas:** sÃ£o as capacidades externas do agente, como acessar Gmail, calendÃ¡rio, internet, planilhas, APIs, CRM, LinkedIn, Notion ou sistemas de scraping.
 
-**Contexto:** são as regras que orientam o comportamento do agente: o que ele deve fazer, o que não deve fazer, qual tom usar e quais limites seguir.
+**Contexto:** sÃ£o as regras que orientam o comportamento do agente: o que ele deve fazer, o que nÃ£o deve fazer, qual tom usar e quais limites seguir.
 
 ---
 
-### 2. Diferença entre modelo e ambiente
+### 2. DiferenÃ§a entre modelo e ambiente
 
-**Modelo:** o “motor” inteligente, como Claude, ChatGPT ou Gemini.
+**Modelo:** o â€œmotorâ€ inteligente, como Claude, ChatGPT ou Gemini.
 
 **Ambiente/IDE:** o lugar onde o agente trabalha, como Claude Code, VS Code, Cursor, terminal ou outras ferramentas.
 
-A ideia é que o modelo é como o **piloto**, enquanto o ambiente é o **carro de corrida** onde a execução acontece.
+A ideia Ã© que o modelo Ã© como o **piloto**, enquanto o ambiente Ã© o **carro de corrida** onde a execuÃ§Ã£o acontece.
 
 ---
 
 ### 3. Por que agentes importam
 
-Agentes são importantes porque criam **alavancagem**: uma pessoa consegue executar tarefas que antes exigiam várias pessoas, como pesquisar, estruturar dados, gerar mensagens, criar dashboards e automatizar agendas.
+Agentes sÃ£o importantes porque criam **alavancagem**: uma pessoa consegue executar tarefas que antes exigiam vÃ¡rias pessoas, como pesquisar, estruturar dados, gerar mensagens, criar dashboards e automatizar agendas.
 
-O tema central é que agentes permitem transformar ideias em sistemas práticos, mesmo sem grande experiência técnica.
+O tema central Ã© que agentes permitem transformar ideias em sistemas prÃ¡ticos, mesmo sem grande experiÃªncia tÃ©cnica.
 
 ---
 
 ### 4. O framework B.L.A.S.T.
 
-O método apresentado para construir agentes é o **B.L.A.S.T.**, dividido em cinco fases:
+O mÃ©todo apresentado para construir agentes Ã© o **B.L.A.S.T.**, dividido em cinco fases:
 
-**Blueprint:** definir a visão, o objetivo final, as regras e a lógica do projeto.
+**Blueprint:** definir a visÃ£o, o objetivo final, as regras e a lÃ³gica do projeto.
 
-**Link:** conectar o agente às ferramentas necessárias, como Gmail, Google Calendar, Firecrawl, Apify ou outras APIs.
+**Link:** conectar o agente Ã s ferramentas necessÃ¡rias, como Gmail, Google Calendar, Firecrawl, Apify ou outras APIs.
 
-**Architect:** estruturar a arquitetura do projeto, separando lógica, decisões e ferramentas.
+**Architect:** estruturar a arquitetura do projeto, separando lÃ³gica, decisÃµes e ferramentas.
 
-**Stylize:** melhorar a apresentação final, como dashboards HTML, mensagens, layouts e entregáveis visuais.
+**Stylize:** melhorar a apresentaÃ§Ã£o final, como dashboards HTML, mensagens, layouts e entregÃ¡veis visuais.
 
-**Trigger:** definir como o agente será acionado: manualmente, por agenda, webhook, comando ou automação recorrente.
+**Trigger:** definir como o agente serÃ¡ acionado: manualmente, por agenda, webhook, comando ou automaÃ§Ã£o recorrente.
 
 ---
 
@@ -156,9 +156,9 @@ O método apresentado para construir agentes é o **B.L.A.S.T.**, dividido em ci
 
 Antes de criar o agente, o Claude deve perguntar:
 
-1. Qual é o resultado único que significa sucesso?
-2. Quais integrações e ferramentas externas serão usadas?
-3. Onde está a fonte principal dos dados?
+1. Qual Ã© o resultado Ãºnico que significa sucesso?
+2. Quais integraÃ§Ãµes e ferramentas externas serÃ£o usadas?
+3. Onde estÃ¡ a fonte principal dos dados?
 4. Onde e como o resultado final deve ser entregue?
 5. Quais regras de comportamento o agente deve seguir?
 
@@ -168,25 +168,25 @@ Essas perguntas impedem que o agente comece a construir sem entender o objetivo.
 
 ### 6. Estrutura de arquivos do projeto
 
-O projeto deve criar arquivos de memória e organização, como:
+O projeto deve criar arquivos de memÃ³ria e organizaÃ§Ã£o, como:
 
-`CLAUDE.md` — a constituição do projeto, com regras e instruções principais.
+`CLAUDE.md` â€” a constituiÃ§Ã£o do projeto, com regras e instruÃ§Ãµes principais.
 
-`/memory/task_plan.md` — plano de tarefas.
+`/memory/task_plan.md` â€” plano de tarefas.
 
-`/memory/findings.md` — descobertas e pesquisas.
+`/memory/findings.md` â€” descobertas e pesquisas.
 
-`/memory/progress.md` — progresso, erros, testes e resultados.
+`/memory/progress.md` â€” progresso, erros, testes e resultados.
 
-`/memory/decisions.md` — decisões tomadas e seus motivos.
+`/memory/decisions.md` â€” decisÃµes tomadas e seus motivos.
 
-Essa estrutura ajuda o agente a manter continuidade e não se perder durante o projeto.
+Essa estrutura ajuda o agente a manter continuidade e nÃ£o se perder durante o projeto.
 
 ---
 
-### 7. Exemplo prático: agente de prospecção
+### 7. Exemplo prÃ¡tico: agente de prospecÃ§Ã£o
 
-O exemplo construído é um agente para encontrar leads comerciais.
+O exemplo construÃ­do Ã© um agente para encontrar leads comerciais.
 
 Ele deve:
 
@@ -200,78 +200,78 @@ Criar rascunhos de e-mail.
 
 Montar um dashboard HTML com os leads.
 
-Reservar blocos na agenda para o usuário fazer o outreach.
+Reservar blocos na agenda para o usuÃ¡rio fazer o outreach.
 
-O exemplo usado envolve encontrar empresas de Salão de Beleza e oferecer a criação de um site gratuito como proposta de valor.
+O exemplo usado envolve encontrar empresas de SalÃ£o de Beleza e oferecer a criaÃ§Ã£o de um site gratuito como proposta de valor.
 
 ---
 
-### 8. Conexão com ferramentas
+### 8. ConexÃ£o com ferramentas
 
-O agente pode ser conectado a várias ferramentas:
+O agente pode ser conectado a vÃ¡rias ferramentas:
 
 Google Calendar para criar blocos de agenda.
 
 Gmail para e-mails.
 
-Firecrawl para pesquisar e extrair informações da web.
+Firecrawl para pesquisar e extrair informaÃ§Ãµes da web.
 
 Apify para scraping de sites, Google Maps, redes sociais e outras fontes.
 
-Conectores personalizados via MCP quando a ferramenta não aparece diretamente no Claude.
+Conectores personalizados via MCP quando a ferramenta nÃ£o aparece diretamente no Claude.
 
 ---
 
 ### 9. Dashboard e entrega final
 
-O resultado ideal não é apenas texto. O agente pode criar uma entrega mais visual, como
+O resultado ideal nÃ£o Ã© apenas texto. O agente pode criar uma entrega mais visual, como
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
-A ideia central é que o Claude atue como **System Pilot**, seguindo o método **B.L.A.S.T.**:
+A ideia central Ã© que o Claude atue como **System Pilot**, seguindo o mÃ©todo **B.L.A.S.T.**:
 
-**B — Blueprint:** entender o objetivo, integrações, fonte de dados, entrega final e regras de comportamento antes de programar.
-**L — Link:** verificar conexões, APIs e credenciais antes de construir lógica.
-**A — Architect:** separar o projeto em três camadas **A.N.T.**: arquitetura, navegação e ferramentas.
-**S — Stylize:** refinar a entrega final, interface e formato dos resultados.
-**T — Trigger:** colocar em produção, configurar automações e criar um ciclo de correção quando algo falhar.
+**B â€” Blueprint:** entender o objetivo, integraÃ§Ãµes, fonte de dados, entrega final e regras de comportamento antes de programar.
+**L â€” Link:** verificar conexÃµes, APIs e credenciais antes de construir lÃ³gica.
+**A â€” Architect:** separar o projeto em trÃªs camadas **A.N.T.**: arquitetura, navegaÃ§Ã£o e ferramentas.
+**S â€” Stylize:** refinar a entrega final, interface e formato dos resultados.
+**T â€” Trigger:** colocar em produÃ§Ã£o, configurar automaÃ§Ãµes e criar um ciclo de correÃ§Ã£o quando algo falhar.
 
-Também exige uma estrutura padrão de arquivos:
+TambÃ©m exige uma estrutura padrÃ£o de arquivos:
 
-`CLAUDE.md` como Constituição do Projeto,
-`/memory/` para plano, descobertas, progresso e decisões,
+`CLAUDE.md` como ConstituiÃ§Ã£o do Projeto,
+`/memory/` para plano, descobertas, progresso e decisÃµes,
 `/architecture/` para procedimentos e regras,
 `/execution/` para scripts,
-`/.tmp/` para arquivos temporários.
+`/.tmp/` para arquivos temporÃ¡rios.
 
-O princípio mais importante é: **não escrever código antes de definir claramente o Blueprint, os dados de entrada/saída e as regras do projeto**.
-
----
-
-**INEMA** · 2026-05-14
-
-## O que você recebe de volta
-
-Uma Constituição de Projeto `CLAUDE.md` com a identidade do System Pilot, o Protocolo 0 obrigatório de pausa até a aprovação do Blueprint, a espinha dorsal em cinco fases **B.L.A.S.T.** — Blueprint · Link · Architect · Stylize · Trigger — preenchida com as suas respostas, a construção em 3 camadas **A.N.T.** — Architecture · Navigation · Tools — conectada à Fase A, verificação de integração incorporada à Fase L, verificação de saída na Fase S e o ciclo de reparo autoajustável na Fase T. Além disso, `/memory/` com task_plan, findings, progress e decisions; `/architecture/` para SOPs; `/execution/` para scripts; e `/.tmp/` para arquivos temporários.
+O princÃ­pio mais importante Ã©: **nÃ£o escrever cÃ³digo antes de definir claramente o Blueprint, os dados de entrada/saÃ­da e as regras do projeto**.
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
+
+## O que vocÃª recebe de volta
+
+Uma ConstituiÃ§Ã£o de Projeto `CLAUDE.md` com a identidade do System Pilot, o Protocolo 0 obrigatÃ³rio de pausa atÃ© a aprovaÃ§Ã£o do Blueprint, a espinha dorsal em cinco fases **B.L.A.S.T.** â€” Blueprint Â· Link Â· Architect Â· Stylize Â· Trigger â€” preenchida com as suas respostas, a construÃ§Ã£o em 3 camadas **A.N.T.** â€” Architecture Â· Navigation Â· Tools â€” conectada Ã  Fase A, verificaÃ§Ã£o de integraÃ§Ã£o incorporada Ã  Fase L, verificaÃ§Ã£o de saÃ­da na Fase S e o ciclo de reparo autoajustÃ¡vel na Fase T. AlÃ©m disso, `/memory/` com task_plan, findings, progress e decisions; `/architecture/` para SOPs; `/execution/` para scripts; e `/.tmp/` para arquivos temporÃ¡rios.
+
+---
+
+**ARCKHÉ** Â· 2026-05-14
 
 # Protocolo Universal [CLAUDE.md](http://claude.md/)
 
-> Cole o prompt abaixo no Claude Code no início de qualquer novo projeto. O Claude fará cinco perguntas de descoberta e, em seguida, escreverá uma Constituição do Projeto `CLAUDE.md` na raiz, seguindo o protocolo **B.L.A.S.T.** — Blueprint, Link, Architect, Stylize, Trigger — e a construção em 3 camadas **A.N.T.** — Architecture · Navigation · Tools. Com menos de 300 linhas no resultado. Pronto para usar em qualquer projeto — site, aplicativo, agente ou automação.
+> Cole o prompt abaixo no Claude Code no inÃ­cio de qualquer novo projeto. O Claude farÃ¡ cinco perguntas de descoberta e, em seguida, escreverÃ¡ uma ConstituiÃ§Ã£o do Projeto `CLAUDE.md` na raiz, seguindo o protocolo **B.L.A.S.T.** â€” Blueprint, Link, Architect, Stylize, Trigger â€” e a construÃ§Ã£o em 3 camadas **A.N.T.** â€” Architecture Â· Navigation Â· Tools. Com menos de 300 linhas no resultado. Pronto para usar em qualquer projeto â€” site, aplicativo, agente ou automaÃ§Ã£o.
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 Universal Prompt Claude md
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 https://chatgpt.com/c/6a052832-37b8-8331-8ce8-3e5be4d26cb2

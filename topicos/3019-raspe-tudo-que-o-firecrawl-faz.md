@@ -1,35 +1,35 @@
 # Raspe tudo Que o Firecrawl Faz
 
-> Tópico 3019 · 10 mensagens úteis de 24 totais
+> TÃ³pico 3019 Â· 10 mensagens Ãºteis de 24 totais
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
-No final, o objetivo de tudo isso é **transformar qualquer site da internet** 
+No final, o objetivo de tudo isso Ã© **transformar qualquer site da internet** 
 
-# 🎯 Objetivo Técnico
+# ðŸŽ¯ Objetivo TÃ©cnico
 
 Converter sites em:
 
-* 📄 Texto limpo (Markdown)
-* 📊 Dados estruturados (CSV / JSON)
-* 🗺 Estrutura completa do site (Map)
-* 🖼 Screenshots
-* 🎨 Informações de branding
-* 🧠 Conteúdo pronto para alimentar LLMs
+* ðŸ“„ Texto limpo (Markdown)
+* ðŸ“Š Dados estruturados (CSV / JSON)
+* ðŸ—º Estrutura completa do site (Map)
+* ðŸ–¼ Screenshots
+* ðŸŽ¨ InformaÃ§Ãµes de branding
+* ðŸ§  ConteÃºdo pronto para alimentar LLMs
 
-Ou seja: transformar páginas desorganizadas da web em **dados organizados e prontos para uso inteligente**.
+Ou seja: transformar pÃ¡ginas desorganizadas da web em **dados organizados e prontos para uso inteligente**.
 
 ---
 
-# 🧠 Objetivo Estratégico
+# ðŸ§  Objetivo EstratÃ©gico
 
 Substituir isso:
 
 > Configurar APIs manualmente
-> Criar automações complexas
-> Lidar com múltiplos endpoints
+> Criar automaÃ§Ãµes complexas
+> Lidar com mÃºltiplos endpoints
 > Construir scrapers do zero
 
 Por isso:
@@ -37,13 +37,13 @@ Por isso:
 > Linguagem natural
 > Claude decide as ferramentas
 > Fluxo agentivo
-> Execução automática
+> ExecuÃ§Ã£o automÃ¡tica
 
 ---
 
-# 💼 Objetivo Prático (Aplicações Reais)
+# ðŸ’¼ Objetivo PrÃ¡tico (AplicaÃ§Ãµes Reais)
 
-Você pode usar isso para:
+VocÃª pode usar isso para:
 
 * Criar bancos de dados a partir de sites
 * Gerar datasets para treinar modelos
@@ -52,50 +52,50 @@ Você pode usar isso para:
 * Coletar leads
 * Analisar branding
 * Construir RAG (Retrieval-Augmented Generation)
-* Criar ferramentas SaaS baseadas em dados públicos
+* Criar ferramentas SaaS baseadas em dados pÃºblicos
 
 ---
 
-# 🚀 Objetivo Maior
+# ðŸš€ Objetivo Maior
 
 Transformar a web inteira em:
 
-> 🔹 Fonte estruturada de dados
-> 🔹 Base para automação inteligente
-> 🔹 Infraestrutura para negócios com IA
+> ðŸ”¹ Fonte estruturada de dados
+> ðŸ”¹ Base para automaÃ§Ã£o inteligente
+> ðŸ”¹ Infraestrutura para negÃ³cios com IA
 
-Em vez de ver sites como páginas estáticas, você passa a ver como:
+Em vez de ver sites como pÃ¡ginas estÃ¡ticas, vocÃª passa a ver como:
 
 > APIs prontas esperando para serem usadas.
 
 ---
 
-# 🧩 Resumo Final
+# ðŸ§© Resumo Final
 
-O objetivo não é só fazer scraping.
+O objetivo nÃ£o Ã© sÃ³ fazer scraping.
 
-O objetivo é:
+O objetivo Ã©:
 
-> Criar um sistema onde você pede o resultado em linguagem natural
-> E a IA descobre como chegar lá sozinha.
+> Criar um sistema onde vocÃª pede o resultado em linguagem natural
+> E a IA descobre como chegar lÃ¡ sozinha.
 
-Isso é o verdadeiro ganho.
+Isso Ã© o verdadeiro ganho.
 
 QUALIFICAR NICHO
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
-Aqui estão os **principais hacks estratégicos** usados (e implícitos) no processo para extrair o máximo do Claude Code + Firecrawl:
+Aqui estÃ£o os **principais hacks estratÃ©gicos** usados (e implÃ­citos) no processo para extrair o mÃ¡ximo do Claude Code + Firecrawl:
 
 ---
 
-# 🔥 1️⃣ Não diga qual ferramenta usar
+# ðŸ”¥ 1ï¸âƒ£ NÃ£o diga qual ferramenta usar
 
-**Hack:** nunca diga “use scrape” ou “use map”.
+**Hack:** nunca diga â€œuse scrapeâ€ ou â€œuse mapâ€.
 
-Só diga o resultado final desejado.
+SÃ³ diga o resultado final desejado.
 
 Exemplo bom:
 
@@ -103,14 +103,14 @@ Exemplo bom:
 
 Deixe o Claude decidir:
 
-* Scrape → Map → Crawl → Extract
+* Scrape â†’ Map â†’ Crawl â†’ Extract
   Isso ativa o fluxo agentivo.
 
 ---
 
-# 🔥 2️⃣ Use Plan Mode para tarefas grandes
+# ðŸ”¥ 2ï¸âƒ£ Use Plan Mode para tarefas grandes
 
-Para sites com paginação ou muitas URLs:
+Para sites com paginaÃ§Ã£o ou muitas URLs:
 
 ```Create a plan before executing.```
 
@@ -118,11 +118,11 @@ Isso faz o Claude:
 
 * Entender a estrutura
 * Perguntar o que extrair
-* Definir estratégia antes de gastar créditos
+* Definir estratÃ©gia antes de gastar crÃ©ditos
 
 ---
 
-# 🔥 3️⃣ Limite o volume primeiro
+# ðŸ”¥ 3ï¸âƒ£ Limite o volume primeiro
 
 Antes de extrair 1.700 itens, diga:
 
@@ -131,12 +131,12 @@ Antes de extrair 1.700 itens, diga:
 Hack de economia:
 
 * Testa estrutura
-* Evita gastar créditos desnecessários
+* Evita gastar crÃ©ditos desnecessÃ¡rios
 * Ajusta campos antes de escalar
 
 ---
 
-# 🔥 4️⃣ Sempre peça saída estruturada explícita
+# ðŸ”¥ 4ï¸âƒ£ Sempre peÃ§a saÃ­da estruturada explÃ­cita
 
 Em vez de:
 
@@ -147,41 +147,41 @@ Use:
 ```Return the results as structured data in CSV format with these fields:
 title, company, location, salary, description, apply_url.```
 
-Isso força Extract corretamente.
+Isso forÃ§a Extract corretamente.
 
 ---
 
-# 🔥 5️⃣ Use Map antes de Crawl (em sites grandes)
+# ðŸ”¥ 5ï¸âƒ£ Use Map antes de Crawl (em sites grandes)
 
-Se for site com múltiplas páginas:
+Se for site com mÃºltiplas pÃ¡ginas:
 
 ```First map the website structure.
 Then extract the data from all relevant pages.```
 
-Hack: evita perder páginas paginadas.
+Hack: evita perder pÃ¡ginas paginadas.
 
 ---
 
-# 🔥 6️⃣ Quando extract falhar
+# ðŸ”¥ 6ï¸âƒ£ Quando extract falhar
 
 Se vier vazio, diga:
 
 ```The extract returned empty results. 
 Try a more robust crawling strategy and then extract again.```
 
-Isso ativa autocorreção.
+Isso ativa autocorreÃ§Ã£o.
 
 ---
 
-# 🔥 7️⃣ Peça resumo em vez de descrição completa
+# ðŸ”¥ 7ï¸âƒ£ PeÃ§a resumo em vez de descriÃ§Ã£o completa
 
-Economiza tokens e créditos:
+Economiza tokens e crÃ©ditos:
 
 ```Return summary instead of full descriptions.```
 
 ---
 
-# 🔥 8️⃣ Combine tarefas em paralelo
+# ðŸ”¥ 8ï¸âƒ£ Combine tarefas em paralelo
 
 Abra dois agentes:
 
@@ -192,7 +192,7 @@ Hack de produtividade.
 
 ---
 
-# 🔥 9️⃣ Peça sempre os links de origem
+# ðŸ”¥ 9ï¸âƒ£ PeÃ§a sempre os links de origem
 
 Para rastreabilidade:
 
@@ -200,7 +200,7 @@ Para rastreabilidade:
 
 ---
 
-# 🔥 🔟 Use o CLAUDE.md estrategicamente
+# ðŸ”¥ ðŸ”Ÿ Use o CLAUDE.md estrategicamente
 
 Inclua regras como:
 
@@ -212,7 +212,7 @@ Isso transforma o projeto em sistema inteligente.
 
 ---
 
-# 🚀 Hack avançado (nível profissional)
+# ðŸš€ Hack avanÃ§ado (nÃ­vel profissional)
 
 Em vez de pedir scraping direto, use:
 
@@ -222,15 +222,15 @@ Isso faz o Claude pensar antes de agir.
 
 ---
 
-# 🎯 Hack mental mais importante
+# ðŸŽ¯ Hack mental mais importante
 
-Não pense:
+NÃ£o pense:
 
-> “Qual endpoint usar?”
+> â€œQual endpoint usar?â€
 
 Pense:
 
-> “Qual resultado eu quero?”
+> â€œQual resultado eu quero?â€
 
 Deixe o MCP decidir o resto.
 
@@ -238,37 +238,37 @@ Deixe o MCP decidir o resto.
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 **Principais prompts usados ao longo do processo**, organizados por etapa:
 
 ---
 
-# 🔹 1️⃣ Conectar ao MCP do Firecrawl
+# ðŸ”¹ 1ï¸âƒ£ Conectar ao MCP do Firecrawl
 
 ```Hey Claude, I want to connect to Firecrawl's MCP server. 
 You can do that using this command. 
-But I’m not going to give you my API key here — I’ll put it in a .env file. 
-So please create that file for me, then initialize and connect to Firecrawl’s MCP server.```
+But Iâ€™m not going to give you my API key here â€” Iâ€™ll put it in a .env file. 
+So please create that file for me, then initialize and connect to Firecrawlâ€™s MCP server.```
 
 ---
 
-# 🔹 2️⃣ Testar se está funcionando
+# ðŸ”¹ 2ï¸âƒ£ Testar se estÃ¡ funcionando
 
 ```Scrape this website and return the content in markdown.```
 
-(Usado apenas para validar que o MCP está ativo.)
+(Usado apenas para validar que o MCP estÃ¡ ativo.)
 
 ---
 
-# 🔹 3️⃣ Criar Cheat Sheet do Firecrawl
+# ðŸ”¹ 3ï¸âƒ£ Criar Cheat Sheet do Firecrawl
 
 ```Create a Firecrawl cheat sheet as a markdown file in this project that you can reference. 
 It should explain the different tools and when to use each one.```
 
 ---
 
-# 🔹 4️⃣ Criar o CLAUDE.md (sistema do projeto)
+# ðŸ”¹ 4ï¸âƒ£ Criar o CLAUDE.md (sistema do projeto)
 
 ```Help me set up a CLAUDE.md file for this project. 
 This project is specifically for scraping data, extracting it, getting screenshots, 
@@ -279,7 +279,7 @@ which explains how the MCP server works and when to use each tool.```
 
 ---
 
-# 🔹 5️⃣ Caso prático – Extrair 1.700 vagas
+# ðŸ”¹ 5ï¸âƒ£ Caso prÃ¡tico â€“ Extrair 1.700 vagas
 
 ```I found this website and I have about 1,700 job opportunities I want to look at. 
 I need help using the Firecrawl MCP server to get all of them listed out. 
@@ -294,45 +294,45 @@ Depois ele responde perguntas como:
 
 ---
 
-# 🔹 6️⃣ Screenshot + Branding
+# ðŸ”¹ 6ï¸âƒ£ Screenshot + Branding
 
 ```Please grab screenshots of this page and help me understand the branding.```
 
 ---
 
-# 🔹 7️⃣ Mapear um site completo
+# ðŸ”¹ 7ï¸âƒ£ Mapear um site completo
 
 ```Go ahead and map out this site for me and show me what it looks like.```
 
 ---
 
-# 🔹 8️⃣ Versão mais estratégica (quando usa Plan Mode)
+# ðŸ”¹ 8ï¸âƒ£ VersÃ£o mais estratÃ©gica (quando usa Plan Mode)
 
 ```Create a plan to scrape, map, and extract structured data from this website 
 using the Firecrawl MCP server.```
 
 ---
 
-# 🎯 Estrutura padrão dos prompts usados
+# ðŸŽ¯ Estrutura padrÃ£o dos prompts usados
 
-Eles seguem esse padrão:
+Eles seguem esse padrÃ£o:
 
-1. 🔎 Contexto do que você quer
-2. 📊 Resultado esperado (structured data, screenshot, map)
-3. 🧠 Deixar Claude decidir quais ferramentas usar
-4. 📁 Pedir saída em formato específico (CSV, markdown, JSON)
+1. ðŸ”Ž Contexto do que vocÃª quer
+2. ðŸ“Š Resultado esperado (structured data, screenshot, map)
+3. ðŸ§  Deixar Claude decidir quais ferramentas usar
+4. ðŸ“ Pedir saÃ­da em formato especÃ­fico (CSV, markdown, JSON)
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 https://www.firecrawl.dev/
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
-branding.”
+branding.â€
 
 Retorna:
 
@@ -344,15 +344,15 @@ Retorna:
 
 ### B) Mapear um site inteiro
 
-Peça:
+PeÃ§a:
 
-* “Mapeie o site completo e mostre as principais seções.”
+* â€œMapeie o site completo e mostre as principais seÃ§Ãµes.â€
 
 Retorna:
 
-* sitemap com páginas, categorias, coleções, produtos, guias etc.
-  Depois disso, você pode:
-* dar crawl em uma seção específica,
+* sitemap com pÃ¡ginas, categorias, coleÃ§Ãµes, produtos, guias etc.
+  Depois disso, vocÃª pode:
+* dar crawl em uma seÃ§Ã£o especÃ­fica,
 * extrair para banco,
 * montar dataset.
 
@@ -360,7 +360,7 @@ Retorna:
 
 ## 13) Rodar duas tarefas em paralelo (quando fizer sentido)
 
-Você pode abrir dois “agentes” no Claude Code:
+VocÃª pode abrir dois â€œagentesâ€ no Claude Code:
 
 * um fazendo **map**
 * outro fazendo **branding/screenshot**
@@ -368,15 +368,15 @@ Você pode abrir dois “agentes” no Claude Code:
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 Passo a Passo
 
 ## 1) Entenda o objetivo
 
-Você quer transformar **qualquer site** em **dados prontos para LLM**, podendo gerar:
+VocÃª quer transformar **qualquer site** em **dados prontos para LLM**, podendo gerar:
 
-* conteúdo (texto + metadados),
+* conteÃºdo (texto + metadados),
 * **estrutura do site (mapa de URLs)**,
 * **dados estruturados** (tabela/CSV),
 * **screenshots**,
@@ -384,11 +384,11 @@ Você quer transformar **qualquer site** em **dados prontos para LLM**, podendo 
 
 ---
 
-## 2) Teste rápido no Playground do Firecrawl (opcional, mas recomendado)
+## 2) Teste rÃ¡pido no Playground do Firecrawl (opcional, mas recomendado)
 
 1. Abra o **Playground** do Firecrawl.
 2. Cole a URL do site.
-3. Selecione o formato de saída (ex.: **Markdown**, **AI summary**, **Links**, **HTML**, **Screenshot**, **Branding**, **JSON**).
+3. Selecione o formato de saÃ­da (ex.: **Markdown**, **AI summary**, **Links**, **HTML**, **Screenshot**, **Branding**, **JSON**).
 4. Rode o scrape e confira o retorno para entender o que a ferramenta entrega.
 
 ---
@@ -397,21 +397,21 @@ Você quer transformar **qualquer site** em **dados prontos para LLM**, podendo 
 
 1. Abra o **VS Code**.
 2. Crie/abra uma pasta vazia (ex.: `scraper/`).
-3. Deixe o projeto “limpo” (sem arquivos), para acompanhar tudo que será gerado.
+3. Deixe o projeto â€œlimpoâ€ (sem arquivos), para acompanhar tudo que serÃ¡ gerado.
 
 ---
 
 ## 4) Instale e conecte o Firecrawl via MCP no Claude Code
 
-1. Vá na **documentação do Firecrawl** e encontre a seção **MCP Server**.
-2. Copie o **comando de instalação para Claude Code** (uma linha).
-3. No Claude Code, peça para ele:
+1. VÃ¡ na **documentaÃ§Ã£o do Firecrawl** e encontre a seÃ§Ã£o **MCP Server**.
+2. Copie o **comando de instalaÃ§Ã£o para Claude Code** (uma linha).
+3. No Claude Code, peÃ§a para ele:
 
    * executar esse comando,
    * **criar um arquivo `.env`**,
-   * e usar o `.env` para ler sua API key (sem você colar a chave no chat).
+   * e usar o `.env` para ler sua API key (sem vocÃª colar a chave no chat).
 
-> A ideia aqui é: **MCP instalado + chave no `.env` = Claude pode chamar as ferramentas do Firecrawl automaticamente.**
+> A ideia aqui Ã©: **MCP instalado + chave no `.env` = Claude pode chamar as ferramentas do Firecrawl automaticamente.**
 
 ---
 
@@ -423,29 +423,29 @@ Você quer transformar **qualquer site** em **dados prontos para LLM**, podendo 
 4. Feche o arquivo.
 
 **Por que `.env`?**
-Para manter a chave fora do histórico de conversa.
+Para manter a chave fora do histÃ³rico de conversa.
 
 ---
 
-## 6) Recarregue o VS Code para “ativar” o MCP
+## 6) Recarregue o VS Code para â€œativarâ€ o MCP
 
 1. Pressione `Ctrl + Shift + P`
 2. Execute **Developer: Reload Window**
 
-Isso garante que o Claude Code passe a enxergar o MCP já configurado.
+Isso garante que o Claude Code passe a enxergar o MCP jÃ¡ configurado.
 
 ---
 
-## 7) Faça um teste simples (sanity check)
+## 7) FaÃ§a um teste simples (sanity check)
 
-1. Peça para o Claude extrair uma página conhecida (algo direto, tipo “scrape essa URL e me devolva em markdown”).
-2. Verifique se ele retorna o conteúdo e se realmente chamou a ferramenta correta (normalmente ele escolhe **Scrape** nesse teste).
+1. PeÃ§a para o Claude extrair uma pÃ¡gina conhecida (algo direto, tipo â€œscrape essa URL e me devolva em markdownâ€).
+2. Verifique se ele retorna o conteÃºdo e se realmente chamou a ferramenta correta (normalmente ele escolhe **Scrape** nesse teste).
 
 ---
 
-## 8) Crie um “cheat sheet” de ferramentas (para o projeto ficar inteligente)
+## 8) Crie um â€œcheat sheetâ€ de ferramentas (para o projeto ficar inteligente)
 
-Peça ao Claude para criar um arquivo markdown tipo:
+PeÃ§a ao Claude para criar um arquivo markdown tipo:
 
 * `firecrawl-cheatsheet.md`
 
@@ -453,61 +453,61 @@ Esse arquivo deve conter:
 
 * quais ferramentas existem (Scrape/Map/Crawl/Search/Extract),
 * exemplos de uso,
-* um guia rápido de decisão (“quando usar cada uma”).
+* um guia rÃ¡pido de decisÃ£o (â€œquando usar cada umaâ€).
 
 ---
 
 ## 9) Crie um `CLAUDE.md` (prompt de sistema do projeto)
 
-Peça ao Claude para criar um arquivo `CLAUDE.md` dizendo que:
+PeÃ§a ao Claude para criar um arquivo `CLAUDE.md` dizendo que:
 
-* o projeto é para **scraping e extração**,
+* o projeto Ã© para **scraping e extraÃ§Ã£o**,
 * ele pode gerar **screenshots, mapear e rastrear sites**,
 * ele tem acesso ao **MCP do Firecrawl**,
 * e deve consultar o `firecrawl-cheatsheet.md` quando precisar.
 
-A lógica:
+A lÃ³gica:
 
 * `CLAUDE.md` = objetivo e regras gerais (curto)
-* `cheatsheet` = detalhes e referências (longo)
+* `cheatsheet` = detalhes e referÃªncias (longo)
 
 ---
 
-## 10) Use caso real: extrair muitas páginas (ex.: listagens)
+## 10) Use caso real: extrair muitas pÃ¡ginas (ex.: listagens)
 
-Quando o site tem muitas páginas (paginação), o fluxo recomendado é:
+Quando o site tem muitas pÃ¡ginas (paginaÃ§Ã£o), o fluxo recomendado Ã©:
 
 1. **Scrape inicial**
-   Para entender a estrutura e os elementos da página.
+   Para entender a estrutura e os elementos da pÃ¡gina.
 
 2. **Map**
-   Para descobrir todas as URLs (especialmente páginas paginadas).
+   Para descobrir todas as URLs (especialmente pÃ¡ginas paginadas).
 
 3. **Plano + perguntas**
    O assistente deve alinhar:
 
-   * Quantos itens você quer (ex.: 200 vs tudo),
+   * Quantos itens vocÃª quer (ex.: 200 vs tudo),
    * Quais campos extrair,
-   * Se quer descrição completa ou resumo.
+   * Se quer descriÃ§Ã£o completa ou resumo.
 
 4. **Extract / Crawl**
 
-   * Se precisar ir página a página, usa **Crawl**.
+   * Se precisar ir pÃ¡gina a pÃ¡gina, usa **Crawl**.
    * Se quer dados estruturados, usa **Extract**.
 
-5. **Exportação**
-   Gerar saída em **CSV** (ideal para Google Sheets) com colunas como:
+5. **ExportaÃ§Ã£o**
+   Gerar saÃ­da em **CSV** (ideal para Google Sheets) com colunas como:
 
-   * título, empresa, tipo, local, salário, experiência, categoria, data, URL, descrição, tags.
+   * tÃ­tulo, empresa, tipo, local, salÃ¡rio, experiÃªncia, categoria, data, URL, descriÃ§Ã£o, tags.
 
 ---
 
-## 11) Autocorreção (quando algo não funciona)
+## 11) AutocorreÃ§Ã£o (quando algo nÃ£o funciona)
 
-Se o **Extract** retornar vazio ou a página exigir mais “manejo”:
+Se o **Extract** retornar vazio ou a pÃ¡gina exigir mais â€œmanejoâ€:
 
-* o assistente troca a abordagem automaticamente (ex.: usar um modo/agente mais robusto do Firecrawl, ajustar estratégia, trocar ordem de ferramentas etc.)
-* e tenta novamente até extrair.
+* o assistente troca a abordagem automaticamente (ex.: usar um modo/agente mais robusto do Firecrawl, ajustar estratÃ©gia, trocar ordem de ferramentas etc.)
+* e tenta novamente atÃ© extrair.
 
 ---
 
@@ -515,23 +515,23 @@ Se o **Extract** retornar vazio ou a página exigir mais “manejo”:
 
 ### A) Screenshot + Branding
 
-Peça:
+PeÃ§a:
 
-* “Gere screenshots da página e extraia
+* â€œGere screenshots da pÃ¡gina e extraia
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
-## 3️⃣ Instalar o MCP no Claude Code
+## 3ï¸âƒ£ Instalar o MCP no Claude Code
 
 * Criar novo projeto no VS Code
-* Copiar comando MCP da documentação
+* Copiar comando MCP da documentaÃ§Ã£o
 * Pedir para Claude instalar e conectar
 
 ---
 
-## 4️⃣ Configurar segurança da API
+## 4ï¸âƒ£ Configurar seguranÃ§a da API
 
 * Criar arquivo `.env`
 * Inserir API key
@@ -539,110 +539,110 @@ Peça:
 
 ---
 
-## 5️⃣ Testar se está funcionando
+## 5ï¸âƒ£ Testar se estÃ¡ funcionando
 
 * Fazer um scrape simples
 * Confirmar que Claude chama automaticamente o endpoint correto
 
 ---
 
-## 6️⃣ Organizar o projeto
+## 6ï¸âƒ£ Organizar o projeto
 
 Criar:
 
-### 🔹 Cheat Sheet
+### ðŸ”¹ Cheat Sheet
 
 Guia com:
 
 * Quais ferramentas existem
 * Quando usar cada uma
 
-### 🔹 CLAUDE.md
+### ðŸ”¹ CLAUDE.md
 
 Define:
 
 * Objetivo do projeto
 * Acesso ao MCP
-* Referência ao cheat sheet
+* ReferÃªncia ao cheat sheet
 
 ---
 
-## 7️⃣ Caso prático 1 – Extração em escala
+## 7ï¸âƒ£ Caso prÃ¡tico 1 â€“ ExtraÃ§Ã£o em escala
 
 * Scrape inicial
 * Mapear o site
 * Criar plano
 * Fazer perguntas de refinamento
-* Executar extração
+* Executar extraÃ§Ã£o
 * Exportar CSV estruturado
 
-🔎 Destaque: autocorreção quando algo falha.
+ðŸ”Ž Destaque: autocorreÃ§Ã£o quando algo falha.
 
 ---
 
-## 8️⃣ Caso prático 2 – Screenshot + Branding
+## 8ï¸âƒ£ Caso prÃ¡tico 2 â€“ Screenshot + Branding
 
 * Gerar screenshot full page
 * Extrair logo, cores, tipografia
 
 ---
 
-## 9️⃣ Caso prático 3 – Mapear site completo
+## 9ï¸âƒ£ Caso prÃ¡tico 3 â€“ Mapear site completo
 
 * Gerar sitemap
-* Listar categorias e páginas
-* Preparar para crawl ou extração futura
+* Listar categorias e pÃ¡ginas
+* Preparar para crawl ou extraÃ§Ã£o futura
 
 ---
 
-## 🔟 Mostrar custo e escalabilidade
+## ðŸ”Ÿ Mostrar custo e escalabilidade
 
-* Créditos usados
-* Diferença entre planos
-* Concorrência de requisições
+* CrÃ©ditos usados
+* DiferenÃ§a entre planos
+* ConcorrÃªncia de requisiÃ§Ãµes
 
 ---
 
-# 🎯 Enfatizo
+# ðŸŽ¯ Enfatizo
 
 * Uso do **MCP Server**
-* Linguagem natural ao invés de configurar APIs manualmente
-* Workflow agentivo com autocorreção
-* Rapidez comparado a automações tradicionais
+* Linguagem natural ao invÃ©s de configurar APIs manualmente
+* Workflow agentivo com autocorreÃ§Ã£o
+* Rapidez comparado a automaÃ§Ãµes tradicionais
 * Baixo custo inicial
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 https://www.youtube.com/watch?v=4efAzBiTeVo
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
-# 🎯 Tema Central
+# ðŸŽ¯ Tema Central
 
 Como transformar **qualquer site em dados prontos para LLM (LLM-ready data)** em segundos usando **Claude Code + Firecrawl (MCP Server)**.
 
 ---
 
-# 1️⃣ O Que o Firecrawl Faz
+# 1ï¸âƒ£ O Que o Firecrawl Faz
 
 Firecrawl permite:
 
-* **Scrape** → Extrair todo conteúdo de uma página
-* **Map** → Mapear todas as URLs e arquitetura do site
-* **Crawl** → Navegar e explorar múltiplas páginas
-* **Search** → Buscar no Google antes de extrair
-* **Extract** → Transformar conteúdo em dados estruturados
+* **Scrape** â†’ Extrair todo conteÃºdo de uma pÃ¡gina
+* **Map** â†’ Mapear todas as URLs e arquitetura do site
+* **Crawl** â†’ Navegar e explorar mÃºltiplas pÃ¡ginas
+* **Search** â†’ Buscar no Google antes de extrair
+* **Extract** â†’ Transformar conteÃºdo em dados estruturados
 
-Formatos disponíveis:
+Formatos disponÃ­veis:
 
 * Markdown
 * HTML
 * JSON
-* Screenshot da página
+* Screenshot da pÃ¡gina
 * Branding (logo, cores, tipografia)
 * Resumo gerado por IA
 
@@ -650,7 +650,7 @@ O diferencial: usar o **MCP Server**, permitindo que Claude escolha automaticame
 
 ---
 
-# 2️⃣ Demonstração no Playground
+# 2ï¸âƒ£ DemonstraÃ§Ã£o no Playground
 
 No site firecrawl.dev:
 
@@ -660,176 +660,176 @@ No site firecrawl.dev:
 
 Resultado inclui:
 
-* Conteúdo completo em markdown
+* ConteÃºdo completo em markdown
 * Resumo IA
 * Screenshot
-* Informações de branding
+* InformaÃ§Ãµes de branding
 * JSON estruturado
 
 ---
 
-# 3️⃣ Integração com Claude Code
+# 3ï¸âƒ£ IntegraÃ§Ã£o com Claude Code
 
 ## Passos principais:
 
 1. Criar novo projeto no VS Code
-2. Copiar comando MCP Server da documentação
+2. Copiar comando MCP Server da documentaÃ§Ã£o
 3. Pedir para Claude conectar ao MCP
 4. Criar arquivo `.env`
 5. Inserir API Key
 6. Reload do VS Code
 
-Após isso, Claude consegue usar Firecrawl automaticamente.
+ApÃ³s isso, Claude consegue usar Firecrawl automaticamente.
 
 ---
 
-# 4️⃣ Organização do Projeto
+# 4ï¸âƒ£ OrganizaÃ§Ã£o do Projeto
 
 Criados dois arquivos importantes:
 
-### 🔹 firecrawl-cheatsheet.md
+### ðŸ”¹ firecrawl-cheatsheet.md
 
 Guia detalhado das ferramentas e quando usar cada uma.
 
-### 🔹 CLAUDE.md
+### ðŸ”¹ CLAUDE.md
 
 Prompt de sistema do projeto explicando:
 
 * O objetivo (scraping)
 * Acesso ao MCP
-* Referência ao cheat sheet
+* ReferÃªncia ao cheat sheet
 
-Separação mantém o sistema limpo e organizado.
+SeparaÃ§Ã£o mantÃ©m o sistema limpo e organizado.
 
 ---
 
-# 5️⃣ Caso de Uso 1 – 1.700 Vagas de Emprego
+# 5ï¸âƒ£ Caso de Uso 1 â€“ 1.700 Vagas de Emprego
 
 Problema:
-Extrair 1.700 vagas distribuídas em 60+ páginas e transformar em planilha.
+Extrair 1.700 vagas distribuÃ­das em 60+ pÃ¡ginas e transformar em planilha.
 
 Fluxo do Claude:
 
 1. Scrape inicial
 2. Map do site
-3. Criação de plano
+3. CriaÃ§Ã£o de plano
 4. Perguntas de refinamento
-5. Execução
-6. Autocorreção quando extract falhou
+5. ExecuÃ§Ã£o
+6. AutocorreÃ§Ã£o quando extract falhou
 
 Resultado:
 CSV com 200 vagas contendo:
 
-* Título
+* TÃ­tulo
 * Empresa
 * Tipo
 * Local
-* Salário
-* Experiência
+* SalÃ¡rio
+* ExperiÃªncia
 * Categoria
 * Data
 * URL
-* Descrição
+* DescriÃ§Ã£o
 * Tags
 
-🔥 Destaque: **Agentic Workflow**
-Claude detecta erro, ajusta estratégia e continua sozinho.
+ðŸ”¥ Destaque: **Agentic Workflow**
+Claude detecta erro, ajusta estratÃ©gia e continua sozinho.
 
 ---
 
-# 6️⃣ Caso de Uso 2 – Branding & Screenshot
+# 6ï¸âƒ£ Caso de Uso 2 â€“ Branding & Screenshot
 
 Prompt:
-“Pegue screenshots e analise o branding.”
+â€œPegue screenshots e analise o branding.â€
 
 Resultado:
 
 * Screenshot completa
 * Paleta de cores
 * Tipografia
-* Espaçamento
+* EspaÃ§amento
 * Componentes
 * Logo
 
-Aplicações:
+AplicaÃ§Ãµes:
 
-* Análise competitiva
+* AnÃ¡lise competitiva
 * Briefing de design
 * Estudo de identidade visual
 
 ---
 
-# 7️⃣ Caso de Uso 3 – Mapeamento de Site
+# 7ï¸âƒ£ Caso de Uso 3 â€“ Mapeamento de Site
 
 Prompt:
-“Mapeie esse site.”
+â€œMapeie esse site.â€
 
 Resultado:
 
-* Páginas principais
+* PÃ¡ginas principais
 * Categorias
-* Coleções
+* ColeÃ§Ãµes
 * Produtos
 * Guias
-* Localizações
+* LocalizaÃ§Ãµes
 
-Depois é possível:
+Depois Ã© possÃ­vel:
 
-* Fazer crawl específico
+* Fazer crawl especÃ­fico
 * Extrair produtos
 * Construir banco de dados
 
 ---
 
-# 8️⃣ Execução Paralela
+# 8ï¸âƒ£ ExecuÃ§Ã£o Paralela
 
 Dois agentes Claude rodando ao mesmo tempo:
 
 * Um mapeando site
 * Outro extraindo branding
 
-Mostra capacidade de operações paralelas.
+Mostra capacidade de operaÃ§Ãµes paralelas.
 
 ---
 
-# 9️⃣ Custos
+# 9ï¸âƒ£ Custos
 
 Uso total na demo:
 
-* ~30 créditos
+* ~30 crÃ©ditos
 * De 500 gratuitos
 * Apenas 6%
 
-Diferenças de planos:
+DiferenÃ§as de planos:
 
-* Créditos
-* Número de páginas
-* Requisições simultâneas (2 no free, 5 no hobby, mais nos planos superiores)
+* CrÃ©ditos
+* NÃºmero de pÃ¡ginas
+* RequisiÃ§Ãµes simultÃ¢neas (2 no free, 5 no hobby, mais nos planos superiores)
 
 ---
 
-# 🔟 Principais Insights
+# ðŸ”Ÿ Principais Insights
 
-* Não é necessário configurar endpoints manualmente.
+* NÃ£o Ã© necessÃ¡rio configurar endpoints manualmente.
 * Claude decide automaticamente quais ferramentas usar.
-* Fluxo agentivo permite autocorreção.
-* Extremamente rápido comparado a automações tradicionais.
+* Fluxo agentivo permite autocorreÃ§Ã£o.
+* Extremamente rÃ¡pido comparado a automaÃ§Ãµes tradicionais.
 * Baixo custo para uso inicial.
 
 ---
 
-# 🚀 Conclusão
+# ðŸš€ ConclusÃ£o
 
 Firecrawl + Claude Code permitem:
 
-✔ Transformar qualquer site em dados estruturados
-✔ Extrair grandes volumes rapidamente
-✔ Fazer análise visual e estrutural
-✔ Automatizar scraping complexo via linguagem natural
-✔ Construir workflows de automação muito mais rápidos
+âœ” Transformar qualquer site em dados estruturados
+âœ” Extrair grandes volumes rapidamente
+âœ” Fazer anÃ¡lise visual e estrutural
+âœ” Automatizar scraping complexo via linguagem natural
+âœ” Construir workflows de automaÃ§Ã£o muito mais rÃ¡pidos
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 https://chatgpt.com/c/698d518c-93fc-8325-93ad-d70568823f94

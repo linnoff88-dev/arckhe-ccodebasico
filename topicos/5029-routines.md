@@ -1,134 +1,134 @@
 # Routines
 
-> Tópico 5029 · 3 mensagens úteis de 13 totais
+> TÃ³pico 5029 Â· 3 mensagens Ãºteis de 13 totais
 
 ---
 
-**INEMA** · 2026-04-15
+**ARCKHÉ** Â· 2026-04-15
 
-Detalhes práticos e “pegadinhas” de uso:
+Detalhes prÃ¡ticos e â€œpegadinhasâ€ de uso:
 
-* **Diferença entre rotina local e remota**: as locais rodam na sua máquina; as remotas rodam na nuvem.
+* **DiferenÃ§a entre rotina local e remota**: as locais rodam na sua mÃ¡quina; as remotas rodam na nuvem.
 
-* **Três formas de disparo**: por agendamento, chamada de API ou evento do GitHub.
+* **TrÃªs formas de disparo**: por agendamento, chamada de API ou evento do GitHub.
 
-* **Configuração da tarefa**: nome, prompt, modelo, repositório, ambiente de nuvem, cadência, conectores e permissões.
+* **ConfiguraÃ§Ã£o da tarefa**: nome, prompt, modelo, repositÃ³rio, ambiente de nuvem, cadÃªncia, conectores e permissÃµes.
 
-* **Cadência mínima**: pelo que ele testou, a menor frequência parece ser **1 hora**.
+* **CadÃªncia mÃ­nima**: pelo que ele testou, a menor frequÃªncia parece ser **1 hora**.
 
-* **Conectores**: dá para ligar serviços como Slack, Gmail e outros, ou usar APIs diretamente com chaves.
+* **Conectores**: dÃ¡ para ligar serviÃ§os como Slack, Gmail e outros, ou usar APIs diretamente com chaves.
 
-* **Permissões/autonomia**: como a rotina roda sozinha, o ideal é que seja um prompt de execução única, sem depender de perguntas ao usuário.
+* **PermissÃµes/autonomia**: como a rotina roda sozinha, o ideal Ã© que seja um prompt de execuÃ§Ã£o Ãºnica, sem depender de perguntas ao usuÃ¡rio.
 
 Problemas reais:
 
-* Ao migrar automações, **nem tudo funcionou de primeira**.
-* Como o ambiente remoto usa apenas o repositório clonado, ele **não enxerga o arquivo `.env` local**.
-* Por isso, foi preciso colocar segredos em **variáveis de ambiente do cloud environment**.
-* Em alguns casos, ele precisou dizer explicitamente no prompt para o Claude **usar a variável de ambiente**, e não tentar procurar no `.env`.
-* Para um teste com ClickUp, ele só conseguiu fazer funcionar ao trocar o acesso de rede para **full**, porque no modo **trusted** o acesso era bloqueado.
+* Ao migrar automaÃ§Ãµes, **nem tudo funcionou de primeira**.
+* Como o ambiente remoto usa apenas o repositÃ³rio clonado, ele **nÃ£o enxerga o arquivo `.env` local**.
+* Por isso, foi preciso colocar segredos em **variÃ¡veis de ambiente do cloud environment**.
+* Em alguns casos, ele precisou dizer explicitamente no prompt para o Claude **usar a variÃ¡vel de ambiente**, e nÃ£o tentar procurar no `.env`.
+* Para um teste com ClickUp, ele sÃ³ conseguiu fazer funcionar ao trocar o acesso de rede para **full**, porque no modo **trusted** o acesso era bloqueado.
 
-Sobre limitações importantes:
+Sobre limitaÃ§Ãµes importantes:
 
-* **Não há acesso a cookies locais nem sessões do navegador**.
-* Automações baseadas em navegador podem falhar se dependerem de login já salvo localmente.
-* Se algo não estiver no GitHub, numa API ou em um conector acessível, **a rotina não consegue usar**.
-* Cada execução remota é efêmera: o ambiente é criado, roda, e depois é destruído.
+* **NÃ£o hÃ¡ acesso a cookies locais nem sessÃµes do navegador**.
+* AutomaÃ§Ãµes baseadas em navegador podem falhar se dependerem de login jÃ¡ salvo localmente.
+* Se algo nÃ£o estiver no GitHub, numa API ou em um conector acessÃ­vel, **a rotina nÃ£o consegue usar**.
+* Cada execuÃ§Ã£o remota Ã© efÃªmera: o ambiente Ã© criado, roda, e depois Ã© destruÃ­do.
 
-Sobre persistência:
+Sobre persistÃªncia:
 
-* O ambiente temporário é apagado ao fim da execução.
-* Mas o **histórico das execuções** fica salvo.
-* Se a automação mexer no código, ela pode **criar branch** ou gerar saídas persistentes no repositório.
+* O ambiente temporÃ¡rio Ã© apagado ao fim da execuÃ§Ã£o.
+* Mas o **histÃ³rico das execuÃ§Ãµes** fica salvo.
+* Se a automaÃ§Ã£o mexer no cÃ³digo, ela pode **criar branch** ou gerar saÃ­das persistentes no repositÃ³rio.
 
-Sobre segurança e infraestrutura:
+Sobre seguranÃ§a e infraestrutura:
 
-* O modo **trusted** só acessa serviços previamente aprovados.
-* O modo **full** abre mais liberdade, mas aumenta o risco caso o agente leia conteúdo malicioso e tente enviar dados para fora.
-* Existe opção de **custom** para liberar domínios específicos.
-* Dá para usar **setup scripts** para instalar dependências antes da execução principal.
+* O modo **trusted** sÃ³ acessa serviÃ§os previamente aprovados.
+* O modo **full** abre mais liberdade, mas aumenta o risco caso o agente leia conteÃºdo malicioso e tente enviar dados para fora.
+* Existe opÃ§Ã£o de **custom** para liberar domÃ­nios especÃ­ficos.
+* DÃ¡ para usar **setup scripts** para instalar dependÃªncias antes da execuÃ§Ã£o principal.
 
-Comparando com outras formas de automação:
+Comparando com outras formas de automaÃ§Ã£o:
 
-* **Routines**: rodam na nuvem, sem precisar deixar a máquina ligada.
+* **Routines**: rodam na nuvem, sem precisar deixar a mÃ¡quina ligada.
 * **Desktop scheduled tasks**: rodam localmente.
-* **/loop**: também local, e não sobrevive a reinícios da sessão.
+* **/loop**: tambÃ©m local, e nÃ£o sobrevive a reinÃ­cios da sessÃ£o.
 
-Na comparação, ele destaca:
+Na comparaÃ§Ã£o, ele destaca:
 
-* rotina remota **sobrevive sem máquina ligada**;
-* tarefas locais têm **acesso a arquivos locais**;
-* rotina remota é **mais autônoma**;
-* tarefas locais podem ter intervalos menores, até de minutos.
+* rotina remota **sobrevive sem mÃ¡quina ligada**;
+* tarefas locais tÃªm **acesso a arquivos locais**;
+* rotina remota Ã© **mais autÃ´noma**;
+* tarefas locais podem ter intervalos menores, atÃ© de minutos.
 
 Limites de uso:
 
-* plano **Pro**: algo como **5 execuções por dia**;
-* plano **Max**: **15 execuções por dia**;
+* plano **Pro**: algo como **5 execuÃ§Ãµes por dia**;
+* plano **Max**: **15 execuÃ§Ãµes por dia**;
 * plano **Team/Enterprise**: **25 por dia**;
-* pode haver cobrança excedente em alguns contextos;
+* pode haver cobranÃ§a excedente em alguns contextos;
 * cada rotina na nuvem roda com cerca de **4 vCPUs, 16 GB de RAM e 30 GB de disco**.
 
-Nos pontos mais conceituais, isso é interessante porque mantém a parte **agente + workflow + ferramentas** funcionando junta, em vez de virar só um script automatizado simples. Isso permite que o agente:
+Nos pontos mais conceituais, isso Ã© interessante porque mantÃ©m a parte **agente + workflow + ferramentas** funcionando junta, em vez de virar sÃ³ um script automatizado simples. Isso permite que o agente:
 
 * leia contexto do projeto;
-* escolha ações;
+* escolha aÃ§Ãµes;
 * se autocorrija em caso de erro;
-* deixe rastros ou resultados úteis entre execuções, mesmo sendo stateless.
+* deixe rastros ou resultados Ãºteis entre execuÃ§Ãµes, mesmo sendo stateless.
 
-E no fim  dúvidas comuns:
+E no fim  dÃºvidas comuns:
 
-* não precisa saber **cron**;
-* dá para **escolher o modelo**;
-* dá para **acompanhar a execução em tempo real**;
-* você pode **interromper ou interagir** com a execução;
+* nÃ£o precisa saber **cron**;
+* dÃ¡ para **escolher o modelo**;
+* dÃ¡ para **acompanhar a execuÃ§Ã£o em tempo real**;
+* vocÃª pode **interromper ou interagir** com a execuÃ§Ã£o;
 * pode usar **MCP/conectores**;
-* as rotinas parecem ser **ligadas à conta individual**;
+* as rotinas parecem ser **ligadas Ã  conta individual**;
 * o custo entra no **uso normal da assinatura**;
-* quando falha, o histórico mostra o motivo;
-* o ideal é **testar várias vezes antes de colocar em produção**.
+* quando falha, o histÃ³rico mostra o motivo;
+* o ideal Ã© **testar vÃ¡rias vezes antes de colocar em produÃ§Ã£o**.
 
 ---
 
-**INEMA** · 2026-04-15
+**ARCKHÉ** Â· 2026-04-15
 
-A nova funcionalidade de **routines (rotinas) no Claude Code**, que permite criar automações que rodam na nuvem, sem precisar deixar o computador ligado.
+A nova funcionalidade de **routines (rotinas) no Claude Code**, que permite criar automaÃ§Ãµes que rodam na nuvem, sem precisar deixar o computador ligado.
 
-A ideia central é que uma rotina funciona como um **prompt automatizado**: você define uma instrução uma vez e ela pode ser executada automaticamente em horários definidos, por eventos (como GitHub) ou via API. Essas execuções acontecem em servidores na nuvem, tornando o processo mais prático e independente da máquina local.
+A ideia central Ã© que uma rotina funciona como um **prompt automatizado**: vocÃª define uma instruÃ§Ã£o uma vez e ela pode ser executada automaticamente em horÃ¡rios definidos, por eventos (como GitHub) ou via API. Essas execuÃ§Ãµes acontecem em servidores na nuvem, tornando o processo mais prÃ¡tico e independente da mÃ¡quina local.
 
-Para configurar, é necessário conectar a rotina a um **repositório no GitHub**, pois é dali que o sistema lê arquivos, scripts e contexto. Como dados sensíveis não ficam no repositório, as **chaves de API precisam ser adicionadas como variáveis de ambiente** dentro do ambiente em nuvem. Também é possível configurar permissões de rede (restritas ou completas), dependendo do que a automação precisa acessar.
+Para configurar, Ã© necessÃ¡rio conectar a rotina a um **repositÃ³rio no GitHub**, pois Ã© dali que o sistema lÃª arquivos, scripts e contexto. Como dados sensÃ­veis nÃ£o ficam no repositÃ³rio, as **chaves de API precisam ser adicionadas como variÃ¡veis de ambiente** dentro do ambiente em nuvem. TambÃ©m Ã© possÃ­vel configurar permissÃµes de rede (restritas ou completas), dependendo do que a automaÃ§Ã£o precisa acessar.
 
-Um ponto importante é que essas automações são **stateless (sem estado)**: cada execução começa do zero e não tem acesso a dados locais (como cookies ou arquivos do computador). Isso pode exigir ajustes, especialmente em automações que dependem de login ou sessão. Nesses casos, é necessário usar APIs ou métodos de autenticação adequados.
+Um ponto importante Ã© que essas automaÃ§Ãµes sÃ£o **stateless (sem estado)**: cada execuÃ§Ã£o comeÃ§a do zero e nÃ£o tem acesso a dados locais (como cookies ou arquivos do computador). Isso pode exigir ajustes, especialmente em automaÃ§Ãµes que dependem de login ou sessÃ£o. Nesses casos, Ã© necessÃ¡rio usar APIs ou mÃ©todos de autenticaÃ§Ã£o adequados.
 
-Os prompts precisam ser **bem específicos**, já que a rotina deve funcionar sozinha, sem interação humana. Se não estiver claro o suficiente, a automação pode falhar.
+Os prompts precisam ser **bem especÃ­ficos**, jÃ¡ que a rotina deve funcionar sozinha, sem interaÃ§Ã£o humana. Se nÃ£o estiver claro o suficiente, a automaÃ§Ã£o pode falhar.
 
 Entre as vantagens:
 
-* Não precisa deixar o computador ligado
+* NÃ£o precisa deixar o computador ligado
 * Pode ser acionado por eventos, API ou agendamento
-* Mantém o comportamento “inteligente” de agente (capaz de corrigir erros durante a execução)
-* Permite integração com ferramentas externas (como Slack, ClickUp, etc.)
+* MantÃ©m o comportamento â€œinteligenteâ€ de agente (capaz de corrigir erros durante a execuÃ§Ã£o)
+* Permite integraÃ§Ã£o com ferramentas externas (como Slack, ClickUp, etc.)
 
-Há também limitações:
+HÃ¡ tambÃ©m limitaÃ§Ãµes:
 
-* Execução mínima de 1 em 1 hora
-* Limite diário de execuções dependendo do plano
+* ExecuÃ§Ã£o mÃ­nima de 1 em 1 hora
+* Limite diÃ¡rio de execuÃ§Ãµes dependendo do plano
 * Sem acesso a arquivos locais
-* Recursos computacionais limitados por execução
+* Recursos computacionais limitados por execuÃ§Ã£o
 
-Comparado a automações locais, o grande diferencial é rodar totalmente na nuvem, mas com a desvantagem de perder acesso direto ao ambiente local.
+Comparado a automaÃ§Ãµes locais, o grande diferencial Ã© rodar totalmente na nuvem, mas com a desvantagem de perder acesso direto ao ambiente local.
 
-Por fim, boas práticas como:
+Por fim, boas prÃ¡ticas como:
 
 * Testar as rotinas antes de ativar
 * Usar prompts claros e completos
-* Evitar expor dados sensíveis
-* Criar repositórios específicos para cada automação, se necessário
+* Evitar expor dados sensÃ­veis
+* Criar repositÃ³rios especÃ­ficos para cada automaÃ§Ã£o, se necessÃ¡rio
 
-Em resumo, essa atualização torna muito mais fácil criar **agentes automatizados na nuvem**, combinando flexibilidade, automação e inteligência em um único fluxo.
+Em resumo, essa atualizaÃ§Ã£o torna muito mais fÃ¡cil criar **agentes automatizados na nuvem**, combinando flexibilidade, automaÃ§Ã£o e inteligÃªncia em um Ãºnico fluxo.
 
 ---
 
-**INEMA** · 2026-04-15
+**ARCKHÉ** Â· 2026-04-15
 
 https://chatgpt.com/c/69ded490-635c-8330-91ea-f96867529219

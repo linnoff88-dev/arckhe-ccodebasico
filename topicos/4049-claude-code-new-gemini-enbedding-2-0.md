@@ -1,164 +1,164 @@
 # Claude Code + NEW Gemini Enbedding 2.0
 
-> Tópico 4049 · 7 mensagens úteis de 16 totais
+> TÃ³pico 4049 Â· 7 mensagens Ãºteis de 16 totais
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
-produção.
+produÃ§Ã£o.
 
 Fluxo mostrado:
 
-* atualizar o repositório no GitHub,
+* atualizar o repositÃ³rio no GitHub,
 * criar token da **Vercel**,
 * pedir ao Claude para publicar o projeto,
-* gerar uma URL pública do app.
+* gerar uma URL pÃºblica do app.
 
-Com isso, o projeto sai do ambiente local e fica acessível para clientes e usuários.
-
----
-
-## 7. Ferramentas citadas no vídeo
-
-As principais ferramentas mencionadas são:
-
-* **Claude Code** — desenvolvimento e integração do app
-* **Gemini Embedding 2.0** — embeddings multimodais
-* **Lovable** — prototipação e design inicial
-* **GitHub** — versionamento
-* **Pinecone** — banco vetorial
-* **OpenRouter** — acesso a modelos
-* **Google AI Studio** — API do Gemini
-* **Railway** — automações agendadas
-* **Supabase** — banco de dados e persistência
-* **Vercel** — deploy
-* **Test UI / KaneAI** — testes de interface e fluxos
+Com isso, o projeto sai do ambiente local e fica acessÃ­vel para clientes e usuÃ¡rios.
 
 ---
 
-## 8. Ponto de vista estratégico do vídeo
+## 7. Ferramentas citadas no vÃ­deo
 
-Além da parte técnica, o vídeo vende a ideia de que esse fluxo permite:
+As principais ferramentas mencionadas sÃ£o:
 
-* criar apps mais rápido,
-* entregar apps com aparência premium,
-* incluir memória inteligente,
-* automatizar atualização de conteúdo,
+* **Claude Code** â€” desenvolvimento e integraÃ§Ã£o do app
+* **Gemini Embedding 2.0** â€” embeddings multimodais
+* **Lovable** â€” prototipaÃ§Ã£o e design inicial
+* **GitHub** â€” versionamento
+* **Pinecone** â€” banco vetorial
+* **OpenRouter** â€” acesso a modelos
+* **Google AI Studio** â€” API do Gemini
+* **Railway** â€” automaÃ§Ãµes agendadas
+* **Supabase** â€” banco de dados e persistÃªncia
+* **Vercel** â€” deploy
+* **Test UI / KaneAI** â€” testes de interface e fluxos
+
+---
+
+## 8. Ponto de vista estratÃ©gico do vÃ­deo
+
+AlÃ©m da parte tÃ©cnica, o vÃ­deo vende a ideia de que esse fluxo permite:
+
+* criar apps mais rÃ¡pido,
+* entregar apps com aparÃªncia premium,
+* incluir memÃ³ria inteligente,
+* automatizar atualizaÃ§Ã£o de conteÃºdo,
 * melhorar qualidade antes da entrega,
-* vender esse tipo de solução por alto valor.
+* vender esse tipo de soluÃ§Ã£o por alto valor.
 
-O argumento central é que a maioria das pessoas só “lança” apps, mas não cria:
+O argumento central Ã© que a maioria das pessoas sÃ³ â€œlanÃ§aâ€ apps, mas nÃ£o cria:
 
 * sistema de QA,
-* automação de ingestão,
+* automaÃ§Ã£o de ingestÃ£o,
 * arquitetura de conhecimento,
-* experiência premium de produto.
+* experiÃªncia premium de produto.
 
 ---
 
-## 9. Conclusão do vídeo
+## 9. ConclusÃ£o do vÃ­deo
 
-A mensagem final é:
-com **Claude Code + Gemini + ferramentas de deploy/automação**, dá para construir apps de IA completos de ponta a ponta, incluindo:
+A mensagem final Ã©:
+com **Claude Code + Gemini + ferramentas de deploy/automaÃ§Ã£o**, dÃ¡ para construir apps de IA completos de ponta a ponta, incluindo:
 
 * interface,
-* lógica,
-* memória,
-* atualização automática,
+* lÃ³gica,
+* memÃ³ria,
+* atualizaÃ§Ã£o automÃ¡tica,
 * testes,
 * deploy.
 
 E isso pode ser usado tanto para:
 
-* produtos próprios,
+* produtos prÃ³prios,
 * SaaS,
 * apps internos,
 * projetos para clientes.
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
 ## Resumo geral
 
-O vídeo mostra um processo de 5 etapas para criar aplicativos de IA “premium” usando **Claude Code + Gemini Embeddings 2.0**, com foco em:
+O vÃ­deo mostra um processo de 5 etapas para criar aplicativos de IA â€œpremiumâ€ usando **Claude Code + Gemini Embeddings 2.0**, com foco em:
 
 * design bonito e responsivo,
-* memória com RAG,
-* ingestão automática de conhecimento,
-* testes de qualidade e segurança,
-* deploy rápido em URL própria.
+* memÃ³ria com RAG,
+* ingestÃ£o automÃ¡tica de conhecimento,
+* testes de qualidade e seguranÃ§a,
+* deploy rÃ¡pido em URL prÃ³pria.
 
-A proposta é criar apps que possam ser vendidos para clientes ou monetizados.
+A proposta Ã© criar apps que possam ser vendidos para clientes ou monetizados.
 
 ---
 
 ## 1. Ideia central do app
 
-O autor explica que bons apps de IA geralmente têm uma ou mais destas funções:
+O autor explica que bons apps de IA geralmente tÃªm uma ou mais destas funÃ§Ãµes:
 
 * chat com IA,
-* busca por informação,
-* geração de texto/copy,
-* memória para armazenar e recuperar conhecimento.
+* busca por informaÃ§Ã£o,
+* geraÃ§Ã£o de texto/copy,
+* memÃ³ria para armazenar e recuperar conhecimento.
 
-Para isso, ele usa **RAG** como sistema de memória do app.
+Para isso, ele usa **RAG** como sistema de memÃ³ria do app.
 
 ---
 
 ## 2. Gemini Embedding 2.0
 
-O grande destaque técnico do vídeo é o **Gemini Embedding 2.0**, usado para criar memória multimodal.
+O grande destaque tÃ©cnico do vÃ­deo Ã© o **Gemini Embedding 2.0**, usado para criar memÃ³ria multimodal.
 
 Ele permite indexar:
 
 * texto,
 * PDFs,
 * imagens,
-* áudio,
-* vídeo,
+* Ã¡udio,
+* vÃ­deo,
 * screenshots.
 
-A vantagem é que o app consegue consultar esse conteúdo depois com mais precisão, sem depender só do contexto do chat.
+A vantagem Ã© que o app consegue consultar esse conteÃºdo depois com mais precisÃ£o, sem depender sÃ³ do contexto do chat.
 
 ---
 
 ## 3. Framework de 5 etapas
 
-O processo do vídeo segue 5 passos:
+O processo do vÃ­deo segue 5 passos:
 
-### Etapa 1 — Construir a interface
+### Etapa 1 â€” Construir a interface
 
-Ele começa criando a interface visual do app em **Lovable**, porque acha o design inicial melhor e mais rápido.
+Ele comeÃ§a criando a interface visual do app em **Lovable**, porque acha o design inicial melhor e mais rÃ¡pido.
 
 Exemplo de interface criada:
 
 * tela de login,
 * dashboard,
-* área de chat,
-* área de notas em estilo kanban,
-* animações e confetti,
+* Ã¡rea de chat,
+* Ã¡rea de notas em estilo kanban,
+* animaÃ§Ãµes e confetti,
 * modo claro/escuro.
 
-A lógica aqui é chegar em algo “80% pronto” rapidamente, refinando com feedback visual e referências de design.
+A lÃ³gica aqui Ã© chegar em algo â€œ80% prontoâ€ rapidamente, refinando com feedback visual e referÃªncias de design.
 
 ---
 
-### Etapa 2 — Levar o projeto para Claude Code
+### Etapa 2 â€” Levar o projeto para Claude Code
 
 Depois de gerar a UI, ele:
 
 * conecta o projeto ao **GitHub**,
-* clona o repositório no ambiente do **Anti-Gravity**,
+* clona o repositÃ³rio no ambiente do **Anti-Gravity**,
 * abre o projeto com **Claude Code**,
 * roda localmente em localhost.
 
-Isso permite sair do protótipo visual e começar a transformar o app em algo funcional.
+Isso permite sair do protÃ³tipo visual e comeÃ§ar a transformar o app em algo funcional.
 
 ---
 
-### Etapa 3 — Adicionar conhecimento ao app
+### Etapa 3 â€” Adicionar conhecimento ao app
 
 Aqui entra a parte de RAG.
 
@@ -172,147 +172,147 @@ Depois, ele envia para o sistema:
 
 * PDFs,
 * imagens dentro de PDFs,
-* conteúdo de vídeos do YouTube.
+* conteÃºdo de vÃ­deos do YouTube.
 
 Objetivo:
 
 * o chat passa a responder com base nesse conhecimento,
 * consegue inclusive retornar diagramas e imagens relevantes.
 
-Ele mostra um exemplo usando livros/PDFs e vídeos do Alex Hormozi.
+Ele mostra um exemplo usando livros/PDFs e vÃ­deos do Alex Hormozi.
 
 ---
 
-### Etapa 4 — Automatizar atualização de conhecimento
+### Etapa 4 â€” Automatizar atualizaÃ§Ã£o de conhecimento
 
-Depois de carregar conhecimento uma vez, ele mostra como deixar isso automático.
+Depois de carregar conhecimento uma vez, ele mostra como deixar isso automÃ¡tico.
 
 Usa o **Railway** para criar jobs agendados que:
 
-* verificam novos vídeos ou novos conteúdos,
-* processam apenas o que ainda não foi indexado,
+* verificam novos vÃ­deos ou novos conteÃºdos,
+* processam apenas o que ainda nÃ£o foi indexado,
 * atualizam a base de conhecimento diariamente.
 
-A ideia é que o app continue aprendendo sozinho sem trabalho manual constante.
+A ideia Ã© que o app continue aprendendo sozinho sem trabalho manual constante.
 
 ---
 
-### Etapa 5 — Persistência de usuários e dados
+### Etapa 5 â€” PersistÃªncia de usuÃ¡rios e dados
 
-Para guardar dados da aplicação, ele usa **Supabase**.
+Para guardar dados da aplicaÃ§Ã£o, ele usa **Supabase**.
 
 Exemplos do que salvar:
 
-* usuários e autenticação,
+* usuÃ¡rios e autenticaÃ§Ã£o,
 * notas do kanban,
-* preferências e dados persistentes.
+* preferÃªncias e dados persistentes.
 
-Ele destaca a importância de configurar corretamente:
+Ele destaca a importÃ¢ncia de configurar corretamente:
 
 * banco de dados,
-* autenticação,
+* autenticaÃ§Ã£o,
 * **RLS (Row Level Security)** no Supabase.
 
 ---
 
 ## 4. Testes funcionais do app
 
-O vídeo dedica uma parte importante a controle de qualidade.
+O vÃ­deo dedica uma parte importante a controle de qualidade.
 
 Ele usa ferramentas de teste de interface para:
 
-* simular usuários navegando,
+* simular usuÃ¡rios navegando,
 * validar fluxos reais,
 * checar se o cadastro/login funcionam,
 * testar perguntas no chat,
 * verificar se o app funciona em diferentes dispositivos.
 
-A ideia é usar agentes de IA para executar testes automáticos de uso, como se fossem usuários reais.
+A ideia Ã© usar agentes de IA para executar testes automÃ¡ticos de uso, como se fossem usuÃ¡rios reais.
 
 ---
 
-## 5. Segurança e revisão do sistema
+## 5. SeguranÃ§a e revisÃ£o do sistema
 
-Além do teste de interface, ele recomenda fazer uma revisão de segurança completa com Claude.
+AlÃ©m do teste de interface, ele recomenda fazer uma revisÃ£o de seguranÃ§a completa com Claude.
 
 Exemplos do que revisar:
 
-* vulnerabilidades do código,
+* vulnerabilidades do cÃ³digo,
 * endpoints expostos,
-* problemas de autenticação,
-* falhas na app pública,
+* problemas de autenticaÃ§Ã£o,
+* falhas na app pÃºblica,
 * riscos para clientes.
 
-Ele sugere usar uma nova sessão/terminal com contexto limpo só para auditoria de segurança e revisão geral do sistema.
+Ele sugere usar uma nova sessÃ£o/terminal com contexto limpo sÃ³ para auditoria de seguranÃ§a e revisÃ£o geral do sistema.
 
 ---
 
-## 6. Publicação e deploy
+## 6. PublicaÃ§Ã£o e deploy
 
 Na etapa final, ele publica o app em
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
 https://www.youtube.com/watch?v=uD7prXJCRY0
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
-**j159) 🤖 Claude Code + Gemini 2.0 = Apps de IA de US$ 10 mil**
+**j159) ðŸ¤– Claude Code + Gemini 2.0 = Apps de IA de US$ 10 mil**
 
-Aprenda a criar um belo aplicativo de IA usando Claude Code e Gemini. Você vai aprender a desenvolver qualquer funcionalidade que quiser para criar designs bonitos e até construir um sistema de conhecimento RAG de longo prazo conectado a um site ao vivo, que você pode monetizar ou desenvolver para clientes.
+Aprenda a criar um belo aplicativo de IA usando Claude Code e Gemini. VocÃª vai aprender a desenvolver qualquer funcionalidade que quiser para criar designs bonitos e atÃ© construir um sistema de conhecimento RAG de longo prazo conectado a um site ao vivo, que vocÃª pode monetizar ou desenvolver para clientes.
 
-O Gemini acaba de lançar seus novos modelos de embeddings (Embedding 2.0).
+O Gemini acaba de lanÃ§ar seus novos modelos de embeddings (Embedding 2.0).
 
-Neste vídeo, vou mostrar como integrá-los aos seus aplicativos.
+Neste vÃ­deo, vou mostrar como integrÃ¡-los aos seus aplicativos.
 
 **Software principal**
-🔥 Digite com sua voz: https://glaido.com
-📁 GitHub: https://github.com/
-☁️ Claude: https://claude.ai/
-🚀 AntiGravity: https://antigravity.google/
+ðŸ”¥ Digite com sua voz: https://glaido.com
+ðŸ“ GitHub: https://github.com/
+â˜ï¸ Claude: https://claude.ai/
+ðŸš€ AntiGravity: https://antigravity.google/
 
 **Recursos**
-👾 Prompt de segurança
-📹 YouTube MD
+ðŸ‘¾ Prompt de seguranÃ§a
+ðŸ“¹ YouTube MD
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
 Claude Code + NOVO Gemini Ebedding 2.0
 
 
-Agora você pode criar aplicativos de IA premium em minutos usando o Claude Code.
+Agora vocÃª pode criar aplicativos de IA premium em minutos usando o Claude Code.
 
 
-O Gemini Embedding 2 também acaba de ser lançado 
+O Gemini Embedding 2 tambÃ©m acaba de ser lanÃ§ado 
 
-A maioria das pessoas lança aplicativos sem nenhum sistema de controle de qualidade. Elas estão perdendo uma grande oportunidade.
+A maioria das pessoas lanÃ§a aplicativos sem nenhum sistema de controle de qualidade. Elas estÃ£o perdendo uma grande oportunidade.
 
-Método de 5 etapas para criar aplicativos que vendem:
+MÃ©todo de 5 etapas para criar aplicativos que vendem:
 
-🎨 Design responsivo e elegante para dispositivos móveis, utilizando Lovable e Claude Code.
+ðŸŽ¨ Design responsivo e elegante para dispositivos mÃ³veis, utilizando Lovable e Claude Code.
 
-🧠 Incorporações Gemini 2.0 para memória multimodal (áudio, vídeo, PDFs)
+ðŸ§  IncorporaÃ§Ãµes Gemini 2.0 para memÃ³ria multimodal (Ã¡udio, vÃ­deo, PDFs)
 
-⚡ Ingestão automatizada de conhecimento que funciona enquanto você dorme
+âš¡ IngestÃ£o automatizada de conhecimento que funciona enquanto vocÃª dorme
 
-🔍 Agentes de controle de qualidade com IA que ninguém mais menciona
+ðŸ” Agentes de controle de qualidade com IA que ninguÃ©m mais menciona
 
-🌐 Implantação com um clique em seu próprio URL personalizado
+ðŸŒ ImplantaÃ§Ã£o com um clique em seu prÃ³prio URL personalizado
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
 Claude Code + NEW Gemini  Enbedding 2.0
 
 ---
 
-**INEMA** · 2026-03-20
+**ARCKHÉ** Â· 2026-03-20
 
 https://chatgpt.com/c/69bcdf13-96c0-8331-9013-69cde2463cea

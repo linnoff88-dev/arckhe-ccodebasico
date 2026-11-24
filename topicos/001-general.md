@@ -1,170 +1,170 @@
 # General
 
-> Tópico 1 · 15 mensagens úteis de 74 totais
+> TÃ³pico 1 Â· 15 mensagens Ãºteis de 74 totais
 
 ---
 
-**INEMATLGrupo** · 2026-05-23
+**ARCKHÉTLGrupo** Â· 2026-05-23
 
-🎉 Bem-vindo(a) ao grupo, Renan!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Renan!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**Agerlan** · 2026-05-21
+**Agerlan** Â· 2026-05-21
 
-/status@INEMATLGrupobot
+/status@ARCKHÉTLGrupobot
 
 ---
 
-**INEMATLGrupo** · 2026-05-08
+**ARCKHÉTLGrupo** Â· 2026-05-08
 
-🎉 Bem-vindo(a) ao grupo, Paulo!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Paulo!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**INEMA** · 2026-04-27
+**ARCKHÉ** Â· 2026-04-27
 
 olha no menu de comandos do Claude vc desativa
 
 ---
 
-**Ju** · 2026-04-26
+**Ju** Â· 2026-04-26
 
-Pessoal, alguém sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integração via API, entretanto fica me pedindo permissão para tudas as tarefas
+Pessoal, alguÃ©m sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integraÃ§Ã£o via API, entretanto fica me pedindo permissÃ£o para tudas as tarefas
 
 ---
 
-**INEMATLGrupo** · 2026-04-20
+**ARCKHÉTLGrupo** Â· 2026-04-20
 
-🎉 Bem-vindo(a) ao grupo, MARY!
+ðŸŽ‰ Bem-vindo(a) ao grupo, MARY!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**INEMATLGrupo** · 2026-04-19
+**ARCKHÉTLGrupo** Â· 2026-04-19
 
-🎉 Bem-vindo(a) ao grupo, Ilânio!
+ðŸŽ‰ Bem-vindo(a) ao grupo, IlÃ¢nio!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**INEMATLGrupo** · 2026-04-18
+**ARCKHÉTLGrupo** Â· 2026-04-18
 
-🎉 Bem-vindo(a) ao grupo, Diogo!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Diogo!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**Luis** · 2026-04-13
+**Luis** Â· 2026-04-13
 
 /status
 
 ---
 
-**INEMATLGrupo** · 2026-04-05
+**ARCKHÉTLGrupo** Â· 2026-04-05
 
-🎉 Bem-vindo(a) ao grupo, Alex!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Alex!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
-
-Use /registrar para vincular seu email
-Use /status para verificar sua situação
-
----
-
-**INEMATLGrupo** · 2026-04-01
-
-🎉 Bem-vindo(a) ao grupo, Victor Morais!
-
-✅ Você foi cadastrado automaticamente no sistema.
-
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**INEMATLGrupo** · 2026-03-30
+**ARCKHÉTLGrupo** Â· 2026-04-01
 
-✅ Email cadastrado com sucesso!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Victor Morais!
 
-👤 Nome: Clayton Yoshizaki
-📧 Email: arqclayton@hotmail.com
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-Use /status para mais informações.
-
----
-
-**INEMATLGrupo** · 2026-03-30
-
-🎉 Bem-vindo(a) ao grupo, Clayton!
-
-✅ Você foi cadastrado automaticamente no sistema.
-
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o
 
 ---
 
-**Bruno** · 2026-03-21
+**ARCKHÉTLGrupo** Â· 2026-03-30
+
+âœ… Email cadastrado com sucesso!
+
+ðŸ‘¤ Nome: Clayton Yoshizaki
+ðŸ“§ Email: arqclayton@hotmail.com
+
+Use /status para mais informaÃ§Ãµes.
+
+---
+
+**ARCKHÉTLGrupo** Â· 2026-03-30
+
+ðŸŽ‰ Bem-vindo(a) ao grupo, Clayton!
+
+âœ… VocÃª foi cadastrado automaticamente no sistema.
+
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+
+Use /registrar para vincular seu email
+Use /status para verificar sua situaÃ§Ã£o
+
+---
+
+**Bruno** Â· 2026-03-21
 
 /plugin
 
 ---
 
-**INEMATLGrupo** · 2026-03-18
+**ARCKHÉTLGrupo** Â· 2026-03-18
 
-🎉 Bem-vindo(a) ao grupo, Tom!
+ðŸŽ‰ Bem-vindo(a) ao grupo, Tom!
 
-✅ Você foi cadastrado automaticamente no sistema.
+âœ… VocÃª foi cadastrado automaticamente no sistema.
 
-⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
-👉 @INEMATLGrupobot (clique e aperte INICIAR)
+âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
+ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situação
+Use /status para verificar sua situaÃ§Ã£o

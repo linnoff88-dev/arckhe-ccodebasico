@@ -1,55 +1,55 @@
 # /ULTRAPLAN
 
-> Tópico 4770 · 8 mensagens úteis de 22 totais
+> TÃ³pico 4770 Â· 8 mensagens Ãºteis de 22 totais
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
 
-Aqui vai um resumo **bem direto ao ponto** 👇
+Aqui vai um resumo **bem direto ao ponto** ðŸ‘‡
 
 ---
 
-## 🧠 O que é o Ultra Plan
+## ðŸ§  O que Ã© o Ultra Plan
 
-É um modo de planejamento em nuvem que:
+Ã‰ um modo de planejamento em nuvem que:
 
 * cria um plano mais completo do seu projeto
-* você revisa na web
+* vocÃª revisa na web
 * depois executa no terminal
 
 ---
 
-## ✅ Vantagens
+## âœ… Vantagens
 
-* ⚡ Muito mais rápido para planejar
-* 🧩 Plano mais organizado e detalhado
-* 👀 Dá pra revisar e comentar na web
-* 🤖 Melhor execução depois (menos erro)
-* 🧠 Usa mais inteligência (multiagente)
-
----
-
-## ❌ Desvantagens
-
-* 🔗 Precisa estar conectado ao Git (repo online)
-* ☁️ Depende da nuvem (não roda só local)
-* 💰 Pode usar mais recursos/tokens
-* ⚠️ Ainda instável às vezes (erros, auth, etc)
-* 🧭 Nem sempre usa suas skills automaticamente
+* âš¡ Muito mais rÃ¡pido para planejar
+* ðŸ§© Plano mais organizado e detalhado
+* ðŸ‘€ DÃ¡ pra revisar e comentar na web
+* ðŸ¤– Melhor execuÃ§Ã£o depois (menos erro)
+* ðŸ§  Usa mais inteligÃªncia (multiagente)
 
 ---
 
-## ⚠️ No seu caso (importante)
+## âŒ Desvantagens
 
-Você falou que não rodou porque:
+* ðŸ”— Precisa estar conectado ao Git (repo online)
+* â˜ï¸ Depende da nuvem (nÃ£o roda sÃ³ local)
+* ðŸ’° Pode usar mais recursos/tokens
+* âš ï¸ Ainda instÃ¡vel Ã s vezes (erros, auth, etc)
+* ðŸ§­ Nem sempre usa suas skills automaticamente
 
-👉 **repo muito grande + precisa conectar no Git**
+---
+
+## âš ï¸ No seu caso (importante)
+
+VocÃª falou que nÃ£o rodou porque:
+
+ðŸ‘‰ **repo muito grande + precisa conectar no Git**
 
 Isso acontece porque:
 
 * o Ultra Plan precisa **enviar o projeto pra nuvem**
-* ele analisa o código inteiro
+* ele analisa o cÃ³digo inteiro
 * repos grandes podem:
 
   * demorar muito
@@ -58,177 +58,177 @@ Isso acontece porque:
 
 ---
 
-## 💡 Solução prática
+## ðŸ’¡ SoluÃ§Ã£o prÃ¡tica
 
 * subir o projeto no GitHub/Git
-* ou usar só uma parte do projeto
-* ou começar com um repo menor
+* ou usar sÃ³ uma parte do projeto
+* ou comeÃ§ar com um repo menor
 
 ---
 
-## 🧩 Resumo final
+## ðŸ§© Resumo final
 
-👉 Ultra Plan = melhor planejamento, mas exige estrutura (Git + nuvem)
+ðŸ‘‰ Ultra Plan = melhor planejamento, mas exige estrutura (Git + nuvem)
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
 
-## 🧠 Como você “referencia” o plano na web
+## ðŸ§  Como vocÃª â€œreferenciaâ€ o plano na web
 
-Na prática, você **não usa um prompt específico para referenciar o plano**.
-O sistema já mantém o contexto automaticamente.
+Na prÃ¡tica, vocÃª **nÃ£o usa um prompt especÃ­fico para referenciar o plano**.
+O sistema jÃ¡ mantÃ©m o contexto automaticamente.
 
-### 🔹 Como funciona:
+### ðŸ”¹ Como funciona:
 
-1. Você roda no terminal:
+1. VocÃª roda no terminal:
 
    ```   /ultra plan ...
    ```
 
-2. Ele gera um **link da sessão na web**
+2. Ele gera um **link da sessÃ£o na web**
 
-3. Quando você abre esse link:
+3. Quando vocÃª abre esse link:
 
-   * você já está dentro do **plano ativo**
-   * todo o contexto (prompt + projeto) já está carregado
-
----
-
-## 💬 Como interagir com o plano (na web)
-
-Você referencia o plano de forma **visual**, não por comando:
-
-### ✅ 1. Comentando partes específicas
-
-Você clica em uma seção e escreve algo como:
-
-* “detalhar melhor essa parte”
-* “usar outra abordagem aqui”
-* “isso precisa de backend”
-
-👉 Isso envia feedback direto pro plano atual
+   * vocÃª jÃ¡ estÃ¡ dentro do **plano ativo**
+   * todo o contexto (prompt + projeto) jÃ¡ estÃ¡ carregado
 
 ---
 
-### ✅ 2. Respondendo perguntas do sistema
+## ðŸ’¬ Como interagir com o plano (na web)
 
-Às vezes ele pergunta algo tipo:
+VocÃª referencia o plano de forma **visual**, nÃ£o por comando:
 
-* “qual tecnologia usar?”
-* “quer incluir autenticação?”
+### âœ… 1. Comentando partes especÃ­ficas
 
-👉 Sua resposta vira parte da revisão do plano
+VocÃª clica em uma seÃ§Ã£o e escreve algo como:
+
+* â€œdetalhar melhor essa parteâ€
+* â€œusar outra abordagem aquiâ€
+* â€œisso precisa de backendâ€
+
+ðŸ‘‰ Isso envia feedback direto pro plano atual
 
 ---
 
-### ✅ 3. Iterando o plano
+### âœ… 2. Respondendo perguntas do sistema
 
-Depois dos comentários:
+Ã€s vezes ele pergunta algo tipo:
+
+* â€œqual tecnologia usar?â€
+* â€œquer incluir autenticaÃ§Ã£o?â€
+
+ðŸ‘‰ Sua resposta vira parte da revisÃ£o do plano
+
+---
+
+### âœ… 3. Iterando o plano
+
+Depois dos comentÃ¡rios:
 
 * ele **reprocessa o plano inteiro**
-* mantendo o contexto anterior + suas mudanças
+* mantendo o contexto anterior + suas mudanÃ§as
 
 ---
 
-## 🔁 Como o plano volta pro terminal
+## ðŸ” Como o plano volta pro terminal
 
-Quando você clica em **“aprovar plano”**:
+Quando vocÃª clica em **â€œaprovar planoâ€**:
 
-* o plano é enviado de volta
+* o plano Ã© enviado de volta
 * o terminal recebe:
 
   ```  Plan received
   ```
 
-E aí você pode:
+E aÃ­ vocÃª pode:
 
 * executar
-* ou iniciar uma nova implementação com ele
+* ou iniciar uma nova implementaÃ§Ã£o com ele
 
 ---
 
-## ⚠️ Importante
+## âš ï¸ Importante
 
-Você **não precisa escrever algo tipo**:
+VocÃª **nÃ£o precisa escrever algo tipo**:
 
 ```refira-se ao plano anterior```
 
 Porque:
-👉 o sistema já sabe qual plano você está editando
+ðŸ‘‰ o sistema jÃ¡ sabe qual plano vocÃª estÃ¡ editando
 
 ---
 
-## 🧩 Resumão
+## ðŸ§© ResumÃ£o
 
-* CLI → cria plano
-* Web → revisa e comenta
-* Web → reprocessa automaticamente
-* Aprovar → volta pro terminal
+* CLI â†’ cria plano
+* Web â†’ revisa e comenta
+* Web â†’ reprocessa automaticamente
+* Aprovar â†’ volta pro terminal
 
-👉 Tudo já conectado — sem precisar “referenciar manualmente”
-
----
-
-**INEMA** · 2026-04-06
-
-## 🔹 1. Prompt básico para ativar o Ultra Plan
-
-Você pode usar:
-
-```/ultra plan criar um dashboard completo com métricas SaaS```
-
-ou até só escrever:
-
-```ultra plan criar um dashboard com métricas de receita, clientes e churn```
+ðŸ‘‰ Tudo jÃ¡ conectado â€” sem precisar â€œreferenciar manualmenteâ€
 
 ---
 
-## 🔹 2. Prompt mais detalhado (recomendado)
+**ARCKHÉ** Â· 2026-04-06
 
-Ele usa prompts grandes e específicos, tipo:
+## ðŸ”¹ 1. Prompt bÃ¡sico para ativar o Ultra Plan
+
+VocÃª pode usar:
+
+```/ultra plan criar um dashboard completo com mÃ©tricas SaaS```
+
+ou atÃ© sÃ³ escrever:
+
+```ultra plan criar um dashboard com mÃ©tricas de receita, clientes e churn```
+
+---
+
+## ðŸ”¹ 2. Prompt mais detalhado (recomendado)
+
+Ele usa prompts grandes e especÃ­ficos, tipo:
 
 ```ultra plan
 
 Crie um dashboard SaaS completo com:
-- métricas de MRR, ARR, churn e clientes
+- mÃ©tricas de MRR, ARR, churn e clientes
 - filtros de tempo (30 dias, 90 dias, 1 ano)
-- gráficos de receita por plano
+- grÃ¡ficos de receita por plano
 - tabela de clientes
-- seção de suporte com tickets
+- seÃ§Ã£o de suporte com tickets
 
 Requisitos:
 - rodar em localhost
 - usar dados mock
-- não usar [nome de skill específica]```
+- nÃ£o usar [nome de skill especÃ­fica]```
 
-👉 Quanto mais detalhado, melhor o plano.
-
----
-
-## 🔹 3. Prompt para revisar ou melhorar um plano existente
-
-Se você já tem um plano:
-
-```ultra plan revise e melhore este plano com mais detalhes técnicos e estrutura```
+ðŸ‘‰ Quanto mais detalhado, melhor o plano.
 
 ---
 
-## 🔹 4. Prompt para forçar uso de algo específico (muito importante)
+## ðŸ”¹ 3. Prompt para revisar ou melhorar um plano existente
 
-Ele mostrou que às vezes precisa ser explícito:
+Se vocÃª jÃ¡ tem um plano:
+
+```ultra plan revise e melhore este plano com mais detalhes tÃ©cnicos e estrutura```
+
+---
+
+## ðŸ”¹ 4. Prompt para forÃ§ar uso de algo especÃ­fico (muito importante)
+
+Ele mostrou que Ã s vezes precisa ser explÃ­cito:
 
 ```ultra plan use a skill "visualizations" para gerar diagramas no estilo Excalidraw```
 
-👉 Sem isso, o sistema pode usar outra abordagem.
+ðŸ‘‰ Sem isso, o sistema pode usar outra abordagem.
 
 ---
 
-## 🔹 5. Prompt de correção via feedback (na interface web)
+## ðŸ”¹ 5. Prompt de correÃ§Ã£o via feedback (na interface web)
 
-Depois do plano pronto, você pode comentar tipo:
+Depois do plano pronto, vocÃª pode comentar tipo:
 
-```Use minha skill de visualização em vez de diagramas padrão```
+```Use minha skill de visualizaÃ§Ã£o em vez de diagramas padrÃ£o```
 
 ou:
 
@@ -236,177 +236,177 @@ ou:
 
 ---
 
-## 🔹 6. Prompt simples (menos recomendado)
+## ðŸ”¹ 6. Prompt simples (menos recomendado)
 
-Funciona, mas é fraco:
+Funciona, mas Ã© fraco:
 
 ```ultra plan criar app```
 
-👉 Vai gerar algo mais genérico.
+ðŸ‘‰ Vai gerar algo mais genÃ©rico.
 
 ---
 
-## 🔹 Regra principal dos prompts
+## ðŸ”¹ Regra principal dos prompts
 
 Ele deixa claro:
 
-👉 **Planejamento bom = prompt bem detalhado**
+ðŸ‘‰ **Planejamento bom = prompt bem detalhado**
 
-Quanto mais você especifica:
+Quanto mais vocÃª especifica:
 
 * contexto
 * requisitos
-* restrições
+* restriÃ§Ãµes
 * tecnologias
 
-👉 melhor fica o resultado.
+ðŸ‘‰ melhor fica o resultado.
 
 ---
 
-## 🔥 Dica prática (a mais importante)
+## ðŸ”¥ Dica prÃ¡tica (a mais importante)
 
 Um bom prompt segue esse formato:
 
 ```ultra plan
 
 Objetivo:
-[o que você quer]
+[o que vocÃª quer]
 
 Funcionalidades:
 [lista clara]
 
-Requisitos técnicos:
-[stack, regras, limitações]
+Requisitos tÃ©cnicos:
+[stack, regras, limitaÃ§Ãµes]
 
 Extras:
 [design, performance, etc]```
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
 
 os planos ficam gravados no Claude Desktop , ou seja o link do plano na web
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
 
 Pelo que foi apresentado,  **prefere o modo na nuvem (Ultra Plan)**.
 
-**Por quê:**
+**Por quÃª:**
 
-* **Muito mais rápido** → o plano fica pronto em minutos, enquanto o local pode levar muito mais tempo.
-* **Melhor qualidade de planejamento** → mais estruturado, detalhado e organizado.
-* **Execução mais eficiente depois** → como o plano é melhor, a implementação também anda mais rápido.
-* **Interface de revisão melhor** → dá pra comentar, revisar e ajustar antes de executar.
+* **Muito mais rÃ¡pido** â†’ o plano fica pronto em minutos, enquanto o local pode levar muito mais tempo.
+* **Melhor qualidade de planejamento** â†’ mais estruturado, detalhado e organizado.
+* **ExecuÃ§Ã£o mais eficiente depois** â†’ como o plano Ã© melhor, a implementaÃ§Ã£o tambÃ©m anda mais rÃ¡pido.
+* **Interface de revisÃ£o melhor** â†’ dÃ¡ pra comentar, revisar e ajustar antes de executar.
 
 **Sobre o modo local:**
 
 * Ainda funciona bem
 * Pode entregar resultados parecidos no final
-* Mas é **mais lento e menos estruturado** durante o processo
+* Mas Ã© **mais lento e menos estruturado** durante o processo
 
 **Resumo direto:**
 
-* 🔹 Local = mais simples, mais lento
-* 🔹 Nuvem (Ultra Plan) = mais poderoso, mais rápido, mais organizado
+* ðŸ”¹ Local = mais simples, mais lento
+* ðŸ”¹ Nuvem (Ultra Plan) = mais poderoso, mais rÃ¡pido, mais organizado
 
-👉 Conclusão: Considera que **vale a pena usar a nuvem, principalmente para projetos mais complexos**, mesmo que consuma mais recursos.
-
----
-
-**INEMA** · 2026-04-06
-
-recurso ainda em evolução.
-
-**Conclusão**
-A ideia central é que investir mais na fase de planejamento pode acelerar e melhorar a execução depois. O recurso em nuvem parece especialmente útil para tarefas mais complexas, porque entrega um plano mais sólido, revisável e pronto para orientar a implementação com mais eficiência.
+ðŸ‘‰ ConclusÃ£o: Considera que **vale a pena usar a nuvem, principalmente para projetos mais complexos**, mesmo que consuma mais recursos.
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
+
+recurso ainda em evoluÃ§Ã£o.
+
+**ConclusÃ£o**
+A ideia central Ã© que investir mais na fase de planejamento pode acelerar e melhorar a execuÃ§Ã£o depois. O recurso em nuvem parece especialmente Ãºtil para tarefas mais complexas, porque entrega um plano mais sÃ³lido, revisÃ¡vel e pronto para orientar a implementaÃ§Ã£o com mais eficiÃªncia.
+
+---
+
+**ARCKHÉ** Â· 2026-04-06
 
 **Resumo geral**
 
-Apresenta um recurso chamado **Ultra Plan**, que melhora bastante a etapa de planejamento em comparação ao modo tradicional local. A principal ideia é transferir o planejamento para a nuvem, onde ele é feito de forma mais rápida, estruturada e, em muitos casos, com impacto positivo também na execução posterior.
+Apresenta um recurso chamado **Ultra Plan**, que melhora bastante a etapa de planejamento em comparaÃ§Ã£o ao modo tradicional local. A principal ideia Ã© transferir o planejamento para a nuvem, onde ele Ã© feito de forma mais rÃ¡pida, estruturada e, em muitos casos, com impacto positivo tambÃ©m na execuÃ§Ã£o posterior.
 
-**Principais tópicos**
+**Principais tÃ³picos**
 
-**1. O que é o Ultra Plan**
-É um modo de planejamento em nuvem. O usuário inicia o processo no terminal, acompanha e revisa o plano em uma interface web, e depois pode devolver esse plano para o ambiente local para implementar.
+**1. O que Ã© o Ultra Plan**
+Ã‰ um modo de planejamento em nuvem. O usuÃ¡rio inicia o processo no terminal, acompanha e revisa o plano em uma interface web, e depois pode devolver esse plano para o ambiente local para implementar.
 
-**2. Benefícios principais**
-Os ganhos mais destacados são:
+**2. BenefÃ­cios principais**
+Os ganhos mais destacados sÃ£o:
 
 * maior velocidade no planejamento;
-* plano mais organizado e fácil de revisar;
-* possibilidade de comentar partes específicas;
-* interface melhor para revisão;
-* em alguns casos, geração de diagramas;
-* execução mais eficiente depois que o plano está pronto.
+* plano mais organizado e fÃ¡cil de revisar;
+* possibilidade de comentar partes especÃ­ficas;
+* interface melhor para revisÃ£o;
+* em alguns casos, geraÃ§Ã£o de diagramas;
+* execuÃ§Ã£o mais eficiente depois que o plano estÃ¡ pronto.
 
-**3. Comparação com o planejamento local**
-A comparação mostra que o planejamento em nuvem tende a ser muito mais rápido do que o local. Em alguns testes, o plano em nuvem ficou pronto em poucos minutos, enquanto o modo tradicional demorou muito mais, tanto para planejar quanto para concluir a implementação.
+**3. ComparaÃ§Ã£o com o planejamento local**
+A comparaÃ§Ã£o mostra que o planejamento em nuvem tende a ser muito mais rÃ¡pido do que o local. Em alguns testes, o plano em nuvem ficou pronto em poucos minutos, enquanto o modo tradicional demorou muito mais, tanto para planejar quanto para concluir a implementaÃ§Ã£o.
 
 **4. Qualidade da estrutura do plano**
 O plano gerado vem dividido de forma mais clara, normalmente incluindo:
 
 * contexto do projeto;
-* o que já existe;
+* o que jÃ¡ existe;
 * abordagem proposta;
 * arquivos a criar;
 * arquivos a modificar;
-* etapas de validação.
+* etapas de validaÃ§Ã£o.
 
-**5. Revisão e feedback**
-Depois que o plano fica pronto, ele pode ser revisado em uma interface web mais amigável. O usuário pode adicionar comentários em pontos específicos, reagir a trechos e pedir ajustes antes de aprovar a versão final.
+**5. RevisÃ£o e feedback**
+Depois que o plano fica pronto, ele pode ser revisado em uma interface web mais amigÃ¡vel. O usuÃ¡rio pode adicionar comentÃ¡rios em pontos especÃ­ficos, reagir a trechos e pedir ajustes antes de aprovar a versÃ£o final.
 
-**6. Aprovação e retorno ao terminal**
-Após a aprovação, o plano pode ser enviado de volta para o terminal, onde a implementação continua com base naquela estrutura já validada.
+**6. AprovaÃ§Ã£o e retorno ao terminal**
+ApÃ³s a aprovaÃ§Ã£o, o plano pode ser enviado de volta para o terminal, onde a implementaÃ§Ã£o continua com base naquela estrutura jÃ¡ validada.
 
-**7. Restrição de uso**
-Esse modo funciona no **CLI/terminal**. Ele não oferece a mesma experiência quando usado fora desse fluxo, como em outros ambientes que não executam o recurso diretamente pelo terminal.
+**7. RestriÃ§Ã£o de uso**
+Esse modo funciona no **CLI/terminal**. Ele nÃ£o oferece a mesma experiÃªncia quando usado fora desse fluxo, como em outros ambientes que nÃ£o executam o recurso diretamente pelo terminal.
 
-**8. Requisito técnico do projeto**
-Para funcionar bem, o projeto precisa estar ligado a um repositório Git. Isso é necessário para que o ambiente em nuvem consiga acessar o conteúdo do projeto e montar um planejamento realmente contextualizado.
+**8. Requisito tÃ©cnico do projeto**
+Para funcionar bem, o projeto precisa estar ligado a um repositÃ³rio Git. Isso Ã© necessÃ¡rio para que o ambiente em nuvem consiga acessar o conteÃºdo do projeto e montar um planejamento realmente contextualizado.
 
 **9. Uso de recursos auxiliares do projeto**
-Mesmo podendo enxergar o projeto, o sistema nem sempre seleciona automaticamente ferramentas auxiliares ou componentes já existentes. Em alguns casos, é necessário indicar explicitamente quais recursos ele deve usar.
+Mesmo podendo enxergar o projeto, o sistema nem sempre seleciona automaticamente ferramentas auxiliares ou componentes jÃ¡ existentes. Em alguns casos, Ã© necessÃ¡rio indicar explicitamente quais recursos ele deve usar.
 
-**10. Exemplo prático de construção**
-Em um exemplo comparativo de construção de dashboard, os dois modos chegaram a resultados parecidos visualmente, mas o grande diferencial foi o tempo total: o modo em nuvem planejou e executou muito mais rápido.
+**10. Exemplo prÃ¡tico de construÃ§Ã£o**
+Em um exemplo comparativo de construÃ§Ã£o de dashboard, os dois modos chegaram a resultados parecidos visualmente, mas o grande diferencial foi o tempo total: o modo em nuvem planejou e executou muito mais rÃ¡pido.
 
-**11. Questão de custo e tokens**
-Há um indicativo de que esse modo usa mais recursos computacionais no planejamento, mas ainda existe pouca transparência sobre o custo exato. Ou seja, ele parece mais eficiente, porém o consumo real ainda não fica totalmente claro.
+**11. QuestÃ£o de custo e tokens**
+HÃ¡ um indicativo de que esse modo usa mais recursos computacionais no planejamento, mas ainda existe pouca transparÃªncia sobre o custo exato. Ou seja, ele parece mais eficiente, porÃ©m o consumo real ainda nÃ£o fica totalmente claro.
 
-**12. Dependência de plano pago**
-Também é sugerido que esse recurso depende de um tipo de assinatura mais avançada, e que não funciona da mesma forma em todos os modelos de cobrança.
+**12. DependÃªncia de plano pago**
+TambÃ©m Ã© sugerido que esse recurso depende de um tipo de assinatura mais avanÃ§ada, e que nÃ£o funciona da mesma forma em todos os modelos de cobranÃ§a.
 
 **13. Como funciona internamente**
-A explicação técnica sugere que o planejamento em nuvem usa:
+A explicaÃ§Ã£o tÃ©cnica sugere que o planejamento em nuvem usa:
 
 * um modelo mais forte;
-* múltiplos agentes trabalhando em paralelo;
-* uma abordagem mais profunda de exploração e crítica do plano.
+* mÃºltiplos agentes trabalhando em paralelo;
+* uma abordagem mais profunda de exploraÃ§Ã£o e crÃ­tica do plano.
 
 Isso contrasta com o modo local, que tende a usar uma abordagem mais linear e simples.
 
-**14. Diferença entre modos**
+**14. DiferenÃ§a entre modos**
 De forma resumida:
 
-* **modo local**: planejamento mais linear, dentro da sessão local;
-* **modo em nuvem**: planejamento com mais poder computacional, mais estrutura e melhor revisão.
+* **modo local**: planejamento mais linear, dentro da sessÃ£o local;
+* **modo em nuvem**: planejamento com mais poder computacional, mais estrutura e melhor revisÃ£o.
 
-**15. Limitações e pontos em aberto**
-Apesar dos benefícios, ainda existem algumas limitações:
+**15. LimitaÃ§Ãµes e pontos em aberto**
+Apesar dos benefÃ­cios, ainda existem algumas limitaÃ§Ãµes:
 
-* falhas ocasionais de autenticação;
+* falhas ocasionais de autenticaÃ§Ã£o;
 * falta de clareza sobre consumo de recursos;
-* pouca transparência sobre como os agentes paralelos se coordenam;
+* pouca transparÃªncia sobre como os agentes paralelos se coordenam;
 *
 
 ---
 
-**INEMA** · 2026-04-06
+**ARCKHÉ** Â· 2026-04-06
 
 https://chatgpt.com/c/69d43700-8050-8333-afba-14f3dcb525a5

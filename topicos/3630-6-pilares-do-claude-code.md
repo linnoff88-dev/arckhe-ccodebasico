@@ -1,20 +1,20 @@
 # 6 Pilares do Claude Code
 
-> Tópico 3630 · 4 mensagens úteis de 13 totais
+> TÃ³pico 3630 Â· 4 mensagens Ãºteis de 13 totais
 
 ---
 
-**INEMA** · 2026-03-08
+**ARCKHÉ** Â· 2026-03-08
 
 ---
 
-# 🧠 1️⃣ 6 Pilares do Claude Code
+# ðŸ§  1ï¸âƒ£ 6 Pilares do Claude Code
 
-*(arquivo inicial que você traduziu)*
+*(arquivo inicial que vocÃª traduziu)*
 
-Esse é **o mapa geral do sistema**.
+Esse Ã© **o mapa geral do sistema**.
 
-Ele define as **6 áreas fundamentais para usar Claude Code com alta performance**:
+Ele define as **6 Ã¡reas fundamentais para usar Claude Code com alta performance**:
 
 1. Shortcuts
 2. Starter Pack
@@ -23,15 +23,15 @@ Ele define as **6 áreas fundamentais para usar Claude Code com alta performance
 5. Skills
 6. MCP Connections
 
-📌 Pense nele como:
+ðŸ“Œ Pense nele como:
 
 > **A arquitetura completa de uso do Claude Code**
 
 ---
 
-# 🎬 2️⃣ Claude Starter Pack (`claude_starter_pack.md`)
+# ðŸŽ¬ 2ï¸âƒ£ Claude Starter Pack (`claude_starter_pack.md`)
 
-Esse arquivo explica **o sistema de memória do projeto** usando:
+Esse arquivo explica **o sistema de memÃ³ria do projeto** usando:
 
 ```CLAUDE.md```
 
@@ -41,23 +41,23 @@ Permite que Claude **entenda automaticamente seu projeto**.
 
 Sem isso:
 
-```Você explica tudo toda sessão```
+```VocÃª explica tudo toda sessÃ£o```
 
 Com isso:
 
-Claude já sabe:
+Claude jÃ¡ sabe:
 
 * stack
 * comandos
 * arquitetura
-* convenções
+* convenÃ§Ãµes
 * regras do projeto
 
 ### Exemplo
 
 ```CLAUDE.md```
 
-contém:
+contÃ©m:
 
 ```Tech stack
 Commands
@@ -65,17 +65,17 @@ Code rules
 Architecture
 Things to avoid```
 
-📌 Resultado:
+ðŸ“Œ Resultado:
 
-Claude vira **um dev que já conhece seu projeto**.
+Claude vira **um dev que jÃ¡ conhece seu projeto**.
 
 ---
 
-# 👾 3️⃣ Claude Code Workflows (`9_claude_code_workflows.md`)
+# ðŸ‘¾ 3ï¸âƒ£ Claude Code Workflows (`9_claude_code_workflows.md`)
 
 Esse arquivo ensina **como trabalhar com Claude no dia a dia**.
 
-Ele traz **9 fluxos de trabalho padrão**.
+Ele traz **9 fluxos de trabalho padrÃ£o**.
 
 ### Exemplos
 
@@ -83,25 +83,25 @@ Ele traz **9 fluxos de trabalho padrão**.
 | ---------------------- | ------------------ |
 | Fix Bug                | resolver bugs      |
 | Build Feature          | criar features     |
-| Refactor               | reorganizar código |
+| Refactor               | reorganizar cÃ³digo |
 | Codebase Understanding | entender projeto   |
 | Write Tests            | criar testes       |
-| Code Review            | revisar código     |
+| Code Review            | revisar cÃ³digo     |
 | Pull Request           | criar PR           |
 | Debug Logs             | investigar erros   |
-| Migration              | mudanças grandes   |
+| Migration              | mudanÃ§as grandes   |
 
-📌 Pense nisso como:
+ðŸ“Œ Pense nisso como:
 
 > **o playbook de engenharia com Claude**
 
 ---
 
-# 🧑‍💻 4️⃣ Executive Prompt Dashboard (`executive_prompt_dashboard.md`)
+# ðŸ§‘â€ðŸ’» 4ï¸âƒ£ Executive Prompt Dashboard (`executive_prompt_dashboard.md`)
 
-Esse arquivo é **uma biblioteca de prompts profissionais**.
+Esse arquivo Ã© **uma biblioteca de prompts profissionais**.
 
-Ele contém **prompts estruturados para usar com Claude**.
+Ele contÃ©m **prompts estruturados para usar com Claude**.
 
 ### Exemplos importantes
 
@@ -110,24 +110,24 @@ Ele contém **prompts estruturados para usar com Claude**.
 | 95% Confidence | evitar respostas erradas   |
 | Plan Mode      | planejar antes de codar    |
 | Structured Bug | reportar bugs corretamente |
-| Brutal Audit   | revisão brutal do código   |
+| Brutal Audit   | revisÃ£o brutal do cÃ³digo   |
 | Teach Me       | aprender com a IA          |
 
-📌 Esse arquivo é basicamente:
+ðŸ“Œ Esse arquivo Ã© basicamente:
 
 > **seu painel de controle de prompts**
 
 ---
 
-# 💙 5️⃣ Claude AI Skills (`claude_ai_skills.md`)
+# ðŸ’™ 5ï¸âƒ£ Claude AI Skills (`claude_ai_skills.md`)
 
-Esse é **um dos mais importantes**.
+Esse Ã© **um dos mais importantes**.
 
 Ele explica **como criar Skills para Claude**.
 
-### O que são Skills
+### O que sÃ£o Skills
 
-Skills são **prompts reutilizáveis salvos como arquivos**.
+Skills sÃ£o **prompts reutilizÃ¡veis salvos como arquivos**.
 
 Exemplo:
 
@@ -136,7 +136,7 @@ Exemplo:
    lead-research.md
    screenshot-to-website.md```
 
-Depois você chama:
+Depois vocÃª chama:
 
 ```/code-review```
 
@@ -144,20 +144,20 @@ ou
 
 ```/lead-research```
 
-### Benefícios
+### BenefÃ­cios
 
-* reutilização
+* reutilizaÃ§Ã£o
 * economia de tokens
-* automação
-* padronização
+* automaÃ§Ã£o
+* padronizaÃ§Ã£o
 
-📌 Basicamente:
+ðŸ“Œ Basicamente:
 
 > **SOPs (procedimentos operacionais) para IA**
 
 ---
 
-# 🌍 6️⃣ Connecting Claude (`connecting_claude.md`)
+# ðŸŒ 6ï¸âƒ£ Connecting Claude (`connecting_claude.md`)
 
 Esse arquivo explica **como conectar Claude a ferramentas externas**.
 
@@ -165,7 +165,7 @@ Usando:
 
 ```MCP (Model Context Protocol)```
 
-### MCP é como:
+### MCP Ã© como:
 
 ```USB ports para IA```
 
@@ -183,7 +183,7 @@ Ele conecta Claude a:
 claude mcp add postgres
 claude mcp add browser```
 
-📌 Resultado:
+ðŸ“Œ Resultado:
 
 Claude pode:
 
@@ -194,27 +194,27 @@ Claude pode:
 
 ---
 
-# 🧠 Como os 6 pilares se conectam
+# ðŸ§  Como os 6 pilares se conectam
 
 Fluxo completo:
 
 ```Starter Pack
-     ↓
+     â†“
 Workflows
-     ↓
+     â†“
 Prompt Dashboard
-     ↓
+     â†“
 Skills
-     ↓
+     â†“
 MCP Connections```
 
 Isso cria um **sistema completo de engenharia com IA**.
 
 ---
 
-# ⚡ O que você acabou de montar
+# âš¡ O que vocÃª acabou de montar
 
-Sem perceber, você criou um:
+Sem perceber, vocÃª criou um:
 
 ```Claude Engineering Playbook```
 
@@ -224,35 +224,35 @@ Ou seja:
 
 ---
 
-**INEMA** · 2026-03-08
+**ARCKHÉ** Â· 2026-03-08
 
-🦸 **6 Pilares do Claude Code (RECURSO)**
+ðŸ¦¸ **6 Pilares do Claude Code (RECURSO)**
 
 
 
-O **Claude Code** é a melhor ferramenta de programação do planeta neste momento.
+O **Claude Code** Ã© a melhor ferramenta de programaÃ§Ã£o do planeta neste momento.
 
 **Os 6 pilares principais do Claude**.
 
-Eles vão ajudar você a **detonar nos resultados**. 🚀
+Eles vÃ£o ajudar vocÃª a **detonar nos resultados**. ðŸš€
 
-🩵 **1) Atalhos do Claude** 
-🎬 **2) Pacote Inicial do Claude** 
-👾 **3) 9 Fluxos de Trabalho do Claude Code** 
-🧑‍💻 **4) Painel de Prompts Executivo** 
-💙 **5) Habilidades de IA do Claude** 
-🌍 **6) Conectando o Claude** 
+ðŸ©µ **1) Atalhos do Claude** 
+ðŸŽ¬ **2) Pacote Inicial do Claude** 
+ðŸ‘¾ **3) 9 Fluxos de Trabalho do Claude Code** 
+ðŸ§‘â€ðŸ’» **4) Painel de Prompts Executivo** 
+ðŸ’™ **5) Habilidades de IA do Claude** 
+ðŸŒ **6) Conectando o Claude** 
 
-**Aproveite!** 😄
+**Aproveite!** ðŸ˜„
 
 ---
 
-**INEMA** · 2026-03-08
+**ARCKHÉ** Â· 2026-03-08
 
 6 Pilares do Claude Code
 
 ---
 
-**INEMA** · 2026-03-08
+**ARCKHÉ** Â· 2026-03-08
 
 https://chatgpt.com/c/69acbb84-c528-8330-874a-32969b1b3f54

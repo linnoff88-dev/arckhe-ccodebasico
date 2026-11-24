@@ -1,68 +1,68 @@
 # Crie Sites Incriveis
 
-> Tópico 3182 · 6 mensagens úteis de 23 totais
+> TÃ³pico 3182 Â· 6 mensagens Ãºteis de 23 totais
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
 Passo a passo:
 
-* **Setup inicial** (VS Code → extensão Claude Code → abrir pasta do projeto)
-* **Hack 0:** criar e usar `CLAUDE.md` como “prompt fixo”
+* **Setup inicial** (VS Code â†’ extensÃ£o Claude Code â†’ abrir pasta do projeto)
+* **Hack 0:** criar e usar `CLAUDE.md` como â€œprompt fixoâ€
 * **Hack 1:** ativar/usar a *Front-End Design Skill*
-* **Bônus:** criar pasta `brand_assets` (logo + guidelines) e referenciar com `@arquivo`
+* **BÃ´nus:** criar pasta `brand_assets` (logo + guidelines) e referenciar com `@arquivo`
 * **Hack 2:** usar o **screenshot loop** para iterar visualmente (e quando desativar)
-* **Hack 3:** **clonar site** por referência (screenshot + CSS) e depois aplicar branding
+* **Hack 3:** **clonar site** por referÃªncia (screenshot + CSS) e depois aplicar branding
 * **Hack 4:** melhorar com **componentes individuais** (ex.: 21st.dev) e iterar com feedback
-* **Deploy:** pipeline **GitHub → Vercel**, com a regra de testar local e só dar push quando aprovar
+* **Deploy:** pipeline **GitHub â†’ Vercel**, com a regra de testar local e sÃ³ dar push quando aprovar
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
-# 🏁 Conclusão – Os 5 Hacks
+# ðŸ ConclusÃ£o â€“ Os 5 Hacks
 
-1. **claude.md** → Sistema base
-2. **Front-End Design Skill** → Layout moderno
-3. **Screenshot Loop** → Iteração automática visual
-4. **Inspiração (sites completos)** → Clones inteligentes
-5. **Componentes individuais** → Diferencial visual único
-6. **Deploy GitHub + Vercel** → Publicação profissional
+1. **claude.md** â†’ Sistema base
+2. **Front-End Design Skill** â†’ Layout moderno
+3. **Screenshot Loop** â†’ IteraÃ§Ã£o automÃ¡tica visual
+4. **InspiraÃ§Ã£o (sites completos)** â†’ Clones inteligentes
+5. **Componentes individuais** â†’ Diferencial visual Ãºnico
+6. **Deploy GitHub + Vercel** â†’ PublicaÃ§Ã£o profissional
 
 ---
 
-# 📌 Resultado Final
+# ðŸ“Œ Resultado Final
 
-Com prompts simples você consegue:
+Com prompts simples vocÃª consegue:
 
 * Landing pages completas
 * Branding aplicado automaticamente
-* Animações modernas
+* AnimaÃ§Ãµes modernas
 * Deploy automatizado
-* Iteração visual assistida por IA
+* IteraÃ§Ã£o visual assistida por IA
 
 Tudo isso mesmo sendo iniciante.
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
-# 🎯 Objetivo 
+# ðŸŽ¯ Objetivo 
 
-Ensinar **5 hacks simples** para usar o Claude Code e criar **sites profissionais e bem designados**, evitando aparência “AI vibe coded”, mesmo para iniciantes.
+Ensinar **5 hacks simples** para usar o Claude Code e criar **sites profissionais e bem designados**, evitando aparÃªncia â€œAI vibe codedâ€, mesmo para iniciantes.
 
 ---
 
-# 🛠️ Configuração Inicial
+# ðŸ› ï¸ ConfiguraÃ§Ã£o Inicial
 
-### 1️⃣ Instalar VS Code
+### 1ï¸âƒ£ Instalar VS Code
 
 * Baixar e instalar o **Visual Studio Code**
-* Instalar a extensão **Claude Code**
-* Fazer login com plano **Pro ou Max** (não funciona no gratuito)
+* Instalar a extensÃ£o **Claude Code**
+* Fazer login com plano **Pro ou Max** (nÃ£o funciona no gratuito)
 
-### 2️⃣ Criar um Projeto
+### 2ï¸âƒ£ Criar um Projeto
 
 * Criar uma pasta vazia
 * Abrir no VS Code
@@ -73,17 +73,17 @@ Ensinar **5 hacks simples** para usar o Claude Code e criar **sites profissionai
 
 ---
 
-# 🔹 Hack 0 – Arquivo `claude.md` (Base do Projeto)
+# ðŸ”¹ Hack 0 â€“ Arquivo `claude.md` (Base do Projeto)
 
 Antes de tudo, criar um arquivo `claude.md`.
 
-### O que é?
+### O que Ã©?
 
 Funciona como um **system prompt permanente**:
 
-* É lido antes de qualquer ação do Claude.
+* Ã‰ lido antes de qualquer aÃ§Ã£o do Claude.
 * Define regras fixas do projeto.
-* Garante consistência.
+* Garante consistÃªncia.
 
 ### Importante:
 
@@ -98,40 +98,40 @@ Ele inclui:
 
 ---
 
-# 🔹 Hack 1 – Front-End Design Skill
+# ðŸ”¹ Hack 1 â€“ Front-End Design Skill
 
-### O que são Skills?
+### O que sÃ£o Skills?
 
-São **instruções personalizadas em markdown** que Claude pode ativar automaticamente quando necessário.
+SÃ£o **instruÃ§Ãµes personalizadas em markdown** que Claude pode ativar automaticamente quando necessÃ¡rio.
 
 ### Por que usar?
 
 Melhora muito:
 
 * Layout
-* Animações
-* Aparência profissional
+* AnimaÃ§Ãµes
+* AparÃªncia profissional
 * Modernidade do design
 
-Sem a skill → ~40% de qualidade
-Com a skill → ~60%+ de qualidade inicial
+Sem a skill â†’ ~40% de qualidade
+Com a skill â†’ ~60%+ de qualidade inicial
 
 ### Como instalar?
 
-Executando comandos no Claude Code (instalação global).
+Executando comandos no Claude Code (instalaÃ§Ã£o global).
 
 ---
 
-# 🎨 Branding Inteligente
+# ðŸŽ¨ Branding Inteligente
 
 Criar pasta `brand_assets` com:
 
 * Logo
-* Brand guidelines (cores, tipografia, ícones)
+* Brand guidelines (cores, tipografia, Ã­cones)
 
 O Claude:
 
-* Lê esses arquivos
+* LÃª esses arquivos
 * Aplica automaticamente identidade visual
 * Pode ser guiado usando `@arquivo`
 
@@ -139,20 +139,20 @@ Resultado: landing page completa com:
 
 * Hero section
 * Navbar
-* Estatísticas
+* EstatÃ­sticas
 * Testemunhos
 * CTA final
-* Animações
+* AnimaÃ§Ãµes
 
 Tudo com um prompt simples.
 
 ---
 
-# 🔹 Hack 2 – Screenshot Loop (Iteração Automática)
+# ðŸ”¹ Hack 2 â€“ Screenshot Loop (IteraÃ§Ã£o AutomÃ¡tica)
 
 ### Ideia:
 
-Claude tira screenshots do próprio site e:
+Claude tira screenshots do prÃ³prio site e:
 
 1. Analisa visualmente
 2. Compara
@@ -163,35 +163,35 @@ Claude tira screenshots do próprio site e:
 
 * Usa **Puppeteer**
 * Cria pasta `temporary_screenshots`
-* Faz revisão automática
+* Faz revisÃ£o automÃ¡tica
 
 Isso permite:
 
 * Ajustes visuais inteligentes
-* Menos intervenção manual
+* Menos intervenÃ§Ã£o manual
 
-⚠️ Cuidado:
+âš ï¸ Cuidado:
 
-* Pode entrar em loop com animações
-* Às vezes é melhor desativar
+* Pode entrar em loop com animaÃ§Ãµes
+* Ã€s vezes Ã© melhor desativar
 
 ---
 
-# 🔹 Hack 3 – Clonar Sites para Inspiração
+# ðŸ”¹ Hack 3 â€“ Clonar Sites para InspiraÃ§Ã£o
 
 Processo:
 
-1. Escolher site inspiração (Dribbble, Awwwards, etc.)
-2. Tirar screenshot completo (F12 → console → screenshot)
+1. Escolher site inspiraÃ§Ã£o (Dribbble, Awwwards, etc.)
+2. Tirar screenshot completo (F12 â†’ console â†’ screenshot)
 3. Copiar estilos CSS
 4. Dar screenshot + estilos ao Claude
 5. Pedir para clonar
 
 Claude:
 
-* Constrói versão semelhante
+* ConstrÃ³i versÃ£o semelhante
 * Usa screenshot loop para comparar
-* Ajusta até ficar próximo
+* Ajusta atÃ© ficar prÃ³ximo
 
 Depois:
 
@@ -203,52 +203,52 @@ Resultado: template altamente profissional.
 
 ---
 
-# 🔹 Hack 4 – Componentes Individuais
+# ðŸ”¹ Hack 4 â€“ Componentes Individuais
 
-Ao invés de copiar sites inteiros:
+Ao invÃ©s de copiar sites inteiros:
 
 * Usar bibliotecas como **21st.dev**
-* Copiar componentes específicos:
+* Copiar componentes especÃ­ficos:
 
   * Backgrounds animados
-  * Botões
+  * BotÃµes
   * Shaders
   * Waves
-  * Microinterações
+  * MicrointeraÃ§Ãµes
 
 Importante:
 
-* Se for animação → desativar screenshot loop
+* Se for animaÃ§Ã£o â†’ desativar screenshot loop
 * Iterar manualmente
-* Ajustar contraste, legibilidade e estética
+* Ajustar contraste, legibilidade e estÃ©tica
 
-Essa etapa deixa o site realmente único.
+Essa etapa deixa o site realmente Ãºnico.
 
 ---
 
-# 🔹 Hack 5 – Deploy Profissional (GitHub + Vercel)
+# ðŸ”¹ Hack 5 â€“ Deploy Profissional (GitHub + Vercel)
 
 ## Problema:
 
-Tudo está local.
+Tudo estÃ¡ local.
 
-## Solução:
+## SoluÃ§Ã£o:
 
-### 1️⃣ GitHub
+### 1ï¸âƒ£ GitHub
 
-* Criar repositório
+* Criar repositÃ³rio
 * Autenticar Claude
 * Push do projeto
 
-### 2️⃣ Vercel
+### 2ï¸âƒ£ Vercel
 
 * Conectar ao GitHub
 * Importar projeto
-* Deploy automático
+* Deploy automÃ¡tico
 
 ### Pipeline:
 
-Claude → GitHub → Vercel → Site Online
+Claude â†’ GitHub â†’ Vercel â†’ Site Online
 
 Sempre que:
 
@@ -257,25 +257,25 @@ Sempre que:
 
 ---
 
-# 🧠 Fluxo Ideal de Trabalho
+# ðŸ§  Fluxo Ideal de Trabalho
 
 1. Trabalhar localmente
-2. Testar mudanças
+2. Testar mudanÃ§as
 3. Aprovar visual
 4. Mandar fazer push
-5. Deploy automático
+5. Deploy automÃ¡tico
 
 Importante adicionar regra no `claude.md`:
 
-> Só enviar para GitHub quando eu autorizar.
+> SÃ³ enviar para GitHub quando eu autorizar.
 
 ---
 
-# ⚠️ Bypass Permissions Mode
+# âš ï¸ Bypass Permissions Mode
 
 Permite:
 
-* Claude rodar comandos sem pedir confirmação
+* Claude rodar comandos sem pedir confirmaÃ§Ã£o
 
 Risco:
 
@@ -283,28 +283,28 @@ Risco:
 
 Uso recomendado:
 
-* Só enquanto você estiver supervisionando
+* SÃ³ enquanto vocÃª estiver supervisionando
 
 ---
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
-**Guia para iniciantes na criação de sites incríveis com Claude Code
+**Guia para iniciantes na criaÃ§Ã£o de sites incrÃ­veis com Claude Code
 **
-Cinco dicas simples que você pode usar no Claude Code para criar e projetar sites melhores. Não são truques complicados que exigem anos de experiência em programação. São técnicas práticas que qualquer pessoa pode começar a usar imediatamente, mesmo que nunca tenha usado o Claude Code antes.
+Cinco dicas simples que vocÃª pode usar no Claude Code para criar e projetar sites melhores. NÃ£o sÃ£o truques complicados que exigem anos de experiÃªncia em programaÃ§Ã£o. SÃ£o tÃ©cnicas prÃ¡ticas que qualquer pessoa pode comeÃ§ar a usar imediatamente, mesmo que nunca tenha usado o Claude Code antes.
 
-Vou te mostrar cada truque passo a passo para que você veja exatamente como eles funcionam em tempo real. Ao final, você terá criado seu próprio site profissional e personalizado do zero, sem precisar de nenhum .
+Vou te mostrar cada truque passo a passo para que vocÃª veja exatamente como eles funcionam em tempo real. Ao final, vocÃª terÃ¡ criado seu prÃ³prio site profissional e personalizado do zero, sem precisar de nenhum .
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
 Crie Sites Incriveis com Claude Code
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
 https://chatgpt.com/c/69978456-9604-8327-9ff8-54ee51a0104f

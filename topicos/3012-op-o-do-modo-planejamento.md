@@ -1,15 +1,15 @@
-# Opção do Modo Planejamento
+# OpÃ§Ã£o do Modo Planejamento
 
-> Tópico 3012 · 1 mensagens úteis de 6 totais
+> TÃ³pico 3012 Â· 1 mensagens Ãºteis de 6 totais
 
 ---
 
-**INEMA** · 2026-02-13
+**ARCKHÉ** Â· 2026-02-13
 
 Claude has written up a plan and is ready to execute. Would you like to 
   proceed? 
 
-  ❯ 1. Yes, clear context and bypass permissions 
+  â¯ 1. Yes, clear context and bypass permissions 
     2. Yes, and bypass permissions 
     3. Yes, manually approve edits 
     4. Type here to tell Claude what to change 
@@ -17,44 +17,44 @@ Claude has written up a plan and is ready to execute. Would you like to
 
 
  claude-code-guide(Explain plan mode options) 
- ⎿
+ âŽ¿
 
- As 4 opções ao aprovar um plano: 
+ As 4 opÃ§Ãµes ao aprovar um plano: 
 
  1. Yes, clear context and bypass permissions 
 
- - Limpa o histórico da conversa (libera tokens) 
- - Executa tudo automaticamente sem pedir permissão para cada arquivo/comando 
- - Melhor para: planos grandes onde você confia no resultado 
+ - Limpa o histÃ³rico da conversa (libera tokens) 
+ - Executa tudo automaticamente sem pedir permissÃ£o para cada arquivo/comando 
+ - Melhor para: planos grandes onde vocÃª confia no resultado 
 
  2. Yes, and bypass permissions 
 
- - Mantém o histórico da conversa 
- - Executa tudo automaticamente sem pedir permissão 
+ - MantÃ©m o histÃ³rico da conversa 
+ - Executa tudo automaticamente sem pedir permissÃ£o 
  - Melhor para: quando quer velocidade mas pode precisar referenciar a conversa anterior 
 
  3. Yes, manually approve edits 
 
- - Mantém o histórico 
- - Pede sua aprovação antes de cada edição de arquivo e cada comando 
- - Melhor para: quando quer revisar cada mudança antes de ser aplicada 
+ - MantÃ©m o histÃ³rico 
+ - Pede sua aprovaÃ§Ã£o antes de cada ediÃ§Ã£o de arquivo e cada comando 
+ - Melhor para: quando quer revisar cada mudanÃ§a antes de ser aplicada 
 
  4. Type here to tell Claude what to change 
 
- - Não aprova o plano - permite dar feedback 
- - Você escreve o que quer mudar e o Claude revisa o plano 
+ - NÃ£o aprova o plano - permite dar feedback 
+ - VocÃª escreve o que quer mudar e o Claude revisa o plano 
  - Melhor para: quando o plano precisa de ajustes 
 
- Resumo rápido: 
- ┌───────┬──────────────────┬───────────┐ 
- │ Opção │    Velocidade    │ Segurança │ 
- ├───────┼──────────────────┼───────────┤ 
- │ 1     │ Máxima           │ Mínima    │ 
- ├───────┼──────────────────┼───────────┤ 
- │ 2     │ Alta             │ Mínima    │ 
- ├───────┼──────────────────┼───────────┤ 
- │ 3     │ Baixa            │ Máxima    │ 
- ├───────┼──────────────────┼───────────┤ 
- │ 4     │ (volta ao plano) │ (refinar) │ 
- └───────┴──────────────────┴───────────┘ 
- Na prática, a opção 1 é a mais usada para tarefas que você confia, e a 3 quando quer supervisionar cada passo.
+ Resumo rÃ¡pido: 
+ â”Œâ”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¬â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â” 
+ â”‚ OpÃ§Ã£o â”‚    Velocidade    â”‚ SeguranÃ§a â”‚ 
+ â”œâ”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ 
+ â”‚ 1     â”‚ MÃ¡xima           â”‚ MÃ­nima    â”‚ 
+ â”œâ”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ 
+ â”‚ 2     â”‚ Alta             â”‚ MÃ­nima    â”‚ 
+ â”œâ”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ 
+ â”‚ 3     â”‚ Baixa            â”‚ MÃ¡xima    â”‚ 
+ â”œâ”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¤ 
+ â”‚ 4     â”‚ (volta ao plano) â”‚ (refinar) â”‚ 
+ â””â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”´â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”˜ 
+ Na prÃ¡tica, a opÃ§Ã£o 1 Ã© a mais usada para tarefas que vocÃª confia, e a 3 quando quer supervisionar cada passo.

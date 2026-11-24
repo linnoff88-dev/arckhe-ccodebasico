@@ -1,31 +1,31 @@
-# Gestão de Tokens e Contexto
+# GestÃ£o de Tokens e Contexto
 
-> Tópico 5272 · 8 mensagens úteis de 26 totais
+> TÃ³pico 5272 Â· 8 mensagens Ãºteis de 26 totais
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
 https://x.com/DeRonin_/status/2045420155434320270?s=20
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
-# ✅ PASSO A PASSO IDEAL (USO REAL)
+# âœ… PASSO A PASSO IDEAL (USO REAL)
 
-## 🔁 1. Trabalhou um pouco (20–30 msgs ou tarefa concluída)
+## ðŸ” 1. Trabalhou um pouco (20â€“30 msgs ou tarefa concluÃ­da)
 
 Quando sentir que:
 
-* já avançou bastante
-* ou a conversa está ficando longa
+* jÃ¡ avanÃ§ou bastante
+* ou a conversa estÃ¡ ficando longa
 
-👉 **pare**
+ðŸ‘‰ **pare**
 
 ---
 
-## 🧠 2. Gere o HANDOFF (o mais importante)
+## ðŸ§  2. Gere o HANDOFF (o mais importante)
 
 Use:
 
@@ -33,26 +33,26 @@ Use:
 
 ou:
 
-`Resuma a sessão com:
+`Resuma a sessÃ£o com:
 - objetivo
 - o que foi feito
-- decisões
+- decisÃµes
 - arquivos importantes
 - o que falta
-- próximo passo`
+- prÃ³ximo passo`
 
-👉 Isso vira sua “memória organizada”
-
----
-
-## 📋 3. Copie esse resultado
-
-* Esse é o **estado do projeto**
-* É o que você NÃO pode perder
+ðŸ‘‰ Isso vira sua â€œmemÃ³ria organizadaâ€
 
 ---
 
-## 🧹 4. Limpe tudo
+## ðŸ“‹ 3. Copie esse resultado
+
+* Esse Ã© o **estado do projeto**
+* Ã‰ o que vocÃª NÃƒO pode perder
+
+---
+
+## ðŸ§¹ 4. Limpe tudo
 
 Use:
 
@@ -60,31 +60,31 @@ Use:
 
 ou abra nova conversa
 
-👉 Agora você está com contexto limpo (economia máxima)
+ðŸ‘‰ Agora vocÃª estÃ¡ com contexto limpo (economia mÃ¡xima)
 
 ---
 
-## 🔄 5. Cole o handoff e continue
+## ðŸ”„ 5. Cole o handoff e continue
 
 `Vamos continuar daqui:
 
 [cole o handoff]
 
-Execute o próximo passo`
+Execute o prÃ³ximo passo`
 
-👉 O trabalho continua sem sujeira
-
----
-
-# 🔥 RESUMO EM 1 LINHA
-
-> Trabalha → gera handoff → copia → /clear → cola → continua
+ðŸ‘‰ O trabalho continua sem sujeira
 
 ---
 
-# ⚡ QUANDO USAR CADA COISA
+# ðŸ”¥ RESUMO EM 1 LINHA
 
-### ✅ Use `/clear`
+> Trabalha â†’ gera handoff â†’ copia â†’ /clear â†’ cola â†’ continua
+
+---
+
+# âš¡ QUANDO USAR CADA COISA
+
+### âœ… Use `/clear`
 
 * sempre que terminar um bloco de trabalho
 * quando conversa ficou longa
@@ -92,27 +92,27 @@ Execute o próximo passo`
 
 ---
 
-### ⚠️ Use `/compact` (raramente)
+### âš ï¸ Use `/compact` (raramente)
 
-* só se quiser continuar sem sair da sessão
+* sÃ³ se quiser continuar sem sair da sessÃ£o
 * e ainda manter parte do contexto
 
-👉 na prática: quase não precisa
+ðŸ‘‰ na prÃ¡tica: quase nÃ£o precisa
 
 ---
 
-# ❌ ERROS COMUNS
+# âŒ ERROS COMUNS
 
-❌ continuar conversa infinita
-❌ corrigir erro sem limpar
-❌ não salvar resumo
-❌ confiar que o modelo “vai lembrar”
+âŒ continuar conversa infinita
+âŒ corrigir erro sem limpar
+âŒ nÃ£o salvar resumo
+âŒ confiar que o modelo â€œvai lembrarâ€
 
 ---
 
-# 🧠 DICA PROFISSIONAL
+# ðŸ§  DICA PROFISSIONAL
 
-Se quiser nível avançado:
+Se quiser nÃ­vel avanÃ§ado:
 
 * salve o handoff em:
 
@@ -120,133 +120,133 @@ Se quiser nível avançado:
   * .md
   * arquivo local
 
-👉 assim você nunca depende da conversa
+ðŸ‘‰ assim vocÃª nunca depende da conversa
 
 ---
 
-# 🚀 FLUXO IDEAL (VISUAL)
+# ðŸš€ FLUXO IDEAL (VISUAL)
 
 `Trabalhar
-   ↓
+   â†“
 Gerar Handoff
-   ↓
+   â†“
 Salvar
-   ↓
+   â†“
 /clear
-   ↓
+   â†“
 Colar
-   ↓
+   â†“
 Continuar`
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
 **Pergunta:**
-Então não preciso comprimir; basta limpar, e você carrega a memória salva depois. É isso?
+EntÃ£o nÃ£o preciso comprimir; basta limpar, e vocÃª carrega a memÃ³ria salva depois. Ã‰ isso?
 
 **Resposta organizada:**
-Exatamente. O comando `/clear` zera o contexto da conversa atual. Na próxima mensagem, os arquivos de memória persistente, como `MEMORY.md` e outros arquivos referenciados, podem ser recarregados para retomar o trabalho com continuidade.
+Exatamente. O comando `/clear` zera o contexto da conversa atual. Na prÃ³xima mensagem, os arquivos de memÃ³ria persistente, como `MEMORY.md` e outros arquivos referenciados, podem ser recarregados para retomar o trabalho com continuidade.
 
-Na prática, isso significa que, se o handoff já foi salvo na memória persistente, **não é obrigatório compactar a sessão antes**.
+Na prÃ¡tica, isso significa que, se o handoff jÃ¡ foi salvo na memÃ³ria persistente, **nÃ£o Ã© obrigatÃ³rio compactar a sessÃ£o antes**.
 
-A compactação só faz sentido quando você quer:
+A compactaÃ§Ã£o sÃ³ faz sentido quando vocÃª quer:
 
-* continuar na mesma sessão,
+* continuar na mesma sessÃ£o,
 * reduzir o contexto,
-* e manter parte do histórico ativo sem começar do zero.
+* e manter parte do histÃ³rico ativo sem comeÃ§ar do zero.
 
-Se a informação importante já foi salva corretamente, **usar `****/clear****` é a opção mais limpa e eficiente**.
+Se a informaÃ§Ã£o importante jÃ¡ foi salva corretamente, **usar `****/clear****` Ã© a opÃ§Ã£o mais limpa e eficiente**.
 
-**Resumo prático:**
+**Resumo prÃ¡tico:**
 
-* **`****/clear****`**: limpa a conversa e recomeça com contexto limpo.
-* **`****/compact****`**: reduz o contexto para continuar na mesma sessão.
-* **Se a memória já foi salva**: prefira **`****/clear****`**.
+* **`****/clear****`**: limpa a conversa e recomeÃ§a com contexto limpo.
+* **`****/compact****`**: reduz o contexto para continuar na mesma sessÃ£o.
+* **Se a memÃ³ria jÃ¡ foi salva**: prefira **`****/clear****`**.
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
-# 🧠 MÉTODO CERTO (SEM PERDER CONTEXTO)
+# ðŸ§  MÃ‰TODO CERTO (SEM PERDER CONTEXTO)
 
-## 🔁 1. Antes de limpar, peça um “handoff inteligente”
+## ðŸ” 1. Antes de limpar, peÃ§a um â€œhandoff inteligenteâ€
 
-Sempre faça isso:
+Sempre faÃ§a isso:
 
-```Resuma tudo que fizemos até agora com:
+```Resuma tudo que fizemos atÃ© agora com:
 - objetivo
-- decisões tomadas
-- o que já foi feito
+- decisÃµes tomadas
+- o que jÃ¡ foi feito
 - o que falta fazer
-- próximos passos claros```
+- prÃ³ximos passos claros```
 
-👉 Isso transforma uma conversa bagunçada em **estado organizado**
+ðŸ‘‰ Isso transforma uma conversa bagunÃ§ada em **estado organizado**
 
 ---
 
-## 📋 2. Copie o resultado (isso é seu “cérebro salvo”)
+## ðŸ“‹ 2. Copie o resultado (isso Ã© seu â€œcÃ©rebro salvoâ€)
 
 Esse resumo vira:
 
 * seu backup
-* sua memória externa
+* sua memÃ³ria externa
 * seu ponto de continuidade
 
 ---
 
-## 🧹 3. Limpe o contexto (ou abra nova conversa)
+## ðŸ§¹ 3. Limpe o contexto (ou abra nova conversa)
 
 Agora sim:
 
 * /clear
   ou
-* nova sessão
+* nova sessÃ£o
 
-👉 Aqui você zera o custo e limpa ruído
+ðŸ‘‰ Aqui vocÃª zera o custo e limpa ruÃ­do
 
 ---
 
-## 🔄 4. Cole o resumo e continue assim:
+## ðŸ”„ 4. Cole o resumo e continue assim:
 
 ```Vamos continuar daqui:
 
 [cole o resumo]
 
-Próximo passo: execute isso```
+PrÃ³ximo passo: execute isso```
 
-👉 O modelo volta exatamente de onde parou, **sem lixo anterior**
+ðŸ‘‰ O modelo volta exatamente de onde parou, **sem lixo anterior**
 
 ---
 
-# 🔥 MELHOR AINDA (NÍVEL AVANÇADO)
+# ðŸ”¥ MELHOR AINDA (NÃVEL AVANÃ‡ADO)
 
-Em vez de só um resumo simples, use este formato:
+Em vez de sÃ³ um resumo simples, use este formato:
 
 ```Crie um handoff estruturado com:
 
 1. Objetivo do projeto
 2. Estado atual
-3. O que já foi concluído
+3. O que jÃ¡ foi concluÃ­do
 4. Arquivos ou dados importantes
-5. Decisões tomadas
+5. DecisÃµes tomadas
 6. Problemas pendentes
-7. Próxima ação recomendada```
+7. PrÃ³xima aÃ§Ã£o recomendada```
 
-👉 Isso deixa o retorno MUITO mais preciso
+ðŸ‘‰ Isso deixa o retorno MUITO mais preciso
 
 ---
 
-# 📁 5. Guarde coisas importantes FORA da conversa
+# ðŸ“ 5. Guarde coisas importantes FORA da conversa
 
-Pra não depender do chat:
+Pra nÃ£o depender do chat:
 
 * checklist
 * plano
-* decisões
+* decisÃµes
 * logs
 
-👉 Pode ser:
+ðŸ‘‰ Pode ser:
 
 * Notion
 * markdown
@@ -254,26 +254,26 @@ Pra não depender do chat:
 
 ---
 
-# ❌ O ERRO QUE VOCÊ NÃO PODE COMETER
+# âŒ O ERRO QUE VOCÃŠ NÃƒO PODE COMETER
 
-Nunca faça isso:
+Nunca faÃ§a isso:
 
 ```limpa e tenta lembrar o que fizemos```
 
-👉 Ele **não lembra** (e vai inventar coisa)
+ðŸ‘‰ Ele **nÃ£o lembra** (e vai inventar coisa)
 
 ---
 
-# ⚡ REGRA DE OURO
+# âš¡ REGRA DE OURO
 
-> **Contexto não é memória — é carga.**
+> **Contexto nÃ£o Ã© memÃ³ria â€” Ã© carga.**
 
-Você não “perde” ao limpar.
-Você **ganha performance**.
+VocÃª nÃ£o â€œperdeâ€ ao limpar.
+VocÃª **ganha performance**.
 
 ---
 
-# 🚀 RESUMO PRÁTICO
+# ðŸš€ RESUMO PRÃTICO
 
 1. Pede resumo estruturado
 2. Copia
@@ -285,56 +285,56 @@ Repete isso sempre.
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
-## 🧠 Regra principal
+## ðŸ§  Regra principal
 
 > **Nunca deixe a conversa crescer demais. Trabalhe em ciclos curtos.**
 
 ---
 
-## ⚙️ ROTINA PRÁTICA (o que fazer sempre)
+## âš™ï¸ ROTINA PRÃTICA (o que fazer sempre)
 
-### 1. Comece TODA sessão assim
+### 1. Comece TODA sessÃ£o assim
 
 Copie e cole:
 
 ```Vamos trabalhar assim:
-1. Primeiro você cria um plano claro
+1. Primeiro vocÃª cria um plano claro
 2. Depois executa passo a passo
 3. Seja direto e objetivo```
 
-👉 Isso evita retrabalho (economiza tokens depois).
+ðŸ‘‰ Isso evita retrabalho (economiza tokens depois).
 
 ---
 
-### 2. Trabalhe em blocos (não conversa infinita)
+### 2. Trabalhe em blocos (nÃ£o conversa infinita)
 
 Use esse fluxo:
 
-**Passo 1 — Planejamento**
+**Passo 1 â€” Planejamento**
 
 ```Explique o plano para fazer [X]```
 
-**Passo 2 — Execução**
+**Passo 2 â€” ExecuÃ§Ã£o**
 
 ```Execute o passo 1 do plano```
 
-**Passo 3 — Continuação**
+**Passo 3 â€” ContinuaÃ§Ã£o**
 
-```Continue para o próximo passo```
+```Continue para o prÃ³ximo passo```
 
-👉 Evite mandar tudo de uma vez.
+ðŸ‘‰ Evite mandar tudo de uma vez.
 
 ---
 
-### 3. Quando chegar em ~20–30 mensagens → RESET
+### 3. Quando chegar em ~20â€“30 mensagens â†’ RESET
 
-Faça isso:
+FaÃ§a isso:
 
-**1. Peça resumo**
+**1. PeÃ§a resumo**
 
-```Resuma tudo que fizemos até agora e o próximo passo```
+```Resuma tudo que fizemos atÃ© agora e o prÃ³ximo passo```
 
 **2. Copie o resumo**
 
@@ -345,68 +345,68 @@ Faça isso:
 ```Vamos continuar a partir daqui:
 [cole o resumo]```
 
-👉 Isso sozinho já corta MUITO custo.
+ðŸ‘‰ Isso sozinho jÃ¡ corta MUITO custo.
 
 ---
 
-### 4. Quando algo der errado → NÃO continue
+### 4. Quando algo der errado â†’ NÃƒO continue
 
-❌ Errado:
+âŒ Errado:
 
-```isso não funcionou, tenta de novo```
+```isso nÃ£o funcionou, tenta de novo```
 
-✅ Certo:
+âœ… Certo:
 
 * Voltar mentalmente
 * Reexplicar direito
 * Ou reiniciar com resumo
 
-👉 Porque erro fica “poluindo” o contexto.
+ðŸ‘‰ Porque erro fica â€œpoluindoâ€ o contexto.
 
 ---
 
-### 5. Use “mini-perguntas” fora do fluxo
+### 5. Use â€œmini-perguntasâ€ fora do fluxo
 
 Em vez de misturar tudo:
 
-❌
+âŒ
 
-```faz isso + aliás me explica tal coisa```
+```faz isso + aliÃ¡s me explica tal coisa```
 
-✅
+âœ…
 
-* Faça pergunta separada
+* FaÃ§a pergunta separada
 * Ou abra outra conversa
 
 ---
 
-### 6. Para tarefas grandes → DIVIDA EM SESSÕES
+### 6. Para tarefas grandes â†’ DIVIDA EM SESSÃ•ES
 
 Exemplo real:
 
-**Sessão 1**
+**SessÃ£o 1**
 
-```Leia isso e faça um resumo```
+```Leia isso e faÃ§a um resumo```
 
-**Sessão 2**
+**SessÃ£o 2**
 
-```Com base nesse resumo, faça um plano```
+```Com base nesse resumo, faÃ§a um plano```
 
-**Sessão 3**
+**SessÃ£o 3**
 
 ```Execute o plano```
 
-👉 Isso é MUITO mais eficiente que tudo em uma conversa.
+ðŸ‘‰ Isso Ã© MUITO mais eficiente que tudo em uma conversa.
 
 ---
 
 ### 7. Use sub-agente (ou simule isso)
 
-Você pode pedir:
+VocÃª pode pedir:
 
-```Faça uma análise separada e me traga só o resultado final```
+```FaÃ§a uma anÃ¡lise separada e me traga sÃ³ o resultado final```
 
-👉 Ele “finge” trabalhar separado → menos poluição.
+ðŸ‘‰ Ele â€œfingeâ€ trabalhar separado â†’ menos poluiÃ§Ã£o.
 
 ---
 
@@ -414,10 +414,10 @@ Você pode pedir:
 
 Antes de mandar:
 
-* Tire formatação desnecessária
+* Tire formataÃ§Ã£o desnecessÃ¡ria
 * Prefira texto puro (Markdown)
 
-👉 PDFs e HTML gastam mais tokens.
+ðŸ‘‰ PDFs e HTML gastam mais tokens.
 
 ---
 
@@ -426,66 +426,66 @@ Antes de mandar:
 Se perceber:
 
 * respostas piores
-* repetição
-* confusão
+* repetiÃ§Ã£o
+* confusÃ£o
 
-👉 **Pare e reinicie**
+ðŸ‘‰ **Pare e reinicie**
 
 ---
 
-## 🚀 RESUMO ULTRA SIMPLES
+## ðŸš€ RESUMO ULTRA SIMPLES
 
-Faça isso sempre:
+FaÃ§a isso sempre:
 
 1. Planeja primeiro
 2. Executa em passos
-3. Reseta a cada ~20–30 mensagens
+3. Reseta a cada ~20â€“30 mensagens
 4. Usa resumo para continuar
-5. Não acumula erro
+5. NÃ£o acumula erro
 6. Divide tarefas grandes
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
 **Resumo executivo**
 
-O material apresenta um conjunto de práticas para reduzir custos e evitar limites de uso no Claude, com foco em gestão de contexto e disciplina operacional. A tese principal é que o desperdício de tokens não acontece apenas pelo tamanho das respostas, mas principalmente pelo acúmulo de histórico, arquivos, ferramentas e instruções que o modelo precisa reler continuamente a cada nova interação.
+O material apresenta um conjunto de prÃ¡ticas para reduzir custos e evitar limites de uso no Claude, com foco em gestÃ£o de contexto e disciplina operacional. A tese principal Ã© que o desperdÃ­cio de tokens nÃ£o acontece apenas pelo tamanho das respostas, mas principalmente pelo acÃºmulo de histÃ³rico, arquivos, ferramentas e instruÃ§Ãµes que o modelo precisa reler continuamente a cada nova interaÃ§Ã£o.
 
-O ponto mais importante é que sessões longas se tornam progressivamente menos eficientes. À medida que o contexto cresce, o Claude passa a gastar mais tokens para revisar conversas antigas e tende a perder qualidade, ficando mais disperso, menos preciso e mais propenso a contradições ou decisões ruins. Por isso, o uso inteligente da ferramenta depende menos de “aproveitar ao máximo” uma janela grande de contexto e mais de saber quando reiniciar, resumir e reorganizar o trabalho.
+O ponto mais importante Ã© que sessÃµes longas se tornam progressivamente menos eficientes. Ã€ medida que o contexto cresce, o Claude passa a gastar mais tokens para revisar conversas antigas e tende a perder qualidade, ficando mais disperso, menos preciso e mais propenso a contradiÃ§Ãµes ou decisÃµes ruins. Por isso, o uso inteligente da ferramenta depende menos de â€œaproveitar ao mÃ¡ximoâ€ uma janela grande de contexto e mais de saber quando reiniciar, resumir e reorganizar o trabalho.
 
-A recomendação central é adotar uma rotina de sessões mais curtas e controladas. Em vez de insistir em uma única conversa por muito tempo, o ideal é resumir o progresso, limpar a sessão e continuar a partir de um handoff bem estruturado. Isso preserva o que importa, elimina tentativas fracassadas e reduz a poluição do contexto. O mesmo princípio vale para tarefas paralelas: sempre que possível, trabalhos de pesquisa, análise ou síntese devem ser delegados a subagentes ou contextos separados, trazendo de volta apenas o resultado consolidado.
+A recomendaÃ§Ã£o central Ã© adotar uma rotina de sessÃµes mais curtas e controladas. Em vez de insistir em uma Ãºnica conversa por muito tempo, o ideal Ã© resumir o progresso, limpar a sessÃ£o e continuar a partir de um handoff bem estruturado. Isso preserva o que importa, elimina tentativas fracassadas e reduz a poluiÃ§Ã£o do contexto. O mesmo princÃ­pio vale para tarefas paralelas: sempre que possÃ­vel, trabalhos de pesquisa, anÃ¡lise ou sÃ­ntese devem ser delegados a subagentes ou contextos separados, trazendo de volta apenas o resultado consolidado.
 
-Outro eixo importante é a redução de carga desnecessária. Arquivos em Markdown tendem a ser mais econômicos do que PDF, HTML ou DOCX; arquivos de instrução devem ser curtos e objetivos; e materiais de apoio, como logs, listas de tarefas e registros de decisão, ajudam a manter continuidade sem depender de uma conversa inflada. Em outras palavras, o modelo funciona melhor quando recebe contexto limpo, organizado e estritamente relevante.
+Outro eixo importante Ã© a reduÃ§Ã£o de carga desnecessÃ¡ria. Arquivos em Markdown tendem a ser mais econÃ´micos do que PDF, HTML ou DOCX; arquivos de instruÃ§Ã£o devem ser curtos e objetivos; e materiais de apoio, como logs, listas de tarefas e registros de decisÃ£o, ajudam a manter continuidade sem depender de uma conversa inflada. Em outras palavras, o modelo funciona melhor quando recebe contexto limpo, organizado e estritamente relevante.
 
-O material também defende o monitoramento ativo do consumo. Entender quais sessões, prompts, arquivos ou comandos estão gerando mais custo permite corrigir hábitos ruins e identificar gargalos. Isso transforma o uso do Claude em um processo mais gerenciável, previsível e estratégico.
+O material tambÃ©m defende o monitoramento ativo do consumo. Entender quais sessÃµes, prompts, arquivos ou comandos estÃ£o gerando mais custo permite corrigir hÃ¡bitos ruins e identificar gargalos. Isso transforma o uso do Claude em um processo mais gerenciÃ¡vel, previsÃ­vel e estratÃ©gico.
 
-Em termos práticos, a mensagem final é que eficiência no Claude não vem de usar o maior contexto possível, mas de operar com clareza, segmentação e disciplina. Sessões bem planejadas, resumos frequentes, divisão por etapas e controle do contexto geram melhor qualidade de resposta, menor custo e maior produtividade ao longo do tempo.
+Em termos prÃ¡ticos, a mensagem final Ã© que eficiÃªncia no Claude nÃ£o vem de usar o maior contexto possÃ­vel, mas de operar com clareza, segmentaÃ§Ã£o e disciplina. SessÃµes bem planejadas, resumos frequentes, divisÃ£o por etapas e controle do contexto geram melhor qualidade de resposta, menor custo e maior produtividade ao longo do tempo.
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
-O assunto central é **como usar o Claude de forma mais econômica e eficiente**, evitando estourar o limite de sessão e desperdiçar tokens.
+O assunto central Ã© **como usar o Claude de forma mais econÃ´mica e eficiente**, evitando estourar o limite de sessÃ£o e desperdiÃ§ar tokens.
 
-A ideia principal é esta: **o custo cresce porque, a cada nova mensagem, o Claude relê todo o histórico da conversa**. Então sessões longas ficam cada vez mais caras e também piores em qualidade. Com o tempo, o modelo começa a se confundir, esquecer coisas, contradizer respostas anteriores e trabalhar de forma menos precisa — o que o autor chama de uma espécie de “apodrecimento de contexto”.
+A ideia principal Ã© esta: **o custo cresce porque, a cada nova mensagem, o Claude relÃª todo o histÃ³rico da conversa**. EntÃ£o sessÃµes longas ficam cada vez mais caras e tambÃ©m piores em qualidade. Com o tempo, o modelo comeÃ§a a se confundir, esquecer coisas, contradizer respostas anteriores e trabalhar de forma menos precisa â€” o que o autor chama de uma espÃ©cie de â€œapodrecimento de contextoâ€.
 
-O resumo das recomendações é:
+O resumo das recomendaÃ§Ãµes Ã©:
 
-* **Controlar o contexto**: tudo que está visível para o Claude consome tokens, inclusive histórico, arquivos lidos, ferramentas, skills e instruções iniciais.
-* **Evitar sessões longas demais**: em vez de empurrar uma conversa até o limite, é melhor reiniciar antes e continuar com um resumo do que já foi feito.
-* **Usar `****/rewind****`, `****/clear****` e resumos manuais**: isso limpa tentativas erradas e reduz poluição no contexto.
-* **Delegar tarefas para subagentes**: pesquisas e resumos podem ser feitos em contextos separados, trazendo de volta só o resultado final.
+* **Controlar o contexto**: tudo que estÃ¡ visÃ­vel para o Claude consome tokens, inclusive histÃ³rico, arquivos lidos, ferramentas, skills e instruÃ§Ãµes iniciais.
+* **Evitar sessÃµes longas demais**: em vez de empurrar uma conversa atÃ© o limite, Ã© melhor reiniciar antes e continuar com um resumo do que jÃ¡ foi feito.
+* **Usar `****/rewind****`, `****/clear****` e resumos manuais**: isso limpa tentativas erradas e reduz poluiÃ§Ã£o no contexto.
+* **Delegar tarefas para subagentes**: pesquisas e resumos podem ser feitos em contextos separados, trazendo de volta sÃ³ o resultado final.
 * **Converter arquivos para Markdown**: formatos como PDF, HTML e DOCX costumam gastar mais tokens do que texto limpo.
-* **Começar em modo de planejamento**: gastar um pouco mais no início para montar um bom plano reduz retrabalho depois.
-* **Manter arquivos de contexto enxutos**, como `claude.md`, e registrar decisões importantes fora da conversa, em arquivos de apoio.
-* **Monitorar para onde os tokens estão indo**: sessões, prompts, arquivos abertos e comandos mais usados podem revelar desperdícios.
-* **Não tratar a janela de 1 milhão de tokens como meta**: ela deve ser vista como margem de segurança, não como algo para preencher.
+* **ComeÃ§ar em modo de planejamento**: gastar um pouco mais no inÃ­cio para montar um bom plano reduz retrabalho depois.
+* **Manter arquivos de contexto enxutos**, como `claude.md`, e registrar decisÃµes importantes fora da conversa, em arquivos de apoio.
+* **Monitorar para onde os tokens estÃ£o indo**: sessÃµes, prompts, arquivos abertos e comandos mais usados podem revelar desperdÃ­cios.
+* **NÃ£o tratar a janela de 1 milhÃ£o de tokens como meta**: ela deve ser vista como margem de seguranÃ§a, nÃ£o como algo para preencher.
 
-A filosofia geral é simples: **ser intencional com o contexto, reiniciar cedo, resumir bem e dividir o trabalho em etapas**. Isso reduz custo, melhora a qualidade das respostas e evita que o Claude fique “cansado” dentro da mesma sessão.
+A filosofia geral Ã© simples: **ser intencional com o contexto, reiniciar cedo, resumir bem e dividir o trabalho em etapas**. Isso reduz custo, melhora a qualidade das respostas e evita que o Claude fique â€œcansadoâ€ dentro da mesma sessÃ£o.
 
 ---
 
-**INEMA** · 2026-04-21
+**ARCKHÉ** Â· 2026-04-21
 
 https://chatgpt.com/c/69e7c01c-aa44-832f-bf5f-23be67bb6692

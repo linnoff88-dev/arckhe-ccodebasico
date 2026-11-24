@@ -1,43 +1,43 @@
 # Assistente Executivo IA
 
-> Tópico 3558 · 3 mensagens úteis de 13 totais
+> TÃ³pico 3558 Â· 3 mensagens Ãºteis de 13 totais
 
 ---
 
-**INEMA** · 2026-03-06
+**ARCKHÉ** Â· 2026-03-06
 
-Esse sistema **se atualiza de três formas principais**: contexto, decisões e memória. Vou explicar de forma simples.
+Esse sistema **se atualiza de trÃªs formas principais**: contexto, decisÃµes e memÃ³ria. Vou explicar de forma simples.
 
 ---
 
-# 1️⃣ Atualização automática (Memória da IA)
+# 1ï¸âƒ£ AtualizaÃ§Ã£o automÃ¡tica (MemÃ³ria da IA)
 
-O Claude Code mantém **memória persistente entre conversas**.
+O Claude Code mantÃ©m **memÃ³ria persistente entre conversas**.
 
 Ou seja, ele aprende:
 
-* suas preferências
-* padrões de trabalho
+* suas preferÃªncias
+* padrÃµes de trabalho
 * estilo de escrita
-* decisões recorrentes
+* decisÃµes recorrentes
 
 Exemplo:
 
-Você diz:
+VocÃª diz:
 
-> “Lembre que eu sempre quero respostas em bullet points.”
+> â€œLembre que eu sempre quero respostas em bullet points.â€
 
 Ele salva isso automaticamente.
 
-Na próxima conversa ele **já aplica isso**.
+Na prÃ³xima conversa ele **jÃ¡ aplica isso**.
 
 ---
 
-# 2️⃣ Atualização manual de contexto
+# 2ï¸âƒ£ AtualizaÃ§Ã£o manual de contexto
 
-Alguns arquivos você atualiza manualmente quando sua realidade muda.
+Alguns arquivos vocÃª atualiza manualmente quando sua realidade muda.
 
-### 📂 `context/current-priorities.md`
+### ðŸ“‚ `context/current-priorities.md`
 
 Atualize quando seu foco mudar.
 
@@ -45,45 +45,45 @@ Exemplo:
 
 ```# Prioridades atuais
 
-1. Lançar novo curso
+1. LanÃ§ar novo curso
 2. Contratar assistente virtual
 3. Automatizar atendimento```
 
 ---
 
-### 📂 `context/goals.md`
+### ðŸ“‚ `context/goals.md`
 
-Atualização **a cada trimestre**.
+AtualizaÃ§Ã£o **a cada trimestre**.
 
 Exemplo:
 
 ```Q2 2026
 
 Meta 1: faturar 200k
-Meta 2: lançar produto X
+Meta 2: lanÃ§ar produto X
 Meta 3: crescer lista de e-mail```
 
 ---
 
-# 3️⃣ Registro de decisões
+# 3ï¸âƒ£ Registro de decisÃµes
 
-Toda decisão importante vai aqui:
+Toda decisÃ£o importante vai aqui:
 
-📂 `decisions/log.md`
+ðŸ“‚ `decisions/log.md`
 
 Exemplo:
 
 ```[2026-03-05]
 
-DECISÃO: usar ClickUp como gestor principal
-RAZÃO: melhor integração com automações
-CONTEXTO: organização da equipe```
+DECISÃƒO: usar ClickUp como gestor principal
+RAZÃƒO: melhor integraÃ§Ã£o com automaÃ§Ãµes
+CONTEXTO: organizaÃ§Ã£o da equipe```
 
-Isso cria **memória estratégica do negócio**.
+Isso cria **memÃ³ria estratÃ©gica do negÃ³cio**.
 
 ---
 
-# 4️⃣ Atualização de projetos
+# 4ï¸âƒ£ AtualizaÃ§Ã£o de projetos
 
 Cada projeto tem uma pasta:
 
@@ -91,73 +91,73 @@ Cada projeto tem uma pasta:
    curso-ia/
    contratacao-va/```
 
-O README dentro do projeto é atualizado conforme o progresso.
+O README dentro do projeto Ã© atualizado conforme o progresso.
 
 ---
 
-# 5️⃣ Skills (automação)
+# 5ï¸âƒ£ Skills (automaÃ§Ã£o)
 
-Quando você percebe algo repetitivo, cria uma **skill**.
+Quando vocÃª percebe algo repetitivo, cria uma **skill**.
 
 Exemplo:
 
 ```.claude/skills/criar-post-linkedin/
 SKILL.md```
 
-Isso vira **automação reutilizável**.
+Isso vira **automaÃ§Ã£o reutilizÃ¡vel**.
 
 ---
 
-# 6️⃣ Resumo de sessões
+# 6ï¸âƒ£ Resumo de sessÃµes
 
-Após trabalhar com a IA, você pode registrar:
+ApÃ³s trabalhar com a IA, vocÃª pode registrar:
 
-📂 `templates/session-summary.md`
+ðŸ“‚ `templates/session-summary.md`
 
 Exemplo:
 
 ```O que foi feito
-Decisões
-Próximos passos```
+DecisÃµes
+PrÃ³ximos passos```
 
 ---
 
-# 📊 Resumo rápido
+# ðŸ“Š Resumo rÃ¡pido
 
-| Atualização       | Como acontece     |
+| AtualizaÃ§Ã£o       | Como acontece     |
 | ----------------- | ----------------- |
-| Memória           | automática        |
+| MemÃ³ria           | automÃ¡tica        |
 | Prioridades       | manual            |
 | Metas trimestrais | manual            |
-| Decisões          | manual            |
+| DecisÃµes          | manual            |
 | Projetos          | manual            |
-| Skills            | quando necessário |
+| Skills            | quando necessÃ¡rio |
 
 ---
 
-💡 **A lógica do sistema é esta:**
+ðŸ’¡ **A lÃ³gica do sistema Ã© esta:**
 
-Memória automática + contexto + decisões =
+MemÃ³ria automÃ¡tica + contexto + decisÃµes =
 **um assistente que fica cada vez mais inteligente.**
 
 ---
 
 ---
 
-**INEMA** · 2026-03-06
+**ARCKHÉ** Â· 2026-03-06
 
 # O que esse prompt faz
 
 Ele instrui o Claude Code a criar um **assistente executivo pessoal estruturado em 3 fases**.
 
-### Fase 1 — Criar a estrutura do projeto
+### Fase 1 â€” Criar a estrutura do projeto
 
-Ele cria um repositório com uma arquitetura organizada para armazenar:
+Ele cria um repositÃ³rio com uma arquitetura organizada para armazenar:
 
-* Contexto sobre você
+* Contexto sobre vocÃª
 * Contexto do seu trabalho
 * Projetos
-* Decisões
+* DecisÃµes
 * Templates
 * Regras de comportamento da IA
 * Habilidades (skills)
@@ -175,7 +175,7 @@ archives/
    rules/
    skills/```
 
-A ideia é transformar isso em um **“segundo cérebro” persistente**.
+A ideia Ã© transformar isso em um **â€œsegundo cÃ©rebroâ€ persistente**.
 
 ---
 
@@ -183,26 +183,26 @@ A ideia é transformar isso em um **“segundo cérebro” persistente**.
 
 ### `context/`
 
-Informações sobre você e seu trabalho.
+InformaÃ§Ãµes sobre vocÃª e seu trabalho.
 
 Arquivos:
 
-* `me.md` → quem você é
-* `work.md` → seu negócio
-* `team.md` → equipe
-* `current-priorities.md` → foco atual
-* `goals.md` → metas trimestrais
+* `me.md` â†’ quem vocÃª Ã©
+* `work.md` â†’ seu negÃ³cio
+* `team.md` â†’ equipe
+* `current-priorities.md` â†’ foco atual
+* `goals.md` â†’ metas trimestrais
 
 ---
 
 ### `projects/`
 
-Cada projeto ativo ganha uma pasta própria com um README.
+Cada projeto ativo ganha uma pasta prÃ³pria com um README.
 
 Exemplo:
 
 ```projects/
-   lançamento-curso/
+   lanÃ§amento-curso/
    hiring-va/
    redesign-site/```
 
@@ -210,7 +210,7 @@ Exemplo:
 
 ### `decisions/log.md`
 
-Registro permanente de decisões importantes.
+Registro permanente de decisÃµes importantes.
 
 Formato:
 
@@ -218,19 +218,19 @@ Formato:
 REASONING: ...
 CONTEXT: ...```
 
-Isso cria **memória estratégica**.
+Isso cria **memÃ³ria estratÃ©gica**.
 
 ---
 
 ### `templates/`
 
-Modelos reutilizáveis.
+Modelos reutilizÃ¡veis.
 
 Exemplo:
 
 `session-summary.md`
 
-Serve para fechar sessões de trabalho com IA.
+Serve para fechar sessÃµes de trabalho com IA.
 
 ---
 
@@ -240,43 +240,43 @@ Regras de comportamento da IA.
 
 Exemplos:
 
-* estilo de comunicação
-* padrões de escrita
-* convenções da empresa
+* estilo de comunicaÃ§Ã£o
+* padrÃµes de escrita
+* convenÃ§Ãµes da empresa
 
 ---
 
 ### `.claude/skills/`
 
-Onde serão criadas **automação de tarefas**.
+Onde serÃ£o criadas **automaÃ§Ã£o de tarefas**.
 
 Exemplos de skills futuras:
 
-* criar post de conteúdo
+* criar post de conteÃºdo
 * planejar semana
-* revisar estratégia
+* revisar estratÃ©gia
 * organizar tarefas
 
 ---
 
-# Fase 2 — Entrevista
+# Fase 2 â€” Entrevista
 
-O Claude faz uma **entrevista com você**.
+O Claude faz uma **entrevista com vocÃª**.
 
 Pergunta sobre:
 
-1. Quem você é
-2. Seu negócio
+1. Quem vocÃª Ã©
+2. Seu negÃ³cio
 3. Sua equipe
 4. Projetos e prioridades
-5. Estilo de comunicação
-6. O que você quer automatizar
+5. Estilo de comunicaÃ§Ã£o
+6. O que vocÃª quer automatizar
 
 Com essas respostas ele personaliza tudo.
 
 ---
 
-# Fase 3 — Construção do “cérebro”
+# Fase 3 â€” ConstruÃ§Ã£o do â€œcÃ©rebroâ€
 
 Ele gera:
 
@@ -285,7 +285,7 @@ Ele gera:
 * estrutura de projetos
 * arquivo principal `CLAUDE.md`
 
-Esse arquivo é o **cérebro do assistente**.
+Esse arquivo Ã© o **cÃ©rebro do assistente**.
 
 ---
 
@@ -293,21 +293,21 @@ Esse arquivo é o **cérebro do assistente**.
 
 Ele diz para a IA:
 
-* quem você é
-* qual é sua prioridade
-* onde está cada informação
-* como usar memória
-* como registrar decisões
+* quem vocÃª Ã©
+* qual Ã© sua prioridade
+* onde estÃ¡ cada informaÃ§Ã£o
+* como usar memÃ³ria
+* como registrar decisÃµes
 * como criar novas skills
 
 ---
 
 # Resultado final
 
-Você passa a ter um **assistente executivo personalizado que:**
+VocÃª passa a ter um **assistente executivo personalizado que:**
 
-* conhece seu negócio
-* lembra decisões
+* conhece seu negÃ³cio
+* lembra decisÃµes
 * entende prioridades
 * organiza projetos
 * aprende com o tempo
@@ -315,10 +315,10 @@ Você passa a ter um **assistente executivo personalizado que:**
 
 Ou seja:
 
-**não é um chatbot genérico — é um sistema operacional pessoal.**
+**nÃ£o Ã© um chatbot genÃ©rico â€” Ã© um sistema operacional pessoal.**
 
 ---
 
-**INEMA** · 2026-03-06
+**ARCKHÉ** Â· 2026-03-06
 
 https://chatgpt.com/c/69aa3a51-92cc-8327-8ad3-0fc486d30e89

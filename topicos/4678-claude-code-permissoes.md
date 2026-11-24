@@ -1,19 +1,19 @@
 # Claude Code - Permissoes
 
-> Tópico 4678 · 5 mensagens úteis de 17 totais
+> TÃ³pico 4678 Â· 5 mensagens Ãºteis de 17 totais
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-# 🧠 🔥 Modo 3 – Hooks (controle total)
+# ðŸ§  ðŸ”¥ Modo 3 â€“ Hooks (controle total)
 
-Aqui você não usa só regras fixas…
-👉 você cria **lógica inteligente** pra decidir o que pode ou não
+Aqui vocÃª nÃ£o usa sÃ³ regras fixasâ€¦
+ðŸ‘‰ vocÃª cria **lÃ³gica inteligente** pra decidir o que pode ou nÃ£o
 
 ---
 
-# 📁 Estrutura
+# ðŸ“ Estrutura
 
 Crie:
 
@@ -21,21 +21,21 @@ Crie:
 
 ---
 
-# 🧾 Exemplo de script (bloqueio inteligente)
+# ðŸ§¾ Exemplo de script (bloqueio inteligente)
 
 ```#!/bin/bash
 
 cmd="$1"
 
-# Bloquear remoção de diretórios
+# Bloquear remoÃ§Ã£o de diretÃ³rios
 if [[ "$cmd" == *"rm -rf"* ]]; then
-  echo "❌ Bloqueado: tentativa de deletar diretório"
+  echo "âŒ Bloqueado: tentativa de deletar diretÃ³rio"
   exit 2
 fi
 
 # Bloquear qualquer rm
 if [[ "$cmd" == rm* ]]; then
-  echo "❌ Bloqueado: comando rm não permitido"
+  echo "âŒ Bloqueado: comando rm nÃ£o permitido"
   exit 2
 fi
 
@@ -44,7 +44,7 @@ exit 0```
 
 ---
 
-# 🔗 Conectar no settings.json
+# ðŸ”— Conectar no settings.json
 
 ```{
   "hooks": {
@@ -64,13 +64,13 @@ exit 0```
 
 ---
 
-# 🔍 Como funciona na prática
+# ðŸ” Como funciona na prÃ¡tica
 
 ### Claude tenta:
 
 ```rm -rf projeto```
 
-👉 Hook intercepta → bloqueia antes de executar
+ðŸ‘‰ Hook intercepta â†’ bloqueia antes de executar
 
 ---
 
@@ -78,107 +78,107 @@ exit 0```
 
 ```ls -la```
 
-👉 Hook deixa passar
+ðŸ‘‰ Hook deixa passar
 
 ---
 
-# 🧠 Por que isso é MUITO poderoso
+# ðŸ§  Por que isso Ã© MUITO poderoso
 
-Você pode fazer coisas que os outros modos não fazem:
+VocÃª pode fazer coisas que os outros modos nÃ£o fazem:
 
 ---
 
-## 🔒 Bloquear só pastas críticas
+## ðŸ”’ Bloquear sÃ³ pastas crÃ­ticas
 
 ```if [[ "$cmd" == *"/etc"* ]]; then
-  echo "❌ Área protegida"
+  echo "âŒ Ãrea protegida"
   exit 2
 fi```
 
 ---
 
-## 👤 Permitir só certos caminhos
+## ðŸ‘¤ Permitir sÃ³ certos caminhos
 
 ```if [[ "$cmd" == *"/meu-projeto"* ]]; then
   exit 0
 else
-  echo "❌ Fora do escopo"
+  echo "âŒ Fora do escopo"
   exit 2
 fi```
 
 ---
 
-## 🧾 Logar tudo
+## ðŸ§¾ Logar tudo
 
 ```echo "$(date) - $cmd" >> logs.txt```
 
 ---
 
-## ⚠️ Bloquear sudo
+## âš ï¸ Bloquear sudo
 
 ```if [[ "$cmd" == *"sudo"* ]]; then
-  echo "❌ sudo proibido"
+  echo "âŒ sudo proibido"
   exit 2
 fi```
 
 ---
 
-# ⚠️ Regra importante
+# âš ï¸ Regra importante
 
-👉 `exit 2` = bloqueia
-👉 `exit 0` = permite
+ðŸ‘‰ `exit 2` = bloqueia
+ðŸ‘‰ `exit 0` = permite
 
 ---
 
-# 🧱 Diferença dos 3 modos
+# ðŸ§± DiferenÃ§a dos 3 modos
 
-| Modo        | Nível          |
+| Modo        | NÃ­vel          |
 | ----------- | -------------- |
-| 1 (deny)    | básico         |
+| 1 (deny)    | bÃ¡sico         |
 | 2 (dontAsk) | seguro         |
 | 3 (hooks)   | controle total |
 
 ---
 
-# 💡 Quando usar hooks
+# ðŸ’¡ Quando usar hooks
 
-Use quando você quer:
+Use quando vocÃª quer:
 
-* regras dinâmicas
-* segurança por contexto
-* proteção avançada de sistema
+* regras dinÃ¢micas
+* seguranÃ§a por contexto
+* proteÃ§Ã£o avanÃ§ada de sistema
 * auditoria (logs)
 
 ---
 
-# 🧾 Resumo direto
+# ðŸ§¾ Resumo direto
 
-Modo 3 = você vira o “firewall” do Claude
+Modo 3 = vocÃª vira o â€œfirewallâ€ do Claude
 
-✔ intercepta tudo
-✔ analisa o comando
-✔ decide permitir ou bloquear
+âœ” intercepta tudo
+âœ” analisa o comando
+âœ” decide permitir ou bloquear
 
 --
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-**Modo 2: Modo de permissão (defaultMode)** 👇
-
----
-
-# 🔒 🧱 Modo 2 – “Travar tudo por padrão”
-
-Aqui a lógica muda completamente:
-
-👉 Em vez de bloquear alguns comandos…
-👉 você **bloqueia TUDO** e só libera o que quiser
+**Modo 2: Modo de permissÃ£o (defaultMode)** ðŸ‘‡
 
 ---
 
-# 📁 Exemplo básico
+# ðŸ”’ ðŸ§± Modo 2 â€“ â€œTravar tudo por padrÃ£oâ€
+
+Aqui a lÃ³gica muda completamente:
+
+ðŸ‘‰ Em vez de bloquear alguns comandosâ€¦
+ðŸ‘‰ vocÃª **bloqueia TUDO** e sÃ³ libera o que quiser
+
+---
+
+# ðŸ“ Exemplo bÃ¡sico
 
 ```{
   "defaultMode": "dontAsk",
@@ -192,31 +192,31 @@ Aqui a lógica muda completamente:
 
 ---
 
-# 🔍 O que isso significa
+# ðŸ” O que isso significa
 
-## 🚫 Tudo bloqueado por padrão:
+## ðŸš« Tudo bloqueado por padrÃ£o:
 
 * `rm`
 * `git`
 * `npm`
 * qualquer comando
 
-## ✅ Só funciona o que está em `allow`:
+## âœ… SÃ³ funciona o que estÃ¡ em `allow`:
 
 * `ls`
 * `cat`
 
 ---
 
-# 💥 Exemplo real
+# ðŸ’¥ Exemplo real
 
 ### Se o Claude tentar:
 
 ```rm -rf projeto```
 
-👉 Resultado:
+ðŸ‘‰ Resultado:
 
-```❌ Bloqueado (não está no allow)```
+```âŒ Bloqueado (nÃ£o estÃ¡ no allow)```
 
 ---
 
@@ -224,9 +224,9 @@ Aqui a lógica muda completamente:
 
 ```git status```
 
-👉 Resultado:
+ðŸ‘‰ Resultado:
 
-```❌ Bloqueado```
+```âŒ Bloqueado```
 
 ---
 
@@ -234,24 +234,24 @@ Aqui a lógica muda completamente:
 
 ```ls -la```
 
-👉 Resultado:
+ðŸ‘‰ Resultado:
 
-```✅ Executa```
+```âœ… Executa```
 
 ---
 
-# 🧠 Diferença do Modo 1 vs Modo 2
+# ðŸ§  DiferenÃ§a do Modo 1 vs Modo 2
 
 | Modo             | Como funciona                      |
 | ---------------- | ---------------------------------- |
-| Modo 1 (deny)    | Bloqueia só o que você lista       |
+| Modo 1 (deny)    | Bloqueia sÃ³ o que vocÃª lista       |
 | Modo 2 (dontAsk) | Bloqueia tudo e libera manualmente |
 
-👉 Modo 2 = MUITO mais seguro
+ðŸ‘‰ Modo 2 = MUITO mais seguro
 
 ---
 
-# 🛡️ Exemplo mais realista (uso prático)
+# ðŸ›¡ï¸ Exemplo mais realista (uso prÃ¡tico)
 
 ```{
   "defaultMode": "dontAsk",
@@ -265,12 +265,12 @@ Aqui a lógica muda completamente:
   }
 }```
 
-👉 Aqui você permite:
+ðŸ‘‰ Aqui vocÃª permite:
 
 * leitura de arquivos
-* inspeção do git
+* inspeÃ§Ã£o do git
 
-👉 Mas NÃO permite:
+ðŸ‘‰ Mas NÃƒO permite:
 
 * deletar
 * modificar
@@ -278,13 +278,13 @@ Aqui a lógica muda completamente:
 
 ---
 
-# ⚠️ Pegadinha importante
+# âš ï¸ Pegadinha importante
 
-Se você esquecer de colocar algo no `allow`:
+Se vocÃª esquecer de colocar algo no `allow`:
 
-👉 o Claude NÃO consegue usar
+ðŸ‘‰ o Claude NÃƒO consegue usar
 
-Isso inclui coisas básicas tipo:
+Isso inclui coisas bÃ¡sicas tipo:
 
 * `pwd`
 * `echo`
@@ -292,23 +292,23 @@ Isso inclui coisas básicas tipo:
 
 ---
 
-# 💡 Resumo direto
+# ðŸ’¡ Resumo direto
 
 Modo 2 (`dontAsk`):
 
-* 🔒 bloqueia tudo por padrão
-* ✅ só roda o que você liberar
-* 🛡️ é o mais seguro possível
+* ðŸ”’ bloqueia tudo por padrÃ£o
+* âœ… sÃ³ roda o que vocÃª liberar
+* ðŸ›¡ï¸ Ã© o mais seguro possÃ­vel
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-**Modo 1 (Regras de permissão)** com um exemplo real e claro 👇
+**Modo 1 (Regras de permissÃ£o)** com um exemplo real e claro ðŸ‘‡
 
 ---
 
-# 🧱 📁 Exemplo completo – `settings.json`
+# ðŸ§± ðŸ“ Exemplo completo â€“ `settings.json`
 
 Crie o arquivo:
 
@@ -334,31 +334,31 @@ E coloque:
 
 ---
 
-# 🔍 O que isso faz na prática
+# ðŸ” O que isso faz na prÃ¡tica
 
-## ✅ Permitido:
+## âœ… Permitido:
 
-* `ls` → listar arquivos
-* `cat` → ler arquivos
+* `ls` â†’ listar arquivos
+* `cat` â†’ ler arquivos
 
-## ❌ Bloqueado:
+## âŒ Bloqueado:
 
-* `rm` → apagar arquivos
-* `rm -rf` → apagar diretórios
-* `rmdir` → remover pastas
-* `dd`, `mkfs` → comandos perigosos
+* `rm` â†’ apagar arquivos
+* `rm -rf` â†’ apagar diretÃ³rios
+* `rmdir` â†’ remover pastas
+* `dd`, `mkfs` â†’ comandos perigosos
 
 ---
 
-# 💥 Exemplo real de comportamento
+# ðŸ’¥ Exemplo real de comportamento
 
 ### Se o Claude tentar:
 
 ```rm -rf /projeto```
 
-👉 Resultado:
+ðŸ‘‰ Resultado:
 
-```❌ Bloqueado pelas regras de permissão```
+```âŒ Bloqueado pelas regras de permissÃ£o```
 
 ---
 
@@ -366,15 +366,15 @@ E coloque:
 
 ```ls -la```
 
-👉 Resultado:
+ðŸ‘‰ Resultado:
 
-```✅ Executa normalmente```
+```âœ… Executa normalmente```
 
 ---
 
-# 🧠 Dica importante (muito usada)
+# ðŸ§  Dica importante (muito usada)
 
-Você pode ser ainda mais específico:
+VocÃª pode ser ainda mais especÃ­fico:
 
 ```{
   "permissions": {
@@ -386,18 +386,18 @@ Você pode ser ainda mais específico:
   }
 }```
 
-👉 Isso protege áreas críticas do sistema
+ðŸ‘‰ Isso protege Ã¡reas crÃ­ticas do sistema
 
 ---
 
-# ⚠️ Ordem de prioridade
+# âš ï¸ Ordem de prioridade
 
 * `deny` SEMPRE vence
 * mesmo que esteja em `allow`
 
 ---
 
-# 💡 Versão mínima (só pra bloquear delete)
+# ðŸ’¡ VersÃ£o mÃ­nima (sÃ³ pra bloquear delete)
 
 Se quiser algo simples:
 
@@ -412,28 +412,28 @@ Se quiser algo simples:
 
 ---
 
-# 🧾 Resumo
+# ðŸ§¾ Resumo
 
 Modo 1 = **regras diretas no settings.json**
 
-Você define:
+VocÃª define:
 
 * o que pode (`allow`)
 * o que nunca pode (`deny`)
 
-👉 É o jeito mais simples e direto de proteger
+ðŸ‘‰ Ã‰ o jeito mais simples e direto de proteger
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-Arquivo de config no Claude Code em 2026** e é exatamente isso que você estava procurando.
+Arquivo de config no Claude Code em 2026** e Ã© exatamente isso que vocÃª estava procurando.
 
 ---
 
-# 📁 Arquivo de configuração correto
+# ðŸ“ Arquivo de configuraÃ§Ã£o correto
 
-Você pode usar:
+VocÃª pode usar:
 
 * Global:
 
@@ -445,9 +445,9 @@ Você pode usar:
 
 ---
 
-# 🔒 Como proibir deletar diretórios
+# ðŸ”’ Como proibir deletar diretÃ³rios
 
-Você coloca regras de **deny** assim:
+VocÃª coloca regras de **deny** assim:
 
 ```{
   "permissions": {
@@ -459,19 +459,19 @@ Você coloca regras de **deny** assim:
   }
 }```
 
-👉 Isso bloqueia qualquer comando tipo:
+ðŸ‘‰ Isso bloqueia qualquer comando tipo:
 
 * `rm`
 * `rm -rf`
 * `rmdir`
 
-✔ Mesmo que o modelo tente → NÃO executa
+âœ” Mesmo que o modelo tente â†’ NÃƒO executa
 
 ---
 
-# ⚠️ Importante (muito bom saber)
+# âš ï¸ Importante (muito bom saber)
 
-👉 As regras `deny` têm prioridade máxima
+ðŸ‘‰ As regras `deny` tÃªm prioridade mÃ¡xima
 Ou seja:
 
 * Mesmo que algo esteja permitido em outro lugar
@@ -479,24 +479,24 @@ Ou seja:
 
 ---
 
-# 🧱 Modo mais seguro ainda
+# ðŸ§± Modo mais seguro ainda
 
-Você pode travar tudo e só liberar o necessário:
+VocÃª pode travar tudo e sÃ³ liberar o necessÃ¡rio:
 
 ```{
   "defaultMode": "dontAsk"
 }```
 
-👉 Nesse modo:
+ðŸ‘‰ Nesse modo:
 
-* tudo é bloqueado por padrão
-* só roda o que estiver em `allow`
+* tudo Ã© bloqueado por padrÃ£o
+* sÃ³ roda o que estiver em `allow`
 
 ---
 
-# 🧠 Controle avançado (hooks)
+# ðŸ§  Controle avanÃ§ado (hooks)
 
-Se quiser algo mais inteligente (ex: bloquear só certos caminhos):
+Se quiser algo mais inteligente (ex: bloquear sÃ³ certos caminhos):
 
 Crie:
 
@@ -520,11 +520,11 @@ E conecte no config:
   }
 }```
 
-👉 Esse script pode analisar o comando e bloquear antes de executar 
+ðŸ‘‰ Esse script pode analisar o comando e bloquear antes de executar 
 
 ---
 
-# 🔎 Ver o que está ativo
+# ðŸ”Ž Ver o que estÃ¡ ativo
 
 Dentro do Claude Code:
 
@@ -532,6 +532,6 @@ Dentro do Claude Code:
 
 ---
 
-**INEMA** · 2026-04-05
+**ARCKHÉ** Â· 2026-04-05
 
-Claude Code - Permissões
+Claude Code - PermissÃµes

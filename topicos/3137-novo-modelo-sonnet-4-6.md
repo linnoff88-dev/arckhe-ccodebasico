@@ -1,80 +1,80 @@
 # Novo Modelo Sonnet 4.6
 
-> Tópico 3137 · 2 mensagens úteis de 11 totais
+> TÃ³pico 3137 Â· 2 mensagens Ãºteis de 11 totais
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
-## 🚀 Lançamento do Claude Sonnet 4.6
+## ðŸš€ LanÃ§amento do Claude Sonnet 4.6
 
-* Anthropic lançou o **Claude Sonnet 4.6**.
-* É **mais rápido, mais barato e quase tão bom quanto o Opus 4.6** em tarefas agenticas.
-* Custa **1/5 do preço do Opus**.
+* Anthropic lanÃ§ou o **Claude Sonnet 4.6**.
+* Ã‰ **mais rÃ¡pido, mais barato e quase tÃ£o bom quanto o Opus 4.6** em tarefas agenticas.
+* Custa **1/5 do preÃ§o do Opus**.
 * Foco principal: uso com **agentes de IA** (como OpenClaw e Claude Code).
 
 ---
 
-## 🧠 Comparação: Sonnet 4.6 vs Opus
+## ðŸ§  ComparaÃ§Ã£o: Sonnet 4.6 vs Opus
 
-### 📊 Performance
+### ðŸ“Š Performance
 
 * Em tarefas agenticas (uso de ferramentas/computador):
 
   * Sonnet 4.6: **72.5%**
   * Opus 4.6: **72.7%**
-    → Praticamente igual.
+    â†’ Praticamente igual.
 
-### 💻 Pontos fortes do Sonnet
+### ðŸ’» Pontos fortes do Sonnet
 
 * Uso de computador
 * Uso de ferramentas
-* Tarefas de escritório (planilhas, apresentações)
-* Análise financeira (melhor que modelos anteriores)
+* Tarefas de escritÃ³rio (planilhas, apresentaÃ§Ãµes)
+* AnÃ¡lise financeira (melhor que modelos anteriores)
 
-### 👎 Ponto mais fraco
+### ðŸ‘Ž Ponto mais fraco
 
-* **Codificação pesada** ainda é um pouco melhor no Opus.
-* Para código dentro do OpenClaw, o autor ainda recomenda **CodeX 5.2** por custo-benefício.
+* **CodificaÃ§Ã£o pesada** ainda Ã© um pouco melhor no Opus.
+* Para cÃ³digo dentro do OpenClaw, o autor ainda recomenda **CodeX 5.2** por custo-benefÃ­cio.
 
 ---
 
-## 💰 Grande Vantagem: Custo e Escalabilidade
+## ðŸ’° Grande Vantagem: Custo e Escalabilidade
 
-* Opus era caro demais para rodar por longos períodos.
+* Opus era caro demais para rodar por longos perÃ­odos.
 * Sonnet permite:
 
   * Rodar tarefas overnight
   * Monitorar Reddit/X por horas
-  * Automatizar pesquisas de tendências
+  * Automatizar pesquisas de tendÃªncias
   * Executar agentes continuamente
-* Muito mais acessível para quem usa API ou planos pagos.
+* Muito mais acessÃ­vel para quem usa API ou planos pagos.
 
 ---
 
-## 🔄 Quando usar cada modelo?
+## ðŸ”„ Quando usar cada modelo?
 
-### ✅ Use Sonnet 4.6:
+### âœ… Use Sonnet 4.6:
 
 * Como modelo principal no OpenClaw
-* Para tarefas simples e intermediárias
-* Para planejamento leve e mudanças pequenas em código
-* Se estiver em planos abaixo de $200/mês
-* Para automações agenticas
+* Para tarefas simples e intermediÃ¡rias
+* Para planejamento leve e mudanÃ§as pequenas em cÃ³digo
+* Se estiver em planos abaixo de $200/mÃªs
+* Para automaÃ§Ãµes agenticas
 
-### ⚠️ Use Opus:
+### âš ï¸ Use Opus:
 
-* Para implementações grandes em “one-shot”
+* Para implementaÃ§Ãµes grandes em â€œone-shotâ€
 * Planejamento extremamente complexo
 
-### 💻 Para coding:
+### ðŸ’» Para coding:
 
-* OpenClaw → CodeX 5.2 (melhor custo-benefício)
-* Claude Code → Sonnet para tarefas simples
+* OpenClaw â†’ CodeX 5.2 (melhor custo-benefÃ­cio)
+* Claude Code â†’ Sonnet para tarefas simples
 
 ---
 
-## 🛠 Como trocar para Sonnet 4.6 no OpenClaw
+## ðŸ›  Como trocar para Sonnet 4.6 no OpenClaw
 
 1. Enviar prompt pedindo para mudar o modelo principal para Sonnet 4.6.
 2. Se quebrar:
@@ -86,73 +86,73 @@
 
 ---
 
-# 🔥 Dois Casos de Uso Poderosos
+# ðŸ”¥ Dois Casos de Uso Poderosos
 
 ---
 
-## 1️⃣ Auto-melhoria diária do OpenClaw
+## 1ï¸âƒ£ Auto-melhoria diÃ¡ria do OpenClaw
 
 ### Prompt:
 
-* Buscar no Reddit e X como as pessoas estão usando OpenClaw.
+* Buscar no Reddit e X como as pessoas estÃ£o usando OpenClaw.
 * Criar 3 novas skills baseadas nesses usos.
 * Escolher uma para implementar.
-* Opcional: agendar para rodar todo dia às 2h da manhã.
+* Opcional: agendar para rodar todo dia Ã s 2h da manhÃ£.
 
 ### Exemplos de skills sugeridas:
 
-* 📊 Dashboard de saúde (Apple Health, Whoop etc.)
-* 🏠 Controle de casa inteligente
-* 📈 Engine de crescimento social automatizado
+* ðŸ“Š Dashboard de saÃºde (Apple Health, Whoop etc.)
+* ðŸ  Controle de casa inteligente
+* ðŸ“ˆ Engine de crescimento social automatizado
 
 Resultado:
-👉 O OpenClaw melhora sozinho diariamente.
+ðŸ‘‰ O OpenClaw melhora sozinho diariamente.
 
 ---
 
-## 2️⃣ App que evolui sozinho enquanto você dorme
+## 2ï¸âƒ£ App que evolui sozinho enquanto vocÃª dorme
 
 ### Prompt:
 
 * Analisar um codebase.
 * Sugerir novas features.
-* Construir protótipo.
+* Construir protÃ³tipo.
 * Rodar toda noite.
 
-Benefício:
+BenefÃ­cio:
 
 * Apps se auto-melhoram.
-* Sonnet 4.6 suporta até **1 milhão de tokens de contexto**.
-* Mais barato e rápido que Opus.
+* Sonnet 4.6 suporta atÃ© **1 milhÃ£o de tokens de contexto**.
+* Mais barato e rÃ¡pido que Opus.
 
 ---
 
-# 🎯 Conclusão Principal
+# ðŸŽ¯ ConclusÃ£o Principal
 
-* Sonnet 4.6 foi claramente criado para **agentes autônomos**.
+* Sonnet 4.6 foi claramente criado para **agentes autÃ´nomos**.
 * Permite escalar uso de IA com muito menos custo.
 * Ideal para quem usa OpenClaw.
-* Oportunidade está em usar a tecnologia logo no lançamento.
+* Oportunidade estÃ¡ em usar a tecnologia logo no lanÃ§amento.
 
 ---
 
-**INEMA** · 2026-02-19
+**ARCKHÉ** Â· 2026-02-19
 
-## 🚀 Sonnet 4.6 tem Computer Use
+## ðŸš€ Sonnet 4.6 tem Computer Use
 
 O **Claude Sonnet 4.6** possui suporte a **Computer Use**, ou seja, ele pode operar o computador como um humano quando integrado a sistemas agenticos.
 
 Isso significa que ele consegue:
 
-* 🖱️ Clicar em botões
-* ⌨️ Digitar em campos
-* 🌐 Navegar em sites
-* 📊 Criar e editar planilhas
-* 📁 Manipular arquivos
-* 🔧 Usar múltiplas ferramentas conectadas
+* ðŸ–±ï¸ Clicar em botÃµes
+* âŒ¨ï¸ Digitar em campos
+* ðŸŒ Navegar em sites
+* ðŸ“Š Criar e editar planilhas
+* ðŸ“ Manipular arquivos
+* ðŸ”§ Usar mÃºltiplas ferramentas conectadas
 
-Na prática, o Sonnet 4.6 não é apenas um modelo de conversa — ele foi otimizado para **agentes que executam tarefas reais no computador**, como OpenClaw e Claude Code.
+Na prÃ¡tica, o Sonnet 4.6 nÃ£o Ã© apenas um modelo de conversa â€” ele foi otimizado para **agentes que executam tarefas reais no computador**, como OpenClaw e Claude Code.
 
-💡 Resumindo:
+ðŸ’¡ Resumindo:
 
-> Sonnet 4.6 não só responde — ele pode agir no seu sistema através de recursos de Computer Use.
+> Sonnet 4.6 nÃ£o sÃ³ responde â€” ele pode agir no seu sistema atravÃ©s de recursos de Computer Use.

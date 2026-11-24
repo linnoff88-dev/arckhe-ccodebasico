@@ -1,45 +1,45 @@
 # Crie Projeto no Claude
 
-> Tópico 5618 · 4 mensagens úteis de 11 totais
+> TÃ³pico 5618 Â· 4 mensagens Ãºteis de 11 totais
 
 ---
 
-**INEMA** · 2026-05-06
+**ARCKHÉ** Â· 2026-05-06
 
 Next.js 15, app router, TypeScript
-- Supabase, autenticação + banco de dados
+- Supabase, autenticaÃ§Ã£o + banco de dados
 - Vercel
 - Rodar: `pnpm dev`
 - Respostas do coach: `app/api/coach/route.ts`
 
-## D · Decisões
-- 2026-04-12 — Supabase em vez de Firebase. RLS permite evitar um backend.
-- 2026-04-22 — feed social removido do lançamento. Retenção > viralidade para hábitos.
-- 2026-04-29 — coach trocado de GPT-4 para Sonnet 4.6. As respostas soam menos genéricas.
+## D Â· DecisÃµes
+- 2026-04-12 â€” Supabase em vez de Firebase. RLS permite evitar um backend.
+- 2026-04-22 â€” feed social removido do lanÃ§amento. RetenÃ§Ã£o > viralidade para hÃ¡bitos.
+- 2026-04-29 â€” coach trocado de GPT-4 para Sonnet 4.6. As respostas soam menos genÃ©ricas.
 
-## E · Mapa de Memória
-- project-brief.md — briefing de lançamento de março, congelado
-- current-strategy.md — foco de maio: retenção D7, não cadastro
-- decisions.md — raciocínio completo por trás de cada decisão da seção D
-- next-actions.md — widget para Apple Watch, resumo semanal, indicação
-- session-summaries.md — últimos 10 resumos
-- bugs-and-risks.md — oscilação de autenticação no iOS 18.2, atenção ao limite de taxa do Supabase
+## E Â· Mapa de MemÃ³ria
+- project-brief.md â€” briefing de lanÃ§amento de marÃ§o, congelado
+- current-strategy.md â€” foco de maio: retenÃ§Ã£o D7, nÃ£o cadastro
+- decisions.md â€” raciocÃ­nio completo por trÃ¡s de cada decisÃ£o da seÃ§Ã£o D
+- next-actions.md â€” widget para Apple Watch, resumo semanal, indicaÃ§Ã£o
+- session-summaries.md â€” Ãºltimos 10 resumos
+- bugs-and-risks.md â€” oscilaÃ§Ã£o de autenticaÃ§Ã£o no iOS 18.2, atenÃ§Ã£o ao limite de taxa do Supabase
 
-## F · Referências
-- Repositório: github.com/inematds/imkt4
-- Notion: Playbook da Semana de Lançamento do IMKT4
+## F Â· ReferÃªncias
+- RepositÃ³rio: github.com/linnoff88-dev/imkt4
+- Notion: Playbook da Semana de LanÃ§amento do IMKT4
 - Slack: #imkt4-build
-- Produção: imkt4.app
+- ProduÃ§Ã£o: imkt4.app
 ```
 ---
 
-## Três regras
+## TrÃªs regras
 
-**Mantenha abaixo de 200 linhas.** Depois disso, o Claude começa a passar os olhos por cima. Se uma seção crescer, mova os detalhes para `memory/` e crie um link para ela.
+**Mantenha abaixo de 200 linhas.** Depois disso, o Claude comeÃ§a a passar os olhos por cima. Se uma seÃ§Ã£o crescer, mova os detalhes para `memory/` e crie um link para ela.
 
-**Atualize a data.** Um briefing desatualizado é pior do que nenhum briefing. Mexeu no arquivo → atualize a data.
+**Atualize a data.** Um briefing desatualizado Ã© pior do que nenhum briefing. Mexeu no arquivo â†’ atualize a data.
 
-**Um por pasta, não por repositório.** Monorepos recebem vários — um em cada subpasta significativa. O Claude lê o mais próximo do arquivo que você está editando.
+**Um por pasta, nÃ£o por repositÃ³rio.** Monorepos recebem vÃ¡rios â€” um em cada subpasta significativa. O Claude lÃª o mais prÃ³ximo do arquivo que vocÃª estÃ¡ editando.
 
 ---
 
@@ -47,34 +47,34 @@ Next.js 15, app router, TypeScript
 
 1. Copie o modelo
 2. Cole em um novo `CLAUDE.md` na raiz do seu projeto
-3. Preencha as seções — escreva `TBD` para qualquer coisa que você ainda não saiba
+3. Preencha as seÃ§Ãµes â€” escreva `TBD` para qualquer coisa que vocÃª ainda nÃ£o saiba
 4. Crie a pasta `memory/` ao lado dele
-5. Abra o Claude Code, OpenClaw ou cole no ChatGPT — ele lê o briefing antes de responder
+5. Abra o Claude Code, OpenClaw ou cole no ChatGPT â€” ele lÃª o briefing antes de responder
 ```
 ```
 ```
 
 ---
 
-**INEMA** · 2026-05-06
+**ARCKHÉ** Â· 2026-05-06
 
 Exemplo:
 
 ```# Manual Operacional do Projeto
 
-> Um `CLAUDE.md` de copiar e colar para colocar na raiz de qualquer pasta de projeto. Ele informa ao Claude Code, OpenClaw, ChatGPT — qualquer ferramenta — o que é aquela pasta, o que há nela e onde procurar informações. Um por pasta. Pode adaptar livremente.
+> Um `CLAUDE.md` de copiar e colar para colocar na raiz de qualquer pasta de projeto. Ele informa ao Claude Code, OpenClaw, ChatGPT â€” qualquer ferramenta â€” o que Ã© aquela pasta, o que hÃ¡ nela e onde procurar informaÃ§Ãµes. Um por pasta. Pode adaptar livremente.
 
 ---
 
 ## Por que um por pasta
 
-Quando uma IA abre uma pasta, ela lê o `CLAUDE.md` na raiz antes de tocar no seu código. Sem ele, você precisa reexplicar o projeto em cada sessão. Com ele, o modelo já entra informado: sabe o propósito da pasta, sua estrutura e onde fica a memória de longo prazo.
+Quando uma IA abre uma pasta, ela lÃª o `CLAUDE.md` na raiz antes de tocar no seu cÃ³digo. Sem ele, vocÃª precisa reexplicar o projeto em cada sessÃ£o. Com ele, o modelo jÃ¡ entra informado: sabe o propÃ³sito da pasta, sua estrutura e onde fica a memÃ³ria de longo prazo.
 
-Esta é a camada intermediária do sistema de memória em 3 níveis. Sua identidade global — quem você é, como escreve, voz e tom — fica um nível acima, em `~/.claude/CLAUDE.md`. Este arquivo é apenas sobre esta pasta.
+Esta Ã© a camada intermediÃ¡ria do sistema de memÃ³ria em 3 nÃ­veis. Sua identidade global â€” quem vocÃª Ã©, como escreve, voz e tom â€” fica um nÃ­vel acima, em `~/.claude/CLAUDE.md`. Este arquivo Ã© apenas sobre esta pasta.
 ```
 
 ~/projects/seu-projeto/
-CLAUDE.md          ← este arquivo
+CLAUDE.md          â† este arquivo
 memory/
 decisions.md
 current-strategy.md
@@ -87,134 +87,134 @@ src/
 
 ## As 6 coisas que todo `CLAUDE.md` de pasta precisa
 
-|  | Seção | O que responde |
+|  | SeÃ§Ã£o | O que responde |
 | --- | --- | --- |
-| **A** | O que é esta pasta | A função da pasta, em um parágrafo |
-| **B** | O Objetivo | Por que ela existe. Como fica quando estiver concluída |
-| **C** | Stack | Com o que foi construída |
-| **D** | Decisões | Decisões já tomadas — para não discutir tudo de novo |
-| **E** | Mapa de Memória | O que existe em cada arquivo dentro de `memory/` |
-| **F** | Referências | Onde mais este projeto existe |
+| **A** | O que Ã© esta pasta | A funÃ§Ã£o da pasta, em um parÃ¡grafo |
+| **B** | O Objetivo | Por que ela existe. Como fica quando estiver concluÃ­da |
+| **C** | Stack | Com o que foi construÃ­da |
+| **D** | DecisÃµes | DecisÃµes jÃ¡ tomadas â€” para nÃ£o discutir tudo de novo |
+| **E** | Mapa de MemÃ³ria | O que existe em cada arquivo dentro de `memory/` |
+| **F** | ReferÃªncias | Onde mais este projeto existe |
 
-> [!callout] G · Opcional — *substituições específicas do projeto*
+> [!callout] G Â· Opcional â€” *substituiÃ§Ãµes especÃ­ficas do projeto*
 
-> Se esta pasta precisa de regras que substituem sua identidade global — por exemplo, este repositório usa Python, embora você normalmente escreva em TypeScript — adicione uma seção G curta. Caso contrário, pule. **Voz e tom pertencem ao seu `~/.claude/CLAUDE.md` global, não aqui.**
+> Se esta pasta precisa de regras que substituem sua identidade global â€” por exemplo, este repositÃ³rio usa Python, embora vocÃª normalmente escreva em TypeScript â€” adicione uma seÃ§Ã£o G curta. Caso contrÃ¡rio, pule. **Voz e tom pertencem ao seu `~/.claude/CLAUDE.md` global, nÃ£o aqui.**
 
 ---
 
 ## O Modelo
 
 ```markdown
-# {{Nome do Projeto}} — CLAUDE.md
-*Última atualização: {{AAAA-MM-DD}} · Responsável: {{seu nome}}*
+# {{Nome do Projeto}} â€” CLAUDE.md
+*Ãšltima atualizaÃ§Ã£o: {{AAAA-MM-DD}} Â· ResponsÃ¡vel: {{seu nome}}*
 
 ---
 
-## A · O que é esta pasta
-{{Um parágrafo. O que existe aqui, quem trabalha nela, em que estado está.
-Estágio: ideia / sandbox / lançado / pausado / encerrado.}}
+## A Â· O que Ã© esta pasta
+{{Um parÃ¡grafo. O que existe aqui, quem trabalha nela, em que estado estÃ¡.
+EstÃ¡gio: ideia / sandbox / lanÃ§ado / pausado / encerrado.}}
 
-## B · O Objetivo
+## B Â· O Objetivo
 - **Por que existe:** {{o problema que resolve}}
-- **Concluído significa:** {{o estado de sucesso, em português claro}}
-- **Fora do escopo:** {{coisas que deliberadamente não serão construídas}}
+- **ConcluÃ­do significa:** {{o estado de sucesso, em portuguÃªs claro}}
+- **Fora do escopo:** {{coisas que deliberadamente nÃ£o serÃ£o construÃ­das}}
 
-## C · Stack
+## C Â· Stack
 - **Linguagens:** {{}}
 - **Frameworks:** {{}}
 - **Hospedagem / infraestrutura:** {{}}
-- **Serviços principais:** {{}}
+- **ServiÃ§os principais:** {{}}
 - **Rodar localmente:** `{{o comando principal}}`
 - **Arquivos importantes:** `{{caminho/para/arquivo.importante}}`
 
-## D · Decisões
-*Uma linha cada. Data · o que · por quê.*
-- `{{AAAA-MM-DD}}` — {{decisão}} porque {{motivo}}
-- `{{AAAA-MM-DD}}` — ...
+## D Â· DecisÃµes
+*Uma linha cada. Data Â· o que Â· por quÃª.*
+- `{{AAAA-MM-DD}}` â€” {{decisÃ£o}} porque {{motivo}}
+- `{{AAAA-MM-DD}}` â€” ...
 
-## E · Mapa de Memória
+## E Â· Mapa de MemÃ³ria
 O que existe dentro de `/memory`:
-- `project-brief.md` — briefing original, congelado
-- `current-strategy.md` — estado atual, editado semanalmente
-- `decisions.md` — explicação longa por trás de cada entrada da seção D
-- `next-actions.md` — lista de próximas ações
-- `session-summaries.md` — resumos de sessões, com datas
-- `bugs-and-risks.md` — problemas abertos e pontos de atenção
+- `project-brief.md` â€” briefing original, congelado
+- `current-strategy.md` â€” estado atual, editado semanalmente
+- `decisions.md` â€” explicaÃ§Ã£o longa por trÃ¡s de cada entrada da seÃ§Ã£o D
+- `next-actions.md` â€” lista de prÃ³ximas aÃ§Ãµes
+- `session-summaries.md` â€” resumos de sessÃµes, com datas
+- `bugs-and-risks.md` â€” problemas abertos e pontos de atenÃ§Ã£o
 
-## F · Referências
-- **Repositório:** {{}}
+## F Â· ReferÃªncias
+- **RepositÃ³rio:** {{}}
 - **Notion:** {{}}
 - **Linear / Jira:** {{}}
-- **URL de produção:** {{}}
+- **URL de produÃ§Ã£o:** {{}}
 - **Dashboards:** {{}}
 
-## G · Substituições específicas do projeto *(opcional — pule se o global já cobre isso)*
-- {{ex.: este repositório usa Python 3.12, não TypeScript}}
-- {{ex.: esta pasta é enviada para um ambiente regulado; trate segredos com cuidado}}```
+## G Â· SubstituiÃ§Ãµes especÃ­ficas do projeto *(opcional â€” pule se o global jÃ¡ cobre isso)*
+- {{ex.: este repositÃ³rio usa Python 3.12, nÃ£o TypeScript}}
+- {{ex.: esta pasta Ã© enviada para um ambiente regulado; trate segredos com cuidado}}```
 
 ---
 
 ## Exemplo preenchido
 
 ```markdown
-# Glaido — CLAUDE.md
+# Glaido â€” CLAUDE.md
 *Atualizado: 2026-05-01*
 
-## A · O que é esta pasta
-Aplicação web da IMKT4. Next.js + Supabase. Atualmente em modo de crescimento após o esforço de lançamento em março. O app iOS fica em uma pasta irmã; esta é apenas para web.
+## A Â· O que Ã© esta pasta
+AplicaÃ§Ã£o web da IMKT4. Next.js + Supabase. Atualmente em modo de crescimento apÃ³s o esforÃ§o de lanÃ§amento em marÃ§o. O app iOS fica em uma pasta irmÃ£; esta Ã© apenas para web.
 
-## B · O Objetivo
-- Por quê: a maioria dos apps de hábitos não entrega nada personalizado. A IMKT4 entrega.
-- Concluído: usuários ativos semanalmente atingindo suas próprias metas de sequência sem insistência
+## B Â· O Objetivo
+- Por quÃª: a maioria dos apps de hÃ¡bitos nÃ£o entrega nada personalizado. A IMKT4 entrega.
+- ConcluÃ­do: usuÃ¡rios ativos semanalmente atingindo suas prÃ³prias metas de sequÃªncia sem insistÃªncia
 - Fora do escopo: feed social, ranking de amigos
 
-## C · Stack
+## C Â· Stack
 -
 
 ---
 
-**INEMA** · 2026-05-06
+**ARCKHÉ** Â· 2026-05-06
 
-**Manual de operação do projeto** em formato `CLAUDE.md`.
+**Manual de operaÃ§Ã£o do projeto** em formato `CLAUDE.md`.
 
-Na prática, é um arquivo que você coloca na raiz de uma pasta/projeto para orientar uma IA — como Claude Code, OpenClaw ou ChatGPT — sobre **o que é aquele projeto, como ele funciona, onde estão as informações importantes e quais decisões já foram tomadas**. 
+Na prÃ¡tica, Ã© um arquivo que vocÃª coloca na raiz de uma pasta/projeto para orientar uma IA â€” como Claude Code, OpenClaw ou ChatGPT â€” sobre **o que Ã© aquele projeto, como ele funciona, onde estÃ£o as informaÃ§Ãµes importantes e quais decisÃµes jÃ¡ foram tomadas**. 
 
-Ele serve para evitar que você precise explicar tudo de novo a cada sessão. Quando a IA abre a pasta, ela lê esse arquivo primeiro e já entende:
+Ele serve para evitar que vocÃª precise explicar tudo de novo a cada sessÃ£o. Quando a IA abre a pasta, ela lÃª esse arquivo primeiro e jÃ¡ entende:
 
-* qual é o objetivo do projeto;
+* qual Ã© o objetivo do projeto;
 * qual stack/tecnologia ele usa;
-* quais arquivos são importantes;
-* quais decisões já foram tomadas;
-* onde ficam as memórias do projeto;
-* links úteis como repo, Notion, Jira, dashboards etc.
+* quais arquivos sÃ£o importantes;
+* quais decisÃµes jÃ¡ foram tomadas;
+* onde ficam as memÃ³rias do projeto;
+* links Ãºteis como repo, Notion, Jira, dashboards etc.
 
-A ideia central é tratar esse arquivo como uma **memória intermediária do projeto**: não é sobre sua identidade pessoal ou estilo global, mas sim sobre **aquela pasta específica**.
+A ideia central Ã© tratar esse arquivo como uma **memÃ³ria intermediÃ¡ria do projeto**: nÃ£o Ã© sobre sua identidade pessoal ou estilo global, mas sim sobre **aquela pasta especÃ­fica**.
 
 Exemplo simples:
 
-```# Meu Projeto — CLAUDE.md
+```# Meu Projeto â€” CLAUDE.md
 
-## O que é
-Aplicação web para gerenciar reservas.
+## O que Ã©
+AplicaÃ§Ã£o web para gerenciar reservas.
 
 ## Objetivo
-Permitir que usuários criem, editem e acompanhem reservas.
+Permitir que usuÃ¡rios criem, editem e acompanhem reservas.
 
 ## Stack
 Next.js, TypeScript, Supabase e Vercel.
 
-## Decisões
-- Usar Supabase para autenticação.
-- Não criar app mobile nesta fase.
+## DecisÃµes
+- Usar Supabase para autenticaÃ§Ã£o.
+- NÃ£o criar app mobile nesta fase.
 
-## Memória
-- current-strategy.md: estratégia atual
-- next-actions.md: próximas tarefas```
+## MemÃ³ria
+- current-strategy.md: estratÃ©gia atual
+- next-actions.md: prÃ³ximas tarefas```
 
-Resumindo: é um **briefing fixo para IA trabalhar melhor dentro de um projeto**, com contexto suficiente para ela não se perder nem repetir perguntas básicas.
+Resumindo: Ã© um **briefing fixo para IA trabalhar melhor dentro de um projeto**, com contexto suficiente para ela nÃ£o se perder nem repetir perguntas bÃ¡sicas.
 
 ---
 
-**INEMA** · 2026-05-06
+**ARCKHÉ** Â· 2026-05-06
 
 Crie Projeto no Claude

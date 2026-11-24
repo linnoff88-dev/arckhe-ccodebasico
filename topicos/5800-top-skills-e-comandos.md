@@ -1,31 +1,31 @@
 # TOP SKILLs e Comandos
 
-> Tópico 5800 · 2 mensagens úteis de 12 totais
+> TÃ³pico 5800 Â· 2 mensagens Ãºteis de 12 totais
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 1. Skill Creator
-   Cria outras skills a partir de instruções em linguagem natural.
+   Cria outras skills a partir de instruÃ§Ãµes em linguagem natural.
 
 2. Superpowers
-   Força o Claude Code a trabalhar com planejamento, testes e revisão, como um desenvolvedor sênior.
+   ForÃ§a o Claude Code a trabalhar com planejamento, testes e revisÃ£o, como um desenvolvedor sÃªnior.
 
-3. GSD — Get Shit Done
-   Usa subagentes com contexto limpo para executar tarefas sem degradar a sessão.
+3. GSD â€” Get Shit Done
+   Usa subagentes com contexto limpo para executar tarefas sem degradar a sessÃ£o.
 
 4. /review
-   Revisão local rápida de código para encontrar bugs, edge cases e problemas de design.
+   RevisÃ£o local rÃ¡pida de cÃ³digo para encontrar bugs, edge cases e problemas de design.
 
 5. /ultra-review
-   Revisão avançada em sandbox na nuvem com vários agentes revisores.
+   RevisÃ£o avanÃ§ada em sandbox na nuvem com vÃ¡rios agentes revisores.
 
 6. Context Mode
-   Mantém a sessão limpa, reduz lixo no contexto e reconstrói o estado da sessão.
+   MantÃ©m a sessÃ£o limpa, reduz lixo no contexto e reconstrÃ³i o estado da sessÃ£o.
 
 7. Claude Mem
-   Cria memória entre sessões, salvando decisões, edições, bugs corrigidos e comandos.
+   Cria memÃ³ria entre sessÃµes, salvando decisÃµes, ediÃ§Ãµes, bugs corrigidos e comandos.
 
 8. Frontend Design
    Melhora o visual de sites, interfaces, slides e artefatos criados no Claude Code.
@@ -52,6 +52,6 @@ npx get-shit-done-cc --claude --global
 
 ---
 
-**INEMA** · 2026-05-14
+**ARCKHÉ** Â· 2026-05-14
 
 https://chatgpt.com/c/69fc62cb-5490-8333-9591-adb2539e61de

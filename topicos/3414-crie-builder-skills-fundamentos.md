@@ -1,44 +1,44 @@
 # Crie Builder Skills Fundamentos
 
-> Tópico 3414 · 8 mensagens úteis de 19 totais
+> TÃ³pico 3414 Â· 8 mensagens Ãºteis de 19 totais
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
-* 📘 Referência técnica completa → 
-* 🛠 Skill prática “skill-builder” → 
+* ðŸ“˜ ReferÃªncia tÃ©cnica completa â†’ 
+* ðŸ›  Skill prÃ¡tica â€œskill-builderâ€ â†’ 
 
 ---
 
-# 📘 1. reference.md — Referência Técnica Completa
+# ðŸ“˜ 1. reference.md â€” ReferÃªncia TÃ©cnica Completa
 
-Esse é o **manual oficial técnico de Skills do Claude Code**.
+Esse Ã© o **manual oficial tÃ©cnico de Skills do Claude Code**.
 
 Ele explica em detalhe:
 
-### 🔹 O que é uma Skill
+### ðŸ”¹ O que Ã© uma Skill
 
-Uma Skill é um conjunto reutilizável de instruções que ensina o Claude a executar uma tarefa específica.
+Uma Skill Ã© um conjunto reutilizÃ¡vel de instruÃ§Ãµes que ensina o Claude a executar uma tarefa especÃ­fica.
 
 ---
 
-### 🔹 Diferença entre CLAUDE.md e Skill
+### ðŸ”¹ DiferenÃ§a entre CLAUDE.md e Skill
 
 | CLAUDE.md                 | Skill                        |
 | ------------------------- | ---------------------------- |
-| Sempre carregado          | Só carrega quando invocado   |
-| Regras globais do projeto | Fluxos de tarefa específicos |
-| Ex: “Use TypeScript”      | Ex: “Gerar resumo de PR”     |
+| Sempre carregado          | SÃ³ carrega quando invocado   |
+| Regras globais do projeto | Fluxos de tarefa especÃ­ficos |
+| Ex: â€œUse TypeScriptâ€      | Ex: â€œGerar resumo de PRâ€     |
 
-Regra prática:
+Regra prÃ¡tica:
 
 * Se o Claude deve **sempre saber**, vai no `CLAUDE.md`
-* Se é algo para uma tarefa específica, vira **Skill**
+* Se Ã© algo para uma tarefa especÃ­fica, vira **Skill**
 
 ---
 
-### 🔹 Todos os campos de Frontmatter
+### ðŸ”¹ Todos os campos de Frontmatter
 
 Ele explica cada campo como:
 
@@ -52,7 +52,7 @@ Ele explica cada campo como:
 * `model`
 * `hooks`
 
-Também mostra:
+TambÃ©m mostra:
 
 * Como controlar quem pode invocar a skill
 * Como passar argumentos (`$ARGUMENTS`, `$0`, `$1`)
@@ -60,41 +60,41 @@ Também mostra:
 * Como limitar ferramentas
 * Como injetar comandos com `!`
 * Como criar scripts auxiliares
-* Como usar “ultrathink”
+* Como usar â€œultrathinkâ€
 * Como fazer troubleshooting
 
-👉 Em resumo:
-Esse arquivo é o **manual técnico completo de como skills funcionam por dentro**.
+ðŸ‘‰ Em resumo:
+Esse arquivo Ã© o **manual tÃ©cnico completo de como skills funcionam por dentro**.
 
 ---
 
-# 🛠 2. SKILL.md — Skill “skill-builder”
+# ðŸ›  2. SKILL.md â€” Skill â€œskill-builderâ€
 
-Esse é uma **Skill pronta**, não apenas documentação.
+Esse Ã© uma **Skill pronta**, nÃ£o apenas documentaÃ§Ã£o.
 
 Ela serve para:
 
 > Criar novas skills
 > Melhorar skills existentes
 > Auditar skills
-> Aplicar boas práticas oficiais
+> Aplicar boas prÃ¡ticas oficiais
 
 ---
 
-## O que ela faz na prática?
+## O que ela faz na prÃ¡tica?
 
 Ela funciona como um **consultor especializado em criar skills**.
 
-Quando você ativa essa skill:
+Quando vocÃª ativa essa skill:
 
 Ela conduz um processo estruturado chamado **Discovery Interview**, dividido em 6 rodadas:
 
-1. 🎯 Objetivo e Nome
-2. 🚀 Trigger (como será ativada)
-3. 📋 Processo passo a passo
-4. 📥 Inputs e Outputs
-5. 🛡 Guardrails e riscos
-6. ✅ Confirmação final
+1. ðŸŽ¯ Objetivo e Nome
+2. ðŸš€ Trigger (como serÃ¡ ativada)
+3. ðŸ“‹ Processo passo a passo
+4. ðŸ“¥ Inputs e Outputs
+5. ðŸ›¡ Guardrails e riscos
+6. âœ… ConfirmaÃ§Ã£o final
 
 Depois disso:
 
@@ -103,177 +103,177 @@ Depois disso:
 * Escreve a estrutura ideal
 * Sugere supporting files
 * Ensina como testar
-* Faz auditoria completa se necessário
+* Faz auditoria completa se necessÃ¡rio
 
 ---
 
-## Resumindo a diferença
+## Resumindo a diferenÃ§a
 
 | reference.md                  | skill-builder            |
 | ----------------------------- | ------------------------ |
-| Manual técnico                | Ferramenta prática       |
+| Manual tÃ©cnico                | Ferramenta prÃ¡tica       |
 | Explica como skills funcionam | Te ajuda a construir uma |
-| Documento teórico             | Skill executável         |
-| Referência de arquitetura     | Assistente de construção |
+| Documento teÃ³rico             | Skill executÃ¡vel         |
+| ReferÃªncia de arquitetura     | Assistente de construÃ§Ã£o |
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
-# 🧠 Insight de Arquitetura
+# ðŸ§  Insight de Arquitetura
 
-A melhor estratégia não é escolher um.
+A melhor estratÃ©gia nÃ£o Ã© escolher um.
 
-É combinar.
+Ã‰ combinar.
 
 Fluxo ideal:
 
 1. Use o Prompt 2 para Discovery e arquitetura.
-2. Após confirmação, use o Prompt 1 para gerar o output padronizado final.
+2. ApÃ³s confirmaÃ§Ã£o, use o Prompt 1 para gerar o output padronizado final.
 3. Use o checklist do Prompt 2 para auditoria.
 
 Isso cria:
 
-Discovery → Build estruturado → Auditoria → Deploy
+Discovery â†’ Build estruturado â†’ Auditoria â†’ Deploy
 
 Pipeline de engenharia real.
 
 ---
 
-# 🏆 Conclusão
+# ðŸ† ConclusÃ£o
 
-* 📄 Prompt 1 = Template industrial eficiente
-* 📄 Prompt 2 = Framework estratégico de engenharia
+* ðŸ“„ Prompt 1 = Template industrial eficiente
+* ðŸ“„ Prompt 2 = Framework estratÃ©gico de engenharia
 
 Se eu tivesse que classificar:
 
-Prompt 1 → Nível pleno
-Prompt 2 → Nível sênior/arquiteto
+Prompt 1 â†’ NÃ­vel pleno
+Prompt 2 â†’ NÃ­vel sÃªnior/arquiteto
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
-Como um analista de código com foco em LLMs e arquitetura de prompts, vou comparar tecnicamente os dois prompts:
+Como um analista de cÃ³digo com foco em LLMs e arquitetura de prompts, vou comparar tecnicamente os dois prompts:
 
-* 📄 **Prompt 1: “Construir um Skill de Qualidade”** 
-* 📄 **Prompt 2: “skill-builder”** 
+* ðŸ“„ **Prompt 1: â€œConstruir um Skill de Qualidadeâ€** 
+* ðŸ“„ **Prompt 2: â€œskill-builderâ€** 
 
 ---
 
-# 🔎 Visão Geral
+# ðŸ”Ž VisÃ£o Geral
 
 
 
-# 🧠 Análise Arquitetural
+# ðŸ§  AnÃ¡lise Arquitetural
 
-## 1️⃣ Filosofia de Design
+## 1ï¸âƒ£ Filosofia de Design
 
-### 📄 Prompt 1 – Engenharia Declarativa
+### ðŸ“„ Prompt 1 â€“ Engenharia Declarativa
 
 Ele assume que:
 
-* O usuário já sabe o que quer.
-* A LLM deve gerar o skill completo em uma única resposta.
-* A qualidade vem de **restrições estruturais + boas práticas explícitas**.
+* O usuÃ¡rio jÃ¡ sabe o que quer.
+* A LLM deve gerar o skill completo em uma Ãºnica resposta.
+* A qualidade vem de **restriÃ§Ãµes estruturais + boas prÃ¡ticas explÃ­citas**.
 
-Características:
+CaracterÃ­sticas:
 
 * Arquitetura de Progressive Disclosure bem definida
 * Limite de tokens claro
-* Separação entre metadata, instruções e recursos
+* SeparaÃ§Ã£o entre metadata, instruÃ§Ãµes e recursos
 * Foco em output padronizado
 
-É um **template industrial**.
+Ã‰ um **template industrial**.
 
 ---
 
-### 📄 Prompt 2 – Engenharia Conversacional Iterativa
+### ðŸ“„ Prompt 2 â€“ Engenharia Conversacional Iterativa
 
 Ele assume que:
 
-* O usuário pode não ter clareza total.
-* Descoberta vem antes da implementação.
+* O usuÃ¡rio pode nÃ£o ter clareza total.
+* Descoberta vem antes da implementaÃ§Ã£o.
 * Erros de escopo custam caro.
-* Qualidade vem de validação progressiva.
+* Qualidade vem de validaÃ§Ã£o progressiva.
 
-Características:
+CaracterÃ­sticas:
 
 * Discovery Interview em 6 rounds
-* Justificativa do porquê de cada etapa
-* Fase de confirmação antes de construir
+* Justificativa do porquÃª de cada etapa
+* Fase de confirmaÃ§Ã£o antes de construir
 * Modo auditoria completo
-* Integração com CLAUDE.md
-* Otimização pós-build
+* IntegraÃ§Ã£o com CLAUDE.md
+* OtimizaÃ§Ã£o pÃ³s-build
 
-É um **framework de engenharia de produto para skills**.
+Ã‰ um **framework de engenharia de produto para skills**.
 
 ---
 
-# 🏗 Estrutura Técnica
+# ðŸ— Estrutura TÃ©cnica
 
-## Prompt 1 – Estrutura rígida de saída
+## Prompt 1 â€“ Estrutura rÃ­gida de saÃ­da
 
-Ele força:
+Ele forÃ§a:
 
-* Estrutura de diretórios
+* Estrutura de diretÃ³rios
 * Frontmatter YAML validado
 * Regras de naming
-* Segurança explícita
-* Scripts determinísticos
-* Local de instalação
+* SeguranÃ§a explÃ­cita
+* Scripts determinÃ­sticos
+* Local de instalaÃ§Ã£o
 * Testes
 
-É extremamente bom para:
+Ã‰ extremamente bom para:
 
-* Geração automatizada
-* Padronização
-* Produção em lote
-* Criação rápida
+* GeraÃ§Ã£o automatizada
+* PadronizaÃ§Ã£o
+* ProduÃ§Ã£o em lote
+* CriaÃ§Ã£o rÃ¡pida
 
 Mas:
 
-* Não evita escopo mal definido
-* Não valida entendimento antes de gerar
-* Depende da qualidade da descrição inicial
+* NÃ£o evita escopo mal definido
+* NÃ£o valida entendimento antes de gerar
+* Depende da qualidade da descriÃ§Ã£o inicial
 
 ---
 
-## Prompt 2 – Estrutura processual
+## Prompt 2 â€“ Estrutura processual
 
 Ele adiciona:
 
 * Entrevista guiada
 * Controle de escopo
-* Validação de triggers
+* ValidaÃ§Ã£o de triggers
 * Design de argumentos
-* Análise de dependências
-* Análise de edge cases
+* AnÃ¡lise de dependÃªncias
+* AnÃ¡lise de edge cases
 * Auditoria formal
-* Otimização avançada
+* OtimizaÃ§Ã£o avanÃ§ada
 
-É melhor para:
+Ã‰ melhor para:
 
 * Skills complexos
 * Skills com custo (APIs, side effects)
 * Ambientes de equipe
-* Governança técnica
-* Manutenção de longo prazo
+* GovernanÃ§a tÃ©cnica
+* ManutenÃ§Ã£o de longo prazo
 
 ---
 
-# 🔬 Profundidade de Engenharia
+# ðŸ”¬ Profundidade de Engenharia
 
 ## Prompt 1 cobre:
 
-✔ Progressive Disclosure
-✔ Segurança
-✔ Estrutura formal
-✔ Output padrão
-✔ Exemplos
-✔ Instalação e teste
+âœ” Progressive Disclosure
+âœ” SeguranÃ§a
+âœ” Estrutura formal
+âœ” Output padrÃ£o
+âœ” Exemplos
+âœ” InstalaÃ§Ã£o e teste
 
-Mas não cobre profundamente:
+Mas nÃ£o cobre profundamente:
 
 * Invocation control matrix
 * Model selection
@@ -286,35 +286,35 @@ Mas não cobre profundamente:
 
 ## Prompt 2 cobre:
 
-✔ Tudo do Prompt 1 (implicitamente)
-✔ Invocation control
-✔ disable-model-invocation
-✔ allowed-tools
-✔ context: fork
-✔ agent delegation
-✔ dynamic injection
-✔ Auditoria formal
-✔ Testes de edge cases
-✔ Gestão de orçamento de contexto
+âœ” Tudo do Prompt 1 (implicitamente)
+âœ” Invocation control
+âœ” disable-model-invocation
+âœ” allowed-tools
+âœ” context: fork
+âœ” agent delegation
+âœ” dynamic injection
+âœ” Auditoria formal
+âœ” Testes de edge cases
+âœ” GestÃ£o de orÃ§amento de contexto
 
-É mais próximo de um **manual de arquitetura oficial**.
+Ã‰ mais prÃ³ximo de um **manual de arquitetura oficial**.
 
 ---
 
-# 📊 Comparação Estratégica
+# ðŸ“Š ComparaÃ§Ã£o EstratÃ©gica
 
 ## Quando usar o Prompt 1
 
 Use quando:
 
-* Já sabe exatamente o que quer
-* Quer gerar rápido
-* Está criando um skill simples
-* Está testando ideias
-* Quer padronização automática
-* Está treinando iniciantes
+* JÃ¡ sabe exatamente o que quer
+* Quer gerar rÃ¡pido
+* EstÃ¡ criando um skill simples
+* EstÃ¡ testando ideias
+* Quer padronizaÃ§Ã£o automÃ¡tica
+* EstÃ¡ treinando iniciantes
 
-Ele é excelente como:
+Ele Ã© excelente como:
 
 > "Gerador de boilerplate profissional"
 
@@ -324,37 +324,37 @@ Ele é excelente como:
 
 Use quando:
 
-* O skill é complexo
+* O skill Ã© complexo
 * Vai chamar APIs
 * Vai gerar arquivos
 * Vai custar dinheiro
-* Vai rodar em produção
-* Outras pessoas vão manter
-* Você quer máxima qualidade
+* Vai rodar em produÃ§Ã£o
+* Outras pessoas vÃ£o manter
+* VocÃª quer mÃ¡xima qualidade
 
-Ele é excelente como:
+Ele Ã© excelente como:
 
-> "Framework de engenharia de skills nível sênior"
+> "Framework de engenharia de skills nÃ­vel sÃªnior"
 
 ---
 
-# 🎯 Avaliação Técnica Final
+# ðŸŽ¯ AvaliaÃ§Ã£o TÃ©cnica Final
 
-| Critério                       | Melhor   |
+| CritÃ©rio                       | Melhor   |
 | ------------------------------ | -------- |
 | Velocidade                     | Prompt 1 |
 | Robustez                       | Prompt 2 |
-| Governança                     | Prompt 2 |
+| GovernanÃ§a                     | Prompt 2 |
 | Clareza para iniciantes        | Prompt 1 |
 | Controle fino de comportamento | Prompt 2 |
-| Padronização automática        | Prompt 1 |
+| PadronizaÃ§Ã£o automÃ¡tica        | Prompt 1 |
 | Engenharia de produto          | Prompt 2 |
 
 ---
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 https://platform.claude.com/cookbook/skills-notebooks-01-skills-introduction
 
@@ -362,7 +362,7 @@ https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 https://github.com/anthropics/skills
 
@@ -370,7 +370,7 @@ https://agentskills.io/home
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 **Skill Builder**
 
@@ -396,12 +396,12 @@ reference.md
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 https://chatgpt.com/c/69a25e1c-4fb4-8331-bc98-1458a8ba9fc8
 
 ---
 
-**INEMA** · 2026-02-28
+**ARCKHÉ** Â· 2026-02-28
 
 https://chatgpt.com/c/69a1d5a6-d63c-8325-9e1e-553d8bed752f

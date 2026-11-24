@@ -1,10 +1,10 @@
 # Exemplo de um Sistema PETS
 
-> Tópico 544 · 10 mensagens úteis de 25 totais
+> TÃ³pico 544 Â· 10 mensagens Ãºteis de 25 totais
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 :\Users\neima\ong_pets
 
@@ -17,9 +17,9 @@
 # 4) gerar config MCP
 .\make_mcp_config_pets.ps1 -DbHost localhost -Port 5433 -Database postgres -User postgres -Password senha123 -Ssl $false
 ```
-# exemplos de consultas úteis (para o Painel/Claude.md)
+# exemplos de consultas Ãºteis (para o Painel/Claude.md)
 
-• vacinas vencidas
+â€¢ vacinas vencidas
 
 ```sql
 SELECT p.id, p.nome, v.nome_vacina, v.data_proxima
@@ -28,7 +28,7 @@ JOIN vacinacoes v ON v.pet_id = p.id
 WHERE v.data_proxima < CURRENT_DATE
 ORDER BY v.data_proxima ASC;```
 
-• perdidos abertos por bairro
+â€¢ perdidos abertos por bairro
 
 S```ELECT local_perdido, COUNT(*) qtd
 FROM perdidos_achados
@@ -36,55 +36,55 @@ WHERE status = 'perdido'
 GROUP BY local_perdido
 ORDER BY qtd DESC;
 ```
-• doações no mês atual
+â€¢ doaÃ§Ãµes no mÃªs atual
 
 S```ELECT DATE_TRUNC('day', data) dia, SUM(valor) total
 FROM doacoes
 WHERE DATE_TRUNC('month', data) = DATE_TRUNC('month', CURRENT_DATE)
 GROUP BY dia ORDER BY dia;
 ```
-# notificações
+# notificaÃ§Ãµes
 
-• regra padrão: toda ação relevante gera um evento → T`elegram BOT `interno recebe um resumo (novo perdido, encontrado, doação registrada, vacina vencida).
-• opcional: disparo para o tutor via WhatsApp (Evolution API) com template curto.
+â€¢ regra padrÃ£o: toda aÃ§Ã£o relevante gera um evento â†’ T`elegram BOT `interno recebe um resumo (novo perdido, encontrado, doaÃ§Ã£o registrada, vacina vencida).
+â€¢ opcional: disparo para o tutor via WhatsApp (Evolution API) com template curto.
 
-# o que já posso entregar de imediato
+# o que jÃ¡ posso entregar de imediato
 
 1. schema\_pets.sql (acima)
-2. versões “pets” dos seus scripts, mantendo o padrão de mensagens/validações que você já usa
+2. versÃµes â€œpetsâ€ dos seus scripts, mantendo o padrÃ£o de mensagens/validaÃ§Ãµes que vocÃª jÃ¡ usa
 3. Claude.md novo com exemplos em linguagem de pets (substitui o atual )
-4. checklist de variáveis de “Segredos” para colar no .env
+4. checklist de variÃ¡veis de â€œSegredosâ€ para colar no .env
 
 # confirme para eu ajustar os arquivos agora
 
 1. quer usar p`ostgres-pets `na porta 5433?
-2. prefere o nome do produto como “ONG Pets” ou outro da lista?
-3. quer que eu já gere o Claude.md novo com as perguntas/SQL de exemplo acima e adapte seus scripts para os nomes “pets”?
+2. prefere o nome do produto como â€œONG Petsâ€ ou outro da lista?
+3. quer que eu jÃ¡ gere o Claude.md novo com as perguntas/SQL de exemplo acima e adapte seus scripts para os nomes â€œpetsâ€?
 
-se disser “sim, porta 5433, nome ONG Pets”, eu já te devolvo o kit completo (schema\_pets.sql + scripts .ps1 ajustados + Claude.md pronto).
+se disser â€œsim, porta 5433, nome ONG Petsâ€, eu jÃ¡ te devolvo o kit completo (schema\_pets.sql + scripts .ps1 ajustados + Claude.md pronto).
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
-“ONG de Pets” com web + WhatsApp + e-mail + Telegram + RAG. Vou partir do kit que você já tem (schema.sql, Claude.md, mcp.config.json) e propor a versão “pets” mantendo o mesmo estilo de automação e validação que você usou no projeto anterior   .
+â€œONG de Petsâ€ com web + WhatsApp + e-mail + Telegram + RAG. Vou partir do kit que vocÃª jÃ¡ tem (schema.sql, Claude.md, mcp.config.json) e propor a versÃ£o â€œpetsâ€ mantendo o mesmo estilo de automaÃ§Ã£o e validaÃ§Ã£o que vocÃª usou no projeto anterior   .
 
 # resumo
 
-• um login simples (e-mail ou WhatsApp) + senha
-• painel estilo corporativo (KPIs, listas e filtros)
-• integrações centralizadas em Segredos (.env e/ou tabela)
-• fluxo completo: cadastro pessoas/pets → perdidos/achados → vacinação → doações PIX → notificações (Telegram interno + WhatsApp/e-mail externo)
-• base RAG em português para dúvidas de cuidados, treinamento e medicamentos
+â€¢ um login simples (e-mail ou WhatsApp) + senha
+â€¢ painel estilo corporativo (KPIs, listas e filtros)
+â€¢ integraÃ§Ãµes centralizadas em Segredos (.env e/ou tabela)
+â€¢ fluxo completo: cadastro pessoas/pets â†’ perdidos/achados â†’ vacinaÃ§Ã£o â†’ doaÃ§Ãµes PIX â†’ notificaÃ§Ãµes (Telegram interno + WhatsApp/e-mail externo)
+â€¢ base RAG em portuguÃªs para dÃºvidas de cuidados, treinamento e medicamentos
 
-# nomes sugeridos (módulos/serviços)
+# nomes sugeridos (mÃ³dulos/serviÃ§os)
 
-| área             | nomes sugeridos                                                                                                            |
+| Ã¡rea             | nomes sugeridos                                                                                                            |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| produto          | ONG Pets, Inema Pets Hub, PetSinal, PataFácil                                                                              |
+| produto          | ONG Pets, ARCKHÉ Pets Hub, PetSinal, PataFÃ¡cil                                                                              |
 | backend/api      | PetsCore API, PetBridge, PataAPI                                                                                           |
 | web app          | Painel PataDesk, Console ONG Pets                                                                                          |
-| whatsapp         | ChatPets WA (instância Evolution), Fluxo Resgate Rápido                                                                    |
+| whatsapp         | ChatPets WA (instÃ¢ncia Evolution), Fluxo Resgate RÃ¡pido                                                                    |
 | e-mail           | PetMail                                                                                                                    |
 | telegram interno | PetAlert BOT                                                                                                               |
 | RAG              | PetKnowledge, CuidaRAG                                                                                                     |
@@ -95,7 +95,7 @@ se disser “sim, porta 5433, nome ONG Pets”, eu já te devolvo o kit completo
 # modelo de dados proposto (schema\_pets.sql)
 
 ```sql
--- pessoas e autenticação
+-- pessoas e autenticaÃ§Ã£o
 CREATE TABLE IF NOT EXISTS pessoas (
   id SERIAL PRIMARY KEY,
   nome TEXT NOT NULL,
@@ -121,7 +121,7 @@ CREATE TABLE IF NOT EXISTS pets (
   id SERIAL PRIMARY KEY,
   pessoa_id INT REFERENCES pessoas(id),    -- tutor atual (quando houver)
   nome TEXT,
-  especie TEXT,                            -- cão, gato...
+  especie TEXT,                            -- cÃ£o, gato...
   raca TEXT,
   sexo TEXT,
   idade_anos NUMERIC,
@@ -144,7 +144,7 @@ CREATE TABLE IF NOT EXISTS perdidos_achados (
   observacao TEXT
 );
 
--- vacinação
+-- vacinaÃ§Ã£o
 CREATE TABLE IF NOT EXISTS vacinacoes (
   id SERIAL PRIMARY KEY,
   pet_id INT REFERENCES pets(id) ON DELETE CASCADE,
@@ -155,26 +155,26 @@ CREATE TABLE IF NOT EXISTS vacinacoes (
   observacao TEXT
 );
 
--- doações
+-- doaÃ§Ãµes
 CREATE TABLE IF
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
-vacinação, doações e comunicação multicanal, transformando-as em SQL auditável e texto claro.
+vacinaÃ§Ã£o, doaÃ§Ãµes e comunicaÃ§Ã£o multicanal, transformando-as em SQL auditÃ¡vel e texto claro.
 
 Regras
-- login é único por `usuarios.login` (email ou whatsapp) + `password_hash`
-- pet “em atenção” = vacina vencida OU próxima em <= 7 dias
+- login Ã© Ãºnico por `usuarios.login` (email ou whatsapp) + `password_hash`
+- pet â€œem atenÃ§Ã£oâ€ = vacina vencida OU prÃ³xima em <= 7 dias
 - perdidos abertos = registros com status = 'perdido' sem data_encontrado
-- doações do mês = DATE_TRUNC('month', data) = DATE_TRUNC('month', CURRENT_DATE)
-- sempre explique a lógica em 1–2 frases antes dos dados
-- limitar a 100 linhas por padrão
+- doaÃ§Ãµes do mÃªs = DATE_TRUNC('month', data) = DATE_TRUNC('month', CURRENT_DATE)
+- sempre explique a lÃ³gica em 1â€“2 frases antes dos dados
+- limitar a 100 linhas por padrÃ£o
 
 Exemplos
 
-Usuário: listar pets com vacina vencida
+UsuÃ¡rio: listar pets com vacina vencida
 SQL:
 SELECT p.id, p.nome, v.nome_vacina, v.data_proxima
 FROM pets p
@@ -183,7 +183,7 @@ WHERE v.data_proxima < CURRENT_DATE
 ORDER BY v.data_proxima ASC
 LIMIT 100;
 
-Usuário: perdidos por bairro (abertos)
+UsuÃ¡rio: perdidos por bairro (abertos)
 SQL:
 SELECT local_perdido, COUNT(*) qtd
 FROM perdidos_achados
@@ -192,14 +192,14 @@ GROUP BY local_perdido
 ORDER BY qtd DESC
 LIMIT 100;
 
-Usuário: total de doações no mês atual
+UsuÃ¡rio: total de doaÃ§Ãµes no mÃªs atual
 SQL:
 SELECT SUM(valor) total
 FROM doacoes
 WHERE DATE_TRUNC('month', data) = DATE_TRUNC('month', CURRENT_DATE);
 """
 
-env_example = r"""# .env.example — Segredos
+env_example = r"""# .env.example â€” Segredos
 EVOLUTION_API_URL=
 EVOLUTION_API_TOKEN=
 WA_BUSINESS_NUMBER_ID=
@@ -235,15 +235,15 @@ base
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 ) ===" -ForegroundColor Cyan
 
-try { docker --version | Out-Null } catch { ERR "Docker não encontrado"; exit 1 }
-try { docker info | Out-Null } catch { ERR "Docker Engine não está em execução"; exit 1 }
+try { docker --version | Out-Null } catch { ERR "Docker nÃ£o encontrado"; exit 1 }
+try { docker info | Out-Null } catch { ERR "Docker Engine nÃ£o estÃ¡ em execuÃ§Ã£o"; exit 1 }
 
 $exists = docker ps -a --filter "name=$ContainerName" --format "{{.Names}}"
-if (-not $exists) { ERR "Container '$ContainerName' não encontrado"; exit 1 }
+if (-not $exists) { ERR "Container '$ContainerName' nÃ£o encontrado"; exit 1 }
 $running = docker inspect -f "{{.State.Running}}" $ContainerName
 if ($running -ne "true") { docker start $ContainerName | Out-Null }
 
@@ -271,7 +271,7 @@ docker exec -i $ContainerName psql -U postgres -F "," -A -c "$query1"
 Write-Host "`n-- Perdidos por bairro --" -ForegroundColor DarkCyan
 docker exec -i $ContainerName psql -U postgres -F "," -A -c "$query2"
 
-Write-Host "`n-- Doações no mês --" -ForegroundColor DarkCyan
+Write-Host "`n-- DoaÃ§Ãµes no mÃªs --" -ForegroundColor DarkCyan
 docker exec -i $ContainerName psql -U postgres -F "," -A -c "$query3"
 
 # exportar csvs
@@ -281,7 +281,7 @@ docker cp "${ContainerName}:/tmp/pets.csv" (Join-Path $OutDir "pets.csv") | Out-
 OK ("CSV salvo em " + (Join-Path $OutDir "pets.csv"))
 """
 
-test_ps = r"""# test_pets_env.ps1 — Etapa 0 (checagem geral)
+test_ps = r"""# test_pets_env.ps1 â€” Etapa 0 (checagem geral)
 Param(
   [switch]$AutoCreateContainer = $false,
   [string]$ContainerName = "postgres-pets",
@@ -297,8 +297,8 @@ function INFO($m){ Write-Host "[INFO] $m" -ForegroundColor Yellow }
 Write-Host "===== Teste do Ambiente: ONG Pets =====" -ForegroundColor Cyan
 
 # docker
-try { docker --version | Out-Null; OK "Docker encontrado" } catch { ERR "Docker não encontrado"; exit 1 }
-try { docker info | Out-Null; OK "Docker em execução" } catch { ERR "Docker não está em execução"; exit 1 }
+try { docker --version | Out-Null; OK "Docker encontrado" } catch { ERR "Docker nÃ£o encontrado"; exit 1 }
+try { docker info | Out-Null; OK "Docker em execuÃ§Ã£o" } catch { ERR "Docker nÃ£o estÃ¡ em execuÃ§Ã£o"; exit 1 }
 
 # container
 $container = (docker ps -a --filter "name=$ContainerName" --format "{{.Names}}|{{.Status}}")
@@ -317,41 +317,41 @@ docker exec $ContainerName pg_isready -U postgres
 # arquivos locais
 $root = (Get-Location).Path
 foreach ($f in @("schema_pets.sql","make_mcp_config_pets.ps1","apply_schema_pets.ps1")) {
-  if (Test-Path (Join-Path $root $f)) { OK "$f encontrado" } else { ERR "$f não encontrado" }
+  if (Test-Path (Join-Path $root $f)) { OK "$f encontrado" } else { ERR "$f nÃ£o encontrado" }
 }
 
 Write-Host "===== Fim do teste =====" -ForegroundColor Cyan
 """
 
-claude_md = r"""# ONG de Pets — Guia de Perguntas (Claude)
+claude_md = r"""# ONG de Pets â€” Guia de Perguntas (Claude)
 
-Você está conectado a um Postgres com tabelas: pessoas, usuarios, pets, perdidos_achados, vacinacoes, doacoes, notificacoes, mensagens_whatsapp, base_conhecimento, segredos.
+VocÃª estÃ¡ conectado a um Postgres com tabelas: pessoas, usuarios, pets, perdidos_achados, vacinacoes, doacoes, notificacoes, mensagens_whatsapp, base_conhecimento, segredos.
 
 Objetivo
 Responder perguntas sobre cadastro, perdidos/achados,
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 e.Running}}" $ContainerName
   if ($running -ne "true") {
     docker start $ContainerName | Out-Null
     Write-Host "[OK] Container iniciado" -ForegroundColor Green
   } else {
-    Write-Host "[OK] Container já em execução" -ForegroundColor Green
+    Write-Host "[OK] Container jÃ¡ em execuÃ§Ã£o" -ForegroundColor Green
   }
 } else {
   docker run --name $ContainerName -e POSTGRES_PASSWORD=$Password -p ${Port}:5432 -d postgres:latest | Out-Null
   if ($LASTEXITCODE -ne 0) { Write-Host "[ERRO] Falha ao criar container" -ForegroundColor Red; exit 1 }
-  Write-Host "[OK] Container criado e em execução" -ForegroundColor Green
+  Write-Host "[OK] Container criado e em execuÃ§Ã£o" -ForegroundColor Green
 }
 
 Start-Sleep -Seconds 3
 docker exec $ContainerName pg_isready -U postgres
 """
 
-apply_ps = r"""# apply_schema_pets.ps1 — Etapa 2
+apply_ps = r"""# apply_schema_pets.ps1 â€” Etapa 2
 Param(
   [string]$SchemaPath = ".\schema_pets.sql",
   [string]$ContainerName = "postgres-pets"
@@ -364,13 +364,13 @@ function INFO($m){ Write-Host "[INFO] $m" -ForegroundColor Yellow }
 
 Write-Host "=== Aplicando schema_pets.sql e validando ===" -ForegroundColor Cyan
 
-try { docker --version | Out-Null } catch { ERR "Docker não encontrado"; exit 1 }
-try { docker info | Out-Null } catch { ERR "Docker não está em execução"; exit 1 }
+try { docker --version | Out-Null } catch { ERR "Docker nÃ£o encontrado"; exit 1 }
+try { docker info | Out-Null } catch { ERR "Docker nÃ£o estÃ¡ em execuÃ§Ã£o"; exit 1 }
 
 $exists = docker ps -a --filter "name=$ContainerName" --format "{{.Names}}"
-if (-not $exists) { ERR "Container '$ContainerName' não existe. Rode start_postgres_pets.ps1"; exit 1 }
+if (-not $exists) { ERR "Container '$ContainerName' nÃ£o existe. Rode start_postgres_pets.ps1"; exit 1 }
 
-if (-not (Test-Path $SchemaPath)) { ERR "Arquivo não encontrado: $SchemaPath"; exit 1 }
+if (-not (Test-Path $SchemaPath)) { ERR "Arquivo nÃ£o encontrado: $SchemaPath"; exit 1 }
 OK "schema encontrado: $SchemaPath"
 
 INFO "Copiando schema para o container..."
@@ -400,7 +400,7 @@ OK "Tabelas criadas/ok:"
 Write-Host $tbl
 """
 
-make_ps = r"""# make_mcp_config_pets.ps1 — Etapa 3
+make_ps = r"""# make_mcp_config_pets.ps1 â€” Etapa 3
 Param(
   [string]$DbHost = "localhost",
   [int]$Port = 5433,
@@ -437,13 +437,13 @@ try {
   OK ("Arquivo salvo: " + $OutPath)
   $check = Get-Content $OutPath -Raw | ConvertFrom-Json
   if ($null -eq $check.servers.postgres) { ERR "Bloco servers.postgres ausente"; exit 1 }
-  OK ("JSON válido host=" + $check.servers.postgres.host + " port=" + $check.servers.postgres.port)
+  OK ("JSON vÃ¡lido host=" + $check.servers.postgres.host + " port=" + $check.servers.postgres.port)
 } catch {
   ERR ("Falha: " + $_.Exception.Message); exit 1
 }
 """
 
-verify_ps = r"""# verify_db_pets.ps1 — Etapa 4
+verify_ps = r"""# verify_db_pets.ps1 â€” Etapa 4
 Param(
   [string]$ContainerName = "postgres-pets",
   [string]$OutDir = ".\out"
@@ -458,7 +458,7 @@ Write-Host "=== Verificando DB e exportando amostras (pets
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 # Create project files for ONG Pets
 import os, textwrap, json, pathlib
@@ -466,9 +466,9 @@ import os, textwrap, json, pathlib
 base = "/mnt/data/ong_pets_kit"
 os.makedirs(base, exist_ok=True)
 
-schema_pets = r"""-- schema_pets.sql — ONG de Pets (PT-BR)
+schema_pets = r"""-- schema_pets.sql â€” ONG de Pets (PT-BR)
 
--- pessoas e autenticação
+-- pessoas e autenticaÃ§Ã£o
 CREATE TABLE IF NOT EXISTS pessoas (
   id SERIAL PRIMARY KEY,
   nome TEXT NOT NULL,
@@ -527,7 +527,7 @@ CREATE TABLE IF NOT EXISTS perdidos_achados (
   observacao TEXT
 );
 
--- vacinação
+-- vacinaÃ§Ã£o
 CREATE TABLE IF NOT EXISTS vacinacoes (
   id SERIAL PRIMARY KEY,
   pet_id INT REFERENCES pets(id) ON DELETE CASCADE,
@@ -538,7 +538,7 @@ CREATE TABLE IF NOT EXISTS vacinacoes (
   observacao TEXT
 );
 
--- doações
+-- doaÃ§Ãµes
 CREATE TABLE IF NOT EXISTS doacoes (
   id SERIAL PRIMARY KEY,
   pessoa_id INT REFERENCES pessoas(id),
@@ -549,7 +549,7 @@ CREATE TABLE IF NOT EXISTS doacoes (
   descricao TEXT
 );
 
--- notificações e mensagens
+-- notificaÃ§Ãµes e mensagens
 DO $$ BEGIN
   CREATE TYPE notif_canal AS ENUM ('email','whatsapp','telegram');
 EXCEPTION
@@ -582,14 +582,14 @@ CREATE TABLE IF NOT EXISTS base_conhecimento (
   tags TEXT[]
 );
 
--- segredos/configurações centralizadas
+-- segredos/configuraÃ§Ãµes centralizadas
 CREATE TABLE IF NOT EXISTS segredos (
   chave TEXT PRIMARY KEY,
   valor TEXT NOT NULL,
   atualizado_em TIMESTAMP DEFAULT now()
 );
 
--- índices
+-- Ã­ndices
 CREATE INDEX IF NOT EXISTS idx_pessoas_nome ON pessoas(nome);
 CREATE INDEX IF NOT EXISTS idx_pets_status ON pets(status);
 CREATE INDEX IF NOT EXISTS idx_pa_status ON perdidos_achados(status);
@@ -597,7 +597,7 @@ CREATE INDEX IF NOT EXISTS idx_vac_proxima ON vacinacoes(data_proxima);
 CREATE INDEX IF NOT EXISTS idx_doacoes_data ON doacoes(data);
 """
 
-start_ps = r"""# start_postgres_pets.ps1 — Etapa 1
+start_ps = r"""# start_postgres_pets.ps1 â€” Etapa 1
 Param(
   [string]$ContainerName = "postgres-pets",
   [string]$Password = "senha123",
@@ -606,8 +606,8 @@ Param(
 
 Write-Host "=== Subindo Postgres '$ContainerName' na porta $Port ===" -ForegroundColor Cyan
 
-try { docker --version | Out-Null; Write-Host "[OK] Docker encontrado" -ForegroundColor Green } catch { Write-Host "[ERRO] Docker não encontrado" -ForegroundColor Red; exit 1 }
-try { docker info | Out-Null; Write-Host "[OK] Docker Engine em execução" -ForegroundColor Green } catch { Write-Host "[ERRO] Docker não está em execução" -ForegroundColor Red; exit 1 }
+try { docker --version | Out-Null; Write-Host "[OK] Docker encontrado" -ForegroundColor Green } catch { Write-Host "[ERRO] Docker nÃ£o encontrado" -ForegroundColor Red; exit 1 }
+try { docker info | Out-Null; Write-Host "[OK] Docker Engine em execuÃ§Ã£o" -ForegroundColor Green } catch { Write-Host "[ERRO] Docker nÃ£o estÃ¡ em execuÃ§Ã£o" -ForegroundColor Red; exit 1 }
 
 $exists = docker ps -a --filter "name=$ContainerName" --format "{{.Names}}"
 if ($exists -eq $ContainerName) {
@@ -615,7 +615,7 @@ if ($exists -eq $ContainerName) {
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 Gerei um kit completo com schema, scripts e guia prontos para rodar.
 
@@ -636,7 +636,7 @@ o que vem no kit
 como rodar (Windows PowerShell)
 
 1. criar pasta do projeto e copiar o kit
-   Copie o conteúdo da pasta baixada para C:\Users\neima\ong\_pets
+   Copie o conteÃºdo da pasta baixada para C:\Users\neima\ong\_pets
 
 2. subir o banco
 
@@ -659,103 +659,103 @@ como rodar (Windows PowerShell)
    ```   .\verify_db_pets.ps1 -ContainerName postgres-pets -OutDir .\out
    ```
 
-6. teste rápido do ambiente
+6. teste rÃ¡pido do ambiente
 
    ```   .\test_pets_env.ps1 -AutoCreateContainer
    ```
 
 resumo
-• login único por email ou whatsapp + senha
-• painel poderá usar as consultas já prontas (vacinas vencidas, perdidos abertos, doações do mês)
-• segredos centralizados via .env e/ou tabela segredos
-• RAG em português com base\_conhecimento e tags simples
+â€¢ login Ãºnico por email ou whatsapp + senha
+â€¢ painel poderÃ¡ usar as consultas jÃ¡ prontas (vacinas vencidas, perdidos abertos, doaÃ§Ãµes do mÃªs)
+â€¢ segredos centralizados via .env e/ou tabela segredos
+â€¢ RAG em portuguÃªs com base\_conhecimento e tags simples
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 **projeto ONG Pets** com os arquivos e scripts que montamos:
 
 ## 1. Estrutura do banco (schema\_pets.sql)
 
-* **pessoas** → cadastro de voluntários, adotantes e doadores.
-* **usuarios** → login único (email ou WhatsApp) + senha.
-* **pets** → informações dos animais (nome, espécie, status, tutor etc.).
-* **perdidos\_achados** → registro de animais perdidos/encontrados.
-* **vacinacoes** → controle de vacinas (data aplicada, próxima, veterinário).
-* **doacoes** → doações via PIX (valor, data, tx\_id).
-* **notificacoes** → disparos internos/externos (email, WhatsApp, Telegram).
-* **mensagens\_whatsapp** → histórico de conversas (Evolution API).
-* **base\_conhecimento** → conteúdo para RAG (cuidados, medicamentos, treinamento em português).
-* **segredos** → chave PIX, tokens de API, SMTP etc.
+* **pessoas** â†’ cadastro de voluntÃ¡rios, adotantes e doadores.
+* **usuarios** â†’ login Ãºnico (email ou WhatsApp) + senha.
+* **pets** â†’ informaÃ§Ãµes dos animais (nome, espÃ©cie, status, tutor etc.).
+* **perdidos\_achados** â†’ registro de animais perdidos/encontrados.
+* **vacinacoes** â†’ controle de vacinas (data aplicada, prÃ³xima, veterinÃ¡rio).
+* **doacoes** â†’ doaÃ§Ãµes via PIX (valor, data, tx\_id).
+* **notificacoes** â†’ disparos internos/externos (email, WhatsApp, Telegram).
+* **mensagens\_whatsapp** â†’ histÃ³rico de conversas (Evolution API).
+* **base\_conhecimento** â†’ conteÃºdo para RAG (cuidados, medicamentos, treinamento em portuguÃªs).
+* **segredos** â†’ chave PIX, tokens de API, SMTP etc.
 
 ## 2. Scripts PowerShell
 
-* **start\_postgres\_pets.ps1** → sobe container Docker com Postgres.
-* **apply\_schema\_pets.ps1** → aplica schema no banco e valida tabelas.
-* **make\_mcp\_config\_pets.ps1** → gera `mcp.config.json` para integração.
-* **verify\_db\_pets.ps1** → roda consultas de sanidade (vacinas vencidas, perdidos por bairro, doações do mês) e exporta CSV.
-* **test\_pets\_env.ps1** → checa se Docker, banco e arquivos estão prontos.
+* **start\_postgres\_pets.ps1** â†’ sobe container Docker com Postgres.
+* **apply\_schema\_pets.ps1** â†’ aplica schema no banco e valida tabelas.
+* **make\_mcp\_config\_pets.ps1** â†’ gera `mcp.config.json` para integraÃ§Ã£o.
+* **verify\_db\_pets.ps1** â†’ roda consultas de sanidade (vacinas vencidas, perdidos por bairro, doaÃ§Ãµes do mÃªs) e exporta CSV.
+* **test\_pets\_env.ps1** â†’ checa se Docker, banco e arquivos estÃ£o prontos.
 
-## 3. Configuração
+## 3. ConfiguraÃ§Ã£o
 
-* **.env.example** → modelo para guardar segredos (WhatsApp Evolution API, Telegram BOT, SMTP, chave PIX).
-* **Claude.md** → guia para transformar perguntas em SQL (ex.: “listar pets com vacina vencida”).
+* **.env.example** â†’ modelo para guardar segredos (WhatsApp Evolution API, Telegram BOT, SMTP, chave PIX).
+* **Claude.md** â†’ guia para transformar perguntas em SQL (ex.: â€œlistar pets com vacina vencidaâ€).
 
 ## 4. Funcionalidades principais
 
-* **Login**: apenas um por usuário (email ou WhatsApp).
-* **Painel web**: estilo corporativo, com métricas (pets cadastrados, vacinas vencidas, perdidos ativos, doações do mês).
-* **Integrações**:
+* **Login**: apenas um por usuÃ¡rio (email ou WhatsApp).
+* **Painel web**: estilo corporativo, com mÃ©tricas (pets cadastrados, vacinas vencidas, perdidos ativos, doaÃ§Ãµes do mÃªs).
+* **IntegraÃ§Ãµes**:
 
-  * WhatsApp (Evolution API) → atendimento e notificações externas.
-  * Telegram BOT → alertas internos para equipe.
-  * E-mail (SMTP) → recibos e comunicações.
-  * PIX → registro de doações.
-* **RAG em português**: base de conhecimento para consultas sobre saúde, cuidados e treinamento de pets.
-
----
-
-Em resumo → você terá uma **plataforma de gestão para ONG de Pets**, com banco organizado, scripts para subir o ambiente em minutos, painel web de administração, integrações multicanal (WA, e-mail, Telegram) e inteligência com RAG em português.
+  * WhatsApp (Evolution API) â†’ atendimento e notificaÃ§Ãµes externas.
+  * Telegram BOT â†’ alertas internos para equipe.
+  * E-mail (SMTP) â†’ recibos e comunicaÃ§Ãµes.
+  * PIX â†’ registro de doaÃ§Ãµes.
+* **RAG em portuguÃªs**: base de conhecimento para consultas sobre saÃºde, cuidados e treinamento de pets.
 
 ---
 
-**INEMA** · 2025-08-30
+Em resumo â†’ vocÃª terÃ¡ uma **plataforma de gestÃ£o para ONG de Pets**, com banco organizado, scripts para subir o ambiente em minutos, painel web de administraÃ§Ã£o, integraÃ§Ãµes multicanal (WA, e-mail, Telegram) e inteligÃªncia com RAG em portuguÃªs.
 
-**sistema de gestão da sua ONG de Pets**.
+---
 
-Em outras palavras, ele é um **pacote completo** (banco de dados + scripts + configurações + integrações) que permite você organizar e automatizar tudo que a ONG precisa:
+**ARCKHÉ** Â· 2025-08-30
+
+**sistema de gestÃ£o da sua ONG de Pets**.
+
+Em outras palavras, ele Ã© um **pacote completo** (banco de dados + scripts + configuraÃ§Ãµes + integraÃ§Ãµes) que permite vocÃª organizar e automatizar tudo que a ONG precisa:
 
 ### o que ele faz
 
-* **Cadastro de pessoas** → voluntários, doadores, adotantes.
-* **Cadastro de pets** → informações gerais, fotos, status (adotado, perdido, disponível).
-* **Controle de perdidos e achados** → registrar quando um animal some ou é encontrado.
-* **Controle de vacinas** → datas aplicadas, próximas doses, alertas de vencimento.
-* **Gestão de doações (PIX)** → registrar valor, data, transação, gerar relatórios.
-* **Notificações** → via WhatsApp, e-mail e Telegram (avisos internos para a equipe e externos para tutores/adotantes).
-* **Histórico de mensagens WhatsApp** → todas as conversas ficam registradas no banco.
-* **Base de conhecimento (RAG em português)** → repositório de informações sobre cuidados, medicamentos e treinamentos para responder dúvidas automaticamente.
-* **Segredos centralizados** → tokens e chaves de APIs (WhatsApp Evolution API, Telegram BOT, SMTP, PIX) ficam guardados em um só lugar.
+* **Cadastro de pessoas** â†’ voluntÃ¡rios, doadores, adotantes.
+* **Cadastro de pets** â†’ informaÃ§Ãµes gerais, fotos, status (adotado, perdido, disponÃ­vel).
+* **Controle de perdidos e achados** â†’ registrar quando um animal some ou Ã© encontrado.
+* **Controle de vacinas** â†’ datas aplicadas, prÃ³ximas doses, alertas de vencimento.
+* **GestÃ£o de doaÃ§Ãµes (PIX)** â†’ registrar valor, data, transaÃ§Ã£o, gerar relatÃ³rios.
+* **NotificaÃ§Ãµes** â†’ via WhatsApp, e-mail e Telegram (avisos internos para a equipe e externos para tutores/adotantes).
+* **HistÃ³rico de mensagens WhatsApp** â†’ todas as conversas ficam registradas no banco.
+* **Base de conhecimento (RAG em portuguÃªs)** â†’ repositÃ³rio de informaÃ§Ãµes sobre cuidados, medicamentos e treinamentos para responder dÃºvidas automaticamente.
+* **Segredos centralizados** â†’ tokens e chaves de APIs (WhatsApp Evolution API, Telegram BOT, SMTP, PIX) ficam guardados em um sÃ³ lugar.
 
 ### como ele funciona
 
 1. **scripts PowerShell** sobem o banco no Docker, aplicam o schema e geram as configs (tudo automatizado).
-2. **painel web estilo corporativo** mostra KPIs (pets cadastrados, perdidos ativos, vacinas vencidas, total de doações).
-3. **integrações multicanal**:
+2. **painel web estilo corporativo** mostra KPIs (pets cadastrados, perdidos ativos, vacinas vencidas, total de doaÃ§Ãµes).
+3. **integraÃ§Ãµes multicanal**:
 
-   * WhatsApp via Evolution API para comunicação com público.
+   * WhatsApp via Evolution API para comunicaÃ§Ã£o com pÃºblico.
    * Telegram BOT para alertas internos.
-   * E-mail para recibos e confirmações.
-   * PIX para doações.
-4. **inteligência artificial (RAG)**: perguntas sobre cuidados de pets são respondidas com base na sua própria base de conhecimento em português.
+   * E-mail para recibos e confirmaÃ§Ãµes.
+   * PIX para doaÃ§Ãµes.
+4. **inteligÃªncia artificial (RAG)**: perguntas sobre cuidados de pets sÃ£o respondidas com base na sua prÃ³pria base de conhecimento em portuguÃªs.
 
 ### em resumo
 
-É uma **plataforma completa de administração da ONG de Pets**, que combina banco de dados, painel web, integrações de comunicação e automação inteligente.
+Ã‰ uma **plataforma completa de administraÃ§Ã£o da ONG de Pets**, que combina banco de dados, painel web, integraÃ§Ãµes de comunicaÃ§Ã£o e automaÃ§Ã£o inteligente.
 
 ---
 
-**INEMA** · 2025-08-30
+**ARCKHÉ** Â· 2025-08-30
 
 https://chatgpt.com/c/68b35fbb-5e44-8328-9beb-908bd7a44590

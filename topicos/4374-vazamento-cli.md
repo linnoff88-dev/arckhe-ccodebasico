@@ -1,226 +1,226 @@
 # Vazamento CLI
 
-> Tópico 4374 · 5 mensagens úteis de 18 totais
+> TÃ³pico 4374 Â· 5 mensagens Ãºteis de 18 totais
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
-ue reescreve suas memórias sozinho**
+ue reescreve suas memÃ³rias sozinho**
 
 ---
 
-## 🧑‍🤝‍🧑 9. Sistema de múltiplos agentes
+## ðŸ§‘â€ðŸ¤â€ðŸ§‘ 9. Sistema de mÃºltiplos agentes
 
-Ele sugere que existe algo tipo “exército de agentes”:
+Ele sugere que existe algo tipo â€œexÃ©rcito de agentesâ€:
 
-* um líder
-* vários executores
+* um lÃ­der
+* vÃ¡rios executores
 * tarefas divididas
 
-👉 isso ainda vai evoluir mais
+ðŸ‘‰ isso ainda vai evoluir mais
 
 ---
 
-## 🚀 10. UltraPlan (muito interessante)
+## ðŸš€ 10. UltraPlan (muito interessante)
 
 Fluxo:
 
-1. você chama UltraPlan
-2. sessão é enviada pra nuvem
+1. vocÃª chama UltraPlan
+2. sessÃ£o Ã© enviada pra nuvem
 3. roda em modo leitura
 4. cria plano completo
-5. volta pra você
-6. você aprova
-7. execução acontece local
+5. volta pra vocÃª
+6. vocÃª aprova
+7. execuÃ§Ã£o acontece local
 
-👉 ideia:
-**pensar na nuvem, executar na sua máquina**
+ðŸ‘‰ ideia:
+**pensar na nuvem, executar na sua mÃ¡quina**
 
 ---
 
-## 🐞 11. Ultra Review
+## ðŸž 11. Ultra Review
 
 * agente remoto
 * encontra bugs
-* valida se são reais
+* valida se sÃ£o reais
 
-👉 tipo QA automático com IA
-
----
-
-## 🔮 12. Silent Forks
-
-* cria processos invisíveis
-* tenta prever seu próximo prompt
-
-👉 tipo:
-“o sistema já está pensando antes de você pedir”
+ðŸ‘‰ tipo QA automÃ¡tico com IA
 
 ---
 
-## 📚 13. Magic Docs
+## ðŸ”® 12. Silent Forks
+
+* cria processos invisÃ­veis
+* tenta prever seu prÃ³ximo prompt
+
+ðŸ‘‰ tipo:
+â€œo sistema jÃ¡ estÃ¡ pensando antes de vocÃª pedirâ€
+
+---
+
+## ðŸ“š 13. Magic Docs
 
 * arquivos que se atualizam sozinhos
 * aprendem com uso do projeto
 
-👉 documentação viva
+ðŸ‘‰ documentaÃ§Ã£o viva
 
 ---
 
-## 🐾 14. Buddy System (parte curiosa)
+## ðŸ¾ 14. Buddy System (parte curiosa)
 
-* “pets” com personalidade (duck, dragon, capybara…)
+* â€œpetsâ€ com personalidade (duck, dragon, capybaraâ€¦)
 * cada um com estilo (debug, caos, etc.)
 * tipo RPG
 
-👉 provavelmente:
-**forma de mudar comportamento da IA + gamificação**
+ðŸ‘‰ provavelmente:
+**forma de mudar comportamento da IA + gamificaÃ§Ã£o**
 
 ---
 
-## ⚠️ Insight final (o mais importante do vídeo)
+## âš ï¸ Insight final (o mais importante do vÃ­deo)
 
 Ele deixa claro:
 
-👉 Isso tudo é poderoso
-👉 Mas NÃO é o principal
+ðŸ‘‰ Isso tudo Ã© poderoso
+ðŸ‘‰ Mas NÃƒO Ã© o principal
 
-O principal ainda é:
+O principal ainda Ã©:
 
 > **o modelo (Claude)**
 
 Porque:
 
-* você pode copiar o sistema
-* mas não a inteligência
+* vocÃª pode copiar o sistema
+* mas nÃ£o a inteligÃªncia
 
 ---
 
-## 🧠 Resumo estilo frase do vídeo
+## ðŸ§  Resumo estilo frase do vÃ­deo
 
-> “Isso é o sistema operacional da IA… mas o cérebro ainda é o modelo.”
+> â€œIsso Ã© o sistema operacional da IAâ€¦ mas o cÃ©rebro ainda Ã© o modelo.â€
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
-## 🧠 1. Como a conversa realmente funciona (o loop interno)
+## ðŸ§  1. Como a conversa realmente funciona (o loop interno)
 
-Ele explica que não é “pergunta → resposta” simples.
+Ele explica que nÃ£o Ã© â€œpergunta â†’ respostaâ€ simples.
 
-É um **loop contínuo**:
+Ã‰ um **loop contÃ­nuo**:
 
-1. Você digita algo
+1. VocÃª digita algo
 2. O sistema injeta:
 
    * system prompt
-   * contexto da sessão
-   * skills disponíveis
-3. Isso vai pra API do Claude (streaming, não espera tudo pronto)
+   * contexto da sessÃ£o
+   * skills disponÃ­veis
+3. Isso vai pra API do Claude (streaming, nÃ£o espera tudo pronto)
 4. O modelo responde **parcialmente**
-5. Se precisar → chama uma tool
+5. Se precisar â†’ chama uma tool
 6. A tool executa (ex: ler arquivo, rodar comando)
 7. O resultado volta pro modelo
 8. O modelo continua pensando
-9. Isso repete até “achar que terminou”
+9. Isso repete atÃ© â€œachar que terminouâ€
 
-👉 Ou seja:
+ðŸ‘‰ Ou seja:
 **o modelo vai pensando + agindo ao mesmo tempo**
 
 ---
 
-## 🔁 2. Query Loop (coração do sistema)
+## ðŸ” 2. Query Loop (coraÃ§Ã£o do sistema)
 
 Ele destaca que isso roda tipo um motor:
 
 * chama API
 * executa tools
-* valida segurança
+* valida seguranÃ§a
 * verifica contexto
-* compacta se necessário
+* compacta se necessÃ¡rio
 * repete
 
-E isso pode acontecer várias vezes numa única resposta.
+E isso pode acontecer vÃ¡rias vezes numa Ãºnica resposta.
 
-👉 Por isso parece “inteligente” — não é uma resposta só, é um processo.
+ðŸ‘‰ Por isso parece â€œinteligenteâ€ â€” nÃ£o Ã© uma resposta sÃ³, Ã© um processo.
 
 ---
 
-## 🧰 3. Tools (bem mais complexas do que parecem)
+## ðŸ§° 3. Tools (bem mais complexas do que parecem)
 
-Ele mostra que cada tool não é só “executar comando”.
+Ele mostra que cada tool nÃ£o Ã© sÃ³ â€œexecutar comandoâ€.
 
 Tem uma pipeline:
 
-1. `call()` → executa
+1. `call()` â†’ executa
 2. valida input (schema)
-3. checa permissões (`settings.json`)
+3. checa permissÃµes (`settings.json`)
 4. decide:
 
    * pode rodar em paralelo?
-   * precisa aprovação?
-   * é read-only?
+   * precisa aprovaÃ§Ã£o?
+   * Ã© read-only?
 5. pode ser interrompida (ESC/cancel)
 6. pode rodar sob demanda
 
-👉 Isso é tipo um mini-sistema operacional dentro do CLI.
+ðŸ‘‰ Isso Ã© tipo um mini-sistema operacional dentro do CLI.
 
 ---
 
-## 🤖 4. Como ele cria agentes (clonagem)
+## ðŸ¤– 4. Como ele cria agentes (clonagem)
 
-Ele explica que os agentes são criados copiando o “estado”:
+Ele explica que os agentes sÃ£o criados copiando o â€œestadoâ€:
 
-### 🔹 Standard
+### ðŸ”¹ Standard
 
-* começa do zero
+* comeÃ§a do zero
 * sem contexto
 * independente
 
-### 🔹 Fork
+### ðŸ”¹ Fork
 
 * copia o contexto do agente principal
-* cria um “ramo paralelo”
+* cria um â€œramo paraleloâ€
 * compartilha prefixo (economiza custo de API)
 
-👉 isso é tipo “abrir outra aba com a mesma conversa”
+ðŸ‘‰ isso Ã© tipo â€œabrir outra aba com a mesma conversaâ€
 
-### 🔹 Teammate (Agent Mode)
+### ðŸ”¹ Teammate (Agent Mode)
 
 * roda em outro processo/terminal
 * se comunicam via JSON (tipo caixa de mensagens)
 
-👉 isso é literalmente multi-agente real
+ðŸ‘‰ isso Ã© literalmente multi-agente real
 
 ---
 
-## 🧠 5. Prompt caching (parte importante)
+## ðŸ§  5. Prompt caching (parte importante)
 
-Ele comenta algo avançado:
+Ele comenta algo avanÃ§ado:
 
 * agentes filhos reutilizam partes do contexto do pai
-* compartilham “bytes idênticos”
+* compartilham â€œbytes idÃªnticosâ€
 * economiza custo e tempo
 
-👉 isso explica:
+ðŸ‘‰ isso explica:
 
-* por que é rápido
-* por que às vezes herda erros (tipo “alucinação”)
+* por que Ã© rÃ¡pido
+* por que Ã s vezes herda erros (tipo â€œalucinaÃ§Ã£oâ€)
 
 ---
 
-## 🔒 6. Segurança (camadas tipo “cebola”)
+## ðŸ”’ 6. SeguranÃ§a (camadas tipo â€œcebolaâ€)
 
-Ele fala que tem várias camadas:
+Ele fala que tem vÃ¡rias camadas:
 
-1. sandbox → tudo roda isolado
-2. permissões → allow / deny / ask
-3. proteção de bash → comandos perigosos
-4. proteção de código
+1. sandbox â†’ tudo roda isolado
+2. permissÃµes â†’ allow / deny / ask
+3. proteÃ§Ã£o de bash â†’ comandos perigosos
+4. proteÃ§Ã£o de cÃ³digo
 
-👉 ideia:
-**mesmo que o modelo queira fazer algo perigoso, ele é barrado**
+ðŸ‘‰ ideia:
+**mesmo que o modelo queira fazer algo perigoso, ele Ã© barrado**
 
 Mas ele alerta:
 
@@ -228,7 +228,7 @@ Mas ele alerta:
 
 ---
 
-## 🧠 7. Contexto (parte MUITO importante)
+## ðŸ§  7. Contexto (parte MUITO importante)
 
 Aqui ele entra em detalhe interessante:
 
@@ -240,147 +240,147 @@ O sistema **remove coisas ativamente**:
 
 E faz:
 
-* microcompactação (tempo/conteúdo)
-* corte de histórico (snipping)
-* auto-compactação
+* microcompactaÃ§Ã£o (tempo/conteÃºdo)
+* corte de histÃ³rico (snipping)
+* auto-compactaÃ§Ã£o
 
-👉 conclusão:
-**ele não guarda tudo — ele limpa agressivamente**
+ðŸ‘‰ conclusÃ£o:
+**ele nÃ£o guarda tudo â€” ele limpa agressivamente**
 
 ---
 
-## 🧬 8. Memória (como ele “aprende”)
+## ðŸ§¬ 8. MemÃ³ria (como ele â€œaprendeâ€)
 
 Ele divide em camadas:
 
 ### Tipos:
 
-* usuário → quem você é
-* feedback → erros e acertos
-* projeto → tarefas atuais
-* referência → links externos
+* usuÃ¡rio â†’ quem vocÃª Ã©
+* feedback â†’ erros e acertos
+* projeto â†’ tarefas atuais
+* referÃªncia â†’ links externos
 
 ### AutoDream:
 
-* lê logs da sessão
-* extrai “aprendizados úteis”
-* remove ruído
-* mantém `memory.md` com ~200 linhas
+* lÃª logs da sessÃ£o
+* extrai â€œaprendizados Ãºteisâ€
+* remove ruÃ­do
+* mantÃ©m `memory.md` com ~200 linhas
 
-👉 isso é tipo:
-**um cérebro que reescreve suas memórias sozinho**
+ðŸ‘‰ isso Ã© tipo:
+**um cÃ©rebro que reescreve suas memÃ³rias sozinho**
 
 ---
 
-## 🧑‍🤝‍🧑 9. Sistema de múltiplos agentes
+## ðŸ§‘â€ðŸ¤â€ðŸ§‘ 9. Sistema de mÃºltiplos agentes
 
-Ele sugere que existe algo tipo “exército de agentes”:
+Ele sugere que existe algo tipo â€œexÃ©rcito de agentesâ€:
 
-* um líder
-* vários executores
+* um lÃ­der
+* vÃ¡rios executores
 * tarefas divididas
 
-👉 isso ainda vai evoluir mais
+ðŸ‘‰ isso ainda vai evoluir mais
 
 ---
 
-## 🚀 10. UltraPlan (muito interessante)
+## ðŸš€ 10. UltraPlan (muito interessante)
 
 Fluxo:
 
-1. você chama UltraPlan
-2. sessão é enviada pra nuvem
+1. vocÃª chama UltraPlan
+2. sessÃ£o Ã© enviada pra nuvem
 3. roda em modo leitura
 4. cria plano completo
-5. volta pra você
-6. você aprova
-7. execução acontece local
+5. volta pra vocÃª
+6. vocÃª aprova
+7. execuÃ§Ã£o acontece local
 
-👉 ideia:
-**pensar na nuvem, executar na sua máquina**
+ðŸ‘‰ ideia:
+**pensar na nuvem, executar na sua mÃ¡quina**
 
 ---
 
-## 🐞 11. Ultra Review
+## ðŸž 11. Ultra Review
 
 * agente remoto
 * encontra bugs
-* valida se são reais
+* valida se sÃ£o reais
 
-👉 tipo QA automático com IA
-
----
-
-## 🔮 12. Silent Forks
-
-* cria processos invisíveis
-* tenta prever seu próximo prompt
-
-👉 tipo:
-“o sistema já está pensando antes de você pedir”
+ðŸ‘‰ tipo QA automÃ¡tico com IA
 
 ---
 
-## 📚 13. Magic Docs
+## ðŸ”® 12. Silent Forks
+
+* cria processos invisÃ­veis
+* tenta prever seu prÃ³ximo prompt
+
+ðŸ‘‰ tipo:
+â€œo sistema jÃ¡ estÃ¡ pensando antes de vocÃª pedirâ€
+
+---
+
+## ðŸ“š 13. Magic Docs
 
 * arquivos que se atualizam sozinhos
 * aprendem com uso do projeto
 
-👉 documentação
+ðŸ‘‰ documentaÃ§Ã£o
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
 Explicando cada recurso:
 
 ---
 
-## ⚙️ 1. Query Engine (motor de conversa)
+## âš™ï¸ 1. Query Engine (motor de conversa)
 
 **Como funciona:**
 
-* Recebe sua mensagem → adiciona contexto + prompt → chama API → executa tools → repete em loop
+* Recebe sua mensagem â†’ adiciona contexto + prompt â†’ chama API â†’ executa tools â†’ repete em loop
 
 **Para que serve:**
 
-* Orquestrar toda a conversa até resolver a tarefa
+* Orquestrar toda a conversa atÃ© resolver a tarefa
 
 ---
 
-## 🧰 2. Tools (ferramentas)
+## ðŸ§° 2. Tools (ferramentas)
 
 **Como funciona:**
 
-* Cada tool tem: execução (`call`), validação, permissões e controle
+* Cada tool tem: execuÃ§Ã£o (`call`), validaÃ§Ã£o, permissÃµes e controle
 * Pode rodar em paralelo ou ser interrompida
 
 **Para que serve:**
 
-* Ler arquivos, rodar comandos, editar código, buscar dados
+* Ler arquivos, rodar comandos, editar cÃ³digo, buscar dados
 
 ---
 
-## 🤖 3. Subagentes
+## ðŸ¤– 3. Subagentes
 
 **Como funciona:**
 
-* **Standard:** começa do zero
-* **Fork:** copia contexto e cria ramificação
+* **Standard:** comeÃ§a do zero
+* **Fork:** copia contexto e cria ramificaÃ§Ã£o
 * **Teammate:** roda separado e se comunica via mensagens
 
 **Para que serve:**
 
-* Dividir tarefas e acelerar execução
+* Dividir tarefas e acelerar execuÃ§Ã£o
 
 ---
 
-## 🧠 4. Context Management
+## ðŸ§  4. Context Management
 
 **Como funciona:**
 
 * Remove dados antigos automaticamente
-* Compacta histórico (microcompact + auto)
+* Compacta histÃ³rico (microcompact + auto)
 
 **Para que serve:**
 
@@ -388,32 +388,32 @@ Explicando cada recurso:
 
 ---
 
-## 🧬 5. Memory (memória)
+## ðŸ§¬ 5. Memory (memÃ³ria)
 
 **Como funciona:**
 
 * Tipos:
 
-  * usuário (preferências)
+  * usuÃ¡rio (preferÃªncias)
   * feedback (erros/acertos)
   * projeto (tarefas atuais)
-  * referência (links/dados externos)
+  * referÃªncia (links/dados externos)
 * AutoDream resume tudo
 
 **Para que serve:**
 
-* Fazer a IA “lembrar” e melhorar ao longo do tempo
+* Fazer a IA â€œlembrarâ€ e melhorar ao longo do tempo
 
 ---
 
-## 🔒 6. Segurança
+## ðŸ”’ 6. SeguranÃ§a
 
 **Como funciona:**
 
 * Sandbox (ambiente isolado)
-* Permissões (allow/deny/ask)
-* Proteções no bash
-* Barreiras no código
+* PermissÃµes (allow/deny/ask)
+* ProteÃ§Ãµes no bash
+* Barreiras no cÃ³digo
 
 **Para que serve:**
 
@@ -421,7 +421,7 @@ Explicando cada recurso:
 
 ---
 
-## 🔗 7. Bridge
+## ðŸ”— 7. Bridge
 
 **Como funciona:**
 
@@ -433,11 +433,11 @@ Explicando cada recurso:
 
 ---
 
-## 🧑‍🤝‍🧑 8. Multi-agentes (Army Mode)
+## ðŸ§‘â€ðŸ¤â€ðŸ§‘ 8. Multi-agentes (Army Mode)
 
 **Como funciona:**
 
-* Um agente principal coordena vários agentes menores
+* Um agente principal coordena vÃ¡rios agentes menores
 
 **Para que serve:**
 
@@ -445,44 +445,44 @@ Explicando cada recurso:
 
 ---
 
-## 🚀 9. UltraPlan (não lançado)
+## ðŸš€ 9. UltraPlan (nÃ£o lanÃ§ado)
 
 **Como funciona:**
 
 * Envia tarefa para um agente remoto na nuvem
-* Ele planeja → devolve → você aprova → executa local
+* Ele planeja â†’ devolve â†’ vocÃª aprova â†’ executa local
 
 **Para que serve:**
 
-* Planejamento avançado sem usar sua máquina
+* Planejamento avanÃ§ado sem usar sua mÃ¡quina
 
 ---
 
-## 🐞 10. Ultra Review
+## ðŸž 10. Ultra Review
 
 **Como funciona:**
 
-* Agente remoto analisa código e verifica bugs
+* Agente remoto analisa cÃ³digo e verifica bugs
 
 **Para que serve:**
 
-* Revisão automática de código
+* RevisÃ£o automÃ¡tica de cÃ³digo
 
 ---
 
-## 🔮 11. Silent Forks
+## ðŸ”® 11. Silent Forks
 
 **Como funciona:**
 
-* Cria processos invisíveis que preveem seu próximo prompt
+* Cria processos invisÃ­veis que preveem seu prÃ³ximo prompt
 
 **Para que serve:**
 
-* Sugerir ou antecipar o que você vai pedir
+* Sugerir ou antecipar o que vocÃª vai pedir
 
 ---
 
-## 📚 12. Magic Docs
+## ðŸ“š 12. Magic Docs
 
 **Como funciona:**
 
@@ -490,15 +490,15 @@ Explicando cada recurso:
 
 **Para que serve:**
 
-* Documentação viva do projeto
+* DocumentaÃ§Ã£o viva do projeto
 
 ---
 
-## 🐾 13. Buddy System
+## ðŸ¾ 13. Buddy System
 
 **Como funciona:**
 
-* “Personas” tipo pets (duck, dragon, etc.) com estilos diferentes
+* â€œPersonasâ€ tipo pets (duck, dragon, etc.) com estilos diferentes
 
 **Para que serve:**
 
@@ -506,44 +506,44 @@ Explicando cada recurso:
 
 ---
 
-## 🧠 RESUMO FINAL
+## ðŸ§  RESUMO FINAL
 
 Tudo isso junto forma um sistema onde:
-👉 o modelo pensa
-👉 o CLI organiza
-👉 as tools executam
-👉 os agentes escalam
-👉 a memória aprende
+ðŸ‘‰ o modelo pensa
+ðŸ‘‰ o CLI organiza
+ðŸ‘‰ as tools executam
+ðŸ‘‰ os agentes escalam
+ðŸ‘‰ a memÃ³ria aprende
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
-O **código do Claude Code CLI vazou acidentalmente** por causa de um arquivo `.map`, e que isso revelou bastante sobre como a ferramenta funciona internamente. Segundo ele, o material mostra a arquitetura do sistema, como conversas rodam, como agentes são criados, como contexto e memória são gerenciados e quais recursos escondidos ainda não lançados existem. 
+O **cÃ³digo do Claude Code CLI vazou acidentalmente** por causa de um arquivo `.map`, e que isso revelou bastante sobre como a ferramenta funciona internamente. Segundo ele, o material mostra a arquitetura do sistema, como conversas rodam, como agentes sÃ£o criados, como contexto e memÃ³ria sÃ£o gerenciados e quais recursos escondidos ainda nÃ£o lanÃ§ados existem. 
 
 ### Resumo 
 
-* uma conversa funciona em ciclo: você digita, o sistema injeta prompt/contexto/skills, chama a API, executa tools, devolve resultados ao modelo e repete até concluir; 
-* o Claude Code tem um conjunto padronizado de ferramentas com validação, permissões, paralelismo e controle de interrupção; 
-* ele cria agentes de três formas: **standard**, **fork** e **teammate/agent mode**; 
-* o gerenciamento de contexto é agressivo: remove resultados antigos de tools, leituras velhas, outputs de bash e faz compactação automática; 
-* a memória é dividida em tipos como memória do usuário, feedback, projeto e referência, com um sistema chamado **AutoDream** para consolidar tudo; 
-* a segurança tem várias camadas: sandbox, permissões, proteções no bash e barreiras para proteger o código; 
+* uma conversa funciona em ciclo: vocÃª digita, o sistema injeta prompt/contexto/skills, chama a API, executa tools, devolve resultados ao modelo e repete atÃ© concluir; 
+* o Claude Code tem um conjunto padronizado de ferramentas com validaÃ§Ã£o, permissÃµes, paralelismo e controle de interrupÃ§Ã£o; 
+* ele cria agentes de trÃªs formas: **standard**, **fork** e **teammate/agent mode**; 
+* o gerenciamento de contexto Ã© agressivo: remove resultados antigos de tools, leituras velhas, outputs de bash e faz compactaÃ§Ã£o automÃ¡tica; 
+* a memÃ³ria Ã© dividida em tipos como memÃ³ria do usuÃ¡rio, feedback, projeto e referÃªncia, com um sistema chamado **AutoDream** para consolidar tudo; 
+* a seguranÃ§a tem vÃ¡rias camadas: sandbox, permissÃµes, proteÃ§Ãµes no bash e barreiras para proteger o cÃ³digo; 
 
-### Recursos “secretos” que foi encontrado
+### Recursos â€œsecretosâ€ que foi encontrado
 
-* **UltraPlan**: manda o planejamento para uma sessão remota na nuvem e depois traz de volta para aprovação/execução; 
-* **Ultra Review**: um caçador remoto de bugs; 
-* sugestões de prompt que tentam prever sua próxima mensagem; 
-* **Magic Docs**: documentação que se atualiza com novos aprendizados; 
-* **Buddy System**: companheiros virtuais tipo “pet” para gamificar a experiência. 
+* **UltraPlan**: manda o planejamento para uma sessÃ£o remota na nuvem e depois traz de volta para aprovaÃ§Ã£o/execuÃ§Ã£o; 
+* **Ultra Review**: um caÃ§ador remoto de bugs; 
+* sugestÃµes de prompt que tentam prever sua prÃ³xima mensagem; 
+* **Magic Docs**: documentaÃ§Ã£o que se atualiza com novos aprendizados; 
+* **Buddy System**: companheiros virtuais tipo â€œpetâ€ para gamificar a experiÃªncia. 
 
 ### Ideia principal
 
-A conclusão é: **o vazamento expõe a engenharia e a arquitetura do produto**, o que pode ajudar concorrentes, mas **o diferencial maior ainda seria o modelo em si**, não apenas o código do CLI.
+A conclusÃ£o Ã©: **o vazamento expÃµe a engenharia e a arquitetura do produto**, o que pode ajudar concorrentes, mas **o diferencial maior ainda seria o modelo em si**, nÃ£o apenas o cÃ³digo do CLI.
 
 ---
 
-**INEMA** · 2026-03-31
+**ARCKHÉ** Â· 2026-03-31
 
 https://chatgpt.com/c/69cc1504-78bc-832a-8916-4f01ab66a9cb

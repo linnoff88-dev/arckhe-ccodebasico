@@ -1,43 +1,43 @@
 # SMA - Surveil My Agents - Monitor de Agentes
 
-> Tópico 2960 · 7 mensagens úteis de 20 totais
+> TÃ³pico 2960 Â· 7 mensagens Ãºteis de 20 totais
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
-## **O que é o *Agent Teams***
+## **O que Ã© o *Agent Teams***
 
-**Agent Teams** é um recurso **nativo da Anthropic no Claude Opus 4.6**.
-Uma funcionalidade que foi introduzida oficialmente nessa versão do Claude Code.
+**Agent Teams** Ã© um recurso **nativo da Anthropic no Claude Opus 4.6**.
+Uma funcionalidade que foi introduzida oficialmente nessa versÃ£o do Claude Code.
 
-👉 Ou seja:
+ðŸ‘‰ Ou seja:
 
 * O *Agent Teams* **faz parte da API e da arquitetura do Opus 4.6**;
 * Ele permite criar grupos de agentes que **trabalham juntos, se comunicam entre si e coordenam tarefas complexas**.
-* Essa funcionalidade é diferente dos *subagents*, que apenas executam tarefas isoladas sem conversar entre si.
+* Essa funcionalidade Ã© diferente dos *subagents*, que apenas executam tarefas isoladas sem conversar entre si.
 
 ---
 
 ## **O que o autor implementou**
 
-O autor **não criou o conceito de Agent Teams**, mas construiu algo **em cima desse recurso nativo**:
+O autor **nÃ£o criou o conceito de Agent Teams**, mas construiu algo **em cima desse recurso nativo**:
 
 ### O que foi desenvolvido pelo autor:
 
-✔ Um **dashboard de vigilância em tempo real** (Agent Surveillance)
-✔ Uma **skill que automatiza a ativação do painel**
-✔ A leitura contínua dos **arquivos JSON gerados pelos agentes**
-✔ Integração com um **UI local (localhost:3847)**
-✔ Armazenamento de histórico em **SQLite**
-✔ Uma interface visual com:
+âœ” Um **dashboard de vigilÃ¢ncia em tempo real** (Agent Surveillance)
+âœ” Uma **skill que automatiza a ativaÃ§Ã£o do painel**
+âœ” A leitura contÃ­nua dos **arquivos JSON gerados pelos agentes**
+âœ” IntegraÃ§Ã£o com um **UI local (localhost:3847)**
+âœ” Armazenamento de histÃ³rico em **SQLite**
+âœ” Uma interface visual com:
 
 * Kanban de tarefas
 * Fluxo de mensagens
-* Histórico de sessões
-* Representação dos agentes e suas interações
+* HistÃ³rico de sessÃµes
+* RepresentaÃ§Ã£o dos agentes e suas interaÃ§Ãµes
 
-Esse dashboard **não faz parte do Claude Code por padrão** — ele foi **projetado e implementado pelo autor** para tornar o uso de Agent Teams **mais transparente e fácil de auditar**.
+Esse dashboard **nÃ£o faz parte do Claude Code por padrÃ£o** â€” ele foi **projetado e implementado pelo autor** para tornar o uso de Agent Teams **mais transparente e fÃ¡cil de auditar**.
 
 ---
 
@@ -46,55 +46,55 @@ Esse dashboard **não faz parte do Claude Code por padrão** — ele foi **proje
 
 O Agent Teams no Opus 4.6 funciona assim:
 
-1. Você solicita ao Claude:
-   👉 *“Create an agent team to X”*
+1. VocÃª solicita ao Claude:
+   ðŸ‘‰ *â€œCreate an agent team to Xâ€*
 2. A feature cria um **Team Lead + outros agentes**
-3. O Team Lead gerencia a estratégia e as conversas
+3. O Team Lead gerencia a estratÃ©gia e as conversas
 4. Os agentes:
 
    * se comunicam entre si
    * criam tarefas
    * atualizam tarefas
-   * coordenam a execução dos objetivos
-5. O sistema persiste enquanto o objetivo não é concluído
+   * coordenam a execuÃ§Ã£o dos objetivos
+5. O sistema persiste enquanto o objetivo nÃ£o Ã© concluÃ­do
 
-Essa estrutura **suporta comunicação bidirecional entre agentes**, ao contrário dos subagents.
+Essa estrutura **suporta comunicaÃ§Ã£o bidirecional entre agentes**, ao contrÃ¡rio dos subagents.
 
 ---
 
-## **Diferença entre Agent Teams e subagents**
+## **DiferenÃ§a entre Agent Teams e subagents**
 
-🔹 **Subagents**
+ðŸ”¹ **Subagents**
 
-* Não se comunicam entre si
+* NÃ£o se comunicam entre si
 * Trabalham isoladamente
-* Retornam apenas resultado final para você
+* Retornam apenas resultado final para vocÃª
 
-🔹 **Agent Teams**
+ðŸ”¹ **Agent Teams**
 
-* Há comunicação cruzada entre agentes
-* Existe um líder (Team Lead) que coordena
+* HÃ¡ comunicaÃ§Ã£o cruzada entre agentes
+* Existe um lÃ­der (Team Lead) que coordena
 * Todos podem trocar mensagens
-* Há um fluxo de trabalho colaborativo
+* HÃ¡ um fluxo de trabalho colaborativo
 
 ---
 
-## **Conclusão**
+## **ConclusÃ£o**
 
-✅ *Agent Teams* é **um recurso do próprio Claude Opus 4.6**.
-✳️ O autor **construiu em cima desse recurso** um dashboard e uma skill para tornar o monitoramento mais fácil, visual e auditável, mas o Agent Teams em si é fornecido pela Anthropic.
+âœ… *Agent Teams* Ã© **um recurso do prÃ³prio Claude Opus 4.6**.
+âœ³ï¸ O autor **construiu em cima desse recurso** um dashboard e uma skill para tornar o monitoramento mais fÃ¡cil, visual e auditÃ¡vel, mas o Agent Teams em si Ã© fornecido pela Anthropic.
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
-tabela de usuários
+tabela de usuÃ¡rios
 * Volta para API
 * API valida
 * UI testa
 * Time Lead aprova
 
-Esse tipo de coordenação **não é possível com subagentes**.
+Esse tipo de coordenaÃ§Ã£o **nÃ£o Ã© possÃ­vel com subagentes**.
 
 ---
 
@@ -104,7 +104,7 @@ O autor destaca:
 
 1. **Code review paralelo**
 
-   * Segurança
+   * SeguranÃ§a
    * Performance
    * Cobertura de testes
 2. **Features cross-layer**
@@ -115,93 +115,93 @@ O autor destaca:
    * Debate entre agentes
    * Um pode discordar do outro
    * Chegam a consenso
-4. **Pesquisa avançada**
+4. **Pesquisa avanÃ§ada**
 
-   * Comitês de pesquisa
-   * Descobertas científicas
+   * ComitÃªs de pesquisa
+   * Descobertas cientÃ­ficas
    * RFPs, propostas, brainstorming
 
 ---
 
-## Problemas e limitações (gotchas)
+## Problemas e limitaÃ§Ãµes (gotchas)
 
-* Custo altíssimo de tokens
+* Custo altÃ­ssimo de tokens
 * Agentes podem:
 
   * sobrescrever arquivos uns dos outros
-  * gerar código redundante
-* Team Lead às vezes:
+  * gerar cÃ³digo redundante
+* Team Lead Ã s vezes:
 
-  * começa a codar em vez de delegar
-* Sem automação, é difícil recriar exatamente o mesmo time depois que ele termina
+  * comeÃ§a a codar em vez de delegar
+* Sem automaÃ§Ã£o, Ã© difÃ­cil recriar exatamente o mesmo time depois que ele termina
 
 ---
 
-## Visualização e infraestrutura
+## VisualizaÃ§Ã£o e infraestrutura
 
-O sistema é todo baseado em:
+O sistema Ã© todo baseado em:
 
-* JSONs de configuração
+* JSONs de configuraÃ§Ã£o
 * Inboxes individuais por agente
-* Protocolos de mensagens (tipo WhatsApp / Telegram com “lido”)
+* Protocolos de mensagens (tipo WhatsApp / Telegram com â€œlidoâ€)
 * Ciclo de vida de tarefas (criar, atualizar, concluir)
 * Dashboard com:
 
   * modo ao vivo
-  * histórico
+  * histÃ³rico
   * kanban
   * threads de mensagens
 
-Nada “novo” foi inventado — o dashboard **apenas visualiza o que já existe** no sistema do Claude Code.
+Nada â€œnovoâ€ foi inventado â€” o dashboard **apenas visualiza o que jÃ¡ existe** no sistema do Claude Code.
 
 ---
 
-## Conclusão
+## ConclusÃ£o
 
-O vídeo ensina que:
+O vÃ­deo ensina que:
 
-* **Agent Teams são poderosíssimos**, mas caros
+* **Agent Teams sÃ£o poderosÃ­ssimos**, mas caros
 * Devem ser usados com **intencionalidade**
-* Subagentes ainda têm um papel essencial
-* Monitorar tudo é a chave para usar bem
-* Pensar como um **founder bootstrapado** ajuda a decidir quando “contratar” agentes
+* Subagentes ainda tÃªm um papel essencial
+* Monitorar tudo Ã© a chave para usar bem
+* Pensar como um **founder bootstrapado** ajuda a decidir quando â€œcontratarâ€ agentes
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
-Aqui está um **resumo completo, estruturado e fiel aos detalhes** do vídeo **“How to Use Claude Code Agent Teams Like a Pro”**, em português:
-
----
-
-## Visão geral do vídeo
-
-O vídeo é um **deep dive prático** sobre como funcionam os **Agent Teams** introduzidos no **Claude Code com Opus 4.6**, explicando **quando usar**, **como configurar**, **como monitorar** e **como evitar desperdício de tokens**. O autor também apresenta um **dashboard de vigilância em tempo real** (Agent Surveillance Dashboard) criado por ele para observar toda a atividade dos agentes.
+Aqui estÃ¡ um **resumo completo, estruturado e fiel aos detalhes** do vÃ­deo **â€œHow to Use Claude Code Agent Teams Like a Proâ€**, em portuguÃªs:
 
 ---
 
-## O que são Agent Teams e por que eles importam
+## VisÃ£o geral do vÃ­deo
+
+O vÃ­deo Ã© um **deep dive prÃ¡tico** sobre como funcionam os **Agent Teams** introduzidos no **Claude Code com Opus 4.6**, explicando **quando usar**, **como configurar**, **como monitorar** e **como evitar desperdÃ­cio de tokens**. O autor tambÃ©m apresenta um **dashboard de vigilÃ¢ncia em tempo real** (Agent Surveillance Dashboard) criado por ele para observar toda a atividade dos agentes.
+
+---
+
+## O que sÃ£o Agent Teams e por que eles importam
 
 Antes do Opus 4.6, o Claude usava principalmente **subagentes**:
 
 * Eles trabalham em paralelo
-* Não se comunicam entre si
-* Apenas retornam um resumo final ao usuário
+* NÃ£o se comunicam entre si
+* Apenas retornam um resumo final ao usuÃ¡rio
 
 Com **Agent Teams**:
 
-* Existe um **Team Lead** (líder do time)
+* Existe um **Team Lead** (lÃ­der do time)
 * Os agentes **se comunicam entre si**
-* Há **coordenação sequencial**
+* HÃ¡ **coordenaÃ§Ã£o sequencial**
 * Todo o processo pode ser **auditado passo a passo**
-* Os times **persistem até a tarefa ser concluída**
+* Os times **persistem atÃ© a tarefa ser concluÃ­da**
 
 Isso muda completamente o modelo mental:
-👉 você deixa de ser o “intermediário” de tudo e passa a ter um **líder de time gerenciando os outros agentes**.
+ðŸ‘‰ vocÃª deixa de ser o â€œintermediÃ¡rioâ€ de tudo e passa a ter um **lÃ­der de time gerenciando os outros agentes**.
 
 ---
 
-## O dashboard de vigilância (Agent Surveillance)
+## O dashboard de vigilÃ¢ncia (Agent Surveillance)
 
 O autor criou uma **skill** que:
 
@@ -210,30 +210,30 @@ O autor criou uma **skill** que:
 * Mostra:
 
   * mensagens entre agentes
-  * tarefas pendentes, em progresso e concluídas (Kanban)
-  * histórico completo das execuções
+  * tarefas pendentes, em progresso e concluÃ­das (Kanban)
+  * histÃ³rico completo das execuÃ§Ãµes
 * Armazena tudo em um **SQLite local**
 * Encerra automaticamente quando o time termina
 
-O objetivo é **total transparência**:
+O objetivo Ã© **total transparÃªncia**:
 
-* Ver o que cada agente está fazendo
-* Auditar decisões
+* Ver o que cada agente estÃ¡ fazendo
+* Auditar decisÃµes
 * Entender por que algo deu certo ou errado
 * Controlar custos de tokens
 
 ---
 
-## Por que monitorar é essencial
+## Por que monitorar Ã© essencial
 
-O autor destaca um ponto crítico:
-⚠️ **Agent Teams consomem tokens muito rapidamente**
+O autor destaca um ponto crÃ­tico:
+âš ï¸ **Agent Teams consomem tokens muito rapidamente**
 
-* Um único projeto pode consumir **80k a 300k tokens**
-* Usar times “só porque é legal” é um erro
+* Um Ãºnico projeto pode consumir **80k a 300k tokens**
+* Usar times â€œsÃ³ porque Ã© legalâ€ Ã© um erro
 * Eles devem ser usados **apenas para tarefas realmente complexas**
 
-Por isso, **monitorar em tempo real** é fundamental para:
+Por isso, **monitorar em tempo real** Ã© fundamental para:
 
 * Evitar uso excessivo
 * Corrigir desvios cedo
@@ -241,88 +241,88 @@ Por isso, **monitorar em tempo real** é fundamental para:
 
 ---
 
-## Como habilitar Agent Teams (inclusive para não técnicos)
+## Como habilitar Agent Teams (inclusive para nÃ£o tÃ©cnicos)
 
-Para usar Agent Teams é necessário ativar um **feature flag**.
+Para usar Agent Teams Ã© necessÃ¡rio ativar um **feature flag**.
 
-Para usuários não técnicos, o autor sugere:
+Para usuÃ¡rios nÃ£o tÃ©cnicos, o autor sugere:
 
-* Copiar a documentação oficial
+* Copiar a documentaÃ§Ã£o oficial
 * Colar no Claude Code ou no **Warp (terminal inteligente)**
 * Pedir para ele:
 
-  * verificar configurações
+  * verificar configuraÃ§Ãµes
   * instalar corretamente
-  * validar se os Agent Teams estão ativos
+  * validar se os Agent Teams estÃ£o ativos
 
 Depois:
 
 * Reiniciar o Claude Code
 * Perguntar diretamente:
-  👉 *“Você tem acesso a agent teams?”*
-  Se ele responder listando ferramentas de times, está tudo certo.
+  ðŸ‘‰ *â€œVocÃª tem acesso a agent teams?â€*
+  Se ele responder listando ferramentas de times, estÃ¡ tudo certo.
 
 ---
 
-## Diferença prática: Subagentes vs Agent Teams
+## DiferenÃ§a prÃ¡tica: Subagentes vs Agent Teams
 
 ### Subagentes
 
-* Não conversam entre si
+* NÃ£o conversam entre si
 * Bons para:
 
-  * pesquisa rápida
-  * exploração de código
+  * pesquisa rÃ¡pida
+  * exploraÃ§Ã£o de cÃ³digo
   * tarefas administrativas
   * preservar contexto principal
 * Mais baratos em tokens
 
 ### Agent Teams
 
-* Comunicação cruzada
-* Coordenação real
+* ComunicaÃ§Ã£o cruzada
+* CoordenaÃ§Ã£o real
 * Bons para:
 
   * tarefas complexas
-  * múltiplas camadas (frontend, backend, banco)
-  * decisões estratégicas
-  * revisões profundas
+  * mÃºltiplas camadas (frontend, backend, banco)
+  * decisÃµes estratÃ©gicas
+  * revisÃµes profundas
 * Muito mais caros em tokens
 
-**Heurística simples**:
+**HeurÃ­stica simples**:
 
 1. Os agentes precisam conversar entre si?
 
-   * ❌ Não → use subagentes
-   * ✅ Sim → próxima pergunta
-2. A tarefa é complexa o suficiente para justificar o custo?
+   * âŒ NÃ£o â†’ use subagentes
+   * âœ… Sim â†’ prÃ³xima pergunta
+2. A tarefa Ã© complexa o suficiente para justificar o custo?
 
-   * ❌ Não → sessão normal
-   * ✅ Sim → agent team
+   * âŒ NÃ£o â†’ sessÃ£o normal
+   * âœ… Sim â†’ agent team
 
 ---
 
 ## Como os Agent Teams funcionam internamente
 
-Fluxo típico:
+Fluxo tÃ­pico:
 
-1. Você pede: *“Crie um agent team para X”*
+1. VocÃª pede: *â€œCrie um agent team para Xâ€*
 2. O **Team Lead** analisa o problema
 3. Ele cria de **3 a 5 agentes**, cada um com um papel
 4. Os agentes:
 
    * planejam juntos
-   * pedem aprovação ao líder
+   * pedem aprovaÃ§Ã£o ao lÃ­der
    * executam tarefas
    * trocam mensagens entre si
-5. O líder consolida tudo
+5. O lÃ­der consolida tudo
 6. O time se encerra automaticamente
 
-Tudo isso é visível no dashboard.
+Tudo isso Ã© visÃ­vel no dashboard.
 
 ---
 
-## Exemplo prático: autenticação
+## Exemplo prÃ¡tico: autenticaÃ§Ã£o
 
 * Agente UI cria a interface
 * Percebe que precisa de uma API
@@ -332,67 +332,67 @@ Tudo isso é visível no dashboard.
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
 https://www.youtube.com/watch?v=1jlKUxqRQAw
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
-O autor passou os últimos dias explorando profundamente um dos recursos novos favoritos do **Opus 4.6**, chamado **agent team feature** (times de agentes). A partir disso, ele desenvolveu uma **skill** que cria automaticamente um **dashboard de monitoramento em tempo real**, apresentado em um vídeo no YouTube lançado no mesmo dia. Quem acompanha o conteúdo recebe acesso a essa skill.
+O autor passou os Ãºltimos dias explorando profundamente um dos recursos novos favoritos do **Opus 4.6**, chamado **agent team feature** (times de agentes). A partir disso, ele desenvolveu uma **skill** que cria automaticamente um **dashboard de monitoramento em tempo real**, apresentado em um vÃ­deo no YouTube lanÃ§ado no mesmo dia. Quem acompanha o conteÃºdo recebe acesso a essa skill.
 
-Essa skill é ativada quando o usuário diz algo como **“surveil my agents”**. A partir desse comando, o sistema **inicia automaticamente um painel** que permite observar continuamente tudo o que os agentes estão fazendo.
+Essa skill Ã© ativada quando o usuÃ¡rio diz algo como **â€œsurveil my agentsâ€**. A partir desse comando, o sistema **inicia automaticamente um painel** que permite observar continuamente tudo o que os agentes estÃ£o fazendo.
 
-Ele demonstra o funcionamento criando um **time de agentes de exemplo** (um “dental agent team”) apenas para validar que a skill de vigilância está funcionando corretamente. O painel roda localmente em **localhost:3847**, algo que já está embutido diretamente na skill, sem necessidade de configuração manual a cada sessão.
+Ele demonstra o funcionamento criando um **time de agentes de exemplo** (um â€œdental agent teamâ€) apenas para validar que a skill de vigilÃ¢ncia estÃ¡ funcionando corretamente. O painel roda localmente em **localhost:3847**, algo que jÃ¡ estÃ¡ embutido diretamente na skill, sem necessidade de configuraÃ§Ã£o manual a cada sessÃ£o.
 
-O motivo pelo qual o dashboard funciona é que, nos bastidores, os agentes se comunicam por meio de **arquivos JSON**, que registram mensagens, estados e tarefas. À medida que novas tarefas aparecem no terminal, esses mesmos dados são lidos e refletidos **em tempo real no dashboard**, que é iniciado no momento certo.
-Isso elimina o problema comum de ter que iniciar manualmente um servidor local e depois “lembrar” cada sessão do Claude Code de usá-lo. A skill já inclui:
+O motivo pelo qual o dashboard funciona Ã© que, nos bastidores, os agentes se comunicam por meio de **arquivos JSON**, que registram mensagens, estados e tarefas. Ã€ medida que novas tarefas aparecem no terminal, esses mesmos dados sÃ£o lidos e refletidos **em tempo real no dashboard**, que Ã© iniciado no momento certo.
+Isso elimina o problema comum de ter que iniciar manualmente um servidor local e depois â€œlembrarâ€ cada sessÃ£o do Claude Code de usÃ¡-lo. A skill jÃ¡ inclui:
 
 * a **infraestrutura**,
-* o **código para iniciar o painel**,
-* e a **ordem correta de operações**, garantindo que as tarefas pendentes apareçam no momento certo.
+* o **cÃ³digo para iniciar o painel**,
+* e a **ordem correta de operaÃ§Ãµes**, garantindo que as tarefas pendentes apareÃ§am no momento certo.
 
-No painel, é possível:
+No painel, Ã© possÃ­vel:
 
-* clicar em qualquer agente (por exemplo, **pesquisador, redator e líder do time**),
-* ver exatamente o que cada um está fazendo em tempo real,
-* acompanhar a **comunicação cruzada** entre os agentes,
-* monitorar o progresso das tarefas conforme avançam.
+* clicar em qualquer agente (por exemplo, **pesquisador, redator e lÃ­der do time**),
+* ver exatamente o que cada um estÃ¡ fazendo em tempo real,
+* acompanhar a **comunicaÃ§Ã£o cruzada** entre os agentes,
+* monitorar o progresso das tarefas conforme avanÃ§am.
 
-Além do modo ao vivo, há um **modo de histórico**. Todo o histórico das execuções é armazenado localmente em um **banco de dados SQLite** no computador do usuário. Isso permite revisar execuções passadas, ver notificações, tarefas concluídas e entender exatamente o que aconteceu em cada sessão.
+AlÃ©m do modo ao vivo, hÃ¡ um **modo de histÃ³rico**. Todo o histÃ³rico das execuÃ§Ãµes Ã© armazenado localmente em um **banco de dados SQLite** no computador do usuÃ¡rio. Isso permite revisar execuÃ§Ãµes passadas, ver notificaÃ§Ãµes, tarefas concluÃ­das e entender exatamente o que aconteceu em cada sessÃ£o.
 
-Enquanto o time de agentes está ativo, o painel continua exibindo o progresso até que todas as tarefas sejam concluídas. Assim que o trabalho termina, o **dashboard se encerra automaticamente**, sem necessidade de intervenção manual. Isso torna a ferramenta útil tanto para **monitorar** quanto para **garantir que os agentes estejam fazendo o que deveriam**.
+Enquanto o time de agentes estÃ¡ ativo, o painel continua exibindo o progresso atÃ© que todas as tarefas sejam concluÃ­das. Assim que o trabalho termina, o **dashboard se encerra automaticamente**, sem necessidade de intervenÃ§Ã£o manual. Isso torna a ferramenta Ãºtil tanto para **monitorar** quanto para **garantir que os agentes estejam fazendo o que deveriam**.
 
-O autor enfatiza que o projeto foi um verdadeiro **“labor of love”** (feito com muito cuidado e dedicação), e por isso **não é gratuito**.
+O autor enfatiza que o projeto foi um verdadeiro **â€œlabor of loveâ€** (feito com muito cuidado e dedicaÃ§Ã£o), e por isso **nÃ£o Ã© gratuito**.
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
-**Painel de Monitoramento de Agentes para Times do Opus 4.6 (skill incluída)**
+**Painel de Monitoramento de Agentes para Times do Opus 4.6 (skill incluÃ­da)**
 
 O recurso de times de agentes, Monitorando com um Skill.
 
-Essa skill inicia um painel em tempo real que observa o que seus agentes estão fazendo o tempo todo.
+Essa skill inicia um painel em tempo real que observa o que seus agentes estÃ£o fazendo o tempo todo.
 
-Basta dizer **“surveil my agents”** e ela:
+Basta dizer **â€œsurveil my agentsâ€** e ela:
 
-→ Inicia automaticamente um painel em localhost
-→ Lê os arquivos JSON que os agentes usam para se comunicar
-→ Exibe todas as tarefas pendentes assim que elas aparecem no seu terminal
-→ Mostra a comunicação cruzada entre líder do time, pesquisador, redator e outros agentes
+â†’ Inicia automaticamente um painel em localhost
+â†’ LÃª os arquivos JSON que os agentes usam para se comunicar
+â†’ Exibe todas as tarefas pendentes assim que elas aparecem no seu terminal
+â†’ Mostra a comunicaÃ§Ã£o cruzada entre lÃ­der do time, pesquisador, redator e outros agentes
 
-A skill inclui tanto o código de infraestrutura **quanto** a ordem de operações, para que você não precise lembrar como configurar tudo a cada sessão.
+A skill inclui tanto o cÃ³digo de infraestrutura **quanto** a ordem de operaÃ§Ãµes, para que vocÃª nÃ£o precise lembrar como configurar tudo a cada sessÃ£o.
 
-Você pode clicar em qualquer agente para ver exatamente o que ele está fazendo em tempo real, e o histórico é armazenado em um banco de dados SQLite local no seu computador, permitindo revisar execuções anteriores.
+VocÃª pode clicar em qualquer agente para ver exatamente o que ele estÃ¡ fazendo em tempo real, e o histÃ³rico Ã© armazenado em um banco de dados SQLite local no seu computador, permitindo revisar execuÃ§Ãµes anteriores.
 
-Quando o time de agentes conclui o trabalho, o painel é encerrado automaticamente.
+Quando o time de agentes conclui o trabalho, o painel Ã© encerrado automaticamente.
 
-Foi um projeto feito com muito carinho do Mark, por isso não é gratuito — mas vocês, pessoas maravilhosas, têm acesso a ele.
+Foi um projeto feito com muito carinho do Mark, por isso nÃ£o Ã© gratuito â€” mas vocÃªs, pessoas maravilhosas, tÃªm acesso a ele.
 
 ---
 
-**INEMA** · 2026-02-08
+**ARCKHÉ** Â· 2026-02-08
 
 https://chatgpt.com/c/698893b3-fd30-8329-9d54-bbb3d14aa85e

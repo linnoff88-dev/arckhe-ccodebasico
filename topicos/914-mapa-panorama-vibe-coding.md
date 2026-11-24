@@ -1,98 +1,98 @@
 # Mapa Panorama Vibe Coding
 
-> Tópico 914 · 3 mensagens úteis de 11 totais
+> TÃ³pico 914 Â· 3 mensagens Ãºteis de 11 totais
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 Hacks de Escolha de Ferramenta
 
-1. Use **Lovable** se quiser código mais limpo, comentado e com melhor tratamento de erros.
+1. Use **Lovable** se quiser cÃ³digo mais limpo, comentado e com melhor tratamento de erros.
 
-   * Hack: combine com código customizado (ex.: via 21st.dev) para escapar do excesso de templates.
+   * Hack: combine com cÃ³digo customizado (ex.: via 21st.dev) para escapar do excesso de templates.
 
 2. Use **Bolt** quando a prioridade for **velocidade** (prototipar em menos de 1 min).
 
-   * Hack: depois, refatore o código em um iterador técnico (Cursor ou Claude Code) para torná-lo escalável.
+   * Hack: depois, refatore o cÃ³digo em um iterador tÃ©cnico (Cursor ou Claude Code) para tornÃ¡-lo escalÃ¡vel.
 
 3. Prefira **Base44 ou Replit Agent** quando precisar de banco de dados integrado sem configurar Supabase.
 
-   * Hack: ótimo para POCs que já exigem persistência de dados.
+   * Hack: Ã³timo para POCs que jÃ¡ exigem persistÃªncia de dados.
 
 ---
 
 Hacks de Workflow
-4\. Use **Framer ou UX Pilot** para gerar rapidamente a UI → exporte para **Figma** → importe para Lovable/Bolt.
+4\. Use **Framer ou UX Pilot** para gerar rapidamente a UI â†’ exporte para **Figma** â†’ importe para Lovable/Bolt.
 
-* Hack: acelera o design inicial e evita apps genéricos.
+* Hack: acelera o design inicial e evita apps genÃ©ricos.
 
-5. Construa protótipo rápido em **Lovable/Bolt** → refine em **Cursor/Claude Code/Windsurf**.
+5. Construa protÃ³tipo rÃ¡pido em **Lovable/Bolt** â†’ refine em **Cursor/Claude Code/Windsurf**.
 
    * Hack: aproveita o melhor dos dois mundos (velocidade + auditabilidade).
 
-6. Se usar **Bolt**, adicione manualmente testes e validações depois.
+6. Se usar **Bolt**, adicione manualmente testes e validaÃ§Ãµes depois.
 
    * Hack: previne bugs que o gerador ignora para ganhar tempo.
 
 ---
 
 Hacks de Escalabilidade
-7\. Sempre audite o código com **Claude Code ou Windsurf** antes de levar para produção.
+7\. Sempre audite o cÃ³digo com **Claude Code ou Windsurf** antes de levar para produÃ§Ã£o.
 
-* Hack: peça uma revisão de erros ocultos e vulnerabilidades.
+* Hack: peÃ§a uma revisÃ£o de erros ocultos e vulnerabilidades.
 
-8. Se usar **Replit Agent**, customize após o V1.
+8. Se usar **Replit Agent**, customize apÃ³s o V1.
 
-   * Hack: os apps iniciais tendem a ser “copiados”, então ajuste o design e fluxos para evitar aparência genérica.
+   * Hack: os apps iniciais tendem a ser â€œcopiadosâ€, entÃ£o ajuste o design e fluxos para evitar aparÃªncia genÃ©rica.
 
 9. Combine **MCP servers** para validar o trabalho dos agentes.
 
-   * Hack: cria uma camada de segurança extra contra “código de macarrão”.
+   * Hack: cria uma camada de seguranÃ§a extra contra â€œcÃ³digo de macarrÃ£oâ€.
 
 ---
 
 Hacks de Produtividade
 10\. Planeje sempre com prompts estruturados (slash + Claude para criar plano de ataque).
-\- Hack: melhora a qualidade do código final, mesmo em Lovable.
+\- Hack: melhora a qualidade do cÃ³digo final, mesmo em Lovable.
 
 11. Troque templates prontos por bibliotecas visuais diferentes.
 
-    * Hack: evita que seu app “pareça igual a todos os outros” criados na plataforma.
+    * Hack: evita que seu app â€œpareÃ§a igual a todos os outrosâ€ criados na plataforma.
 
-12. Quando possível, integre **deploy direto no Vercel (VZer0)**.
+12. Quando possÃ­vel, integre **deploy direto no Vercel (VZer0)**.
 
-    * Hack: elimina fricção de publicação e testes iniciais.
+    * Hack: elimina fricÃ§Ã£o de publicaÃ§Ã£o e testes iniciais.
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 Panorama do Vibe Coding
 
-1. Métricas principais
+1. MÃ©tricas principais
 
-* Nível de código exigido
+* NÃ­vel de cÃ³digo exigido
 * Grau de controle sobre o app
 
 ---
 
-2. Ferramentas de gratificação instantânea
+2. Ferramentas de gratificaÃ§Ã£o instantÃ¢nea
 
 Lovable
 
-* Pró: código limpo, bem comentado, bom tratamento de erros, foco em UI.
-* Contra: alta dependência de templates, pouca escalabilidade.
+* PrÃ³: cÃ³digo limpo, bem comentado, bom tratamento de erros, foco em UI.
+* Contra: alta dependÃªncia de templates, pouca escalabilidade.
 * Futuro: Lovable Labs com banco de dados nativo.
 
 Bolt
 
-* Pró: rapidez extrema, framework agnóstico (mas favorece React).
+* PrÃ³: rapidez extrema, framework agnÃ³stico (mas favorece React).
 * Contra: prioriza velocidade em detrimento de robustez; pouco comentado.
 
 VZer0 (Vercel)
 
-* Plataforma de deploy/hosting → suporte na publicação, não no código em si.
+* Plataforma de deploy/hosting â†’ suporte na publicaÃ§Ã£o, nÃ£o no cÃ³digo em si.
 
 ---
 
@@ -100,13 +100,13 @@ VZer0 (Vercel)
 
 Base44 (Wix)
 
-* Pró: banco integrado e hospedagem nativa.
+* PrÃ³: banco integrado e hospedagem nativa.
 * Contra: apps tendem a ser limitados pela estrutura Wix.
 
 Replit Agent
 
-* Pró: código mais limpo, lógico e escalável que Lovable/Bolt.
-* Contra: ainda não é produção; apps gerados tendem a ser “copiados”.
+* PrÃ³: cÃ³digo mais limpo, lÃ³gico e escalÃ¡vel que Lovable/Bolt.
+* Contra: ainda nÃ£o Ã© produÃ§Ã£o; apps gerados tendem a ser â€œcopiadosâ€.
 
 ---
 
@@ -114,63 +114,63 @@ Replit Agent
 
 Bubble
 
-* Pró: previsível e determinístico; novo alpha com vibe coding.
-* Contra: menos “sexy” e menos flexível que os novos builders.
+* PrÃ³: previsÃ­vel e determinÃ­stico; novo alpha com vibe coding.
+* Contra: menos â€œsexyâ€ e menos flexÃ­vel que os novos builders.
 
 Softr
 
-* Pró: fácil integração como “face” para código existente.
-* Contra: limitado em customizações profundas.
+* PrÃ³: fÃ¡cil integraÃ§Ã£o como â€œfaceâ€ para cÃ³digo existente.
+* Contra: limitado em customizaÃ§Ãµes profundas.
 
 ---
 
-5. Prototipagem rápida
+5. Prototipagem rÃ¡pida
 
 Framer
 
-* Pró: sites rápidos, limpos e baratos; templates eficientes.
-* Contra: dependência de design pronto, pouca personalização avançada.
+* PrÃ³: sites rÃ¡pidos, limpos e baratos; templates eficientes.
+* Contra: dependÃªncia de design pronto, pouca personalizaÃ§Ã£o avanÃ§ada.
 
 UX Pilot (e similares)
 
-* Pró: cria UI a partir de prompt; exporta para Figma.
+* PrÃ³: cria UI a partir de prompt; exporta para Figma.
 * Contra: precisa ser integrado depois (ex.: Lovable, Bolt).
 
 ---
 
-6. Iteradores técnicos (favoritos)
+6. Iteradores tÃ©cnicos (favoritos)
 
 Cursor, Claude Code, Windsurf
 
-* Pró: permitem auditoria do código, integração de agentes, uso de MCP servers.
-* Mais controle, menos “código de macarrão”.
-* Contra: exigem mais conhecimento técnico; ainda geram erros ocasionais de IA.
+* PrÃ³: permitem auditoria do cÃ³digo, integraÃ§Ã£o de agentes, uso de MCP servers.
+* Mais controle, menos â€œcÃ³digo de macarrÃ£oâ€.
+* Contra: exigem mais conhecimento tÃ©cnico; ainda geram erros ocasionais de IA.
 
 ---
 
-7. Comparação direta: Lovable vs Bolt
+7. ComparaÃ§Ã£o direta: Lovable vs Bolt
 
 | Aspecto             | Lovable                          | Bolt                          |
 | ------------------- | -------------------------------- | ----------------------------- |
-| Planejamento        | Estruturado, com validação       | Rápido, focado em velocidade  |
-| UI                  | Foco em design amigável          | React e componentes flexíveis |
-| Código              | Mais verboso, comentado, robusto | Mais enxuto, menos robusto    |
-| Tratamento de erros | Completo e detalhado             | Limitado, mínimo              |
-| Resultado final     | Apps bonitos, mas repetitivos    | Apps rápidos, mas frágeis     |
+| Planejamento        | Estruturado, com validaÃ§Ã£o       | RÃ¡pido, focado em velocidade  |
+| UI                  | Foco em design amigÃ¡vel          | React e componentes flexÃ­veis |
+| CÃ³digo              | Mais verboso, comentado, robusto | Mais enxuto, menos robusto    |
+| Tratamento de erros | Completo e detalhado             | Limitado, mÃ­nimo              |
+| Resultado final     | Apps bonitos, mas repetitivos    | Apps rÃ¡pidos, mas frÃ¡geis     |
 
 ---
 
-8. Conclusão geral
+8. ConclusÃ£o geral
 
-* Protótipos rápidos: Lovable, Bolt.
+* ProtÃ³tipos rÃ¡pidos: Lovable, Bolt.
 * Banco de dados integrado: Base44, Replit Agent.
-* Estabilidade determinística: Bubble, Softr.
-* Escalabilidade real: Cursor, Claude Code, Windsurf (iteradores técnicos).
+* Estabilidade determinÃ­stica: Bubble, Softr.
+* Escalabilidade real: Cursor, Claude Code, Windsurf (iteradores tÃ©cnicos).
 
 ---
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 https://chatgpt.com/c/68c6d845-7e88-8321-a29a-baf41950efb2

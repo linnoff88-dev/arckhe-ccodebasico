@@ -1,62 +1,62 @@
 # Agente Orquestrador Analitico - AOA
 
-> Tópico 3252 · 7 mensagens úteis de 20 totais
+> TÃ³pico 3252 Â· 7 mensagens Ãºteis de 20 totais
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
-Aqui estão os documentos individuais de cada plano:
+Aqui estÃ£o os documentos individuais de cada plano:
 
-1️⃣ **Plano 1 — Conselho Simples**
-
-
-2️⃣ **Plano 2 — Global + Local (Profissional)**
+1ï¸âƒ£ **Plano 1 â€” Conselho Simples**
 
 
-3️⃣ **Plano 3 — Enterprise (Logs por Sessão)**
+2ï¸âƒ£ **Plano 2 â€” Global + Local (Profissional)**
 
 
-4️⃣ **Plano 4 — Guia como Documentação**
+3ï¸âƒ£ **Plano 3 â€” Enterprise (Logs por SessÃ£o)**
 
 
-5️⃣ **Plano 5 — Guia como Agente-Orquestrador**
+4ï¸âƒ£ **Plano 4 â€” Guia como DocumentaÃ§Ã£o**
 
 
-6️⃣ **Plano 6 — Arquitetura Completa do Conselho**
+5ï¸âƒ£ **Plano 5 â€” Guia como Agente-Orquestrador**
+
+
+6ï¸âƒ£ **Plano 6 â€” Arquitetura Completa do Conselho**
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
 o Guia Pode ser transformado em um agente ou incluido como regras no claude. md
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
 o Arquivo shared_reasoning md ou o nome q quiser dar, pode ser colocado no projeto local para evitar q mais de uma sessao grave sobre ele
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
 Esses sao copiados para o .claude\agents\
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
 Arquiteturas
 
 
-# 📚 PLANOS  CRIADOS
+# ðŸ“š PLANOS  CRIADOS
 
 ---
 
-## 1️⃣ Plano Base – Conselho Simples
+## 1ï¸âƒ£ Plano Base â€“ Conselho Simples
 
-**Objetivo:** Criar um sistema funcional mínimo.
+**Objetivo:** Criar um sistema funcional mÃ­nimo.
 
 **Componentes:**
 
@@ -75,11 +75,11 @@ Projeto/.claude/shared_reasoning.md
 `
 ---
 
-## 2️⃣ Plano Profissional – Global + Local
+## 2ï¸âƒ£ Plano Profissional â€“ Global + Local
 
-**Objetivo:** Evitar conflito entre múltiplas instâncias.
+**Objetivo:** Evitar conflito entre mÃºltiplas instÃ¢ncias.
 
-Pr**incípio-chave:
+Pr**incÃ­pio-chave:
 
 *** Identidade global
 * Estado local
@@ -100,9 +100,9 @@ Reg`ra **de ouro:
 
 ---
 
-## 3️⃣ Plano Enterprise – Logs por Sessão
+## 3ï¸âƒ£ Plano Enterprise â€“ Logs por SessÃ£o
 
-Obje**tivo: Aud**itoria e rastreabilidade avançada.
+Obje**tivo: Aud**itoria e rastreabilidade avanÃ§ada.
 
 Estru**tura:
 
@@ -112,11 +112,11 @@ Pro**j`eto/
       2024-01-10_15-32.md
       2024-01-11_09-10.md
 
-Ca`da reunião cria um arquivo novo.
+Ca`da reuniÃ£o cria um arquivo novo.
 
 ---
 
-## 4️⃣ Plano Guia como Documentação
+## 4ï¸âƒ£ Plano Guia como DocumentaÃ§Ã£o
 
 Objetivo**: Manter **o Guia como manual humano.
 
@@ -124,15 +124,15 @@ Arquivo:
 
 * Guia de Prompts 
 
-Função:
+FunÃ§Ã£o:
 
-* Não é regra ativa
-* Não é carregado automaticamente
-* Serve como padrão operacional
+* NÃ£o Ã© regra ativa
+* NÃ£o Ã© carregado automaticamente
+* Serve como padrÃ£o operacional
 
 ---
 
-## 5️⃣ Plano Guia como Agente-Orquestrador (Mais Avançado)
+## 5ï¸âƒ£ Plano Guia como Agente-Orquestrador (Mais AvanÃ§ado)
 
 Objetivo**: Transfo**rmar o guia em agente controlador.
 
@@ -147,54 +147,54 @@ Ele:
 * Consolida resultado
 
 Documento criado:
-📘 Plano Guia como Agente-Orquestrador
+ðŸ“˜ Plano Guia como Agente-Orquestrador
 /mnt/d`ata/Plano_Guia_Como_Agente_Orquestrador.md
 
 ---
 `
-## 6️⃣ Plano Arquitetura Completa do Conselho
+## 6ï¸âƒ£ Plano Arquitetura Completa do Conselho
 
 Documento geral que resume tudo:
 
-📘 Guia Sistema Conselho Completo
+ðŸ“˜ Guia Sistema Conselho Completo
 /mnt/da`ta/Guia_Sistema_Conselho_Completo.md
 
-Conté`m:
+ContÃ©`m:
 
 * Estrutura
-* Opções de arquitetura
-* Boas práticas
+* OpÃ§Ãµes de arquitetura
+* Boas prÃ¡ticas
 * Fluxo operacional
 * Modelos simples e enterprise
 
 ---
 
-# 🧠 Resumo Final
+# ðŸ§  Resumo Final
 
 | Plano                | Complexidade  | Quando usar                    |
 | -------------------- | ------------- | ------------------------------ |
-| Base                 | Baixa         | Testes rápidos                 |
-| Global + Local       | Média         | Uso real em múltiplos projetos |
-| Enterprise           | Alta          | Auditoria e histórico forte    |
-| Guia Documentação    | Informacional | Manual humano                  |
-| Guia como Agente     | Avançado      | Sistema encapsulado e modular  |
-| Arquitetura Completa | Estratégico   | Implementação definitiva       |
+| Base                 | Baixa         | Testes rÃ¡pidos                 |
+| Global + Local       | MÃ©dia         | Uso real em mÃºltiplos projetos |
+| Enterprise           | Alta          | Auditoria e histÃ³rico forte    |
+| Guia DocumentaÃ§Ã£o    | Informacional | Manual humano                  |
+| Guia como Agente     | AvanÃ§ado      | Sistema encapsulado e modular  |
+| Arquitetura Completa | EstratÃ©gico   | ImplementaÃ§Ã£o definitiva       |
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
-Arquitetura de Agentes. Com varias opções:
+Arquitetura de Agentes. Com varias opÃ§Ãµes:
 
-1. **Plano Base – Conselho Simples**
+1. **Plano Base â€“ Conselho Simples**
 2. **Plano Global + Local (Arquitetura Profissional)**
-3. **Plano Enterprise – Logs por Sessão**
-4. **Plano Guia como Documentação**
+3. **Plano Enterprise â€“ Logs por SessÃ£o**
+4. **Plano Guia como DocumentaÃ§Ã£o**
 5. **Plano Guia como Agente-Orquestrador**
 6. **Plano Arquitetura Completa do Conselho**
 
 ---
 
-**INEMA** · 2026-02-21
+**ARCKHÉ** Â· 2026-02-21
 
 https://chatgpt.com/c/6974445f-bf04-832c-8355-a9a7263babf8

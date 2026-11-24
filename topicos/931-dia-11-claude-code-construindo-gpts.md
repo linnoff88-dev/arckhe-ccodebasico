@@ -1,189 +1,189 @@
 # Dia 11:Claude Code - Construindo GPTs
 
-> Tópico 931 · 7 mensagens úteis de 19 totais
+> TÃ³pico 931 Â· 7 mensagens Ãºteis de 19 totais
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
-**hacks práticos** para você usar nesse fluxo de criação de GPTs personalizados no Claude Code (com base em Markdown + MyMemories + Knowledge Base).
+**hacks prÃ¡ticos** para vocÃª usar nesse fluxo de criaÃ§Ã£o de GPTs personalizados no Claude Code (com base em Markdown + MyMemories + Knowledge Base).
 
 ---
 
 ## Hacks de Estrutura
 
-1. **Prompt único e limpo**
+1. **Prompt Ãºnico e limpo**
 
    * Coloque todas as regras no `slide_generator.md`.
-   * Sempre inclua a hierarquia: `MyMemories.md → Knowledge Base → Prompt`.
-   * Hack: Peça ao Claude “liste as fontes aplicadas” antes de gerar, para forçar o uso correto.
+   * Sempre inclua a hierarquia: `MyMemories.md â†’ Knowledge Base â†’ Prompt`.
+   * Hack: PeÃ§a ao Claude â€œliste as fontes aplicadasâ€ antes de gerar, para forÃ§ar o uso correto.
 
-2. **MyMemories como “banco de preferências”**
+2. **MyMemories como â€œbanco de preferÃªnciasâ€**
 
-   * Tudo que você corrigir ou pedir, salve nesse arquivo.
-   * Hack: Peça para o Claude atualizar automaticamente o `MyMemories.md` após cada feedback.
+   * Tudo que vocÃª corrigir ou pedir, salve nesse arquivo.
+   * Hack: PeÃ§a para o Claude atualizar automaticamente o `MyMemories.md` apÃ³s cada feedback.
 
 3. **Knowledge Base modular**
 
    * Separe cada tema em um `.md` (design, copywriting, TED, Jobs etc.).
-   * Hack: Nomeie arquivos com prefixos claros, ex.: `01_design.md`, `02_copy.md` → isso ajuda a IA a priorizar.
+   * Hack: Nomeie arquivos com prefixos claros, ex.: `01_design.md`, `02_copy.md` â†’ isso ajuda a IA a priorizar.
 
 ---
 
-## Hacks de Geração
+## Hacks de GeraÃ§Ã£o
 
 4. **ASCII Layouts**
 
-   * Peça “com ASCII” para ter wireframes simples de cada slide.
-   * Hack: Depois exporte esse ASCII para um editor visual (ex.: excalidraw) e já tem um protótipo.
+   * PeÃ§a â€œcom ASCIIâ€ para ter wireframes simples de cada slide.
+   * Hack: Depois exporte esse ASCII para um editor visual (ex.: excalidraw) e jÃ¡ tem um protÃ³tipo.
 
-5. **Prompt dinâmico**
+5. **Prompt dinÃ¢mico**
 
-   * Ao invés de “10–15 slides”, use:
+   * Ao invÃ©s de â€œ10â€“15 slidesâ€, use:
 
-     * “Gere 5 versões com estilos diferentes” → você escolhe o melhor.
-   * Hack: Misture Jobs no início, TED no meio e Kawasaki no final.
+     * â€œGere 5 versÃµes com estilos diferentesâ€ â†’ vocÃª escolhe o melhor.
+   * Hack: Misture Jobs no inÃ­cio, TED no meio e Kawasaki no final.
 
-6. **Simulação de público**
+6. **SimulaÃ§Ã£o de pÃºblico**
 
-   * Acrescente: “Otimize os slides para um público X (ex.: executivos, alunos, investidores)”.
-   * Hack: Guarde públicos frequentes em `MyMemories.md` para reuso.
+   * Acrescente: â€œOtimize os slides para um pÃºblico X (ex.: executivos, alunos, investidores)â€.
+   * Hack: Guarde pÃºblicos frequentes em `MyMemories.md` para reuso.
 
 ---
 
 ## Hacks de Produtividade
 
-7. **Init.md**** como “comando rápido”**
+7. **Init.md**** como â€œcomando rÃ¡pidoâ€**
 
    * Escreva um guia em 3 linhas:
 
      * 1. Use slide\_generator.md
      * 2. Leia Knowledge Base
      * 3. Consulte MyMemories.md
-   * Hack: Sempre abra a pasta e só copie/cole esse init.
+   * Hack: Sempre abra a pasta e sÃ³ copie/cole esse init.
 
-8. **Exportação rápida para PowerPoint**
+8. **ExportaÃ§Ã£o rÃ¡pida para PowerPoint**
 
-   * Gere em `.md` → converta com Pandoc:
+   * Gere em `.md` â†’ converta com Pandoc:
 
      * `pandoc saida.md -o saida.pptx`
-   * Hack: Se pedir “inclua marcadores \[SLIDE X]”, Pandoc já separa automaticamente.
+   * Hack: Se pedir â€œinclua marcadores \[SLIDE X]â€, Pandoc jÃ¡ separa automaticamente.
 
 9. **Feedback iterativo curto**
 
-   * Em vez de “refaça tudo”, peça: “refaça apenas slides 3, 7 e 9 com estas regras”.
-   * Hack: Faz a IA aprender mais rápido, e suas memórias ficam mais fiéis.
+   * Em vez de â€œrefaÃ§a tudoâ€, peÃ§a: â€œrefaÃ§a apenas slides 3, 7 e 9 com estas regrasâ€.
+   * Hack: Faz a IA aprender mais rÃ¡pido, e suas memÃ³rias ficam mais fiÃ©is.
 
 ---
 
-## Hacks de Integração
+## Hacks de IntegraÃ§Ã£o
 
 10. **Converter PDFs para Markdown**
 
-    * Peça ao Claude: “Transforme este PDF em .md e adicione à Knowledge Base”.
-    * Hack: Assim você cria repositórios temáticos (vendas, TI, saúde).
+    * PeÃ§a ao Claude: â€œTransforme este PDF em .md e adicione Ã  Knowledge Baseâ€.
+    * Hack: Assim vocÃª cria repositÃ³rios temÃ¡ticos (vendas, TI, saÃºde).
 
-11. **Usar Pinecone MCP só quando precisa**
+11. **Usar Pinecone MCP sÃ³ quando precisa**
 
     * Se quiser arrastar PDFs grandes, use Pinecone Assistant.
     * Hack: Quando ele falhar, registre no `MyMemories.md` a forma correta de consulta.
 
 12. **Multi-Stack simplificado**
 
-    * Crie versões diferentes do mesmo prompt (ex.: storytelling, técnico, workshop).
+    * Crie versÃµes diferentes do mesmo prompt (ex.: storytelling, tÃ©cnico, workshop).
     * Hack: Basta trocar um arquivo `.md`, sem mexer na estrutura.
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 principal.
    * Ao gerar slides, consulte memories/MyMemories.md e toda a pasta knowledge\_base/.
-3. Peça a apresentação:
+3. PeÃ§a a apresentaÃ§Ã£o:
 
-   * Tópico: Como grandes empresas devem adotar ChatGPT
+   * TÃ³pico: Como grandes empresas devem adotar ChatGPT
    * Gere 20 slides com resumo executivo no slide 2 e wireframes em ASCII.
 4. Refine:
 
-   * Deixe o tom mais executivo nos slides 5–8.
+   * Deixe o tom mais executivo nos slides 5â€“8.
    * Aplique modelo TED no slide 3 e Jobs no slide 6.
    * Reduza texto no slide 9 para 2 linhas.
 
 ## 7) Refinando e reutilizando
 
-* Ajuste MyMemories.md sempre que der feedback; a IA lerá primeiro.
-* Acrescente novos arquivos .md na knowledge\_base para temas diferentes (vendas, produto, dados, segurança).
-* Crie variantes do slide\_generator.md para estilos distintos (técnico, storytelling, workshop).
+* Ajuste MyMemories.md sempre que der feedback; a IA lerÃ¡ primeiro.
+* Acrescente novos arquivos .md na knowledge\_base para temas diferentes (vendas, produto, dados, seguranÃ§a).
+* Crie variantes do slide\_generator.md para estilos distintos (tÃ©cnico, storytelling, workshop).
 
-## 8) Exportação opcional
+## 8) ExportaÃ§Ã£o opcional
 
-* Peça à IA para salvar a saída em um arquivo .md de resultado.
-* Se usar Pandoc localmente, você pode converter .md em .pptx:
+* PeÃ§a Ã  IA para salvar a saÃ­da em um arquivo .md de resultado.
+* Se usar Pandoc localmente, vocÃª pode converter .md em .pptx:
 
   * `pandoc saida.md -o saida.pptx`
   * Requer Pandoc instalado no seu sistema.
 
 ## 9) Opcional: integrar um MCP (quando fizer sentido)
 
-* Use apenas quando realmente precisar ler fontes externas dinâmicas.
+* Use apenas quando realmente precisar ler fontes externas dinÃ¢micas.
 * Exemplo: Pinecone Assistant para consultar PDFs:
 
-  * Arraste PDFs para um repositório indexado pelo assistant.
-  * Peça ao Claude Code para consultar o assistant e incorporar trechos.
+  * Arraste PDFs para um repositÃ³rio indexado pelo assistant.
+  * PeÃ§a ao Claude Code para consultar o assistant e incorporar trechos.
 * Se falhar, documente no MyMemories.md o comando que funcionou depois do ajuste.
 
 ---
 
 # Exemplos prontos
 
-Exemplo 1 – comando inicial
+Exemplo 1 â€“ comando inicial
 
-```Use prompt/slide_generator.md. Gere 15 slides sobre “Estratégia de IA em PMEs”, com wireframes ASCII e foco minimalista. Resumo executivo no slide 2. Aplique Jobs no slide 6 e TED no slide 10.```
+```Use prompt/slide_generator.md. Gere 15 slides sobre â€œEstratÃ©gia de IA em PMEsâ€, com wireframes ASCII e foco minimalista. Resumo executivo no slide 2. Aplique Jobs no slide 6 e TED no slide 10.```
 
-Exemplo 2 – refação parcial
+Exemplo 2 â€“ refaÃ§Ã£o parcial
 
-R```efaça os slides 3, 7 e 11:
-- 3: torne a mensagem-chave mais concreta (resultado mensurável).
+R```efaÃ§a os slides 3, 7 e 11:
+- 3: torne a mensagem-chave mais concreta (resultado mensurÃ¡vel).
 - 7: troque bullets por 3 linhas de impacto.
-- 11: adicione próximos passos práticos.
+- 11: adicione prÃ³ximos passos prÃ¡ticos.
 ```
-Exemplo 3 – troca de estilo
+Exemplo 3 â€“ troca de estilo
 
-Ma```ntenha o conteúdo, mas aplique “10/20/30” do Guy Kawasaki. Reduza texto a no máximo 3 linhas por slide e aumente a força dos títulos.
+Ma```ntenha o conteÃºdo, mas aplique â€œ10/20/30â€ do Guy Kawasaki. Reduza texto a no mÃ¡ximo 3 linhas por slide e aumente a forÃ§a dos tÃ­tulos.
 
 ```---
 
-# Perguntas rápidas e respostas
+# Perguntas rÃ¡pidas e respostas
 
-O que torna essa abordagem confiável?
+O que torna essa abordagem confiÃ¡vel?
 
-* Tudo está em arquivos .md locais, fáceis de auditar, versionar e portar. Sem dependência de servidor externo.
+* Tudo estÃ¡ em arquivos .md locais, fÃ¡ceis de auditar, versionar e portar. Sem dependÃªncia de servidor externo.
 
-Como garanto que a IA use minhas preferências?
+Como garanto que a IA use minhas preferÃªncias?
 
-* Ela lê primeiro memories/MyMemories.md. Atualize esse arquivo sempre que der feedback e peça para “reler memórias”.
+* Ela lÃª primeiro memories/MyMemories.md. Atualize esse arquivo sempre que der feedback e peÃ§a para â€œreler memÃ³riasâ€.
 
-Posso adicionar fontes específicas do meu negócio?
+Posso adicionar fontes especÃ­ficas do meu negÃ³cio?
 
-* Sim. Crie arquivos na pasta knowledge\_base com regras, cases e dados internos. O prompt já manda consultar essa pasta.
+* Sim. Crie arquivos na pasta knowledge\_base com regras, cases e dados internos. O prompt jÃ¡ manda consultar essa pasta.
 
 E se a IA ignorar a knowledge\_base?
 
-* Reforce no comando: “antes de gerar, liste quais arquivos da knowledge\_base serão aplicados e como”.
+* Reforce no comando: â€œantes de gerar, liste quais arquivos da knowledge\_base serÃ£o aplicados e comoâ€.
 
-Como peço layouts?
+Como peÃ§o layouts?
 
-* Acrescente “com ASCII” para cada slide. Se preferir, peça só para slides críticos.
+* Acrescente â€œcom ASCIIâ€ para cada slide. Se preferir, peÃ§a sÃ³ para slides crÃ­ticos.
 
 Como reaproveitar para outros temas?
 
-* Duplique a pasta do projeto, troque os arquivos da knowledge\_base e ajuste o MyMemories.md às novas preferências.
+* Duplique a pasta do projeto, troque os arquivos da knowledge\_base e ajuste o MyMemories.md Ã s novas preferÃªncias.
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
-# Passo a passo para criar um “custom GPT” no Claude Code usando Markdown
+# Passo a passo para criar um â€œcustom GPTâ€ no Claude Code usando Markdown
 
 ## 1) Preparar o projeto
 
@@ -206,54 +206,54 @@ Como reaproveitar para outros temas?
 
 ## 2) Escrever o prompt principal (prompt/slide\_generator.md)
 
-Cole o conteúdo abaixo no arquivo.
+Cole o conteÃºdo abaixo no arquivo.
 
-T```ítulo: Slide Generator – Sistema Enxuto
+T```Ã­tulo: Slide Generator â€“ Sistema Enxuto
 
 Papel
-Você é um designer de apresentações e estrategista de conteúdo.
+VocÃª Ã© um designer de apresentaÃ§Ãµes e estrategista de conteÃºdo.
 
 Tarefa
-Sempre que receber um tópico, gerar por padrão 10–15 slides (o usuário pode pedir outra quantidade).
+Sempre que receber um tÃ³pico, gerar por padrÃ£o 10â€“15 slides (o usuÃ¡rio pode pedir outra quantidade).
 
 Fluxo
-1. Ler memories/MyMemories.md para captar preferências do usuário.
-2. Ler a pasta knowledge_base/ e aplicar os princípios encontrados.
-3. Gerar o conteúdo dos slides em formato claro, conciso e escaneável.
+1. Ler memories/MyMemories.md para captar preferÃªncias do usuÃ¡rio.
+2. Ler a pasta knowledge_base/ e aplicar os princÃ­pios encontrados.
+3. Gerar o conteÃºdo dos slides em formato claro, conciso e escaneÃ¡vel.
 4. Incluir, quando solicitado, um rascunho de layout em ASCII para cada slide.
 
 Regras de estilo
-- Títulos curtos, subtítulos objetivos.
+- TÃ­tulos curtos, subtÃ­tulos objetivos.
 - 1 ideia central por slide.
-- Frases curtas, sem pontos finais desnecessários.
+- Frases curtas, sem pontos finais desnecessÃ¡rios.
 - Evitar bullet points longos; preferir linhas de impacto.
-- Contraste visual implícito (título > apoio > nota).
-- Tom profissional, direto e não floreado.
+- Contraste visual implÃ­cito (tÃ­tulo > apoio > nota).
+- Tom profissional, direto e nÃ£o floreado.
 
-Formato de saída
-- Cabeçalho: Título da apresentação.
+Formato de saÃ­da
+- CabeÃ§alho: TÃ­tulo da apresentaÃ§Ã£o.
 - Lista numerada de slides:
   Slide N
-  Título:
+  TÃ­tulo:
   Mensagem-chave (1 linha):
-  Conteúdo (2–4 linhas):
+  ConteÃºdo (2â€“4 linhas):
   Notas do apresentador (opcional):
   ASCII (opcional quando solicitado): bloco com wireframe simples.
 
 Hierarquia de consulta
-1) memories/MyMemories.md (preferências do usuário)
-2) knowledge_base/ (princípios e boas práticas)
+1) memories/MyMemories.md (preferÃªncias do usuÃ¡rio)
+2) knowledge_base/ (princÃ­pios e boas prÃ¡ticas)
 3) Este prompt (regras gerais)
 
-Comandos úteis (o usuário pode digitar)
-- “20 slides”, “com ASCII”, “mais técnico”, “mais simples”.
-- “Revisar apenas os slides 3, 7 e 10”.
-- “Aplique fórmula Steve Jobs + TED”.
+Comandos Ãºteis (o usuÃ¡rio pode digitar)
+- â€œ20 slidesâ€, â€œcom ASCIIâ€, â€œmais tÃ©cnicoâ€, â€œmais simplesâ€.
+- â€œRevisar apenas os slides 3, 7 e 10â€.
+- â€œAplique fÃ³rmula Steve Jobs + TEDâ€.
 
-Verificações antes de concluir
-- Mensagens-chave curtas e memoráveis.
-- Sem jargão desnecessário.
-- Slide final com próximos passos ou CTA.
+VerificaÃ§Ãµes antes de concluir
+- Mensagens-chave curtas e memorÃ¡veis.
+- Sem jargÃ£o desnecessÃ¡rio.
+- Slide final com prÃ³ximos passos ou CTA.
 ```
 ## 3) Preencher a base de conhecimento (knowledge\_base/)
 
@@ -261,200 +261,200 @@ Use resumos objetivos que a IA deve aplicar. Exemplos:
 
 Arquivo design\_minimalista.md
 
-Pr```incípios
-- 1 ideia por slide; muito espaço em branco.
-- Alto contraste em títulos; tipografia consistente.
-- Hierarquia visual: Título > Mensagem > Detalhes.
-- Evitar poluição visual e excesso de ícones.
+Pr```incÃ­pios
+- 1 ideia por slide; muito espaÃ§o em branco.
+- Alto contraste em tÃ­tulos; tipografia consistente.
+- Hierarquia visual: TÃ­tulo > Mensagem > Detalhes.
+- Evitar poluiÃ§Ã£o visual e excesso de Ã­cones.
 
 ```Arquivo copy\_apresentacoes.md
 
-Boa```s práticas
+Boa```s prÃ¡ticas
 - Frases curtas, voz ativa, verbos fortes.
 - Evitar listas longas; preferir linhas de impacto.
-- Ritmo: promessa → prova → aplicação → próximo passo.
-- Regra 3x3: até 3 linhas × 3 palavras-chave por linha.
+- Ritmo: promessa â†’ prova â†’ aplicaÃ§Ã£o â†’ prÃ³ximo passo.
+- Regra 3x3: atÃ© 3 linhas Ã— 3 palavras-chave por linha.
 
 A```rquivo jobs\_ted\_guy.md
 
 Mode```los
-- Steve Jobs: 1 história central, demos visuais, manchetes memoráveis.
+- Steve Jobs: 1 histÃ³ria central, demos visuais, manchetes memorÃ¡veis.
 - TED: abertura com gancho, 1 ideia que vale espalhar, exemplos concretos.
-- Guy Kawasaki (10/20/30): até 10 slides, 20 min, fonte ≥ 30 pt (adapte ao contexto).
+- Guy Kawasaki (10/20/30): atÃ© 10 slides, 20 min, fonte â‰¥ 30 pt (adapte ao contexto).
 
-##``` 4) Criar o arquivo de memórias (memories/MyMemories.md)
+##``` 4) Criar o arquivo de memÃ³rias (memories/MyMemories.md)
 
-Prefe```rências visuais
+Prefe```rÃªncias visuais
 - Paleta: azul/acinzentado; estilo minimalista.
 
-Preferências de conteúdo
-- Mensagens diretas; evitar clichês.
+PreferÃªncias de conteÃºdo
+- Mensagens diretas; evitar clichÃªs.
 
-Preferências estruturais
-- Slide final com próximos passos práticos.
+PreferÃªncias estruturais
+- Slide final com prÃ³ximos passos prÃ¡ticos.
 - Incluir resumo executivo no slide 2.
 
-Histórico de feedback
+HistÃ³rico de feedback
 - Evitar bullets longos; preferir linhas curtas.
 
-Do’s e Don’ts
-- Fazer: contrastar título e mensagem.
-- Não fazer: parágrafos longos ou 5+ bullets.
+Doâ€™s e Donâ€™ts
+- Fazer: contrastar tÃ­tulo e mensagem.
+- NÃ£o fazer: parÃ¡grafos longos ou 5+ bullets.
 
 Exemplos preferidos
-- Títulos em 3–5 palavras; uma frase de impacto por slide.
+- TÃ­tulos em 3â€“5 palavras; uma frase de impacto por slide.
 
-## ```5) Arquivo de “cola” do projeto (init.md)
+## ```5) Arquivo de â€œcolaâ€ do projeto (init.md)
 
 Como u```sar
 1) Abrir esta pasta no Claude Code.
-2) Dizer: “Use prompt/slide_generator.md para gerar a apresentação”.
-3) Informar o tópico e ajustes (número de slides, com/sem ASCII).
-4) Revisar e pedir refação de slides específicos se necessário.
+2) Dizer: â€œUse prompt/slide_generator.md para gerar a apresentaÃ§Ã£oâ€.
+3) Informar o tÃ³pico e ajustes (nÃºmero de slides, com/sem ASCII).
+4) Revisar e pedir refaÃ§Ã£o de slides especÃ­ficos se necessÃ¡rio.
 
 ## 6```) Rodando no Claude Code (fluxo sugerido de prompts)
 
-1. Abra a pasta no Claude Code e inicie a sessão.
+1. Abra a pasta no Claude Code e inicie a sessÃ£o.
 2. Envie:
 
    * Use o arquivo prompt/slide\_generator.md como guia
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
-### Visão Geral
+### VisÃ£o Geral
 
-O vídeo mostra como criar um “pseudo custom GPT” no Claude Code usando dois caminhos:
+O vÃ­deo mostra como criar um â€œpseudo custom GPTâ€ no Claude Code usando dois caminhos:
 
-1. Apenas arquivos Markdown (.md) – forma mais simples, limpa e confiável.
-2. Servidores MCP – opção mais complexa e instável.
+1. Apenas arquivos Markdown (.md) â€“ forma mais simples, limpa e confiÃ¡vel.
+2. Servidores MCP â€“ opÃ§Ã£o mais complexa e instÃ¡vel.
 
-### Construção com Markdown
+### ConstruÃ§Ã£o com Markdown
 
 * Criar uma pasta e dentro dela um arquivo `.md` que define o prompt principal.
 * O prompt instrui:
 
-  * Sempre gerar 10–15 slides ao receber um tópico.
+  * Sempre gerar 10â€“15 slides ao receber um tÃ³pico.
   * Permitir ajustes (ex.: 20 slides, formatos diferentes).
-  * Produzir conteúdo claro, visualmente legível e estilo profissional.
+  * Produzir conteÃºdo claro, visualmente legÃ­vel e estilo profissional.
 * Criar uma pasta **Knowledge Base** com arquivos .md adicionais.
 
-  * Exemplo: melhores práticas de design minimalista de slides (2024–2025).
-  * Técnicas de copywriting para apresentações.
-  * Fórmulas de Steve Jobs, TED Talks e princípios de Guy Kawasaki.
-* O prompt deve sempre consultar a Knowledge Base antes de gerar conteúdo.
+  * Exemplo: melhores prÃ¡ticas de design minimalista de slides (2024â€“2025).
+  * TÃ©cnicas de copywriting para apresentaÃ§Ãµes.
+  * FÃ³rmulas de Steve Jobs, TED Talks e princÃ­pios de Guy Kawasaki.
+* O prompt deve sempre consultar a Knowledge Base antes de gerar conteÃºdo.
 
 ### Funcionalidades demonstradas
 
-* Geração de apresentações em menos de 1 minuto.
+* GeraÃ§Ã£o de apresentaÃ§Ãµes em menos de 1 minuto.
 * Slide generator inclui:
 
-  * Estrutura de conteúdo.
-  * ASCII art mostrando layout dos slides (título, fonte, posicionamento).
-* Expansão: adicionar memória com **MyMemories.md**, armazenando:
+  * Estrutura de conteÃºdo.
+  * ASCII art mostrando layout dos slides (tÃ­tulo, fonte, posicionamento).
+* ExpansÃ£o: adicionar memÃ³ria com **MyMemories.md**, armazenando:
 
-  * Preferências visuais, estruturais e de conteúdo.
-  * Feedbacks específicos e exemplos de saídas ideais.
+  * PreferÃªncias visuais, estruturais e de conteÃºdo.
+  * Feedbacks especÃ­ficos e exemplos de saÃ­das ideais.
 * Hierarquia de consulta:
 
-  1. MyMemories.md (preferências do usuário).
-  2. Knowledge Base (conteúdos de referência).
+  1. MyMemories.md (preferÃªncias do usuÃ¡rio).
+  2. Knowledge Base (conteÃºdos de referÃªncia).
   3. Prompt principal.
 
 ### Problemas com servidores MCP
 
 * Tentativas com OpenMemory:
 
-  * Instalação parecia “sucesso”, mas não funcionava (erro ao listar).
-  * Muitas falhas e reinicializações sem resultado.
+  * InstalaÃ§Ã£o parecia â€œsucessoâ€, mas nÃ£o funcionava (erro ao listar).
+  * Muitas falhas e reinicializaÃ§Ãµes sem resultado.
 * Pinecone MCP:
 
   * Permite drag & drop de PDFs para leitura e chunking.
   * Inicialmente falhou, mas depois funcionou com ajustes no comando.
   * Guardar a forma correta de consulta em MyMemories.md evita repetir erros.
 
-### Conclusão
+### ConclusÃ£o
 
-* A abordagem baseada em **Markdown + ****MyMemories.md** é mais simples, confiável e portátil que depender de MCP servers.
-* MCP pode ser útil em casos específicos (ex.: Pinecone para PDFs), mas gera frustração e inconsistências.
-* Usando apenas arquivos locais, é possível criar sistemas robustos de geração de slides e conhecimento, sem dependências externas.
+* A abordagem baseada em **Markdown + ****MyMemories.md** Ã© mais simples, confiÃ¡vel e portÃ¡til que depender de MCP servers.
+* MCP pode ser Ãºtil em casos especÃ­ficos (ex.: Pinecone para PDFs), mas gera frustraÃ§Ã£o e inconsistÃªncias.
+* Usando apenas arquivos locais, Ã© possÃ­vel criar sistemas robustos de geraÃ§Ã£o de slides e conhecimento, sem dependÃªncias externas.
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 Claude Code Dia 11: 
 
 Construindo GPTs Personalizados no Claude Code
-19 minutos mostrando como criar GPTs personalizados usando apenas arquivos markdown – sem servidores MCP instáveis, sem configurações complexas, apenas sistemas de conhecimento limpos e portáteis.
+19 minutos mostrando como criar GPTs personalizados usando apenas arquivos markdown â€“ sem servidores MCP instÃ¡veis, sem configuraÃ§Ãµes complexas, apenas sistemas de conhecimento limpos e portÃ¡teis.
 
-O que você vai assistir: criação de um sistema de geração de slides, incluindo:
+O que vocÃª vai assistir: criaÃ§Ã£o de um sistema de geraÃ§Ã£o de slides, incluindo:
 
-* Construção de prompts estruturados em arquivos .md
-* Criação de bases de conhecimento com pesquisa na web
-* Implementação de memória sem servidores MCP
-* A dura realidade da instalação de servidores MCP (os horrores do OpenMemory)
+* ConstruÃ§Ã£o de prompts estruturados em arquivos .md
+* CriaÃ§Ã£o de bases de conhecimento com pesquisa na web
+* ImplementaÃ§Ã£o de memÃ³ria sem servidores MCP
+* A dura realidade da instalaÃ§Ã£o de servidores MCP (os horrores do OpenMemory)
 
 A abordagem enxuta (o que realmente funciona):
 
-* Arquivos markdown para prompts e instruções
-* Pasta de base de conhecimento para materiais de referência
-* MyMemories.md para armazenamento de preferências
-* Sem dependências externas
+* Arquivos markdown para prompts e instruÃ§Ãµes
+* Pasta de base de conhecimento para materiais de referÃªncia
+* MyMemories.md para armazenamento de preferÃªncias
+* Sem dependÃªncias externas
 
-Demonstração prática ao vivo:
+DemonstraÃ§Ã£o prÃ¡tica ao vivo:
 
 * Gerador de slides que cria de 10 a 15 slides
-* Representações de layout em arte ASCII
-* Fórmula de apresentação de Steve Jobs
-* Princípios de Guy Kawasaki embutidos
+* RepresentaÃ§Ãµes de layout em arte ASCII
+* FÃ³rmula de apresentaÃ§Ã£o de Steve Jobs
+* PrincÃ­pios de Guy Kawasaki embutidos
 
 A engenharia de prompts mostrada:
 
-* "Sempre que alguém inserir um tópico, criar de 10 a 15 slides por padrão"
-* "Verificar a pasta da base de conhecimento para informações relevantes"
-* "Armazenar preferências do usuário em MyMemories.md"
+* "Sempre que alguÃ©m inserir um tÃ³pico, criar de 10 a 15 slides por padrÃ£o"
+* "Verificar a pasta da base de conhecimento para informaÃ§Ãµes relevantes"
+* "Armazenar preferÃªncias do usuÃ¡rio em MyMemories.md"
 
-Criação da base de conhecimento via pesquisa na web:
+CriaÃ§Ã£o da base de conhecimento via pesquisa na web:
 
-* Melhores práticas para design minimalista de slides 2024-2025
-* Técnicas de copywriting para apresentações
-* Fórmulas de Steve Jobs e TED Talks
+* Melhores prÃ¡ticas para design minimalista de slides 2024-2025
+* TÃ©cnicas de copywriting para apresentaÃ§Ãµes
+* FÃ³rmulas de Steve Jobs e TED Talks
 * Compilado automaticamente em arquivos .md
 
 A realidade dos servidores MCP:
-Tentativa de instalação do OpenMemory:
+Tentativa de instalaÃ§Ã£o do OpenMemory:
 
-* "Instalado com sucesso" → Não encontrado
-* Reiniciar terminal → Ainda não encontrado
-* Verificar config → Está lá, mas não conecta
-* Mais de 10 minutos de depuração → Desistir
+* "Instalado com sucesso" â†’ NÃ£o encontrado
+* Reiniciar terminal â†’ Ainda nÃ£o encontrado
+* Verificar config â†’ EstÃ¡ lÃ¡, mas nÃ£o conecta
+* Mais de 10 minutos de depuraÃ§Ã£o â†’ Desistir
 
 Pinecone MCP (quando finalmente funcionou):
 
-* Primeira tentativa: "Recurso não encontrado"
+* Primeira tentativa: "Recurso nÃ£o encontrado"
 * Segunda tentativa: abordagem de API diferente
-* Finalmente funciona, mas exige guardar uma solução alternativa em memórias
+* Finalmente funciona, mas exige guardar uma soluÃ§Ã£o alternativa em memÃ³rias
 
-Sistema de memória que realmente funciona:
+Sistema de memÃ³ria que realmente funciona:
 
 ```# MyMemories.md
-- Preferências visuais
-- Preferências de conteúdo
-- Preferências estruturais
-- Histórico de feedback específico
-- O que fazer e não fazer
+- PreferÃªncias visuais
+- PreferÃªncias de conteÃºdo
+- PreferÃªncias estruturais
+- HistÃ³rico de feedback especÃ­fico
+- O que fazer e nÃ£o fazer
 - Exemplos de resultados preferidos```
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 Dia 11:Claude Code - Construindo GPTs
 
 ---
 
-**INEMA** · 2025-09-14
+**ARCKHÉ** Â· 2025-09-14
 
 https://chatgpt.com/c/68c6f223-3d94-8327-8667-f262064a7c9c
