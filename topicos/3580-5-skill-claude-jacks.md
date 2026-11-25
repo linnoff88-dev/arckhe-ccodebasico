@@ -1,35 +1,35 @@
 # 5 Skill Claude - Jacks
 
-> TÃ³pico 3580 Â· 5 mensagens Ãºteis de 14 totais
+> TêÂ³pico 3580 êÂ· 5 mensagens êÂºteis de 14 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://www.youtube.com/watch?v=Wxf9oqxODU0
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
-Esse arquivo **`youtube_scraper_skill_pt.md`** Ã© um **guia tÃ©cnico completo para criar um sistema que coleta dados do YouTube automaticamente** (um *YouTube Scraper Pipeline*). Ele explica passo a passo como construir um pipeline para extrair informaÃ§Ãµes de vÃ­deos de um canal.
+Esse arquivo **`youtube_scraper_skill_pt.md`** êÂ© um **guia têÂ©cnico completo para criar um sistema que coleta dados do YouTube automaticamente** (um *YouTube Scraper Pipeline*). Ele explica passo a passo como construir um pipeline para extrair informaêÂ§êÂµes de vêÂ­deos de um canal.
 
-Aqui estÃ¡ o que ele contÃ©m, resumido:
+Aqui estêÂ¡ o que ele contêÂ©m, resumido:
 
 ---
 
-# ðŸ“„ ConteÃºdo do arquivo
+# ê°Å¸ââ ConteêÂºdo do arquivo
 
-## 1ï¸âƒ£ VisÃ£o geral do pipeline
+## 1ê¯Â¸Âê¢ÆÂ£ VisêÂ£o geral do pipeline
 
 Explica a arquitetura do sistema que coleta dados do YouTube.
 
 Etapas principais:
 
-1. **Buscar todos os vÃ­deos de um canal**
-2. **Baixar as transcriÃ§Ãµes dos vÃ­deos**
+1. **Buscar todos os vêÂ­deos de um canal**
+2. **Baixar as transcriêÂ§êÂµes dos vêÂ­deos**
 3. **Dividir o texto em partes para busca e IA**
-4. **Coletar comentÃ¡rios dos vÃ­deos**
+4. **Coletar comentêÂ¡rios dos vêÂ­deos**
 
 Ferramentas usadas:
 
@@ -40,7 +40,7 @@ Ferramentas usadas:
 
 ---
 
-# 2ï¸âƒ£ Como pegar todos os vÃ­deos de um canal
+# 2ê¯Â¸Âê¢ÆÂ£ Como pegar todos os vêÂ­deos de um canal
 
 Mostra como:
 
@@ -52,19 +52,19 @@ Exemplo de API usada:
 
 ```youtube/v3/playlistItems```
 
-TambÃ©m mostra como coletar:
+TambêÂ©m mostra como coletar:
 
-* tÃ­tulo
-* descriÃ§Ã£o
+* têÂ­tulo
+* descriêÂ§êÂ£o
 * thumbnail
-* data de publicaÃ§Ã£o
-* duraÃ§Ã£o
+* data de publicaêÂ§êÂ£o
+* duraêÂ§êÂ£o
 * tags
-* estatÃ­sticas (views, likes, comentÃ¡rios)
+* estatêÂ­sticas (views, likes, comentêÂ¡rios)
 
 ---
 
-# 3ï¸âƒ£ Como baixar a transcriÃ§Ã£o do vÃ­deo
+# 3ê¯Â¸Âê¢ÆÂ£ Como baixar a transcriêÂ§êÂ£o do vêÂ­deo
 
 Usa a ferramenta:
 
@@ -78,50 +78,50 @@ Isso baixa:
 
 ```data/vtt/videoID.en.vtt```
 
-Que Ã© o arquivo de legenda.
+Que êÂ© o arquivo de legenda.
 
 ---
 
-# 4ï¸âƒ£ Como transformar a legenda em texto estruturado
+# 4ê¯Â¸Âê¢ÆÂ£ Como transformar a legenda em texto estruturado
 
 O guia inclui um **parser em JavaScript** que:
 
-* lÃª o arquivo `.vtt`
+* lêÂª o arquivo `.vtt`
 * extrai timestamps
-* remove duplicaÃ§Ãµes
+* remove duplicaêÂ§êÂµes
 * cria uma lista de segmentos
 
-Exemplo de saÃ­da:
+Exemplo de saêÂ­da:
 
 ```[
   { start: 0.0, end: 3.5, text: "Hello and welcome" }
 ]```
 
-TambÃ©m gera:
+TambêÂ©m gera:
 
 ```fullText```
 
-com todo o texto do vÃ­deo.
+com todo o texto do vêÂ­deo.
 
 ---
 
-# 5ï¸âƒ£ Como dividir o texto para IA (embeddings / RAG)
+# 5ê¯Â¸Âê¢ÆÂ£ Como dividir o texto para IA (embeddings / RAG)
 
-Ele cria **chunks de 500 palavras** com sobreposiÃ§Ã£o.
+Ele cria **chunks de 500 palavras** com sobreposiêÂ§êÂ£o.
 
-Isso Ã© ideal para:
+Isso êÂ© ideal para:
 
 * **vector database**
 * **RAG**
-* **busca semÃ¢ntica**
-* **chat com vÃ­deos**
+* **busca semêÂ¢ntica**
+* **chat com vêÂ­deos**
 
-Cada chunk contÃ©m:
+Cada chunk contêÂ©m:
 
 * texto
 * tempo inicial
 * tempo final
-* link para o vÃ­deo
+* link para o vêÂ­deo
 * link com timestamp
 
 Exemplo:
@@ -130,7 +130,7 @@ Exemplo:
 
 ---
 
-# 6ï¸âƒ£ Como baixar comentÃ¡rios
+# 6ê¯Â¸Âê¢ÆÂ£ Como baixar comentêÂ¡rios
 
 Usa a API:
 
@@ -142,28 +142,28 @@ Extrai:
 * texto
 * likes
 * data
-* id do comentÃ¡rio
+* id do comentêÂ¡rio
 
-TambÃ©m explica como lidar com:
+TambêÂ©m explica como lidar com:
 
-```comentÃ¡rios desativados (erro 403)```
+```comentêÂ¡rios desativados (erro 403)```
 
 ---
 
-# 7ï¸âƒ£ Analytics do YouTube (opcional)
+# 7ê¯Â¸Âê¢ÆÂ£ Analytics do YouTube (opcional)
 
 Se usar **OAuth**, pode coletar:
 
 * watch time
-* duraÃ§Ã£o mÃ©dia
+* duraêÂ§êÂ£o mêÂ©dia
 * CTR
-* impressÃµes
+* impressêÂµes
 * inscritos ganhos
-* fontes de trÃ¡fego
+* fontes de trêÂ¡fego
 
 ---
 
-# 8ï¸âƒ£ Estrutura de banco de dados recomendada
+# 8ê¯Â¸Âê¢ÆÂ£ Estrutura de banco de dados recomendada
 
 Inclui tabelas sugeridas para:
 
@@ -176,7 +176,7 @@ transcript
 tags
 stats```
 
-### ComentÃ¡rios
+### ComentêÂ¡rios
 
 ```comment_id
 video_id
@@ -193,111 +193,111 @@ impressions```
 
 ---
 
-# 9ï¸âƒ£ Limites da API do YouTube
+# 9ê¯Â¸Âê¢ÆÂ£ Limites da API do YouTube
 
 Mostra o consumo da API:
 
-| OperaÃ§Ã£o       | Custo |
+| OperaêÂ§êÂ£o       | Custo |
 | -------------- | ----- |
 | playlistItems  | 1     |
 | videos         | 1     |
 | commentThreads | 1     |
 
-Limite diÃ¡rio:
+Limite diêÂ¡rio:
 
 ```10.000 unidades```
 
 ---
 
-# ðŸ”Ÿ Boas prÃ¡ticas do pipeline
+# ê°Å¸âÅ¸ Boas prêÂ¡ticas do pipeline
 
-Inclui recomendaÃ§Ãµes como:
+Inclui recomendaêÂ§êÂµes como:
 
 * scraping incremental
 * evitar downloads duplicados
-* tratar vÃ­deos sem legenda
+* tratar vêÂ­deos sem legenda
 * usar batch
 * usar timestamps em UTC
 
 ---
 
-# ðŸ§  O que esse sistema permite fazer
+# ê°Å¸Â§Â  O que esse sistema permite fazer
 
-Com isso vocÃª pode construir:
+Com isso vocêÂª pode construir:
 
-* **IA que conversa com vÃ­deos do YouTube**
-* **buscador de conteÃºdo de canal**
-* **gerador de artigos a partir de vÃ­deos**
-* **RAG com vÃ­deos**
-* **anÃ¡lise de comentÃ¡rios**
-* **dataset de conteÃºdo**
-
----
-
-âœ… Em resumo:
-
-Esse arquivo Ã© **um manual para criar um sistema profissional de coleta de dados do YouTube para IA, analytics ou automaÃ§Ã£o**.
+* **IA que conversa com vêÂ­deos do YouTube**
+* **buscador de conteêÂºdo de canal**
+* **gerador de artigos a partir de vêÂ­deos**
+* **RAG com vêÂ­deos**
+* **anêÂ¡lise de comentêÂ¡rios**
+* **dataset de conteêÂºdo**
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+ê¢Åâ¦ Em resumo:
 
-**j144) ðŸ¦¸â€â™‚ï¸ Claude Code Ã© IMPARÃVEL (Skills 2.0)**
-
-### Claude Code acabou de se tornar IMPARÃVEL (Skills 2.0)
-
-ðŸ§± **VisÃ£o geral**
-A Anthropic acabou de lanÃ§ar o **Claude Skills 2.0** e Ã© realmente impressionante o quÃ£o poderoso isso Ã© para **automatizar fluxos de trabalho do seu negÃ³cio**.
-
-A maioria das pessoas ainda estÃ¡ **apenas arranhando a superfÃ­cie**, usando prompts bÃ¡sicos no Claude.
-
-Neste vÃ­deo eu mostro **exatamente como criar 5 habilidades prÃ¡ticas** que vÃ£o economizar horas do seu tempo:
-
-ðŸŽ¨ **Gerador de infogrÃ¡ficos** usando a **API do Krea** no estilo exato da sua marca
-
-ðŸ“Š **Skill de otimizaÃ§Ã£o de SEO** que reescreve artigos para melhorar o ranking no Google
-
-ðŸ§² **Conversor de YouTube para lead magnet**, que cria **pÃ¡ginas no Notion automaticamente**
-
-âœ… **Sistema de testes** que diz se suas skills estÃ£o realmente funcionando
-
-ðŸ”„ **Skills portÃ¡teis** que funcionam em todo o ecossistema do Claude
+Esse arquivo êÂ© **um manual para criar um sistema profissional de coleta de dados do YouTube para IA, analytics ou automaêÂ§êÂ£o**.
 
 ---
 
-### ðŸ’» Software principal
+**ARCKHê** êÂ· 2026-03-07
 
-ðŸŽ™ï¸ **TranscriÃ§Ã£o de voz com agentes (Agentic Voice Transcription)**
+**j144) ê°Å¸Â¦Â¸ê¢â¬Âê¢â¢âê¯Â¸Â Claude Code êÂ© IMPARêÂVEL (Skills 2.0)**
+
+### Claude Code acabou de se tornar IMPARêÂVEL (Skills 2.0)
+
+ê°Å¸Â§Â± **VisêÂ£o geral**
+A Anthropic acabou de lanêÂ§ar o **Claude Skills 2.0** e êÂ© realmente impressionante o quêÂ£o poderoso isso êÂ© para **automatizar fluxos de trabalho do seu negêÂ³cio**.
+
+A maioria das pessoas ainda estêÂ¡ **apenas arranhando a superfêÂ­cie**, usando prompts bêÂ¡sicos no Claude.
+
+Neste vêÂ­deo eu mostro **exatamente como criar 5 habilidades prêÂ¡ticas** que vêÂ£o economizar horas do seu tempo:
+
+ê°Å¸Å½Â¨ **Gerador de infogrêÂ¡ficos** usando a **API do Krea** no estilo exato da sua marca
+
+ê°Å¸âÅ  **Skill de otimizaêÂ§êÂ£o de SEO** que reescreve artigos para melhorar o ranking no Google
+
+ê°Å¸Â§Â² **Conversor de YouTube para lead magnet**, que cria **pêÂ¡ginas no Notion automaticamente**
+
+ê¢Åâ¦ **Sistema de testes** que diz se suas skills estêÂ£o realmente funcionando
+
+ê°Å¸ââ **Skills portêÂ¡teis** que funcionam em todo o ecossistema do Claude
+
+---
+
+### ê°Å¸âÂ» Software principal
+
+ê°Å¸Å½â¢ê¯Â¸Â **TranscriêÂ§êÂ£o de voz com agentes (Agentic Voice Transcription)**
 https://glaido.com
 
-ðŸš€ **AntiGravity**
+ê°Å¸Å¡â¬ **AntiGravity**
 https://antigravity.google/
 
-â˜ï¸ **NotebookLM**
+ê¢ËÂê¯Â¸Â **NotebookLM**
 https://notebooklm.com
 
-ðŸ“ **GitHub**
+ê°Å¸âÂ **GitHub**
 https://github.com
 
-ðŸŒ² **Pinecone**
+ê°Å¸ÅÂ² **Pinecone**
 https://www.pinecone.io
 
 ---
 
-### ðŸ“š Recursos
+### ê°Å¸âÅ¡ Recursos
 
-ðŸ¦„ **Skill de scraper para YouTube**
+ê°Å¸Â¦â **Skill de scraper para YouTube**
 
 -
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 Skills 2.0 Claude - 5 Skils by Jack
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69ab96a3-33fc-8329-a7bd-7a835d486d07

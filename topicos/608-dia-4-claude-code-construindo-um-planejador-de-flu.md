@@ -1,74 +1,74 @@
 # Dia 4 - Claude Code - Construindo um Planejador de Fluxos de Trabalho
 
-> TÃ³pico 608 Â· 16 mensagens Ãºteis de 44 totais
+> TêÂ³pico 608 êÂ· 16 mensagens êÂºteis de 44 totais
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-## Hacks prÃ¡ticos do vÃ­deo
+## Hacks prêÂ¡ticos do vêÂ­deo
 
-1. **Use arquivos .md para dar â€œmemÃ³riaâ€ ao Claude Code**
-   â€“ Carregue princÃ­pios de design (workflow\_tips.md) e guias tÃ©cnicos (como chamar GPT-5 Nano).
-   â€“ Isso evita ter que â€œensinarâ€ tudo de novo em cada prompt.
+1. **Use arquivos .md para dar ê¢â¬ÅmemêÂ³riaê¢â¬Â ao Claude Code**
+   ê¢â¬â Carregue princêÂ­pios de design (workflow\_tips.md) e guias têÂ©cnicos (como chamar GPT-5 Nano).
+   ê¢â¬â Isso evita ter que ê¢â¬Åensinarê¢â¬Â tudo de novo em cada prompt.
 
-2. **PrÃ©-carregue exemplos de cÃ³digo**
-   â€“ Inclua no Claude.md snippets prontos (ex.: Python/cURL para GPT-5 Nano).
-   â€“ Assim ele nÃ£o precisa inventar sintaxe â†’ reduz erro.
+2. **PrêÂ©-carregue exemplos de cêÂ³digo**
+   ê¢â¬â Inclua no Claude.md snippets prontos (ex.: Python/cURL para GPT-5 Nano).
+   ê¢â¬â Assim ele nêÂ£o precisa inventar sintaxe ê¢â â reduz erro.
 
 3. **Comece com modelos baratos para filtrar dados**
-   â€“ Ex.: Gemini Flash ou GPT-4o-mini para descartar irrelevÃ¢ncias antes de usar modelos mais caros.
-   â€“ Diminui custo em 70â€“90%.
+   ê¢â¬â Ex.: Gemini Flash ou GPT-4o-mini para descartar irrelevêÂ¢ncias antes de usar modelos mais caros.
+   ê¢â¬â Diminui custo em 70ê¢â¬â90%.
 
 4. **Fixe dados durante testes (pinned data)**
-   â€“ Isso evita gastar chamadas de API a cada teste.
-   â€“ Edite manualmente os dados fixados para simular casos de borda.
+   ê¢â¬â Isso evita gastar chamadas de API a cada teste.
+   ê¢â¬â Edite manualmente os dados fixados para simular casos de borda.
 
 5. **Use `page size = 1`**
-   â€“ Truque para testar item por item e rastrear exatamente o que entra e o que sai em cada nÃ³.
+   ê¢â¬â Truque para testar item por item e rastrear exatamente o que entra e o que sai em cada nêÂ³.
 
-6. **Reduza nÃºmero de nÃ³s no diagrama**
-   â€“ PeÃ§a para simplificar (â€œfaÃ§a com 5 nÃ³s apenasâ€) â†’ clareza maior, menos confusÃ£o.
+6. **Reduza nêÂºmero de nêÂ³s no diagrama**
+   ê¢â¬â PeêÂ§a para simplificar (ê¢â¬ÅfaêÂ§a com 5 nêÂ³s apenasê¢â¬Â) ê¢â â clareza maior, menos confusêÂ£o.
 
 7. **Output Styles personalizados**
-   â€“ Configure Claude para explicar em linguagem simples e tÃ³picos.
-   â€“ Hack para transformar respostas â€œdevâ€ em explicaÃ§Ãµes que qualquer pessoa entende.
+   ê¢â¬â Configure Claude para explicar em linguagem simples e têÂ³picos.
+   ê¢â¬â Hack para transformar respostas ê¢â¬Ådevê¢â¬Â em explicaêÂ§êÂµes que qualquer pessoa entende.
 
-8. **Loading state amigÃ¡vel**
-   â€“ Troque tela â€œfeiaâ€ de carregamento por frases como: â€œAI Workflow Builder estÃ¡ pensandoâ€¦â€.
-   â€“ Pequeno detalhe que muda muito a experiÃªncia.
+8. **Loading state amigêÂ¡vel**
+   ê¢â¬â Troque tela ê¢â¬Åfeiaê¢â¬Â de carregamento por frases como: ê¢â¬ÅAI Workflow Builder estêÂ¡ pensandoê¢â¬Â¦ê¢â¬Â.
+   ê¢â¬â Pequeno detalhe que muda muito a experiêÂªncia.
 
 9. **Feedback loop interativo**
-   â€“ PeÃ§a sempre: â€œassuma e continueâ€, ou â€œpresuma e me mostreâ€.
-   â€“ Garante que o app nÃ£o trave quando vocÃª nÃ£o tem todos os detalhes.
+   ê¢â¬â PeêÂ§a sempre: ê¢â¬Åassuma e continueê¢â¬Â, ou ê¢â¬Åpresuma e me mostreê¢â¬Â.
+   ê¢â¬â Garante que o app nêÂ£o trave quando vocêÂª nêÂ£o tem todos os detalhes.
 
 10. **Exportar diagramas**
-    â€“ Hack para documentaÃ§Ã£o: exporte Mermaid para PNG/JPEG â†’ fÃ¡cil de compartilhar em equipe.
+    ê¢â¬â Hack para documentaêÂ§êÂ£o: exporte Mermaid para PNG/JPEG ê¢â â fêÂ¡cil de compartilhar em equipe.
 
 11. **Use Switch em vez de IF**
-    â€“ Mais flexÃ­vel, mÃºltiplos ramos, nomes claros.
-    â€“ Hack de design de workflow para menos retrabalho.
+    ê¢â¬â Mais flexêÂ­vel, mêÂºltiplos ramos, nomes claros.
+    ê¢â¬â Hack de design de workflow para menos retrabalho.
 
 12. **Defina `max_output_tokens` alto (ex.: 5000)**
-    â€“ Evita corte em respostas longas ou diagramas complexos.
+    ê¢â¬â Evita corte em respostas longas ou diagramas complexos.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-## Passo a passo prÃ¡tico
+## Passo a passo prêÂ¡tico
 
 1. **Definir o objetivo**
 
-* Em vez de sair construindo automaÃ§Ãµes direto no n8n ou outra ferramenta, vamos criar um **planejador de fluxos de automaÃ§Ã£o com IA**.
-* Esse planejador serÃ¡ um â€œparceiro de brainstormingâ€: vocÃª escreve sua ideia e ele devolve perguntas, diagramas e explicaÃ§Ãµes.
+* Em vez de sair construindo automaêÂ§êÂµes direto no n8n ou outra ferramenta, vamos criar um **planejador de fluxos de automaêÂ§êÂ£o com IA**.
+* Esse planejador serêÂ¡ um ê¢â¬Åparceiro de brainstormingê¢â¬Â: vocêÂª escreve sua ideia e ele devolve perguntas, diagramas e explicaêÂ§êÂµes.
 
 ---
 
 2. **Preparar arquivos de contexto (.md)**
 
-* Criar o arquivo **workflow\_tips.md** com boas prÃ¡ticas de design de workflows (ex.: usar Switch em vez de IF, estratÃ©gias de erros, modularidade).
-* Criar o arquivo **how\_to\_call\_gpt5\_nano.md** com a documentaÃ§Ã£o de como chamar a API GPT-5 Nano.
+* Criar o arquivo **workflow\_tips.md** com boas prêÂ¡ticas de design de workflows (ex.: usar Switch em vez de IF, estratêÂ©gias de erros, modularidade).
+* Criar o arquivo **how\_to\_call\_gpt5\_nano.md** com a documentaêÂ§êÂ£o de como chamar a API GPT-5 Nano.
 * Baixar/exportar os dois arquivos em formato `.md`.
 
 ---
@@ -76,297 +76,297 @@
 3. **Inicializar o Claude Code**
 
 * Abrir o terminal.
-* Rodar o comando de inicializaÃ§Ã£o `/init`.
-* Claude Code lÃª automaticamente todos os `.md` da pasta e cria o arquivo **Claude.md** com resumo e contexto.
+* Rodar o comando de inicializaêÂ§êÂ£o `/init`.
+* Claude Code lêÂª automaticamente todos os `.md` da pasta e cria o arquivo **Claude.md** com resumo e contexto.
 
 ---
 
 4. **Verificar o ****Claude.md**
 
-* Conferir se ele capturou os princÃ­pios de workflow e o guia de chamada do GPT-5 Nano.
-* Se faltar algo (ex.: cÃ³digo Python de exemplo), adicionar manualmente ao Claude.md para melhorar a compreensÃ£o.
+* Conferir se ele capturou os princêÂ­pios de workflow e o guia de chamada do GPT-5 Nano.
+* Se faltar algo (ex.: cêÂ³digo Python de exemplo), adicionar manualmente ao Claude.md para melhorar a compreensêÂ£o.
 
 ---
 
 5. **Configurar o modelo GPT-5 Nano**
 
-* Usar a API mais atual: **Responses API** (nÃ£o a antiga Completions API).
-* Definir parÃ¢metros importantes:
+* Usar a API mais atual: **Responses API** (nêÂ£o a antiga Completions API).
+* Definir parêÂ¢metros importantes:
 
-  * `max_output_tokens = 5000` (para nÃ£o cortar conversas longas).
+  * `max_output_tokens = 5000` (para nêÂ£o cortar conversas longas).
   * `temperature` ajustado conforme necessidade (baixa para foco, alta para criatividade).
-* Garantir que a chave da API esteja configurada em variÃ¡vel de ambiente.
+* Garantir que a chave da API esteja configurada em variêÂ¡vel de ambiente.
 
 ---
 
 6. **Configurar Output Style**
 
-* Criar um arquivo de estilo com instruÃ§Ãµes claras:
+* Criar um arquivo de estilo com instruêÂ§êÂµes claras:
 
   * Explicar tudo em linguagem simples.
-  * Estruturar respostas em tÃ³picos.
-  * Evitar jargÃµes tÃ©cnicos.
-  * Sempre explicar â€œo que fazâ€ e â€œpor que fazâ€.
+  * Estruturar respostas em têÂ³picos.
+  * Evitar jargêÂµes têÂ©cnicos.
+  * Sempre explicar ê¢â¬Åo que fazê¢â¬Â e ê¢â¬Åpor que fazê¢â¬Â.
 
 ---
 
 7. **Testar o app com exemplos**
 
-* Exemplo 1: â€œQuero um scraper diÃ¡rio do YouTube que vire podcast.â€
+* Exemplo 1: ê¢â¬ÅQuero um scraper diêÂ¡rio do YouTube que vire podcast.ê¢â¬Â
 
   * O planner gera perguntas, depois cria um diagrama Mermaid com o fluxo sugerido.
-* Exemplo 2: â€œQuero classificar e responder automaticamente e-mails de um advogado.â€
+* Exemplo 2: ê¢â¬ÅQuero classificar e responder automaticamente e-mails de um advogado.ê¢â¬Â
 
-  * O planner pergunta sobre APIs, volume, regras de categorizaÃ§Ã£o.
-  * Depois gera um diagrama e explica por que usou cada nÃ³ (ex.: Switch para categorias).
+  * O planner pergunta sobre APIs, volume, regras de categorizaêÂ§êÂ£o.
+  * Depois gera um diagrama e explica por que usou cada nêÂ³ (ex.: Switch para categorias).
 
 ---
 
 8. **Interagir e ajustar**
 
-* Pedir para simplificar diagramas (â€œreduza para 5 nÃ³sâ€).
-* Pedir para mudar estilo de resposta (â€œexplique em linguagem simplesâ€).
-* Conferir se o Markdown das respostas estÃ¡ renderizando corretamente.
-* Validar se o app mantÃ©m contexto entre mensagens.
+* Pedir para simplificar diagramas (ê¢â¬Åreduza para 5 nêÂ³sê¢â¬Â).
+* Pedir para mudar estilo de resposta (ê¢â¬Åexplique em linguagem simplesê¢â¬Â).
+* Conferir se o Markdown das respostas estêÂ¡ renderizando corretamente.
+* Validar se o app mantêÂ©m contexto entre mensagens.
 
 ---
 
 
-* Trocar tela de carregamento por mensagens mais amigÃ¡veis (â€œAI Workflow Builder estÃ¡ pensandoâ€¦â€).
-* Melhorar layout: auto-scroll, espaÃ§amento entre botÃµes, sugestÃ£o de prompts prontos.
+* Trocar tela de carregamento por mensagens mais amigêÂ¡veis (ê¢â¬ÅAI Workflow Builder estêÂ¡ pensandoê¢â¬Â¦ê¢â¬Â).
+* Melhorar layout: auto-scroll, espaêÂ§amento entre botêÂµes, sugestêÂ£o de prompts prontos.
 * Permitir baixar diagramas em PNG/JPEG.
 
 ---
 
-10. **PrÃ³ximos passos sugeridos no vÃ­deo**
+10. **PrêÂ³ximos passos sugeridos no vêÂ­deo**
 
-* Adicionar banco de dados para manter histÃ³rico de conversas.
-* Hospedar em serviÃ§os como **Vercel** para acesso remoto.
+* Adicionar banco de dados para manter histêÂ³rico de conversas.
+* Hospedar em serviêÂ§os como **Vercel** para acesso remoto.
 * Criar uma biblioteca de workflows planejados para reuso.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 claros.
-* Explicar decisÃµes tÃ©cnicas em linguagem simples.
+* Explicar decisêÂµes têÂ©cnicas em linguagem simples.
 
-**PrÃ³ximos passos:**
+**PrêÂ³ximos passos:**
 
-* Adicionar **histÃ³rico persistente** (com DB).
+* Adicionar **histêÂ³rico persistente** (com DB).
 * Hospedar online (ex.: Vercel).
 * Refinar UX: auto-scroll, interface mais limpa.
-* Criar biblioteca de fluxos jÃ¡ planejados.
+* Criar biblioteca de fluxos jêÂ¡ planejados.
 
-**Na prÃ¡tica:**
-â€“ Use o app para **planejar antes de construir no n8n ou outra ferramenta**.
-â€“ Compartilhe diagramas com a equipe.
-â€“ Evolua para ter um **co-pilot de automaÃ§Ãµes**: planejador, explicador e documentador em um sÃ³.
-
----
-
-**ARCKHÉ** Â· 2025-09-01
-
-**8 capÃ­tulos**, cada um com **explicaÃ§Ã£o prÃ¡tica + aplicaÃ§Ã£o objetiva**, no mesmo estilo organizado.
+**Na prêÂ¡tica:**
+ê¢â¬â Use o app para **planejar antes de construir no n8n ou outra ferramenta**.
+ê¢â¬â Compartilhe diagramas com a equipe.
+ê¢â¬â Evolua para ter um **co-pilot de automaêÂ§êÂµes**: planejador, explicador e documentador em um sêÂ³.
 
 ---
 
-## 1) IntroduÃ§Ã£o e Objetivo
+**ARCKHê** êÂ· 2025-09-01
 
-**ExplicaÃ§Ã£o:**
-A proposta Ã© criar um **planejador de automaÃ§Ãµes com IA** que atua como parceiro de pensamento. Em vez de comeÃ§ar direto no â€œfazerâ€, o app ajuda a estruturar a lÃ³gica antes da execuÃ§Ã£o.
-
-**Na prÃ¡tica:**
-â€“ Use o app como se fosse um consultor de automaÃ§Ãµes.
-â€“ Digite sua ideia (â€œquero automatizar a triagem de e-mailsâ€) â†’ ele devolve perguntas, sugestÃµes e um diagrama.
-â€“ Ganho: clareza desde o inÃ­cio, evitando erros e retrabalho.
+**8 capêÂ­tulos**, cada um com **explicaêÂ§êÂ£o prêÂ¡tica + aplicaêÂ§êÂ£o objetiva**, no mesmo estilo organizado.
 
 ---
 
-## 2) Contexto e MotivaÃ§Ã£o
+## 1) IntroduêÂ§êÂ£o e Objetivo
 
-**ExplicaÃ§Ã£o:**
-Outras ferramentas (Lindy, String, Pipedream, n8n mini meetup) tentam resolver â€œtexto â†’ automaÃ§Ã£oâ€, mas falham em ajudar quem ainda nÃ£o sabe estruturar a ideia.
-O diferencial Ã©: **nÃ£o apenas construir, mas ensinar o que vale a pena construir**.
+**ExplicaêÂ§êÂ£o:**
+A proposta êÂ© criar um **planejador de automaêÂ§êÂµes com IA** que atua como parceiro de pensamento. Em vez de comeêÂ§ar direto no ê¢â¬Åfazerê¢â¬Â, o app ajuda a estruturar a lêÂ³gica antes da execuêÂ§êÂ£o.
 
-**Na prÃ¡tica:**
-â€“ Encare o planner como um â€œGPSâ€ de automaÃ§Ã£o. Ele mostra rotas, boas prÃ¡ticas e atÃ© erros a evitar.
-â€“ Isso faz diferenÃ§a especialmente para iniciantes que nÃ£o sabem nem por onde comeÃ§ar.
+**Na prêÂ¡tica:**
+ê¢â¬â Use o app como se fosse um consultor de automaêÂ§êÂµes.
+ê¢â¬â Digite sua ideia (ê¢â¬Åquero automatizar a triagem de e-mailsê¢â¬Â) ê¢â â ele devolve perguntas, sugestêÂµes e um diagrama.
+ê¢â¬â Ganho: clareza desde o inêÂ­cio, evitando erros e retrabalho.
 
 ---
 
-## 3) PreparaÃ§Ã£o de Arquivos e DocumentaÃ§Ã£o
+## 2) Contexto e MotivaêÂ§êÂ£o
 
-**ExplicaÃ§Ã£o:**
+**ExplicaêÂ§êÂ£o:**
+Outras ferramentas (Lindy, String, Pipedream, n8n mini meetup) tentam resolver ê¢â¬Åtexto ê¢â â automaêÂ§êÂ£oê¢â¬Â, mas falham em ajudar quem ainda nêÂ£o sabe estruturar a ideia.
+O diferencial êÂ©: **nêÂ£o apenas construir, mas ensinar o que vale a pena construir**.
+
+**Na prêÂ¡tica:**
+ê¢â¬â Encare o planner como um ê¢â¬ÅGPSê¢â¬Â de automaêÂ§êÂ£o. Ele mostra rotas, boas prêÂ¡ticas e atêÂ© erros a evitar.
+ê¢â¬â Isso faz diferenêÂ§a especialmente para iniciantes que nêÂ£o sabem nem por onde comeêÂ§ar.
+
+---
+
+## 3) PreparaêÂ§êÂ£o de Arquivos e DocumentaêÂ§êÂ£o
+
+**ExplicaêÂ§êÂ£o:**
 Dois arquivos .md foram criados e carregados:
 
-* **workflow\_tips.md** â†’ guia de princÃ­pios para fluxos de trabalho (boas prÃ¡ticas, erros, escalabilidade).
-* **how\_to\_call\_gpt5\_nano.md** â†’ instruÃ§Ãµes para usar o GPT-5 Nano via API.
+* **workflow\_tips.md** ê¢â â guia de princêÂ­pios para fluxos de trabalho (boas prêÂ¡ticas, erros, escalabilidade).
+* **how\_to\_call\_gpt5\_nano.md** ê¢â â instruêÂ§êÂµes para usar o GPT-5 Nano via API.
 
-Esses arquivos sÃ£o lidos no inÃ­cio para que o app jÃ¡ tenha â€œmemÃ³ria de contextoâ€.
+Esses arquivos sêÂ£o lidos no inêÂ­cio para que o app jêÂ¡ tenha ê¢â¬ÅmemêÂ³ria de contextoê¢â¬Â.
 
-**Na prÃ¡tica:**
-â€“ Sempre tenha documentaÃ§Ã£o em .md para inicializar.
-â€“ Se vocÃª for trabalhar com outro modelo ou regras, crie novos arquivos e carregue antes do /init.
+**Na prêÂ¡tica:**
+ê¢â¬â Sempre tenha documentaêÂ§êÂ£o em .md para inicializar.
+ê¢â¬â Se vocêÂª for trabalhar com outro modelo ou regras, crie novos arquivos e carregue antes do /init.
 
 ---
 
-## 4) ConfiguraÃ§Ã£o do Claude Code e Output Styles
+## 4) ConfiguraêÂ§êÂ£o do Claude Code e Output Styles
 
-**ExplicaÃ§Ã£o:**
+**ExplicaêÂ§êÂ£o:**
 
 * O comando **/init** carrega os arquivos no Claude Code.
 * API usada: **Responses API** (nova, substitui a antiga Completions API).
-* **Output Styles**: criados para transformar explicaÃ§Ãµes tÃ©cnicas em linguagem simples, organizada em tÃ³picos.
+* **Output Styles**: criados para transformar explicaêÂ§êÂµes têÂ©cnicas em linguagem simples, organizada em têÂ³picos.
 
-**Na prÃ¡tica:**
-â€“ Configure o GPT-5 Nano com `max_output_tokens` alto (ex.: 5000) para manter contexto longo.
-â€“ Crie um estilo de saÃ­da amigÃ¡vel para nÃ£o tÃ©cnicos, assim qualquer pessoa pode entender o que o app responde.
+**Na prêÂ¡tica:**
+ê¢â¬â Configure o GPT-5 Nano com `max_output_tokens` alto (ex.: 5000) para manter contexto longo.
+ê¢â¬â Crie um estilo de saêÂ­da amigêÂ¡vel para nêÂ£o têÂ©cnicos, assim qualquer pessoa pode entender o que o app responde.
 
 ---
 
 ## 5) Planejamento do Fluxo e Funcionalidades do App
 
-**ExplicaÃ§Ã£o:**
-O app Ã© um **chat interativo com foco em planejamento**.
+**ExplicaêÂ§êÂ£o:**
+O app êÂ© um **chat interativo com foco em planejamento**.
 Funcionalidades:
 
 * Perguntas de esclarecimento.
-* ManutenÃ§Ã£o de contexto da conversa.
-* GeraÃ§Ã£o automÃ¡tica de **diagramas Mermaid**.
-* OpÃ§Ã£o de **baixar diagramas (PNG/JPEG)**.
-* ExplicaÃ§Ãµes em linguagem simples sobre decisÃµes de design.
+* ManutenêÂ§êÂ£o de contexto da conversa.
+* GeraêÂ§êÂ£o automêÂ¡tica de **diagramas Mermaid**.
+* OpêÂ§êÂ£o de **baixar diagramas (PNG/JPEG)**.
+* ExplicaêÂ§êÂµes em linguagem simples sobre decisêÂµes de design.
 
-**Na prÃ¡tica:**
-â€“ O usuÃ¡rio escreve: â€œQuero automatizar leads de imobiliÃ¡ria.â€
-â€“ O app pergunta: â€œQuais ferramentas vocÃª usa? Tem CRM? Volume de leads?â€
-â€“ Gera um diagrama mostrando os passos e explica em portuguÃªs claro por que usou Switch ou ramos condicionais.
+**Na prêÂ¡tica:**
+ê¢â¬â O usuêÂ¡rio escreve: ê¢â¬ÅQuero automatizar leads de imobiliêÂ¡ria.ê¢â¬Â
+ê¢â¬â O app pergunta: ê¢â¬ÅQuais ferramentas vocêÂª usa? Tem CRM? Volume de leads?ê¢â¬Â
+ê¢â¬â Gera um diagrama mostrando os passos e explica em portuguêÂªs claro por que usou Switch ou ramos condicionais.
 
 ---
 
-## 6) DemonstraÃ§Ãµes PrÃ¡ticas
+## 6) DemonstraêÂ§êÂµes PrêÂ¡ticas
 
-**ExplicaÃ§Ã£o:**
+**ExplicaêÂ§êÂ£o:**
 Foram feitos testes reais:
 
-* **Scraper diÃ¡rio do YouTube â†’ podcast**: o app entendeu o pedido e criou o diagrama inicial.
-* **ClassificaÃ§Ã£o de e-mails para advogado**: o app fez perguntas sobre APIs, volume e contexto, gerou um diagrama funcional e uma explicaÃ§Ã£o simples.
+* **Scraper diêÂ¡rio do YouTube ê¢â â podcast**: o app entendeu o pedido e criou o diagrama inicial.
+* **ClassificaêÂ§êÂ£o de e-mails para advogado**: o app fez perguntas sobre APIs, volume e contexto, gerou um diagrama funcional e uma explicaêÂ§êÂ£o simples.
 
-**Na prÃ¡tica:**
-â€“ Experimente descrever automaÃ§Ãµes reais do seu dia a dia.
-â€“ Se faltar informaÃ§Ã£o, deixe o app â€œpresumirâ€ e depois ajuste junto.
+**Na prêÂ¡tica:**
+ê¢â¬â Experimente descrever automaêÂ§êÂµes reais do seu dia a dia.
+ê¢â¬â Se faltar informaêÂ§êÂ£o, deixe o app ê¢â¬Åpresumirê¢â¬Â e depois ajuste junto.
 
 ---
 
-## 7) Ajustes de UX e IteraÃ§Ãµes
+## 7) Ajustes de UX e IteraêÂ§êÂµes
 
-**ExplicaÃ§Ã£o:**
+**ExplicaêÂ§êÂ£o:**
 Problemas identificados:
 
-* Markdown nÃ£o renderizado.
+* Markdown nêÂ£o renderizado.
 * Tela de carregamento feia.
 * Diagramas muito longos ou redundantes.
 
 Melhorias feitas:
 
-* Mensagens de loading amigÃ¡veis (â€œAI Workflow Builder estÃ¡ pensandoâ€¦â€).
+* Mensagens de loading amigêÂ¡veis (ê¢â¬ÅAI Workflow Builder estêÂ¡ pensandoê¢â¬Â¦ê¢â¬Â).
 * Respostas em Markdown corretamente renderizadas.
-* Possibilidade de simplificar diagramas (â€œreduza para 5 nÃ³sâ€).
-* ExplicaÃ§Ãµes em texto didÃ¡tico, junto ao diagrama.
+* Possibilidade de simplificar diagramas (ê¢â¬Åreduza para 5 nêÂ³sê¢â¬Â).
+* ExplicaêÂ§êÂµes em texto didêÂ¡tico, junto ao diagrama.
 
-**Na prÃ¡tica:**
-â€“ Teste com prompts diferentes e peÃ§a ajustes (â€œexplique em linguagem simplesâ€, â€œfaÃ§a diagrama mais curtoâ€).
-â€“ Use feedback rÃ¡pido para refinar a experiÃªncia do app.
+**Na prêÂ¡tica:**
+ê¢â¬â Teste com prompts diferentes e peêÂ§a ajustes (ê¢â¬Åexplique em linguagem simplesê¢â¬Â, ê¢â¬ÅfaêÂ§a diagrama mais curtoê¢â¬Â).
+ê¢â¬â Use feedback rêÂ¡pido para refinar a experiêÂªncia do app.
 
 ---
 
-## 8) ConclusÃµes e PrÃ³ximos Passos
+## 8) ConclusêÂµes e PrêÂ³ximos Passos
 
-**ExplicaÃ§Ã£o:**
-O app jÃ¡ estÃ¡ funcional e entrega um valor real. Em poucos prompts foi possÃ­vel:
+**ExplicaêÂ§êÂ£o:**
+O app jêÂ¡ estêÂ¡ funcional e entrega um valor real. Em poucos prompts foi possêÂ­vel:
 
 * Planejar fluxos.
 * Gerar diagramas
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 __**8 grandes Topicos**:
 
-1__. **IntroduÃ§Ã£o e Objetivo**
-   ExplicaÃ§Ã£o de que vai construir um planejador de automaÃ§Ãµes com IA, funcionando como parceiro de brainstorming antes da execuÃ§Ã£o.
+1__. **IntroduêÂ§êÂ£o e Objetivo**
+   ExplicaêÂ§êÂ£o de que vai construir um planejador de automaêÂ§êÂµes com IA, funcionando como parceiro de brainstorming antes da execuêÂ§êÂ£o.
 
-2. **Contexto e MotivaÃ§Ã£o**
-   ComparaÃ§Ã£o com outras ferramentas (String, Lindy, n8n meetup) e a dificuldade de comeÃ§ar do zero â€” a ideia de que o diferencial Ã© saber o que pedir/estruturar.
+2. **Contexto e MotivaêÂ§êÂ£o**
+   ComparaêÂ§êÂ£o com outras ferramentas (String, Lindy, n8n meetup) e a dificuldade de comeêÂ§ar do zero ê¢â¬â a ideia de que o diferencial êÂ© saber o que pedir/estruturar.
 
-3. **PreparaÃ§Ã£o de Arquivos e DocumentaÃ§Ã£o**
+3. **PreparaêÂ§êÂ£o de Arquivos e DocumentaêÂ§êÂ£o**
    Carregamento dos arquivos `.md`: guia de design de workflows e guia de chamada da API GPT-5 Nano.
 
-4. **ConfiguraÃ§Ã£o do Claude Code e Output Styles**
-   Uso do /init, explicaÃ§Ã£o de Responses API vs Completions API, necessidade de ajustar tokens, e introduÃ§Ã£o ao Output Style para linguagem mais simples.
+4. **ConfiguraêÂ§êÂ£o do Claude Code e Output Styles**
+   Uso do /init, explicaêÂ§êÂ£o de Responses API vs Completions API, necessidade de ajustar tokens, e introduêÂ§êÂ£o ao Output Style para linguagem mais simples.
 
 5. **Planejamento do Fluxo e Funcionalidades do App**
-   Chat interativo, manutenÃ§Ã£o de contexto, geraÃ§Ã£o de diagramas Mermaid, download de diagramas, interface com sugestÃµes, estilo de carregamento.
+   Chat interativo, manutenêÂ§êÂ£o de contexto, geraêÂ§êÂ£o de diagramas Mermaid, download de diagramas, interface com sugestêÂµes, estilo de carregamento.
 
-6. **DemonstraÃ§Ãµes PrÃ¡ticas**
-   Exemplos testados: scraper diÃ¡rio do YouTube â†’ podcast; classificaÃ§Ã£o e resposta de e-mails para advogado.
+6. **DemonstraêÂ§êÂµes PrêÂ¡ticas**
+   Exemplos testados: scraper diêÂ¡rio do YouTube ê¢â â podcast; classificaêÂ§êÂ£o e resposta de e-mails para advogado.
 
-7. **Ajustes de UX e IteraÃ§Ãµes**
-   Problemas encontrados (markdown nÃ£o renderizado, carregamento feio, diagramas muito longos) e melhorias sugeridas (UI mais lÃ³gica, auto-scroll, mensagens amigÃ¡veis, explicaÃ§Ãµes em linguagem simples).
+7. **Ajustes de UX e IteraêÂ§êÂµes**
+   Problemas encontrados (markdown nêÂ£o renderizado, carregamento feio, diagramas muito longos) e melhorias sugeridas (UI mais lêÂ³gica, auto-scroll, mensagens amigêÂ¡veis, explicaêÂ§êÂµes em linguagem simples).
 
-8. **ConclusÃµes e PrÃ³ximos Passos**
-   Resultado positivo: app funcional em poucos prompts, prÃ³ximos passos (histÃ³rico com DB, hospedagem, refinar prompts, polir interface).
+8. **ConclusêÂµes e PrêÂ³ximos Passos**
+   Resultado positivo: app funcional em poucos prompts, prêÂ³ximos passos (histêÂ³rico com DB, hospedagem, refinar prompts, polir interface).
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-**__**4 capÃ­tulos**, em formato prÃ¡tico e objetivo, como se fosse um guia resumido para aplicar na prÃ¡tica:
+**__**4 capêÂ­tulos**, em formato prêÂ¡tico e objetivo, como se fosse um guia resumido para aplicar na prêÂ¡tica:
 
 ---
 
 ## 1) Objetivo e Contexto
 
 **Ideia central:**
-Antes de sair construindo automaÃ§Ãµes, Ã© preciso planejar. O diferencial nÃ£o Ã© apenas saber usar ferramentas (n8n, Pipedream, Lindy, etc.), mas sim entender **o que construir e como estruturar**.
+Antes de sair construindo automaêÂ§êÂµes, êÂ© preciso planejar. O diferencial nêÂ£o êÂ© apenas saber usar ferramentas (n8n, Pipedream, Lindy, etc.), mas sim entender **o que construir e como estruturar**.
 
 **Pontos-chave:**
 
-* Ferramentas de â€œtexto para workflowâ€ existem, mas nÃ£o resolvem a etapa conceitual.
-* O app funciona como um **parceiro de brainstorming**, que faz perguntas, ajuda a estruturar o raciocÃ­nio e garante boas prÃ¡ticas.
-* Gera confianÃ§a para iniciantes e eficiÃªncia para quem jÃ¡ tem experiÃªncia.
+* Ferramentas de ê¢â¬Åtexto para workflowê¢â¬Â existem, mas nêÂ£o resolvem a etapa conceitual.
+* O app funciona como um **parceiro de brainstorming**, que faz perguntas, ajuda a estruturar o raciocêÂ­nio e garante boas prêÂ¡ticas.
+* Gera confianêÂ§a para iniciantes e eficiêÂªncia para quem jêÂ¡ tem experiêÂªncia.
 
-**Na prÃ¡tica:**
-â€“ Trate o app como se fosse um consultor: descreva sua ideia, responda perguntas, receba feedback e veja a lÃ³gica antes de executar.
-â€“ O benefÃ­cio Ã© evitar retrabalho e desperdÃ­cio de tempo/custo.
+**Na prêÂ¡tica:**
+ê¢â¬â Trate o app como se fosse um consultor: descreva sua ideia, responda perguntas, receba feedback e veja a lêÂ³gica antes de executar.
+ê¢â¬â O benefêÂ­cio êÂ© evitar retrabalho e desperdêÂ­cio de tempo/custo.
 
 ---
 
-## 2) PreparaÃ§Ã£o do Ambiente
+## 2) PreparaêÂ§êÂ£o do Ambiente
 
 **O que carregar:**
 
-* **workflow\_tips.md** â†’ guia de princÃ­pios de design de automaÃ§Ãµes (clareza, controle, custo, erros, escalabilidade).
-* **how\_to\_call\_gpt5\_nano.md** â†’ documentaÃ§Ã£o da API para chamar o GPT-5 Nano corretamente.
+* **workflow\_tips.md** ê¢â â guia de princêÂ­pios de design de automaêÂ§êÂµes (clareza, controle, custo, erros, escalabilidade).
+* **how\_to\_call\_gpt5\_nano.md** ê¢â â documentaêÂ§êÂ£o da API para chamar o GPT-5 Nano corretamente.
 
-**ConfiguraÃ§Ã£o no Claude Code:**
+**ConfiguraêÂ§êÂ£o no Claude Code:**
 
-* Use o comando __****__/__**init para que ele leia os arquivos .md e monte uma base de referÃªncia.
+* Use o comando __****__/__**init para que ele leia os arquivos .md e monte uma base de referêÂªncia.
 * Configure o GPT-5 Nano via **Responses API** (substitui o antigo Completions API).
 * Ajuste max_output_tokens para algo grande (ex.: 5000) para manter conversas longas sem cortes.
 
 **Output Styles:**
 
-* Defina um estilo de saÃ­da amigÃ¡vel, sem jargÃµes, em tÃ³picos claros.
-* Isso transforma respostas tÃ©cnicas em explicaÃ§Ãµes didÃ¡ticas, Ãºteis para leigos e equipes nÃ£o tÃ©cnicas.
+* Defina um estilo de saêÂ­da amigêÂ¡vel, sem jargêÂµes, em têÂ³picos claros.
+* Isso transforma respostas têÂ©cnicas em explicaêÂ§êÂµes didêÂ¡ticas, êÂºteis para leigos e equipes nêÂ£o têÂ©cnicas.
 
-**Na prÃ¡tica:**
-â€“ Sempre inicialize com arquivos de contexto antes de comeÃ§ar.
-â€“ Guarde sua API Key com seguranÃ§a (variÃ¡veis de ambiente).
-â€“ Teste com exemplos simples (resumo de textos, consultas curtas) para validar configuraÃ§Ã£o.
+**Na prêÂ¡tica:**
+ê¢â¬â Sempre inicialize com arquivos de contexto antes de comeêÂ§ar.
+ê¢â¬â Guarde sua API Key com seguranêÂ§a (variêÂ¡veis de ambiente).
+ê¢â¬â Teste com exemplos simples (resumo de textos, consultas curtas) para validar configuraêÂ§êÂ£o.
 
 ---
 
@@ -374,230 +374,230 @@ Antes de sair construindo automaÃ§Ãµes, Ã© preciso planejar. O diferencial
 
 **O que ele entrega:**
 
-* **Entrada em texto livre**: uma caixa grande onde o usuÃ¡rio descreve sua automaÃ§Ã£o.
-* **Chat interativo**: o app faz perguntas de esclarecimento (sistemas usados, APIs disponÃ­veis, volume de dados).
-* **ManutenÃ§Ã£o de contexto**: a conversa nÃ£o se perde mesmo apÃ³s vÃ¡rias trocas.
-* **GeraÃ§Ã£o de diagramas Mermaid**: visualizaÃ§Ã£o clara do fluxo, que pode ser ajustada em tempo real.
-* **Baixar diagramas**: opÃ§Ã£o de exportar em PNG/JPEG.
-* **ExplicaÃ§Ãµes simples**: alÃ©m do diagrama, descreve em linguagem clara por que escolheu aquela lÃ³gica.
+* **Entrada em texto livre**: uma caixa grande onde o usuêÂ¡rio descreve sua automaêÂ§êÂ£o.
+* **Chat interativo**: o app faz perguntas de esclarecimento (sistemas usados, APIs disponêÂ­veis, volume de dados).
+* **ManutenêÂ§êÂ£o de contexto**: a conversa nêÂ£o se perde mesmo apêÂ³s vêÂ¡rias trocas.
+* **GeraêÂ§êÂ£o de diagramas Mermaid**: visualizaêÂ§êÂ£o clara do fluxo, que pode ser ajustada em tempo real.
+* **Baixar diagramas**: opêÂ§êÂ£o de exportar em PNG/JPEG.
+* **ExplicaêÂ§êÂµes simples**: alêÂ©m do diagrama, descreve em linguagem clara por que escolheu aquela lêÂ³gica.
 
-**Na prÃ¡tica:**
-â€“ Digite algo como: â€œQuero automatizar classificaÃ§Ã£o de e-mails de um advogado e resposta automÃ¡ticaâ€.
-â€“ O app vai perguntar detalhes (ex.: APIs, categorias de e-mail, volume).
-â€“ Responda ou peÃ§a para ele assumir.
-â€“ Receba um diagrama Mermaid + explicaÃ§Ã£o em portuguÃªs simples.
+**Na prêÂ¡tica:**
+ê¢â¬â Digite algo como: ê¢â¬ÅQuero automatizar classificaêÂ§êÂ£o de e-mails de um advogado e resposta automêÂ¡ticaê¢â¬Â.
+ê¢â¬â O app vai perguntar detalhes (ex.: APIs, categorias de e-mail, volume).
+ê¢â¬â Responda ou peêÂ§a para ele assumir.
+ê¢â¬â Receba um diagrama Mermaid + explicaêÂ§êÂ£o em portuguêÂªs simples.
 
 ---
 
-## 4) Testes, Ajustes e PrÃ³ximos Passos
+## 4) Testes, Ajustes e PrêÂ³ximos Passos
 
 **Testes feitos:**
 
-* Exemplo 1: Scraper diÃ¡rio do YouTube que gera podcast â†’ funcionou, diagrama auto-gerado.
-* Exemplo 2: ClassificaÃ§Ã£o e resposta de e-mails jurÃ­dicos â†’ boas perguntas e diagrama funcional.
+* Exemplo 1: Scraper diêÂ¡rio do YouTube que gera podcast ê¢â â funcionou, diagrama auto-gerado.
+* Exemplo 2: ClassificaêÂ§êÂ£o e resposta de e-mails jurêÂ­dicos ê¢â â boas perguntas e diagrama funcional.
 
 **Ajustes aplicados:**
 
 * Markdown das respostas renderizado corretamente.
-* Loading state substituÃ­do por mensagens amigÃ¡veis (â€œAI Workflow Builder estÃ¡ pensandoâ€¦â€).
-* Diagramas refinados para menos nÃ³s quando necessÃ¡rio.
-* ExplicaÃ§Ãµes em linguagem simples ao lado do diagrama.
+* Loading state substituêÂ­do por mensagens amigêÂ¡veis (ê¢â¬ÅAI Workflow Builder estêÂ¡ pensandoê¢â¬Â¦ê¢â¬Â).
+* Diagramas refinados para menos nêÂ³s quando necessêÂ¡rio.
+* ExplicaêÂ§êÂµes em linguagem simples ao lado do diagrama.
 
-**PrÃ³ximos passos sugeridos:**
+**PrêÂ³ximos passos sugeridos:**
 
-* Adicionar **histÃ³rico persistente** (DB para guardar conversas e fluxos).
+* Adicionar **histêÂ³rico persistente** (DB para guardar conversas e fluxos).
 * Hospedar em **Vercel** ou similar para acesso remoto.
-* Refinar UX: auto-scroll, espaÃ§amento melhor, botÃµes mais intuitivos.
-* Estender funÃ§Ãµes: exportar diagramas, manter versÃµes, criar biblioteca de fluxos.
+* Refinar UX: auto-scroll, espaêÂ§amento melhor, botêÂµes mais intuitivos.
+* Estender funêÂ§êÂµes: exportar diagramas, manter versêÂµes, criar biblioteca de fluxos.
 
-**Na prÃ¡tica:**
-â€“ Use o app para validar ideias antes de ir para n8n ou outra ferramenta.
-â€“ Compartilhe diagramas gerados com sua equipe para revisar.
-â€“ Evolua para ter um **co-pilot de automaÃ§Ãµes**, que planeja, explica e documenta antes da execuÃ§Ã£o.
+**Na prêÂ¡tica:**
+ê¢â¬â Use o app para validar ideias antes de ir para n8n ou outra ferramenta.
+ê¢â¬â Compartilhe diagramas gerados com sua equipe para revisar.
+ê¢â¬â Evolua para ter um **co-pilot de automaêÂ§êÂµes**, que planeja, explica e documenta antes da execuêÂ§êÂ£o.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 ### Em 4 Capitulos
 
 1. **Objetivo e Contexto**
-   â€“ Por que criar um planner de automaÃ§Ãµes antes da execuÃ§Ã£o
-   â€“ DiferenÃ§a para outras ferramentas
+   ê¢â¬â Por que criar um planner de automaêÂ§êÂµes antes da execuêÂ§êÂ£o
+   ê¢â¬â DiferenêÂ§a para outras ferramentas
 
-2. **PreparaÃ§Ã£o do Ambiente**
-   â€“ Arquivos .md com princÃ­pios de workflow e API GPT-5 Nano
-   â€“ InicializaÃ§Ã£o e configuraÃ§Ã£o no Claude Code
+2. **PreparaêÂ§êÂ£o do Ambiente**
+   ê¢â¬â Arquivos .md com princêÂ­pios de workflow e API GPT-5 Nano
+   ê¢â¬â InicializaêÂ§êÂ£o e configuraêÂ§êÂ£o no Claude Code
 
 3. **Funcionalidades do App**
-   â€“ Chat interativo, manutenÃ§Ã£o de contexto
-   â€“ GeraÃ§Ã£o e ediÃ§Ã£o de diagramas Mermaid
-   â€“ Estilo de saÃ­da para nÃ£o tÃ©cnicos
+   ê¢â¬â Chat interativo, manutenêÂ§êÂ£o de contexto
+   ê¢â¬â GeraêÂ§êÂ£o e ediêÂ§êÂ£o de diagramas Mermaid
+   ê¢â¬â Estilo de saêÂ­da para nêÂ£o têÂ©cnicos
 
-4. **Testes, Ajustes e PrÃ³ximos Passos**
-   â€“ Casos prÃ¡ticos testados
-   â€“ Ajustes de UX e feedbacks aplicados
-   â€“ Possibilidades futuras (DB, hospedagem, polimento)
+4. **Testes, Ajustes e PrêÂ³ximos Passos**
+   ê¢â¬â Casos prêÂ¡ticos testados
+   ê¢â¬â Ajustes de UX e feedbacks aplicados
+   ê¢â¬â Possibilidades futuras (DB, hospedagem, polimento)
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-SaÃ­das esperadas e onde salvar?
-   Ex.: planilha Leads, eventos no Google Calendar, PDFs de orÃ§amento no Drive.
+SaêÂ­das esperadas e onde salvar?
+   Ex.: planilha Leads, eventos no Google Calendar, PDFs de orêÂ§amento no Drive.
 
 Exemplos de prompts para iniciar o planejamento
-â€¢ â€œQuero um fluxo que leia e-mails do Gmail, categorize por assunto e gere respostas rascunho.â€
-â€¢ â€œPreciso de um digest diÃ¡rio de 5 notÃ­cias de IA com links e resumo, entregue no Telegram.â€
-â€¢ â€œQuero captar leads do site e WhatsApp, qualificar por intenÃ§Ã£o e agendar consulta no Google Calendar.â€
-â€¢ â€œQuero um assistente RAG que responda dÃºvidas de colaboradores com base no manual interno em PDF.â€
+ê¢â¬Â¢ ê¢â¬ÅQuero um fluxo que leia e-mails do Gmail, categorize por assunto e gere respostas rascunho.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅPreciso de um digest diêÂ¡rio de 5 notêÂ­cias de IA com links e resumo, entregue no Telegram.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅQuero captar leads do site e WhatsApp, qualificar por intenêÂ§êÂ£o e agendar consulta no Google Calendar.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅQuero um assistente RAG que responda dêÂºvidas de colaboradores com base no manual interno em PDF.ê¢â¬Â
 
 Exemplos de ajustes ao diagrama
-â€¢ â€œReduza para 5 nÃ³s, linear, sem decisÃµes.â€
-â€¢ â€œTroque IF por Switch com ramos: orÃ§amento, agendamento, suporte.â€
-â€¢ â€œAdicione fallback: se API X falhar, use API Y; se ambas falharem, envia e-mail.â€
-â€¢ â€œInclua aprovaÃ§Ã£o humana antes de enviar orÃ§amento.â€
+ê¢â¬Â¢ ê¢â¬ÅReduza para 5 nêÂ³s, linear, sem decisêÂµes.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅTroque IF por Switch com ramos: orêÂ§amento, agendamento, suporte.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅAdicione fallback: se API X falhar, use API Y; se ambas falharem, envia e-mail.ê¢â¬Â
+ê¢â¬Â¢ ê¢â¬ÅInclua aprovaêÂ§êÂ£o humana antes de enviar orêÂ§amento.ê¢â¬Â
 
-Checklist relÃ¢mpago para usar o app
-â€¢ Coloque os .md de princÃ­pios e de API no projeto e rode /init
-â€¢ Defina a chave da API e max\_output\_tokens alto
-â€¢ Descreva sua automaÃ§Ã£o no campo de texto
-â€¢ Responda Ã s perguntas; se nÃ£o souber, deixe o planner presumir e confirmar
-â€¢ Gere/baixe o diagrama; peÃ§a simplificaÃ§Ãµes ou novos ramos
-â€¢ PeÃ§a uma explicaÃ§Ã£o em linguagem simples do porquÃª do design
+Checklist relêÂ¢mpago para usar o app
+ê¢â¬Â¢ Coloque os .md de princêÂ­pios e de API no projeto e rode /init
+ê¢â¬Â¢ Defina a chave da API e max\_output\_tokens alto
+ê¢â¬Â¢ Descreva sua automaêÂ§êÂ£o no campo de texto
+ê¢â¬Â¢ Responda êÂ s perguntas; se nêÂ£o souber, deixe o planner presumir e confirmar
+ê¢â¬Â¢ Gere/baixe o diagrama; peêÂ§a simplificaêÂ§êÂµes ou novos ramos
+ê¢â¬Â¢ PeêÂ§a uma explicaêÂ§êÂ£o em linguagem simples do porquêÂª do design
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-Resumo direto e completo , seguido de listas com exemplos e perguntas-respostas para vocÃª usar na prÃ¡tica.
+Resumo direto e completo , seguido de listas com exemplos e perguntas-respostas para vocêÂª usar na prêÂ¡tica.
 
-Resumo dos tÃ³picos
+Resumo dos têÂ³picos
 
 1. Objetivo do projeto
-   Criar um planejador de automaÃ§Ãµes com IA que funcione como parceiro de brainstorming: vocÃª descreve o que quer automatizar, ele faz perguntas, gera um diagrama Mermaid e explica as decisÃµes antes de qualquer construÃ§Ã£o.
+   Criar um planejador de automaêÂ§êÂµes com IA que funcione como parceiro de brainstorming: vocêÂª descreve o que quer automatizar, ele faz perguntas, gera um diagrama Mermaid e explica as decisêÂµes antes de qualquer construêÂ§êÂ£o.
 
-2. Por que isso Ã© Ãºtil
-   Ferramentas texto-para-workflow existem, mas nÃ£o ajudam a sair do zero conceitual. O diferencial Ã© saber o que construir e como estruturar. O app foca em clareza, boas prÃ¡ticas e planejamento.
+2. Por que isso êÂ© êÂºtil
+   Ferramentas texto-para-workflow existem, mas nêÂ£o ajudam a sair do zero conceitual. O diferencial êÂ© saber o que construir e como estruturar. O app foca em clareza, boas prêÂ¡ticas e planejamento.
 
-3. Materiais prÃ©-carregados
-   Dois .md sÃ£o carregados para dar contexto: princÃ­pios de design de workflows (n8n/geral) e como chamar a API do GPT-5 Nano. Isso permite iniciar o Claude Code jÃ¡ â€œsabendoâ€ o necessÃ¡rio.
+3. Materiais prêÂ©-carregados
+   Dois .md sêÂ£o carregados para dar contexto: princêÂ­pios de design de workflows (n8n/geral) e como chamar a API do GPT-5 Nano. Isso permite iniciar o Claude Code jêÂ¡ ê¢â¬Åsabendoê¢â¬Â o necessêÂ¡rio.
 
 4. Funcionalidades principais
-   Entrada em texto livre com sugestÃµes de ideias, chat interativo com perguntas de esclarecimento, manutenÃ§Ã£o de contexto da conversa, geraÃ§Ã£o e renderizaÃ§Ã£o inline de diagramas Mermaid, possibilidade de baixar o diagrama como PNG/JPEG, e um estilo de saÃ­da didÃ¡tico para leigos.
+   Entrada em texto livre com sugestêÂµes de ideias, chat interativo com perguntas de esclarecimento, manutenêÂ§êÂ£o de contexto da conversa, geraêÂ§êÂ£o e renderizaêÂ§êÂ£o inline de diagramas Mermaid, possibilidade de baixar o diagrama como PNG/JPEG, e um estilo de saêÂ­da didêÂ¡tico para leigos.
 
 5. Fluxo de trabalho do app
-   Comando /init lÃª os .md â†’ modelo faz perguntas â†’ quando hÃ¡ clareza, gera o diagrama â†’ usuÃ¡rio pode pedir ajustes â†’ app re-renderiza versÃµes e mantÃ©m histÃ³rico da conversa.
+   Comando /init lêÂª os .md ê¢â â modelo faz perguntas ê¢â â quando hêÂ¡ clareza, gera o diagrama ê¢â â usuêÂ¡rio pode pedir ajustes ê¢â â app re-renderiza versêÂµes e mantêÂ©m histêÂ³rico da conversa.
 
-6. IntegraÃ§Ã£o de modelo
+6. IntegraêÂ§êÂ£o de modelo
    Uso do GPT-5 Nano via Responses API, com janela de contexto ampla e max\_output\_tokens alto para conversas longas. O app injeta mensagens anteriores para manter o fio da conversa.
 
 7. UI/UX desejados
-   Tela com grande caixa de texto e chips de exemplo; feedback de carregamento tipo â€œAI workflow builder estÃ¡ pensandoâ€¦â€; respostas em markdown bem renderizado; auto-scroll; opÃ§Ã£o de abrir o diagrama em modal e baixar arquivo.
+   Tela com grande caixa de texto e chips de exemplo; feedback de carregamento tipo ê¢â¬ÅAI workflow builder estêÂ¡ pensandoê¢â¬Â¦ê¢â¬Â; respostas em markdown bem renderizado; auto-scroll; opêÂ§êÂ£o de abrir o diagrama em modal e baixar arquivo.
 
-8. CritÃ©rios de qualidade
-   ExplicaÃ§Ãµes em linguagem simples; justificar por que cada decisÃ£o de design foi tomada; uso de Switch para ramos; boas prÃ¡ticas de erro, fallback e custo; foco em planejamento antes da execuÃ§Ã£o.
+8. CritêÂ©rios de qualidade
+   ExplicaêÂ§êÂµes em linguagem simples; justificar por que cada decisêÂ£o de design foi tomada; uso de Switch para ramos; boas prêÂ¡ticas de erro, fallback e custo; foco em planejamento antes da execuêÂ§êÂ£o.
 
-9. DemonstraÃ§Ãµes feitas
-   Exemplos rÃ¡pidos como â€œscraper diÃ¡rio do YouTube que vira podcastâ€ e â€œclassificaÃ§Ã£o e resposta de e-mails para advogadoâ€, com geraÃ§Ã£o automÃ¡tica dos diagramas Mermaid e iteraÃ§Ãµes para simplificar nÃ³s.
+9. DemonstraêÂ§êÂµes feitas
+   Exemplos rêÂ¡pidos como ê¢â¬Åscraper diêÂ¡rio do YouTube que vira podcastê¢â¬Â e ê¢â¬ÅclassificaêÂ§êÂ£o e resposta de e-mails para advogadoê¢â¬Â, com geraêÂ§êÂ£o automêÂ¡tica dos diagramas Mermaid e iteraêÂ§êÂµes para simplificar nêÂ³s.
 
-10. PrÃ³ximos passos sugeridos
-    Adicionar histÃ³rico persistente (DB), hospedar a app (ex.: Vercel), refinar prompts de perguntas, e polir detalhes de UI (espaÃ§amentos, estados de carregamento, renderizaÃ§Ã£o markdown).
+10. PrêÂ³ximos passos sugeridos
+    Adicionar histêÂ³rico persistente (DB), hospedar a app (ex.: Vercel), refinar prompts de perguntas, e polir detalhes de UI (espaêÂ§amentos, estados de carregamento, renderizaêÂ§êÂ£o markdown).
 
-Exemplos prÃ¡ticos rÃ¡pidos
-Ideias de automaÃ§Ã£o para testar
-â€¢ Classificar e responder e-mails do Gmail por tipo de caso jurÃ­dico
-â€¢ Pipeline de processamento de notas fiscais
-â€¢ Digest diÃ¡rio de notÃ­cias de IA para Telegram
-â€¢ Assistente RAG para base de conhecimento interna
-â€¢ CapÃ­tulos automÃ¡ticos de vÃ­deos do YouTube
-â€¢ Chatbot de entrega de pizza com atualizaÃ§Ã£o de status
-â€¢ QualificaÃ§Ã£o de leads e agendamento de chamadas
+Exemplos prêÂ¡ticos rêÂ¡pidos
+Ideias de automaêÂ§êÂ£o para testar
+ê¢â¬Â¢ Classificar e responder e-mails do Gmail por tipo de caso jurêÂ­dico
+ê¢â¬Â¢ Pipeline de processamento de notas fiscais
+ê¢â¬Â¢ Digest diêÂ¡rio de notêÂ­cias de IA para Telegram
+ê¢â¬Â¢ Assistente RAG para base de conhecimento interna
+ê¢â¬Â¢ CapêÂ­tulos automêÂ¡ticos de vêÂ­deos do YouTube
+ê¢â¬Â¢ Chatbot de entrega de pizza com atualizaêÂ§êÂ£o de status
+ê¢â¬Â¢ QualificaêÂ§êÂ£o de leads e agendamento de chamadas
 
 Como o app deve reagir (exemplo)
-Entrada do usuÃ¡rio: â€œQuero automatizar nutriÃ§Ã£o de leads para minha Ã³tica.â€
-O planner pergunta: â€œQuais sistemas vocÃª usa? TÃªm API? Como Ã© o processo manual hoje? Qual volume?â€
-Se faltarem detalhes, o planner presume opÃ§Ãµes (CRM X, WhatsApp via EvolutionAPI, planilha temporÃ¡ria), confirma com o usuÃ¡rio e gera um diagrama Mermaid inicial. Depois explica, em linguagem simples, por que escolheu Switch para ramificar e onde entram aprovaÃ§Ãµes humanas.
+Entrada do usuêÂ¡rio: ê¢â¬ÅQuero automatizar nutriêÂ§êÂ£o de leads para minha êÂ³tica.ê¢â¬Â
+O planner pergunta: ê¢â¬ÅQuais sistemas vocêÂª usa? TêÂªm API? Como êÂ© o processo manual hoje? Qual volume?ê¢â¬Â
+Se faltarem detalhes, o planner presume opêÂ§êÂµes (CRM X, WhatsApp via EvolutionAPI, planilha temporêÂ¡ria), confirma com o usuêÂ¡rio e gera um diagrama Mermaid inicial. Depois explica, em linguagem simples, por que escolheu Switch para ramificar e onde entram aprovaêÂ§êÂµes humanas.
 
 Perguntas que o planner deve fazer (com respostas de exemplo)
 
 1. Em que nicho e objetivo?
-   Ex.: Ã³tica; objetivo Ã© marcar consultas e ofertar lentes.
+   Ex.: êÂ³tica; objetivo êÂ© marcar consultas e ofertar lentes.
 2. Quais fontes de dados e canais?
    Ex.: site, WhatsApp (EvolutionAPI), Gmail, planilha Google.
-3. HÃ¡ APIs/credenciais disponÃ­veis?
+3. HêÂ¡ APIs/credenciais disponêÂ­veis?
    Ex.: sim, EvolutionAPI e Google ativados; CRM sem API.
 4. Regras principais do fluxo?
-   Ex.: leads com palavra â€œconsultaâ€ vÃ£o para agenda; â€œorÃ§amentoâ€ vai para time comercial.
-5. Volume e frequÃªncia?
-   Ex.: 200 mensagens/dia; picos aos sÃ¡bados.
-6. Erros e exceÃ§Ãµes desejados?
+   Ex.: leads com palavra ê¢â¬Åconsultaê¢â¬Â vêÂ£o para agenda; ê¢â¬ÅorêÂ§amentoê¢â¬Â vai para time comercial.
+5. Volume e frequêÂªncia?
+   Ex.: 200 mensagens/dia; picos aos sêÂ¡bados.
+6. Erros e exceêÂ§êÂµes desejados?
    Ex.: se falhar WhatsApp, enviar e-mail; reprocessar em 10 min.
-7. SupervisÃ£o humana necessÃ¡ria?
-   Ex.: aprovar mensagens de orÃ§amento acima de R\$500.
+7. SupervisêÂ£o humana necessêÂ¡ria?
+   Ex.: aprovar mensagens de orêÂ§amento acima de R\$500.
 8.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 ### 3. Claude Code Output Style.md
 
-**Guia de Estilo de SaÃ­da do Claude Code**
+**Guia de Estilo de SaêÂ­da do Claude Code**
 
-* Explicar cada passo e resultado de cÃ³digo de forma simples.
-* Evitar jargÃ£o tÃ©cnico.
-* Estruturar saÃ­das em listas com tÃ­tulos claros.
-* Sempre descrever o que cada parte do cÃ³digo faz e por quÃª.
+* Explicar cada passo e resultado de cêÂ³digo de forma simples.
+* Evitar jargêÂ£o têÂ©cnico.
+* Estruturar saêÂ­das em listas com têÂ­tulos claros.
+* Sempre descrever o que cada parte do cêÂ³digo faz e por quêÂª.
 * Usar analogias e exemplos para facilitar.
-* Incluir sugestÃµes, alertas e prÃ³ximos passos.
-* Pressupor que o leitor Ã© iniciante em programaÃ§Ã£o.
+* Incluir sugestêÂµes, alertas e prêÂ³ximos passos.
+* Pressupor que o leitor êÂ© iniciante em programaêÂ§êÂ£o.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 ### 2. How to Call GPT-5 Nano.md
 
 **Como Chamar o GPT-5 Nano (API)**
 
 * Exemplo em Python e cURL para fazer chamadas via **Responses API** (recomendado).
-* TambÃ©m Ã© possÃ­vel usar **Chat Completions API**.
-* ParÃ¢metros principais:
+* TambêÂ©m êÂ© possêÂ­vel usar **Chat Completions API**.
+* ParêÂ¢metros principais:
 
   * `model`: gpt-5-nano ou snapshot (ex: gpt-5-nano-2025-08-07).
   * `temperature`: controle de aleatoriedade.
   * `max_tokens` ou `max_output_tokens`: tamanho da resposta.
-  * `reasoning.effort`: define esforÃ§o de raciocÃ­nio.
-  * `text.verbosity`: define nÃ­vel de detalhe (baixo, mÃ©dio, alto).
+  * `reasoning.effort`: define esforêÂ§o de raciocêÂ­nio.
+  * `text.verbosity`: define nêÂ­vel de detalhe (baixo, mêÂ©dio, alto).
 
 **Capacidades do GPT-5 Nano**
 
-* Ã“timo para sumarizaÃ§Ã£o e classificaÃ§Ã£o.
-* Respostas rÃ¡pidas e baratas.
+* êâtimo para sumarizaêÂ§êÂ£o e classificaêÂ§êÂ£o.
+* Respostas rêÂ¡pidas e baratas.
 * Contexto de 400k tokens.
-* AtÃ© 128k tokens de saÃ­da.
+* AtêÂ© 128k tokens de saêÂ­da.
 * Aceita entrada de texto e imagem.
 
 **Melhores Casos de Uso**
 
-* AplicaÃ§Ãµes de alto volume.
-* InstruÃ§Ãµes simples.
-* ClassificaÃ§Ã£o.
-* Assistentes mÃ³veis.
+* AplicaêÂ§êÂµes de alto volume.
+* InstruêÂ§êÂµes simples.
+* ClassificaêÂ§êÂ£o.
+* Assistentes mêÂ³veis.
 * Interfaces IoT.
 * Ferramentas educacionais.
 
 **Limites de Taxa (Rate Limits)**
 
-* Variam por tier (ex: Tier 1 â†’ 500 RPM, 200k TPM).
-* AtÃ© Tier 5 com milhÃµes de TPM.
+* Variam por tier (ex: Tier 1 ê¢â â 500 RPM, 200k TPM).
+* AtêÂ© Tier 5 com milhêÂµes de TPM.
 
 **Provedores Alternativos**
 
 * CometAPI, AI/ML API, Vercel AI Gateway, OpenRouter.
 
-**Boas PrÃ¡ticas de SeguranÃ§a**
+**Boas PrêÂ¡ticas de SeguranêÂ§a**
 
 * Nunca expor chaves.
 * Usar HTTPS.
@@ -607,16 +607,16 @@ Perguntas que o planner deve fazer (com respostas de exemplo)
 **Passos Iniciais**
 
 1. Criar conta OpenAI e gerar API Key.
-2. Colocar crÃ©ditos.
+2. Colocar crêÂ©ditos.
 3. Escolher endpoint (Responses API recomendado).
-4. ComeÃ§ar com parÃ¢metros simples.
+4. ComeêÂ§ar com parêÂ¢metros simples.
 5. Ajustar para caso de uso.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 Validar caminhos de erro.
 * Dados de teste realistas.
@@ -625,7 +625,7 @@ Validar caminhos de erro.
 25. Ambientes
 
 * Separar dev/staging/prod.
-* Testar antes da produÃ§Ã£o.
+* Testar antes da produêÂ§êÂ£o.
 * Feature flags.
 * Rollback procedures.
 
@@ -634,97 +634,97 @@ Validar caminhos de erro.
 * Validar entradas.
 * Checar qualidade ao longo do fluxo.
 * Tratar dados faltantes.
-* Logar transformaÃ§Ãµes.
+* Logar transformaêÂ§êÂµes.
 
 27. Processamento de Dados
 
 * Processar em lotes.
-* PaginaÃ§Ã£o para grandes volumes.
+* PaginaêÂ§êÂ£o para grandes volumes.
 * Streaming em tempo real.
-* Limpeza de dados temporÃ¡rios.
+* Limpeza de dados temporêÂ¡rios.
 
-28. RecuperaÃ§Ã£o de Desastres
+28. RecuperaêÂ§êÂ£o de Desastres
 
 * Backups automatizados.
-* Procedimentos de recuperaÃ§Ã£o.
+* Procedimentos de recuperaêÂ§êÂ£o.
 * Testes de DR.
-* Documentar dependÃªncias.
+* Documentar dependêÂªncias.
 
 29. Alta Disponibilidade
 
-* MÃºltiplos processos em fila.
-* Remover pontos Ãºnicos de falha.
+* MêÂºltiplos processos em fila.
+* Remover pontos êÂºnicos de falha.
 * Health checks.
-* DegradaÃ§Ã£o suave.
+* DegradaêÂ§êÂ£o suave.
 
-30. Melhoria ContÃ­nua
+30. Melhoria ContêÂ­nua
 
 * Acompanhar KPIs.
 * Eliminar gargalos.
-* RevisÃµes periÃ³dicas.
-* Feedback de usuÃ¡rios.
+* RevisêÂµes periêÂ³dicas.
+* Feedback de usuêÂ¡rios.
 * Benchmarking.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 ### 1. Building Workflow Tips.md
 
-**PrincÃ­pios de Design de Fluxos de Trabalho no n8n**
+**PrincêÂ­pios de Design de Fluxos de Trabalho no n8n**
 
-1. Clareza e ManutenÃ§Ã£o
+1. Clareza e ManutenêÂ§êÂ£o
 
-* Nomeie cada nÃ³ de forma descritiva.
-* Tenha um nÃ³ de configuraÃ§Ã£o centralizado.
-* Agrupe campos relacionados com notaÃ§Ã£o de pontos (ex: content.title).
-* Simplifique estruturas de dados cedo com nÃ³s Set.
+* Nomeie cada nêÂ³ de forma descritiva.
+* Tenha um nêÂ³ de configuraêÂ§êÂ£o centralizado.
+* Agrupe campos relacionados com notaêÂ§êÂ£o de pontos (ex: content.title).
+* Simplifique estruturas de dados cedo com nêÂ³s Set.
 
-2. PadrÃµes de Controle
+2. PadrêÂµes de Controle
 
-* Prefira Switch em vez de IF para lÃ³gica condicional.
-* NÃ£o comece direto com agentes de IA â€“ fluxos sequenciais dÃ£o mais controle e menor custo.
-* Entenda bem o link de itens para mÃºltiplos dados.
+* Prefira Switch em vez de IF para lêÂ³gica condicional.
+* NêÂ£o comece direto com agentes de IA ê¢â¬â fluxos sequenciais dêÂ£o mais controle e menor custo.
+* Entenda bem o link de itens para mêÂºltiplos dados.
 
-3. SeleÃ§Ã£o Inteligente de Modelos de IA
+3. SeleêÂ§êÂ£o Inteligente de Modelos de IA
 
 * Comece com modelos mais baratos (Gemini Flash, GPT-4o-mini).
-* Use prÃ©-filtro com modelos baratos para reduzir volume.
+* Use prêÂ©-filtro com modelos baratos para reduzir volume.
 * Use OpenRouter para trocar de modelos facilmente.
 * Sempre defina limites de gasto mensal.
 
 4. Teste e Desenvolvimento
 
 * Use dados fixados (pinned) para evitar chamadas repetidas.
-* Edite dados fixados para testar exceÃ§Ãµes.
+* Edite dados fixados para testar exceêÂ§êÂµes.
 * Limite itens no teste.
-* Use page size=1 para comparar entradas e saÃ­das.
+* Use page size=1 para comparar entradas e saêÂ­das.
 
-5. SupervisÃ£o Humana
+5. SupervisêÂ£o Humana
 
-* Passos de aprovaÃ§Ã£o humana em decisÃµes crÃ­ticas.
-* Use Telegram para notificaÃ§Ãµes/gestÃ£o.
+* Passos de aprovaêÂ§êÂ£o humana em decisêÂµes crêÂ­ticas.
+* Use Telegram para notificaêÂ§êÂµes/gestêÂ£o.
 * Crie backups cedo.
 
 6. Enriquecimento de Dados
 
 * Use RAG para dar contexto.
 * Prefira Airtable/Baserow em vez de Google Sheets.
-* Crie estruturas de dados reutilizÃ¡veis.
+* Crie estruturas de dados reutilizêÂ¡veis.
 
-7. Domine Recursos TÃ©cnicos
+7. Domine Recursos TêÂ©cnicos
 
-* ExpresÃµes JS sÃ£o fundamentais.
-* Use Import cURL para integrar qualquer serviÃ§o.
+* ExpresêÂµes JS sêÂ£o fundamentais.
+* Use Import cURL para integrar qualquer serviêÂ§o.
 * Use credenciais gerenciadas.
-* Explore alÃ©m de texto (vÃ­deo, imagem, Ã¡udio).
+* Explore alêÂ©m de texto (vêÂ­deo, imagem, êÂ¡udio).
 
-8. GestÃ£o Eficiente do Fluxo
+8. GestêÂ£o Eficiente do Fluxo
 
-* Use logs de execuÃ§Ã£o em vez de abrir nÃ³ por nÃ³.
-* Reaproveite dados de execuÃ§Ãµes anteriores.
+* Use logs de execuêÂ§êÂ£o em vez de abrir nêÂ³ por nêÂ³.
+* Reaproveite dados de execuêÂ§êÂµes anteriores.
 * Pesquise em dados complexos.
 * Use atalhos (Cmd+Enter, Cmd+D).
 
@@ -732,7 +732,7 @@ Validar caminhos de erro.
 
 * Teste com dados pequenos, depois escale.
 * Use views adequadas (schema, tabela, JSON).
-* Reformatar apenas nÃ³s selecionados.
+* Reformatar apenas nêÂ³s selecionados.
 * Modularize com sub-fluxos.
 
 10. Mantenha-se Atual
@@ -745,10 +745,10 @@ Validar caminhos de erro.
 
 * Crie itens via Code nodes.
 * Use HTTP com credenciais seguras.
-* Copie dados como JSON para anÃ¡lise externa.
-* Filtre apÃ³s recuperar dados.
+* Copie dados como JSON para anêÂ¡lise externa.
+* Filtre apêÂ³s recuperar dados.
 
-12. EstratÃ©gias de Erro
+12. EstratêÂ©gias de Erro
 
 * Use Error Trigger nodes.
 * Retry com 3-5 tentativas e atrasos.
@@ -758,152 +758,152 @@ Validar caminhos de erro.
 
 13. Mecanismos de Fallback
 
-* Caminhos alternativos quando serviÃ§os falham.
+* Caminhos alternativos quando serviêÂ§os falham.
 * Provedores de IA de backup.
-* Armazene dados crÃ­ticos localmente.
-* DegradaÃ§Ã£o suave.
+* Armazene dados crêÂ­ticos localmente.
+* DegradaêÂ§êÂ£o suave.
 
-14. Escalabilidade desde o inÃ­cio
+14. Escalabilidade desde o inêÂ­cio
 
 * Estruture para tarefas paralelas.
 * Minimize chamadas de API.
 * Use retries robustos.
-* Migre do SQLite apÃ³s 5-10k execuÃ§Ãµes/dia.
+* Migre do SQLite apêÂ³s 5-10k execuêÂ§êÂµes/dia.
 * Use processamento paralelo.
-* FaÃ§a batching de operaÃ§Ãµes.
+* FaêÂ§a batching de operaêÂ§êÂµes.
 
 15. Arquitetura de Fila
 
-* MÃºltiplas instÃ¢ncias do n8n.
-* PostgreSQL para concorrÃªncia.
+* MêÂºltiplas instêÂ¢ncias do n8n.
+* PostgreSQL para concorrêÂªncia.
 * Redis para fila.
 * Concurrency 5+.
 
-16. DocumentaÃ§Ã£o
+16. DocumentaêÂ§êÂ£o
 
-* ConvenÃ§Ãµes de nomes.
-* Documente propÃ³sito, dependÃªncias, lÃ³gica.
+* ConvenêÂ§êÂµes de nomes.
+* Documente propêÂ³sito, dependêÂªncias, lêÂ³gica.
 * Guias de troubleshooting.
 * Runbooks.
-* ComentÃ¡rios inline.
+* ComentêÂ¡rios inline.
 
-17. Controle de VersÃ£o
+17. Controle de VersêÂ£o
 
 * Integre Git.
-* Use versionamento semÃ¢ntico.
+* Use versionamento semêÂ¢ntico.
 * Mensagens de commit claras.
-* Branches para mudanÃ§as grandes.
-* Tags para versÃµes estÃ¡veis.
+* Branches para mudanêÂ§as grandes.
+* Tags para versêÂµes estêÂ¡veis.
 
-18. SeguranÃ§a
+18. SeguranêÂ§a
 
-* Use variÃ¡veis de ambiente.
+* Use variêÂ¡veis de ambiente.
 * Criptografe dados.
 * Controle de acesso RBAC.
-* Auditoria de execuÃ§Ãµes.
-* AtualizaÃ§Ãµes regulares.
+* Auditoria de execuêÂ§êÂµes.
+* AtualizaêÂ§êÂµes regulares.
 
 19. Conformidade
 
 * Trilhas de auditoria.
-* PolÃ­ticas de retenÃ§Ã£o de dados.
+* PolêÂ­ticas de retenêÂ§êÂ£o de dados.
 * GDPR e privacidade.
-* RelatÃ³rios automÃ¡ticos.
+* RelatêÂ³rios automêÂ¡ticos.
 
 20. Monitoramento
 
-* Logs de execuÃ§Ã£o e alertas.
-* Tempo de execuÃ§Ã£o.
-* Recursos (CPU, memÃ³ria).
-* MÃ©tricas de negÃ³cio.
+* Logs de execuêÂ§êÂ£o e alertas.
+* Tempo de execuêÂ§êÂ£o.
+* Recursos (CPU, memêÂ³ria).
+* MêÂ©tricas de negêÂ³cio.
 * Dashboards.
 
 21. Alertas Proativos
 
-* Alertas em padrÃµes de falhas.
-* EscalaÃ§Ãµes em workflows crÃ­ticos.
+* Alertas em padrêÂµes de falhas.
+* EscalaêÂ§êÂµes em workflows crêÂ­ticos.
 * Canais diferentes por severidade.
 * Contexto e links de runbooks.
 
-22. PadrÃµes de Equipe
+22. PadrêÂµes de Equipe
 
 * Templates de fluxo.
-* PadrÃµes de cÃ³digo em Function nodes.
-* RevisÃ£o entre pares.
+* PadrêÂµes de cêÂ³digo em Function nodes.
+* RevisêÂ£o entre pares.
 * Responsabilidade documentada.
 
 23. Compartilhamento de Conhecimento
 
 * Biblioteca de sub-fluxos.
-* Documentar padrÃµes/anti-padrÃµes.
+* Documentar padrêÂµes/anti-padrêÂµes.
 * Treinamentos.
-* Compartilhar liÃ§Ãµes de incidentes.
+* Compartilhar liêÂ§êÂµes de incidentes.
 
 24. Testes
 
 * Rodar em debug mode.
-* Testar com diferentes cenÃ¡rios.
+* Testar com diferentes cenêÂ¡rios.
 *
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
-Claude Code Dia 4: Construindo um Planejador de Fluxos de Trabalho com IA feat Estilos de SaÃ­da
+Claude Code Dia 4: Construindo um Planejador de Fluxos de Trabalho com IA feat Estilos de SaêÂ­da
 
-Hoje estamos criando algo realmente Ãºtil â€“ um planejador de fluxos de trabalho com IA que ajuda vocÃª a desenhar automaÃ§Ãµes ANTES de construÃ­-las (todos os arquivos usados estÃ£o anexados ðŸ“‚).
+Hoje estamos criando algo realmente êÂºtil ê¢â¬â um planejador de fluxos de trabalho com IA que ajuda vocêÂª a desenhar automaêÂ§êÂµes ANTES de construêÂ­-las (todos os arquivos usados estêÂ£o anexados ê°Å¸ââ).
 
-AlÃ©m disso, vou mostrar como usar o recurso Estilos de SaÃ­da do Claude Code para tornar as respostas realmente legÃ­veis para nÃ£o desenvolvedores.
+AlêÂ©m disso, vou mostrar como usar o recurso Estilos de SaêÂ­da do Claude Code para tornar as respostas realmente legêÂ­veis para nêÂ£o desenvolvedores.
 
-O que vocÃª vai construindo um parceiro de pensamento para planejamento de automaÃ§Ãµes, incluindo:
+O que vocêÂª vai construindo um parceiro de pensamento para planejamento de automaêÂ§êÂµes, incluindo:
 
-* PrÃ©-carregamento de documentaÃ§Ã£o como arquivos .md para contexto
-* ConfiguraÃ§Ã£o da integraÃ§Ã£o com a API GPT-5 Nano
-* CriaÃ§Ã£o de uma interface de chat interativa com diagramas Mermaid
-* Uso dos Estilos de SaÃ­da para traduzir jargÃ£o tÃ©cnico para inglÃªs simples
-* Testes em tempo real e iteraÃ§Ã£o para corrigir problemas de interface
+* PrêÂ©-carregamento de documentaêÂ§êÂ£o como arquivos .md para contexto
+* ConfiguraêÂ§êÂ£o da integraêÂ§êÂ£o com a API GPT-5 Nano
+* CriaêÂ§êÂ£o de uma interface de chat interativa com diagramas Mermaid
+* Uso dos Estilos de SaêÂ­da para traduzir jargêÂ£o têÂ©cnico para inglêÂªs simples
+* Testes em tempo real e iteraêÂ§êÂ£o para corrigir problemas de interface
 
-O conceito: em vez de pular direto para a construÃ§Ã£o de automaÃ§Ãµes, esta ferramenta ajuda vocÃª a:
+O conceito: em vez de pular direto para a construêÂ§êÂ£o de automaêÂ§êÂµes, esta ferramenta ajuda vocêÂª a:
 
 * Fazer um brainstorm sobre o que deseja automatizar
 * Receber perguntas de esclarecimento para refinar a ideia
 * Gerar diagramas visuais de fluxo de trabalho
 * Entender POR QUE o fluxo de trabalho foi projetado dessa forma
 
-Principais pontos tÃ©cnicos da implementaÃ§Ã£o:
+Principais pontos têÂ©cnicos da implementaêÂ§êÂ£o:
 
-* Inicializar com documentaÃ§Ã£o: o comando /init lÃª arquivos .md
+* Inicializar com documentaêÂ§êÂ£o: o comando /init lêÂª arquivos .md
 * Manter o contexto da conversa entre chamadas da API
 * Renderizar diagramas Mermaid dentro do chat
 * Baixar diagramas como PNG/JPEG
-* Estilo de saÃ­da personalizado para explicaÃ§Ãµes amigÃ¡veis a iniciantes
+* Estilo de saêÂ­da personalizado para explicaêÂ§êÂµes amigêÂ¡veis a iniciantes
 
-O arquivo de princÃ­pios de design do fluxo de trabalho inclui:
+O arquivo de princêÂ­pios de design do fluxo de trabalho inclui:
 
-* Boas prÃ¡ticas para fluxos de trabalho no n8n (mas pode ser usado em qualquer ferramenta, desde que forneÃ§a a lÃ³gica)
-* Como estruturar automaÃ§Ãµes complexas
-* Quando usar lÃ³gica condicional versus fluxos lineares
-* EstratÃ©gias de tratamento de erros
+* Boas prêÂ¡ticas para fluxos de trabalho no n8n (mas pode ser usado em qualquer ferramenta, desde que forneêÂ§a a lêÂ³gica)
+* Como estruturar automaêÂ§êÂµes complexas
+* Quando usar lêÂ³gica condicional versus fluxos lineares
+* EstratêÂ©gias de tratamento de erros
 
-Por que isso importa: em breve todos terÃ£o acesso a ferramentas de texto-para-fluxo de trabalho â€“ o diferencial nÃ£o serÃ¡ construir automaÃ§Ãµes, mas sim saber O QUE construir e COMO estruturÃ¡-las corretamente.
-Essa ferramenta torna vocÃª um arquiteto de automaÃ§Ãµes melhor.
+Por que isso importa: em breve todos terêÂ£o acesso a ferramentas de texto-para-fluxo de trabalho ê¢â¬â o diferencial nêÂ£o serêÂ¡ construir automaêÂ§êÂµes, mas sim saber O QUE construir e COMO estruturêÂ¡-las corretamente.
+Essa ferramenta torna vocêÂª um arquiteto de automaêÂ§êÂµes melhor.
 
 Arquivos usados (anexados):
 
-* workflow\_tips.md â€“ PrincÃ­pios de design para automaÃ§Ãµes
-* how\_to\_call\_gpt5\_nano.md â€“ DocumentaÃ§Ã£o da API
-* CÃ³digo-fonte completo do aplicativo final
+* workflow\_tips.md ê¢â¬â PrincêÂ­pios de design para automaêÂ§êÂµes
+* how\_to\_call\_gpt5\_nano.md ê¢â¬â DocumentaêÂ§êÂ£o da API
+* CêÂ³digo-fonte completo do aplicativo final
 
-Dica prÃ¡tica: faÃ§a sua liÃ§Ã£o de casa antes. Carregar documentaÃ§Ã£o em arquivos .md antes de comeÃ§ar significa que o Claude Code jÃ¡ sabe o que vocÃª precisa, tornando possÃ­vel construir fluxos completos de primeira tentativa.
+Dica prêÂ¡tica: faêÂ§a sua liêÂ§êÂ£o de casa antes. Carregar documentaêÂ§êÂ£o em arquivos .md antes de comeêÂ§ar significa que o Claude Code jêÂ¡ sabe o que vocêÂª precisa, tornando possêÂ­vel construir fluxos completos de primeira tentativa.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 Dia 4 - Claude Code - Construindo um Planejador de Fluxos de Trabalho
 
 ---
 
-**ARCKHÉ** Â· 2025-09-01
+**ARCKHê** êÂ· 2025-09-01
 
 https://chatgpt.com/c/68b49738-a998-8328-ab42-160f0dceab52

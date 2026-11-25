@@ -1,30 +1,30 @@
 # AutoResearch Loop - AutoPesquisa
 
-> TÃ³pico 3823 Â· 6 mensagens Ãºteis de 22 totais
+> TêÂ³pico 3823 êÂ· 6 mensagens êÂºteis de 22 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
 https://youtu.be/4Cb_l2LJAW8?si=4GddKE1XkeCmeTVn
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
 git clone https://github.com/karpathy/auto-research.git
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
-Vou te mostrar **como instalar e usar o Auto Research (IA que se auto-aperfeiÃ§oa)** de forma simples. ðŸ’»ðŸ¤–
+Vou te mostrar **como instalar e usar o Auto Research (IA que se auto-aperfeiêÂ§oa)** de forma simples. ê°Å¸âÂ»ê°Å¸Â¤â
 
 ---
 
-# 1ï¸âƒ£ PrÃ©-requisitos (instalar antes)
+# 1ê¯Â¸Âê¢ÆÂ£ PrêÂ©-requisitos (instalar antes)
 
-VocÃª precisa ter instalado:
+VocêÂª precisa ter instalado:
 
 ### 1. Python
 
@@ -56,7 +56,7 @@ Baixe:
 
 ---
 
-# 2ï¸âƒ£ Baixar o projeto (clone do repositÃ³rio)
+# 2ê¯Â¸Âê¢ÆÂ£ Baixar o projeto (clone do repositêÂ³rio)
 
 Abra o terminal e rode:
 
@@ -68,7 +68,7 @@ Depois entre na pasta:
 
 ---
 
-# 3ï¸âƒ£ Criar ambiente virtual
+# 3ê¯Â¸Âê¢ÆÂ£ Criar ambiente virtual
 
 No terminal:
 
@@ -86,7 +86,7 @@ Ativar:
 
 ---
 
-# 4ï¸âƒ£ Instalar dependÃªncias
+# 4ê¯Â¸Âê¢ÆÂ£ Instalar dependêÂªncias
 
 Dentro da pasta do projeto:
 
@@ -94,9 +94,9 @@ Dentro da pasta do projeto:
 
 ---
 
-# 5ï¸âƒ£ Configurar API da IA
+# 5ê¯Â¸Âê¢ÆÂ£ Configurar API da IA
 
-VocÃª precisa de uma chave de IA, por exemplo:
+VocêÂª precisa de uma chave de IA, por exemplo:
 
 ### Claude
 
@@ -118,7 +118,7 @@ ou
 
 ---
 
-# 6ï¸âƒ£ Criar seu experimento
+# 6ê¯Â¸Âê¢ÆÂ£ Criar seu experimento
 
 No projeto existe um arquivo tipo:
 
@@ -131,13 +131,13 @@ Exemplo:
 Metric: reply_rate
 
 Method:
-- gerar novas versÃµes do email
+- gerar novas versêÂµes do email
 - testar campanhas
 - comparar resultados```
 
 ---
 
-# 7ï¸âƒ£ Rodar o sistema
+# 7ê¯Â¸Âê¢ÆÂ£ Rodar o sistema
 
 Execute:
 
@@ -145,15 +145,15 @@ Execute:
 
 Agora o agente vai:
 
-1ï¸âƒ£ criar experimento
-2ï¸âƒ£ testar
-3ï¸âƒ£ medir resultados
-4ï¸âƒ£ gerar nova versÃ£o
-5ï¸âƒ£ repetir
+1ê¯Â¸Âê¢ÆÂ£ criar experimento
+2ê¯Â¸Âê¢ÆÂ£ testar
+3ê¯Â¸Âê¢ÆÂ£ medir resultados
+4ê¯Â¸Âê¢ÆÂ£ gerar nova versêÂ£o
+5ê¯Â¸Âê¢ÆÂ£ repetir
 
 ---
 
-# 8ï¸âƒ£ AutomaÃ§Ã£o (opcional)
+# 8ê¯Â¸Âê¢ÆÂ£ AutomaêÂ§êÂ£o (opcional)
 
 Para rodar sozinho:
 
@@ -169,114 +169,114 @@ exemplo:
 
 ---
 
-# ðŸ”¥ Exemplo de coisas que vocÃª pode otimizar
+# ê°Å¸âÂ¥ Exemplo de coisas que vocêÂª pode otimizar
 
 * emails de vendas
-* anÃºncios
+* anêÂºncios
 * landing pages
-* tÃ­tulos de YouTube
+* têÂ­tulos de YouTube
 * SEO
-* preÃ§os
+* preêÂ§os
 * copywriting
 * prompts de IA
 
 ---
 
-âœ… **Resultado:**
+ê¢Åâ¦ **Resultado:**
 a IA fica **testando melhorias sozinha 24h por dia**.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
-laboratÃ³rios de IA **jÃ¡ usam esse tipo de sistema**.
+laboratêÂ³rios de IA **jêÂ¡ usam esse tipo de sistema**.
 * Agora qualquer pessoa pode aplicar isso:
 
-  * em negÃ³cios
+  * em negêÂ³cios
   * marketing
   * produtos
   * IA.
 
 ---
 
-âœ… **Resumo em uma frase:**
+ê¢Åâ¦ **Resumo em uma frase:**
 
-O vÃ­deo mostra como usar um sistema de IA que **executa experimentos automaticamente para melhorar qualquer processo com mÃ©tricas claras**, criando pipelines de otimizaÃ§Ã£o contÃ­nua sem intervenÃ§Ã£o humana.
+O vêÂ­deo mostra como usar um sistema de IA que **executa experimentos automaticamente para melhorar qualquer processo com mêÂ©tricas claras**, criando pipelines de otimizaêÂ§êÂ£o contêÂ­nua sem intervenêÂ§êÂ£o humana.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
-# 1. Ideia central: IA que se autoaperfeiÃ§oa
+# 1. Ideia central: IA que se autoaperfeiêÂ§oa
 
-* Andrej Karpathy lanÃ§ou um projeto **open source chamado â€œAuto Researchâ€**.
-* A ideia Ã© permitir que **um agente de IA experimente sozinho para melhorar um sistema**.
+* Andrej Karpathy lanêÂ§ou um projeto **open source chamado ê¢â¬ÅAuto Researchê¢â¬Â**.
+* A ideia êÂ© permitir que **um agente de IA experimente sozinho para melhorar um sistema**.
 * O processo:
 
-  1. IA modifica cÃ³digo ou parÃ¢metros
+  1. IA modifica cêÂ³digo ou parêÂ¢metros
   2. Treina/testa por alguns minutos
-  3. Mede resultado com uma mÃ©trica
-  4. MantÃ©m ou descarta a mudanÃ§a
+  3. Mede resultado com uma mêÂ©trica
+  4. MantêÂ©m ou descarta a mudanêÂ§a
   5. Repete o ciclo automaticamente
 
-ðŸ‘‰ Resultado: **o sistema melhora sozinho ao longo do tempo.**
+ê°Å¸ââ° Resultado: **o sistema melhora sozinho ao longo do tempo.**
 
 ---
 
 # 2. Como funciona o ciclo de auto-melhoria
 
-O processo segue um **loop experimental parecido com mÃ©todo cientÃ­fico**:
+O processo segue um **loop experimental parecido com mêÂ©todo cientêÂ­fico**:
 
-1. **HipÃ³tese**
+1. **HipêÂ³tese**
 
-   * Fazer uma pequena mudanÃ§a.
+   * Fazer uma pequena mudanêÂ§a.
 
 2. **Experimento**
 
    * Rodar teste automaticamente.
 
-3. **MediÃ§Ã£o**
+3. **MediêÂ§êÂ£o**
 
-   * Avaliar resultado com uma mÃ©trica.
+   * Avaliar resultado com uma mêÂ©trica.
 
-4. **SeleÃ§Ã£o**
+4. **SeleêÂ§êÂ£o**
 
    * Escolher o melhor resultado.
 
-5. **IteraÃ§Ã£o**
+5. **IteraêÂ§êÂ£o**
 
    * Repetir o processo continuamente.
 
-Quanto **mais rÃ¡pido o loop**, mais rÃ¡pido o sistema melhora.
+Quanto **mais rêÂ¡pido o loop**, mais rêÂ¡pido o sistema melhora.
 
 ---
 
-# 3. Estrutura bÃ¡sica necessÃ¡ria
+# 3. Estrutura bêÂ¡sica necessêÂ¡ria
 
-Para usar esse sistema, vocÃª precisa de **3 coisas**:
+Para usar esse sistema, vocêÂª precisa de **3 coisas**:
 
-### 1ï¸âƒ£ Uma mÃ©trica clara
+### 1ê¯Â¸Âê¢ÆÂ£ Uma mêÂ©trica clara
 
 Exemplos:
 
 * Taxa de resposta
-* ConversÃ£o
+* ConversêÂ£o
 * Cliques
 * Vendas
 * Loss do modelo
 
-### 2ï¸âƒ£ Algo que possa ser modificado
+### 2ê¯Â¸Âê¢ÆÂ£ Algo que possa ser modificado
 
 Exemplos:
 
 * Texto de email
 * Landing page
-* ParÃ¢metros de modelo
-* Criativos de anÃºncios
+* ParêÂ¢metros de modelo
+* Criativos de anêÂºncios
 
-### 3ï¸âƒ£ Acesso via API
+### 3ê¯Â¸Âê¢ÆÂ£ Acesso via API
 
 Para que o agente possa:
 
@@ -286,11 +286,11 @@ Para que o agente possa:
 
 ---
 
-# 4. Exemplo real mostrado no vÃ­deo (Cold Email)
+# 4. Exemplo real mostrado no vêÂ­deo (Cold Email)
 
 O autor usa o sistema para **otimizar emails de vendas**.
 
-### MÃ©trica
+### MêÂ©trica
 
 * **Reply rate (taxa de resposta)**
 
@@ -300,12 +300,12 @@ O autor usa o sistema para **otimizar emails de vendas**.
 
 ### Processo
 
-1. Criar versÃ£o **baseline**
-2. Gerar **challenger** (variaÃ§Ã£o)
+1. Criar versêÂ£o **baseline**
+2. Gerar **challenger** (variaêÂ§êÂ£o)
 3. Enviar os dois
 4. Comparar resultados
 5. O vencedor vira o novo baseline
-6. Criar nova variaÃ§Ã£o
+6. Criar nova variaêÂ§êÂ£o
 
 Esse processo roda **automaticamente a cada 4 horas**.
 
@@ -317,7 +317,7 @@ A IA registra aprendizados em um arquivo:
 
 ```resources.md```
 
-Isso cria uma **base de conhecimento crescente**, que ajuda a gerar versÃµes melhores no futuro.
+Isso cria uma **base de conhecimento crescente**, que ajuda a gerar versêÂµes melhores no futuro.
 
 ---
 
@@ -330,8 +330,8 @@ Componentes principais:
 Agente principal que:
 
 * coordena experimentos
-* cria variaÃ§Ãµes
-* coleta mÃ©tricas
+* cria variaêÂ§êÂµes
+* coleta mêÂ©tricas
 * decide vencedor
 
 ### APIs
@@ -342,7 +342,7 @@ Para coletar dados (ex: Instantly API).
 
 * deploy
 * coleta
-* geraÃ§Ã£o de testes
+* geraêÂ§êÂ£o de testes
 
 ### GitHub Actions
 
@@ -350,44 +350,44 @@ Executa tudo automaticamente em intervalos.
 
 ---
 
-# 7. AutomaÃ§Ã£o completa
+# 7. AutomaêÂ§êÂ£o completa
 
 O sistema funciona sozinho:
 
 * cria experimentos
-* testa versÃµes
+* testa versêÂµes
 * coleta resultados
-* gera novas versÃµes
+* gera novas versêÂµes
 * repete o ciclo
 
-ðŸ’¡ O criador nem precisa participar do processo.
+ê°Å¸âÂ¡ O criador nem precisa participar do processo.
 
 ---
 
-# 8. Exemplos de aplicaÃ§Ãµes
+# 8. Exemplos de aplicaêÂ§êÂµes
 
-A tÃ©cnica pode ser usada em **vÃ¡rias Ã¡reas**.
+A têÂ©cnica pode ser usada em **vêÂ¡rias êÂ¡reas**.
 
 ### Marketing
 
 * Cold email
-* TÃ­tulos de YouTube
+* TêÂ­tulos de YouTube
 * Subject lines de newsletter
 * Landing pages
-* Copy de anÃºncios
+* Copy de anêÂºncios
 * SEO
 
-### NegÃ³cios
+### NegêÂ³cios
 
 * Pricing pages
-* DescriÃ§Ã£o de produtos
+* DescriêÂ§êÂ£o de produtos
 * Scripts de atendimento
-* ConversÃ£o de vendas
+* ConversêÂ£o de vendas
 
 ### IA e engenharia
 
 * Treino de modelos
-* Ajuste de hiperparÃ¢metros
+* Ajuste de hiperparêÂ¢metros
 
 ---
 
@@ -401,70 +401,70 @@ A tÃ©cnica pode ser usada em **vÃ¡rias Ã¡reas**.
 
 ---
 
-# 10. LimitaÃ§Ãµes do mÃ©todo
+# 10. LimitaêÂ§êÂµes do mêÂ©todo
 
 Nem tudo funciona bem com esse sistema.
 
-Ã‰ necessÃ¡rio:
+êâ° necessêÂ¡rio:
 
-### 1ï¸âƒ£ Feedback rÃ¡pido
+### 1ê¯Â¸Âê¢ÆÂ£ Feedback rêÂ¡pido
 
 Exemplo ideal:
 
 * testes em minutos ou horas
 
-NÃ£o ideal:
+NêÂ£o ideal:
 
 * experimentos que demoram meses.
 
 ---
 
-### 2ï¸âƒ£ MÃ©trica objetiva
+### 2ê¯Â¸Âê¢ÆÂ£ MêÂ©trica objetiva
 
-Boa mÃ©trica:
+Boa mêÂ©trica:
 
 * cliques
-* conversÃ£o
+* conversêÂ£o
 * replies
 
-MÃ©trica ruim:
+MêÂ©trica ruim:
 
-* â€œqualidadeâ€
-* â€œfelicidadeâ€
+* ê¢â¬Åqualidadeê¢â¬Â
+* ê¢â¬Åfelicidadeê¢â¬Â
 * coisas subjetivas.
 
 ---
 
-### 3ï¸âƒ£ Capacidade de alterar o sistema
+### 3ê¯Â¸Âê¢ÆÂ£ Capacidade de alterar o sistema
 
 Precisa ter:
 
 * API
-* automaÃ§Ã£o
+* automaêÂ§êÂ£o
 * acesso ao sistema
 
-Sem isso o agente nÃ£o consegue experimentar.
+Sem isso o agente nêÂ£o consegue experimentar.
 
 ---
 
-# 11. ConfiguraÃ§Ã£o tÃ©cnica resumida
+# 11. ConfiguraêÂ§êÂ£o têÂ©cnica resumida
 
 Passos para usar o sistema:
 
-1ï¸âƒ£ Clonar o repositÃ³rio Auto Research
-2ï¸âƒ£ Definir um teste (`test.md`)
-3ï¸âƒ£ Configurar mÃ©tricas
-4ï¸âƒ£ Conectar APIs
-5ï¸âƒ£ Criar automaÃ§Ã£o (ex: GitHub Actions)
-6ï¸âƒ£ Deixar rodando em loop.
+1ê¯Â¸Âê¢ÆÂ£ Clonar o repositêÂ³rio Auto Research
+2ê¯Â¸Âê¢ÆÂ£ Definir um teste (`test.md`)
+3ê¯Â¸Âê¢ÆÂ£ Configurar mêÂ©tricas
+4ê¯Â¸Âê¢ÆÂ£ Conectar APIs
+5ê¯Â¸Âê¢ÆÂ£ Criar automaêÂ§êÂ£o (ex: GitHub Actions)
+6ê¯Â¸Âê¢ÆÂ£ Deixar rodando em loop.
 
 ---
 
 # 12. Conceito importante
 
-Isso Ã© basicamente:
+Isso êÂ© basicamente:
 
-**AutomaÃ§Ã£o do mÃ©todo cientÃ­fico.**
+**AutomaêÂ§êÂ£o do mêÂ©todo cientêÂ­fico.**
 
 Antes:
 
@@ -484,6 +484,6 @@ Segundo o autor:
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKHê** êÂ· 2026-03-15
 
 https://chatgpt.com/c/69b60e57-7018-8327-b52d-5231e39850fe

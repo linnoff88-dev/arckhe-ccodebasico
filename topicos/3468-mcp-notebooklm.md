@@ -1,20 +1,20 @@
 # MCP NotebookLM
 
-> TÃ³pico 3468 Â· 16 mensagens Ãºteis de 36 totais
+> TêÂ³pico 3468 êÂ· 16 mensagens êÂºteis de 36 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
 https://youtu.be/yueY-kS1YtA
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
-**1ï¸âƒ£ O modelo passa a enxergar o NotebookLM como ferramenta
+**1ê¯Â¸Âê¢ÆÂ£ O modelo passa a enxergar o NotebookLM como ferramenta
 
-**Pode chamar funÃ§Ãµes como
+**Pode chamar funêÂ§êÂµes como
 
 list_notebooks
 query_notebook
@@ -23,13 +23,13 @@ add_source
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
 https://github.com/PleasePrompto/notebooklm-skill
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
 **Alternative: Claude Code Skill**
 **Prefer Claude Code Skills over MCP?** This server is now also available as a native Claude Code Skill with a simpler setup:
@@ -44,13 +44,13 @@ Both use the same browser automation technology and provide zero-hallucination a
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
-Se vocÃª estÃ¡ perguntando **quais comandos foram usados para configurar o MCP do NotebookLM**, sÃ£o basicamente estes:
+Se vocêÂª estêÂ¡ perguntando **quais comandos foram usados para configurar o MCP do NotebookLM**, sêÂ£o basicamente estes:
 
 ---
 
-## ðŸ”¹ 1ï¸âƒ£ No Claude (CLI)
+## ê°Å¸âÂ¹ 1ê¯Â¸Âê¢ÆÂ£ No Claude (CLI)
 
 Adicionar o servidor MCP do NotebookLM:
 
@@ -64,7 +64,7 @@ Depois, dentro do Claude:
 
 ---
 
-## ðŸ”¹ 2ï¸âƒ£ No Codex (CLI)
+## ê°Å¸âÂ¹ 2ê¯Â¸Âê¢ÆÂ£ No Codex (CLI)
 
 Adicionar o servidor MCP:
 
@@ -80,10 +80,10 @@ Para verificar servidores ativos:
 
 ---
 
-## ðŸ”¹ 3ï¸âƒ£ No Anti-Gravity
+## ê°Å¸âÂ¹ 3ê¯Â¸Âê¢ÆÂ£ No Anti-Gravity
 
-NÃ£o Ã© via terminal direto.
-VocÃª adiciona no `mcp_config.json`:
+NêÂ£o êÂ© via terminal direto.
+VocêÂª adiciona no `mcp_config.json`:
 
 ```{
   "mcpServers": {
@@ -100,36 +100,36 @@ Depois, no chat do agente:
 
 ---
 
-## ðŸ”¹ Comandos que o MCP expÃµe (internamente)
+## ê°Å¸âÂ¹ Comandos que o MCP expêÂµe (internamente)
 
-Depois de conectado, o modelo pode chamar funÃ§Ãµes como:
+Depois de conectado, o modelo pode chamar funêÂ§êÂµes como:
 
 * `list_notebooks`
 * `query_notebook`
 * `create_notebook`
 * `add_sources`
 
-Esses nÃ£o sÃ£o digitados manualmente â€” o modelo chama automaticamente.
+Esses nêÂ£o sêÂ£o digitados manualmente ê¢â¬â o modelo chama automaticamente.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-01
+**ARCKHê** êÂ· 2026-03-01
 
 https://docs.cloud.google.com/mcp
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-A forma mais â€œdiretaâ€ Ã©: **vocÃª roda o servidor MCP do NotebookLM (via `npx`) e cadastra esse servidor no cliente (AntiGravity / Claude / Codex)**. Aqui vai o passo a passo para cada um:
+A forma mais ê¢â¬Ådiretaê¢â¬Â êÂ©: **vocêÂª roda o servidor MCP do NotebookLM (via `npx`) e cadastra esse servidor no cliente (AntiGravity / Claude / Codex)**. Aqui vai o passo a passo para cada um:
 
 ---
 
 ## 1) AntiGravity (IDE)
 
-1. **Abra o painel de MCP no AntiGravity**: no painel do agente (lado direito) clique em **â€œâ€¦â€ â†’ MCP Servers**. 
+1. **Abra o painel de MCP no AntiGravity**: no painel do agente (lado direito) clique em **ê¢â¬Åê¢â¬Â¦ê¢â¬Â ê¢â â MCP Servers**. 
 2. Clique em **Manage MCP Servers** e depois em **Edit configuration / View raw config** para abrir o arquivo `mcp_config.json`. 
-3. Dentro de `mcp_config.json`, adicione um servidor assim (exemplo mÃ­nimo):
+3. Dentro de `mcp_config.json`, adicione um servidor assim (exemplo mêÂ­nimo):
 
 ```{
   "mcpServers": {
@@ -141,22 +141,22 @@ A forma mais â€œdiretaâ€ Ã©: **vocÃª roda o servidor MCP do Noteboo
 }```
 
 (O AntiGravity usa exatamente esse formato `mcpServers` com `command` e `args`.) 
-4) Salve e volte para o chat do agente: vocÃª deve ver o servidor disponÃ­vel. (O guia indica que o painel de conectores lista as tools depois de conectado.) 
-5) **FaÃ§a o login 1x**: no chat, peÃ§a **â€œLog me in to NotebookLMâ€** â€” abre uma janela do Chrome para autenticar. 
+4) Salve e volte para o chat do agente: vocêÂª deve ver o servidor disponêÂ­vel. (O guia indica que o painel de conectores lista as tools depois de conectado.) 
+5) **FaêÂ§a o login 1x**: no chat, peêÂ§a **ê¢â¬ÅLog me in to NotebookLMê¢â¬Â** ê¢â¬â abre uma janela do Chrome para autenticar. 
 
 ---
 
-## 2) Claude (Claude Code / CLI) â€” o mais simples
+## 2) Claude (Claude Code / CLI) ê¢â¬â o mais simples
 
 1. No terminal, rode:
 
 ```claude mcp add notebooklm npx notebooklm-mcp@latest```
 
 
-2) No Claude, execute o login 1x dizendo: **â€œLog me in to NotebookLMâ€** (abre Chrome). 
-3) Para conferir se estÃ¡ conectado no app, o suporte do Claude diz que dÃ¡ pra checar pelo **â€œ+â€ â†’ Connectors** (mostra os MCPs e ferramentas).
+2) No Claude, execute o login 1x dizendo: **ê¢â¬ÅLog me in to NotebookLMê¢â¬Â** (abre Chrome). 
+3) Para conferir se estêÂ¡ conectado no app, o suporte do Claude diz que dêÂ¡ pra checar pelo **ê¢â¬Å+ê¢â¬Â ê¢â â Connectors** (mostra os MCPs e ferramentas).
 
-> Se vocÃª estiver usando **Claude Desktop**, a instalaÃ§Ã£o hoje Ã© via **Settings â†’ Extensions** (inclui instalar extensÃµes customizadas `.mcpb`). 
+> Se vocêÂª estiver usando **Claude Desktop**, a instalaêÂ§êÂ£o hoje êÂ© via **Settings ê¢â â Extensions** (inclui instalar extensêÂµes customizadas `.mcpb`). 
 
 ---
 
@@ -167,101 +167,101 @@ A forma mais â€œdiretaâ€ Ã©: **vocÃª roda o servidor MCP do Noteboo
 ```codex mcp add notebooklm -- npx -y notebooklm-mcp@latest```
 
 
-2) Alternativa oficial: vocÃª tambÃ©m pode gerenciar tudo via `codex mcp â€¦` e/ou editar o `~/.codex/config.toml`. 
-3) No Codex, autentique 1x: **â€œLog me in to NotebookLMâ€** (abre Chrome). 
+2) Alternativa oficial: vocêÂª tambêÂ©m pode gerenciar tudo via `codex mcp ê¢â¬Â¦` e/ou editar o `~/.codex/config.toml`. 
+3) No Codex, autentique 1x: **ê¢â¬ÅLog me in to NotebookLMê¢â¬Â** (abre Chrome). 
 4) No TUI do Codex, use **`****/mcp****`** para ver os MCP servers ativos.
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-# ðŸ§  Conceito Central
+# ê°Å¸Â§Â  Conceito Central
 
-O grande insight Ã©:
+O grande insight êÂ©:
 
-> A diferenÃ§a entre imaginar algo e construir algo estÃ¡ ficando cada vez menor.
+> A diferenêÂ§a entre imaginar algo e construir algo estêÂ¡ ficando cada vez menor.
 
 Notebook LM = conhecimento estruturado
-Gemini = raciocÃ­nio avanÃ§ado
-Anti-gravity = execuÃ§Ã£o programÃ¡vel
+Gemini = raciocêÂ­nio avanêÂ§ado
+Anti-gravity = execuêÂ§êÂ£o programêÂ¡vel
 
 Juntos, formam um sistema de:
 
 * Pesquisa
-* EstratÃ©gia
-* AutomaÃ§Ã£o
-* ConstruÃ§Ã£o de software
-* ProduÃ§Ã£o de conteÃºdo
+* EstratêÂ©gia
+* AutomaêÂ§êÂ£o
+* ConstruêÂ§êÂ£o de software
+* ProduêÂ§êÂ£o de conteêÂºdo
 
 ---
 
-# ðŸŽ¯ BenefÃ­cios Prometidos
+# ê°Å¸Å½Â¯ BenefêÂ­cios Prometidos
 
 * Economizar tempo
-* Criar ativos mais rÃ¡pido
+* Criar ativos mais rêÂ¡pido
 * Construir sistemas personalizados
 * Automatizar aprendizado
-* Criar apresentaÃ§Ãµes profissionais
-* Gerar software sem cÃ³digo
+* Criar apresentaêÂ§êÂµes profissionais
+* Gerar software sem cêÂ³digo
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-## ðŸ”¥ VisÃ£o Geral
+## ê°Å¸âÂ¥ VisêÂ£o Geral
 
-Como os novos recursos do **Notebook LM**, combinados com **Gemini** e a integraÃ§Ã£o com **â€œanti-gravityâ€**, desbloqueiam capacidades extremamente avanÃ§adas para:
+Como os novos recursos do **Notebook LM**, combinados com **Gemini** e a integraêÂ§êÂ£o com **ê¢â¬Åanti-gravityê¢â¬Â**, desbloqueiam capacidades extremamente avanêÂ§adas para:
 
-* Criar apresentaÃ§Ãµes
+* Criar apresentaêÂ§êÂµes
 * Gerar conhecimento estruturado
 * Automatizar pesquisas
 * Construir software
-* Usar IA como memÃ³ria persistente (RAG)
-* Criar sistemas personalizados de negÃ³cio
+* Usar IA como memêÂ³ria persistente (RAG)
+* Criar sistemas personalizados de negêÂ³cio
 
 ---
 
-# ðŸ†• AtualizaÃ§Ãµes do Notebook LM
+# ê°Å¸â â¢ AtualizaêÂ§êÂµes do Notebook LM
 
-### 1ï¸âƒ£ ExportaÃ§Ã£o para PowerPoint editÃ¡vel
+### 1ê¯Â¸Âê¢ÆÂ£ ExportaêÂ§êÂ£o para PowerPoint editêÂ¡vel
 
-* Agora Ã© possÃ­vel baixar notebooks como **PowerPoint editÃ¡vel** (em alguns paÃ­ses).
-* Caso nÃ£o esteja disponÃ­vel, pode-se usar anti-gravity para converter.
+* Agora êÂ© possêÂ­vel baixar notebooks como **PowerPoint editêÂ¡vel** (em alguns paêÂ­ses).
+* Caso nêÂ£o esteja disponêÂ­vel, pode-se usar anti-gravity para converter.
 
-### 2ï¸âƒ£ EdiÃ§Ã£o de estilo dos slides
+### 2ê¯Â¸Âê¢ÆÂ£ EdiêÂ§êÂ£o de estilo dos slides
 
-* DÃ¡ para:
+* DêÂ¡ para:
 
-  * Escolher estilo (curto, padrÃ£o ou longo)
+  * Escolher estilo (curto, padrêÂ£o ou longo)
   * Ajustar visual
-  * Revisar e pedir alteraÃ§Ãµes (cores, textos, layout)
+  * Revisar e pedir alteraêÂ§êÂµes (cores, textos, layout)
 * Pode-se usar Gemini para analisar um design (via imagem) e gerar um prompt de estilo personalizado.
 
 ---
 
-# ðŸ¤– Gemini â€“ O Diferencial
+# ê°Å¸Â¤â Gemini ê¢â¬â O Diferencial
 
 ### Principais vantagens:
 
-* Pode conversar com **vÃ¡rios notebooks ao mesmo tempo**
+* Pode conversar com **vêÂ¡rios notebooks ao mesmo tempo**
 * Raciocina melhor que Notebook LM
 * Permite usar **Personal Intelligence**:
 
   * Gmail
   * Google Drive
-  * CalendÃ¡rio
-  * HistÃ³rico
+  * CalendêÂ¡rio
+  * HistêÂ³rico
 
-### DiferenÃ§a importante:
+### DiferenêÂ§a importante:
 
 | Notebook LM                       | Gemini                             |
 | --------------------------------- | ---------------------------------- |
-| SÃ³ usa dados internos do notebook | Usa conhecimento global            |
-| Funciona como banco RAG fechado   | Funciona como bibliotecÃ¡rio global |
+| SêÂ³ usa dados internos do notebook | Usa conhecimento global            |
+| Funciona como banco RAG fechado   | Funciona como bibliotecêÂ¡rio global |
 
 ---
 
-# ðŸš€ O Papel do Anti-Gravity
+# ê°Å¸Å¡â¬ O Papel do Anti-Gravity
 
 Anti-gravity permite:
 
@@ -269,37 +269,37 @@ Anti-gravity permite:
 * Extrair dados programaticamente
 * Gerar:
 
-  * Ãudio overview
-  * VÃ­deo overview
+  * êÂudio overview
+  * VêÂ­deo overview
   * Slides
-  * RelatÃ³rios
+  * RelatêÂ³rios
   * PDFs
   * Mapas mentais
   * Flashcards
   * Quizzes
   * Tabelas
-* Construir software baseado no conteÃºdo
+* Construir software baseado no conteêÂºdo
 
-AlÃ©m disso:
+AlêÂ©m disso:
 
-* ConexÃ£o com Notebook LM Ã© feita uma vez (autenticaÃ§Ã£o automÃ¡tica).
-* Permite URLs compartilhÃ¡veis.
-* Possui 29+ skills disponÃ­veis.
+* ConexêÂ£o com Notebook LM êÂ© feita uma vez (autenticaêÂ§êÂ£o automêÂ¡tica).
+* Permite URLs compartilhêÂ¡veis.
+* Possui 29+ skills disponêÂ­veis.
 
 ---
 
-# ðŸ’¡ 5 Casos de Uso â€œInsanosâ€
+# ê°Å¸âÂ¡ 5 Casos de Uso ê¢â¬ÅInsanosê¢â¬Â
 
-## 1ï¸âƒ£ Biblioteca Inteligente (Alexandria 2.0)
+## 1ê¯Â¸Âê¢ÆÂ£ Biblioteca Inteligente (Alexandria 2.0)
 
-Criar mÃºltiplos notebooks por tema:
+Criar mêÂºltiplos notebooks por tema:
 
 Exemplo:
 
-* CRO (ConversÃ£o)
+* CRO (ConversêÂ£o)
 * Marketing
-* RetenÃ§Ã£o
-* EstratÃ©gia
+* RetenêÂ§êÂ£o
+* EstratêÂ©gia
 
 E depois:
 
@@ -309,53 +309,53 @@ Pode servir para:
 
 * Base de conhecimento de empresa
 * RH
-* InteligÃªncia competitiva
-* EstratÃ©gia de mercado
+* InteligêÂªncia competitiva
+* EstratêÂ©gia de mercado
 
 ---
 
-## 2ï¸âƒ£ Notebook como MemÃ³ria Persistente (RAG gratuito)
+## 2ê¯Â¸Âê¢ÆÂ£ Notebook como MemêÂ³ria Persistente (RAG gratuito)
 
 Usar Notebook LM como:
 
-* Base de memÃ³ria para projetos
+* Base de memêÂ³ria para projetos
 * Armazenamento de bugs, testes e melhorias
 * Banco de conhecimento interno
 
 Vantagem:
 
-* NÃ£o consome tokens do modelo principal
+* NêÂ£o consome tokens do modelo principal
 * Funciona como RAG sem precisar de Pinecone
 
 ---
 
-## 3ï¸âƒ£ â€œBrain + Handsâ€
+## 3ê¯Â¸Âê¢ÆÂ£ ê¢â¬ÅBrain + Handsê¢â¬Â
 
-Notebook LM = cÃ©rebro (conhecimento estruturado)
-Anti-gravity = mÃ£os (execuÃ§Ã£o e software)
+Notebook LM = cêÂ©rebro (conhecimento estruturado)
+Anti-gravity = mêÂ£os (execuêÂ§êÂ£o e software)
 
 Exemplo:
 
-* Empresa e-commerce de $20k/mÃªs
+* Empresa e-commerce de $20k/mêÂªs
 * Anti-gravity puxa dados relevantes
 * Cria roadmap de 90 dias personalizado
 * Considera:
 
-  * LocalizaÃ§Ã£o (Dubai)
+  * LocalizaêÂ§êÂ£o (Dubai)
   * Produto
   * Contexto pessoal
   * Pesquisa extra
 
 ---
 
-## 4ï¸âƒ£ ConstruÃ§Ã£o de Software AutomÃ¡tica
+## 4ê¯Â¸Âê¢ÆÂ£ ConstruêÂ§êÂ£o de Software AutomêÂ¡tica
 
-Com um Ãºnico prompt, foi criado:
+Com um êÂºnico prompt, foi criado:
 
-* PÃ¡gina interativa
+* PêÂ¡gina interativa
 * Sliders
 * Calculadora de receita
-* Planejador de orÃ§amento
+* Planejador de orêÂ§amento
 * Rastreador de metas
 * Checklist animado
 
@@ -363,30 +363,30 @@ Tudo baseado no roadmap gerado.
 
 Ou seja:
 
-> Ideia â†’ Notebook â†’ Sistema interativo pronto
+> Ideia ê¢â â Notebook ê¢â â Sistema interativo pronto
 
 ---
 
-## 5ï¸âƒ£ ConversÃ£o AutomÃ¡tica para Slides
+## 5ê¯Â¸Âê¢ÆÂ£ ConversêÂ£o AutomêÂ¡tica para Slides
 
-Usando uma skill especÃ­fica:
+Usando uma skill especêÂ­fica:
 
-* Notebook â†’ Google Slides
-* Notebook â†’ PowerPoint
-* Notebook â†’ PDF
-* Notebook â†’ Web slideshow
+* Notebook ê¢â â Google Slides
+* Notebook ê¢â â PowerPoint
+* Notebook ê¢â â PDF
+* Notebook ê¢â â Web slideshow
 
-Mesmo que o recurso ainda nÃ£o esteja liberado oficialmente na sua conta.
+Mesmo que o recurso ainda nêÂ£o esteja liberado oficialmente na sua conta.
 
 ---
 
-# ðŸŽ¨ Hack de Design
+# ê°Å¸Å½Â¨ Hack de Design
 
 Processo:
 
 1. Screenshot de um site bonito.
 2. Enviar imagem para Gemini.
-3. Pedir anÃ¡lise de:
+3. Pedir anêÂ¡lise de:
 
    * Filosofia de marca
    * Cores
@@ -395,49 +395,49 @@ Processo:
 4. Usar isso como prompt no Notebook LM.
 5. Gerar slides com aquele estilo.
 
-Resultado: apresentaÃ§Ãµes com identidade visual personalizada.
+Resultado: apresentaêÂ§êÂµes com identidade visual personalizada.
 
 ---
 
-# ðŸ” IntegraÃ§Ã£o com Google Drive
+# ê°Å¸âÂ IntegraêÂ§êÂ£o com Google Drive
 
-Agora Ã© possÃ­vel:
+Agora êÂ© possêÂ­vel:
 
 * Buscar arquivos no Drive
 * Incorporar automaticamente em notebooks
-* Usar documentos prÃ³prios como fonte
+* Usar documentos prêÂ³prios como fonte
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-## ðŸ§  **Resumo rÃ¡pido**
+## ê°Å¸Â§Â  **Resumo rêÂ¡pido**
 
-| Ferramenta         | FunÃ§Ã£o na integraÃ§Ã£o                                                          |
+| Ferramenta         | FunêÂ§êÂ£o na integraêÂ§êÂ£o                                                          |
 | ------------------ | ----------------------------------------------------------------------------- |
 | **Notebook LM**    | Biblioteca de conhecimento/contexto                                           |
-| **Anti-Gravity**   | ExecuÃ§Ã£o/automaÃ§Ã£o, construÃ§Ã£o de artefatos                                   |
-| **Claude / Codex** | Agentes que usam o conhecimento de notebooks em respostas e geraÃ§Ã£o de cÃ³digo |
-| **MCP / Skills**   | Canal de comunicaÃ§Ã£o que possibilita o acesso entre notebooks e agentes       |
+| **Anti-Gravity**   | ExecuêÂ§êÂ£o/automaêÂ§êÂ£o, construêÂ§êÂ£o de artefatos                                   |
+| **Claude / Codex** | Agentes que usam o conhecimento de notebooks em respostas e geraêÂ§êÂ£o de cêÂ³digo |
+| **MCP / Skills**   | Canal de comunicaêÂ§êÂ£o que possibilita o acesso entre notebooks e agentes       |
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 Como **integrar o Notebook LM com Anti-Gravity ou com outros modelos/agentes como Claude ou Codex**:
 
 ---
 
-## ðŸ§  **1. O que Ã© necessÃ¡rio para integrar**
+## ê°Å¸Â§Â  **1. O que êÂ© necessêÂ¡rio para integrar**
 
-A integraÃ§Ã£o entre Notebook LM e outras ferramentas Ã© feita usando um **protocolo de contexto/integraÃ§Ã£o** (como MCP â€” *Model Context Protocol*), que permite que outros agentes conversem diretamente com os notebooks e extraiam respostas fundamentadas nas suas notas. 
+A integraêÂ§êÂ£o entre Notebook LM e outras ferramentas êÂ© feita usando um **protocolo de contexto/integraêÂ§êÂ£o** (como MCP ê¢â¬â *Model Context Protocol*), que permite que outros agentes conversem diretamente com os notebooks e extraiam respostas fundamentadas nas suas notas. 
 ---
 
-## ðŸ”— **2. IntegraÃ§Ã£o com *Anti-Gravity***
+## ê°Å¸ââ **2. IntegraêÂ§êÂ£o com *Anti-Gravity***
 
-### ðŸ§± Passos principais
+### ê°Å¸Â§Â± Passos principais
 
 1. **Tenha o Anti-Gravity instalado**
 
@@ -445,103 +445,103 @@ A integraÃ§Ã£o entre Notebook LM e outras ferramentas Ã© feita usando um *
 
 2. **Use MCP para conectar ao Notebook LM**
 
-   * MCP Ã© um protocolo que atua como â€œcontrole universalâ€ para permitir que o Anti-Gravity acesse o conhecimento dos notebooks. 
+   * MCP êÂ© um protocolo que atua como ê¢â¬Åcontrole universalê¢â¬Â para permitir que o Anti-Gravity acesse o conhecimento dos notebooks. 
 
-3. **InstalaÃ§Ã£o/configuraÃ§Ã£o MCP**
+3. **InstalaêÂ§êÂ£o/configuraêÂ§êÂ£o MCP**
 
-   * Dentro do Anti-Gravity, cole o cÃ³digo/prompts do servidor MCP para ativar a conexÃ£o com o Notebook LM.
-   * Ao executar a configuraÃ§Ã£o, o navegador abre para autenticar uma vez com sua conta do Notebook LM.
+   * Dentro do Anti-Gravity, cole o cêÂ³digo/prompts do servidor MCP para ativar a conexêÂ£o com o Notebook LM.
+   * Ao executar a configuraêÂ§êÂ£o, o navegador abre para autenticar uma vez com sua conta do Notebook LM.
 
-4. **Resultados da integraÃ§Ã£o**
+4. **Resultados da integraêÂ§êÂ£o**
 
-   * Depois de conectado, o Anti-Gravity pode **consultar vÃ¡rios notebooks em uma mesma consulta**.
-   * VocÃª pode pedir a criaÃ§Ã£o de novos notebooks programaticamente e automatizar conteÃºdos.
-   * O Anti-Gravity pode **criar software, dashboards, apresentaÃ§Ãµes e muito mais usando o conhecimento do Notebook LM**.
+   * Depois de conectado, o Anti-Gravity pode **consultar vêÂ¡rios notebooks em uma mesma consulta**.
+   * VocêÂª pode pedir a criaêÂ§êÂ£o de novos notebooks programaticamente e automatizar conteêÂºdos.
+   * O Anti-Gravity pode **criar software, dashboards, apresentaêÂ§êÂµes e muito mais usando o conhecimento do Notebook LM**.
 
-ðŸ‘‰ Resumo: **Anti-Gravity usa Notebook LM como â€œbiblioteca de contextoâ€ e combina isso com seus recursos de execuÃ§Ã£o/automaÃ§Ã£o** â€” o Notebook LM fornece conhecimento e o Anti-Gravity usa esse conhecimento para gerar artefatos e sistemas. 
+ê°Å¸ââ° Resumo: **Anti-Gravity usa Notebook LM como ê¢â¬Åbiblioteca de contextoê¢â¬Â e combina isso com seus recursos de execuêÂ§êÂ£o/automaêÂ§êÂ£o** ê¢â¬â o Notebook LM fornece conhecimento e o Anti-Gravity usa esse conhecimento para gerar artefatos e sistemas. 
 
 ---
 
-## ðŸ¤– **3. IntegraÃ§Ã£o com Claude ou Codex**
+## ê°Å¸Â¤â **3. IntegraêÂ§êÂ£o com Claude ou Codex**
 
-### ðŸ“Œ Usando servidores MCP ou *skills*
+### ê°Å¸âÅ Usando servidores MCP ou *skills*
 
 Existem projetos e ferramentas que permitem que Claude ou Codex acessem diretamente os notebooks:
 
-#### âœ”ï¸ **MCP Server para Notebook LM**
+#### ê¢Åâê¯Â¸Â **MCP Server para Notebook LM**
 
-* Instale um servidor MCP que permita que agentes como Claude, Cursor, Codex, etc., â€œperguntemâ€ ao Notebook LM diretamente.
-* Isso elimina a necessidade de copiar/colar conteÃºdo manualmente. 
+* Instale um servidor MCP que permita que agentes como Claude, Cursor, Codex, etc., ê¢â¬Åperguntemê¢â¬Â ao Notebook LM diretamente.
+* Isso elimina a necessidade de copiar/colar conteêÂºdo manualmente. 
 
-ConfiguraÃ§Ã£o tÃ­pica:
+ConfiguraêÂ§êÂ£o têÂ­pica:
 
 ```# Exemplo de comando para adicionar NotebookLM ao Claude/Codex via MCP
 claude mcp add notebooklm npx notebooklm-mcp@latest
 # ou para Codex:
 codex mcp add notebooklm -- npx notebooklm-mcp@latest```
 
-(O comando instala o MCP server e registra a integraÃ§Ã£o no agente.) 
+(O comando instala o MCP server e registra a integraêÂ§êÂ£o no agente.) 
 
-#### âœ”ï¸ **Claude Code Skill**
+#### ê¢Åâê¯Â¸Â **Claude Code Skill**
 
-* Uma *skill* que permite que Claude Code interaja com o Notebook LM diretamente para respostas com citaÃ§Ãµes.
-* Isso Ã© especialmente Ãºtil para trazer conhecimento de notebooks para **respostas de cÃ³digo e sÃ­nteses especÃ­ficas**. 
+* Uma *skill* que permite que Claude Code interaja com o Notebook LM diretamente para respostas com citaêÂ§êÂµes.
+* Isso êÂ© especialmente êÂºtil para trazer conhecimento de notebooks para **respostas de cêÂ³digo e sêÂ­nteses especêÂ­ficas**. 
 ---
 
-## ðŸ”„ **4. Como funciona a integraÃ§Ã£o na prÃ¡tica**
+## ê°Å¸ââ **4. Como funciona a integraêÂ§êÂ£o na prêÂ¡tica**
 
-### ðŸ“Œ Fluxo tÃ­pico
+### ê°Å¸âÅ Fluxo têÂ­pico
 
-1. VocÃª **cria e preenche um notebook no Notebook LM** com documentos, links, vÃ­deos, PDFs etc.
-2. VocÃª **conecta o Notebook LM ao Anti-Gravity ou a um agente como Claude/Codex** via MCP ou Skill.
-3. O agente pode **consultar o conhecimento do notebook e responder com contexto real**, produzir cÃ³digo, relatÃ³rios ou gerar artefatos. 
-
----
-
-## ðŸ§© **5. Porque essa integraÃ§Ã£o Ã© Ãºtil**
-
-âœ”ï¸ **Contexto profundo e fundamentado**
-
-* O Notebook LM jÃ¡ prÃ©-processa documentos e gera respostas coerentes, o que melhora a qualidade do que o Anti-Gravity ou outros agentes usam. 
-
-âœ”ï¸ **ReduÃ§Ã£o de custo/token**
-
-* Em vez de carregar grandes arquivos internamente no agente, a integraÃ§Ã£o permite que o Notebook LM sirva como um **repositÃ³rio de conhecimento otimizado**. 
-
-âœ”ï¸ **AutomaÃ§Ã£o avanÃ§ada**
-
-* Isso permite que vocÃª crie **software, apresentaÃ§Ãµes, conteÃºdo, tarefas automatizadas e dashboards** com base no conhecimento dos notebooks.
----
+1. VocêÂª **cria e preenche um notebook no Notebook LM** com documentos, links, vêÂ­deos, PDFs etc.
+2. VocêÂª **conecta o Notebook LM ao Anti-Gravity ou a um agente como Claude/Codex** via MCP ou Skill.
+3. O agente pode **consultar o conhecimento do notebook e responder com contexto real**, produzir cêÂ³digo, relatêÂ³rios ou gerar artefatos. 
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+## ê°Å¸Â§Â© **5. Porque essa integraêÂ§êÂ£o êÂ© êÂºtil**
 
-O **MCP do NotebookLM** (Model Context Protocol) Ã© basicamente um **servidor intermediÃ¡rio** que permite que outras IAs (como Claude, Codex ou ferramentas como Anti-Gravity) acessem seus notebooks de forma estruturada e automÃ¡tica.
+ê¢Åâê¯Â¸Â **Contexto profundo e fundamentado**
 
-### ðŸ”Ž O que ele Ã© na prÃ¡tica
+* O Notebook LM jêÂ¡ prêÂ©-processa documentos e gera respostas coerentes, o que melhora a qualidade do que o Anti-Gravity ou outros agentes usam. 
+
+ê¢Åâê¯Â¸Â **ReduêÂ§êÂ£o de custo/token**
+
+* Em vez de carregar grandes arquivos internamente no agente, a integraêÂ§êÂ£o permite que o Notebook LM sirva como um **repositêÂ³rio de conhecimento otimizado**. 
+
+ê¢Åâê¯Â¸Â **AutomaêÂ§êÂ£o avanêÂ§ada**
+
+* Isso permite que vocêÂª crie **software, apresentaêÂ§êÂµes, conteêÂºdo, tarefas automatizadas e dashboards** com base no conhecimento dos notebooks.
+---
+
+---
+
+**ARCKHê** êÂ· 2026-02-28
+
+O **MCP do NotebookLM** (Model Context Protocol) êÂ© basicamente um **servidor intermediêÂ¡rio** que permite que outras IAs (como Claude, Codex ou ferramentas como Anti-Gravity) acessem seus notebooks de forma estruturada e automêÂ¡tica.
+
+### ê°Å¸âÅ½ O que ele êÂ© na prêÂ¡tica
 
 Ele funciona como uma **ponte** entre:
 
-* ðŸ“š NotebookLM (sua base de conhecimento)
-* ðŸ¤– Um agente externo (Claude, Codex, etc.)
+* ê°Å¸âÅ¡ NotebookLM (sua base de conhecimento)
+* ê°Å¸Â¤â Um agente externo (Claude, Codex, etc.)
 
-Em vez de copiar e colar conteÃºdo, o agente faz chamadas ao servidor MCP, que:
+Em vez de copiar e colar conteêÂºdo, o agente faz chamadas ao servidor MCP, que:
 
 1. Autentica na sua conta Google
 2. Lista seus notebooks
-3. Consulta conteÃºdos
+3. Consulta conteêÂºdos
 4. Retorna respostas fundamentadas nos documentos
 
 ---
 
-## ðŸ§± Como ele funciona tecnicamente
+## ê°Å¸Â§Â± Como ele funciona tecnicamente
 
 O MCP:
 
 * Roda como um **servidor local (Node.js / npx)**
-* Usa sua sessÃ£o Google para acessar o NotebookLM
-* ExpÃµe â€œferramentasâ€ como:
+* Usa sua sessêÂ£o Google para acessar o NotebookLM
+* ExpêÂµe ê¢â¬Åferramentasê¢â¬Â como:
 
   * `list_notebooks`
   * `query_notebook`
@@ -551,11 +551,11 @@ O MCP:
 
 Ou seja:
 
-Modelo â†’ chama ferramenta MCP â†’ MCP consulta NotebookLM â†’ devolve resposta â†’ Modelo usa isso no raciocÃ­nio.
+Modelo ê¢â â chama ferramenta MCP ê¢â â MCP consulta NotebookLM ê¢â â devolve resposta ê¢â â Modelo usa isso no raciocêÂ­nio.
 
 ---
 
-## âš™ï¸ Como instalar (exemplo com Claude)
+## ê¢Å¡â¢ê¯Â¸Â Como instalar (exemplo com Claude)
 
 Normalmente algo como:
 
@@ -568,52 +568,52 @@ Ou com Codex:
 Depois:
 
 * Abre navegador
-* VocÃª faz login no Google
-* AutenticaÃ§Ã£o fica salva
+* VocêÂª faz login no Google
+* AutenticaêÂ§êÂ£o fica salva
 * Pronto para usar
 
 ---
 
-## ðŸ§  O que isso permite
+## ê°Å¸Â§Â  O que isso permite
 
-Com MCP ativo vocÃª pode dizer:
+Com MCP ativo vocêÂª pode dizer:
 
-> â€œConsulte meu notebook sobre CRO e gere um plano tÃ©cnico em cÃ³digo.â€
+> ê¢â¬ÅConsulte meu notebook sobre CRO e gere um plano têÂ©cnico em cêÂ³digo.ê¢â¬Â
 
 E o Claude:
 
 * Busca no NotebookLM
 * Puxa os dados estruturados
-* Usa isso para gerar resposta, estratÃ©gia ou cÃ³digo
+* Usa isso para gerar resposta, estratêÂ©gia ou cêÂ³digo
 
 ---
 
-## ðŸ“Œ Conceito simplificado
+## ê°Å¸âÅ Conceito simplificado
 
 NotebookLM = banco RAG
-MCP = API informal que expÃµe esse banco
-Claude/Codex = cÃ©rebro que usa o banco
+MCP = API informal que expêÂµe esse banco
+Claude/Codex = cêÂ©rebro que usa o banco
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://github.com/PleasePrompto/notebooklm-mcp
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://github.com/khengyun/notebooklm-mcp/blob/main/docs/quick-setup-guide.md
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 MCP NotebookLM
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a3762c-7e10-8331-b6d6-56cc2b18d45f

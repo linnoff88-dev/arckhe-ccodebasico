@@ -1,36 +1,36 @@
 # Claude Code Agent Teams +Nano Banana
 
-> TÃ³pico 3052 Â· 9 mensagens Ãºteis de 20 totais
+> TêÂ³pico 3052 êÂ· 9 mensagens êÂºteis de 20 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
-Vou te dar **o passo a passo direto, prÃ¡tico** para:
+Vou te dar **o passo a passo direto, prêÂ¡tico** para:
 
-1. âœ… Implantar o sistema
-2. âœ… Usar o sistema
+1. ê¢Åâ¦ Implantar o sistema
+2. ê¢Åâ¦ Usar o sistema
 
-Vou assumir que vocÃª quer rodar do jeito original (Claude Code + Gemini 3 Pro).
+Vou assumir que vocêÂª quer rodar do jeito original (Claude Code + Gemini 3 Pro).
 
 ---
 
-# ðŸš€ PARTE 1 â€” IMPLANTAÃ‡ÃƒO (SETUP)
+# ê°Å¸Å¡â¬ PARTE 1 ê¢â¬â IMPLANTAêâ¡êÆO (SETUP)
 
-## ðŸ”¹ PASSO 1 â€” Criar pasta do projeto
+## ê°Å¸âÂ¹ PASSO 1 ê¢â¬â Criar pasta do projeto
 
 ```mkdir banana-squad
 cd banana-squad```
 
 ---
 
-## ðŸ”¹ PASSO 2 â€” Instalar dependÃªncias
+## ê°Å¸âÂ¹ PASSO 2 ê¢â¬â Instalar dependêÂªncias
 
 ```pip install google-genai Pillow python-dotenv```
 
 ---
 
-## ðŸ”¹ PASSO 3 â€” Criar arquivo `.env`
+## ê°Å¸âÂ¹ PASSO 3 ê¢â¬â Criar arquivo `.env`
 
 Na raiz do projeto:
 
@@ -41,7 +41,7 @@ Pegue a chave em:
 
 ---
 
-## ðŸ”¹ PASSO 4 â€” Criar estrutura de pastas
+## ê°Å¸âÂ¹ PASSO 4 ê¢â¬â Criar estrutura de pastas
 
 ```mkdir reference-images
 mkdir outputs
@@ -50,24 +50,24 @@ mkdir -p .claude/skills/banana-image-gen```
 Estrutura final deve ficar assim:
 
 ```banana-squad/
-â”‚
-â”œâ”€â”€ .env
-â”œâ”€â”€ CLAUDE.md
-â”œâ”€â”€ paperbanana.md
-â”œâ”€â”€ gemini-3-image-api-guide.md
-â”œâ”€â”€ spawn-team-prompt.md
-â”‚
-â”œâ”€â”€ reference-images/
-â”œâ”€â”€ outputs/
-â”‚
-â””â”€â”€ .claude/
-    â””â”€â”€ skills/
-        â””â”€â”€ banana-image-gen/
-            â””â”€â”€ SKILL.md```
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ .env
+ê¢âÅê¢ââ¬ê¢ââ¬ CLAUDE.md
+ê¢âÅê¢ââ¬ê¢ââ¬ paperbanana.md
+ê¢âÅê¢ââ¬ê¢ââ¬ gemini-3-image-api-guide.md
+ê¢âÅê¢ââ¬ê¢ââ¬ spawn-team-prompt.md
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ reference-images/
+ê¢âÅê¢ââ¬ê¢ââ¬ outputs/
+ê¢ââ
+ê¢ââê¢ââ¬ê¢ââ¬ .claude/
+    ê¢ââê¢ââ¬ê¢ââ¬ skills/
+        ê¢ââê¢ââ¬ê¢ââ¬ banana-image-gen/
+            ê¢ââê¢ââ¬ê¢ââ¬ SKILL.md```
 
 ---
 
-## ðŸ”¹ PASSO 5 â€” Colocar os arquivos
+## ê°Å¸âÂ¹ PASSO 5 ê¢â¬â Colocar os arquivos
 
 Copie para dentro do projeto:
 
@@ -79,7 +79,7 @@ Copie para dentro do projeto:
 
 ---
 
-## ðŸ”¹ PASSO 6 â€” Ativar Agent Teams no Claude Code
+## ê°Å¸âÂ¹ PASSO 6 ê¢â¬â Ativar Agent Teams no Claude Code
 
 Mac/Linux:
 
@@ -95,33 +95,33 @@ Ou no `settings.json`:
 
 ---
 
-## ðŸ”¹ PASSO 7 â€” Abrir Claude Code dentro da pasta
+## ê°Å¸âÂ¹ PASSO 7 ê¢â¬â Abrir Claude Code dentro da pasta
 
 ```claude .```
 
-Agora o sistema estÃ¡ implantado.
+Agora o sistema estêÂ¡ implantado.
 
 ---
 
-# ðŸ§  PARTE 2 â€” COMO USAR
+# ê°Å¸Â§Â  PARTE 2 ê¢â¬â COMO USAR
 
-VocÃª tem duas opÃ§Ãµes:
+VocêÂª tem duas opêÂ§êÂµes:
 
 ---
 
-# âœ… OPÃ‡ÃƒO A â€” Manual (spawn-team-prompt)
+# ê¢Åâ¦ OPêâ¡êÆO A ê¢â¬â Manual (spawn-team-prompt)
 
 1. Abra `spawn-team-prompt.md`
-2. Copie o conteÃºdo inteiro
+2. Copie o conteêÂºdo inteiro
 3. Cole no Claude Code
-4. Ele vai fazer as perguntas obrigatÃ³rias
+4. Ele vai fazer as perguntas obrigatêÂ³rias
 5. Responda
 6. Aguarde o pipeline rodar
 7. Veja imagens na pasta `outputs/`
 
 ---
 
-# âœ… OPÃ‡ÃƒO B â€” Usando o Skill (recomendado)
+# ê¢Åâ¦ OPêâ¡êÆO B ê¢â¬â Usando o Skill (recomendado)
 
 Dentro do Claude Code, digite:
 
@@ -129,47 +129,47 @@ Dentro do Claude Code, digite:
 
 ou o nome definido no skill.
 
-Ele irÃ¡:
+Ele irêÂ¡:
 
 1. Fazer perguntas
 2. Criar agentes
 3. Rodar pipeline
-4. Gerar 5 versÃµes
+4. Gerar 5 versêÂµes
 5. Avaliar
 6. Mostrar ranking
 7. Encerrar agentes automaticamente
 
 ---
 
-# ðŸŽ¯ Exemplo real de uso
+# ê°Å¸Å½Â¯ Exemplo real de uso
 
 Ele vai perguntar:
 
 * O que deseja gerar?
 * Qual estilo?
-* Qual proporÃ§Ã£o?
-* ResoluÃ§Ã£o?
+* Qual proporêÂ§êÂ£o?
+* ResoluêÂ§êÂ£o?
 * Texto?
-* ReferÃªncia?
+* ReferêÂªncia?
 * Uso final?
 * Cores?
 * O que evitar?
 
-VocÃª responde algo como:
+VocêÂª responde algo como:
 
-> Quero um infogrÃ¡fico estilo Visual Capitalist sobre investimento global em IA em 2026, 16:9, 2K, estilo editorial moderno.
+> Quero um infogrêÂ¡fico estilo Visual Capitalist sobre investimento global em IA em 2026, 16:9, 2K, estilo editorial moderno.
 
 Ele faz o resto.
 
 ---
 
-# ðŸ“¦ Resultado
+# ê°Å¸âÂ¦ Resultado
 
 Na pasta:
 
 ```outputs/```
 
-VocÃª terÃ¡:
+VocêÂª terêÂ¡:
 
 ```ai-investment-v1-faithful.png
 ai-investment-v2-enhanced.png
@@ -177,39 +177,39 @@ ai-investment-v3-alt-composition.png
 ai-investment-v4-style-variation.png
 ai-investment-v5-bold.png```
 
-E o Critic dirÃ¡ qual Ã© a melhor.
+E o Critic dirêÂ¡ qual êÂ© a melhor.
 
 ---
 
-# ðŸ” Para iterar
+# ê°Å¸âÂ Para iterar
 
-VocÃª pode dizer:
+VocêÂª pode dizer:
 
 > Iterar sobre a v4, melhorar legibilidade do texto.
 
-Ele roda novamente sÃ³ naquela direÃ§Ã£o.
+Ele roda novamente sêÂ³ naquela direêÂ§êÂ£o.
 
 ---
 
-# ðŸ’° Custo estimado
+# ê°Å¸âÂ° Custo estimado
 
-Cada execuÃ§Ã£o:
+Cada execuêÂ§êÂ£o:
 
 * 5 imagens 2K
-* * iteraÃ§Ã£o crÃ­tica
+* * iteraêÂ§êÂ£o crêÂ­tica
 
 Pode consumir tokens + custo de imagem.
 
-Sempre usar graceful shutdown para nÃ£o deixar agentes rodando.
+Sempre usar graceful shutdown para nêÂ£o deixar agentes rodando.
 
 ---
 
-# ðŸ§© RESUMO ULTRA DIRETO
+# ê°Å¸Â§Â© RESUMO ULTRA DIRETO
 
 Implantar:
 
 1. Criar pasta
-2. Instalar dependÃªncias
+2. Instalar dependêÂªncias
 3. Colocar API key
 4. Organizar arquivos
 5. Ativar agent teams
@@ -223,25 +223,25 @@ Usar:
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
-# ðŸŽ¯ Na prÃ¡tica, o que esse projeto faz?
+# ê°Å¸Å½Â¯ Na prêÂ¡tica, o que esse projeto faz?
 
-Ele cria um **sistema automÃ¡tico que gera imagens profissionais (infogrÃ¡ficos, diagramas, thumbnails, grÃ¡ficos) usando uma equipe de agentes que trabalham juntos**, em vez de um Ãºnico prompt simples.
+Ele cria um **sistema automêÂ¡tico que gera imagens profissionais (infogrêÂ¡ficos, diagramas, thumbnails, grêÂ¡ficos) usando uma equipe de agentes que trabalham juntos**, em vez de um êÂºnico prompt simples.
 
 ---
 
-# ðŸ§  Em termos simples
+# ê°Å¸Â§Â  Em termos simples
 
-VocÃª diz:
+VocêÂª diz:
 
-> â€œQuero um infogrÃ¡fico nesse estilo sobre investimento em IA em 2026.â€
+> ê¢â¬ÅQuero um infogrêÂ¡fico nesse estilo sobre investimento em IA em 2026.ê¢â¬Â
 
 E o sistema:
 
-1. Faz perguntas para entender exatamente o que vocÃª quer
-2. Analisa imagens de referÃªncia
-3. Cria 5 versÃµes diferentes
+1. Faz perguntas para entender exatamente o que vocêÂª quer
+2. Analisa imagens de referêÂªncia
+3. Cria 5 versêÂµes diferentes
 4. Avalia qual ficou melhor
 5. Recomenda a melhor
 6. Permite iterar automaticamente
@@ -250,21 +250,21 @@ Tudo isso sozinho.
 
 ---
 
-# ðŸ”„ O que acontece por trÃ¡s
+# ê°Å¸ââ O que acontece por trêÂ¡s
 
 Em vez de fazer:
 
-```"gere um infogrÃ¡fico sobre IA"```
+```"gere um infogrêÂ¡fico sobre IA"```
 
 Ele faz:
 
-### ðŸ§‘â€ðŸ’¼ Lead
+### ê°Å¸Â§âê¢â¬Âê°Å¸âÂ¼ Lead
 
 Organiza tudo e faz perguntas.
 
-### ðŸ” Research Agent
+### ê°Å¸âÂ Research Agent
 
-Analisa referÃªncias e extrai:
+Analisa referêÂªncias e extrai:
 
 * Estilo
 * Layout
@@ -272,142 +272,142 @@ Analisa referÃªncias e extrai:
 * Tipografia
 * Estrutura visual
 
-### âœï¸ Prompt Architect
+### ê¢ÅÂê¯Â¸Â Prompt Architect
 
-Escreve 5 prompts extremamente detalhados (nÃ£o lista de palavras).
+Escreve 5 prompts extremamente detalhados (nêÂ£o lista de palavras).
 
-### ðŸŽ¨ Generator
+### ê°Å¸Å½Â¨ Generator
 
 Chama a API do Gemini (Nano Banana) e gera 5 imagens.
 
-### ðŸ§  Critic
+### ê°Å¸Â§Â  Critic
 
 Avalia as imagens em:
 
 * Fidelidade
 * Clareza
 * Limpeza visual
-* EstÃ©tica
+* EstêÂ©tica
 
 Depois ranqueia e escolhe a melhor.
 
 ---
 
-# ðŸ“¦ O que vocÃª ganha na prÃ¡tica
+# ê°Å¸âÂ¦ O que vocêÂª ganha na prêÂ¡tica
 
 Ele serve para gerar automaticamente:
 
-* ðŸ“Š InfogrÃ¡ficos estilo Visual Capitalist
-* ðŸ“ˆ GrÃ¡ficos estatÃ­sticos
-* ðŸ§¾ Diagramas metodolÃ³gicos
-* ðŸ§  Diagramas tÃ©cnicos
-* ðŸ“º Thumbnails de YouTube
-* ðŸ–¼ï¸ IlustraÃ§Ãµes profissionais
-* ðŸ¢ Material visual corporativo
+* ê°Å¸âÅ  InfogrêÂ¡ficos estilo Visual Capitalist
+* ê°Å¸âË GrêÂ¡ficos estatêÂ­sticos
+* ê°Å¸Â§Â¾ Diagramas metodolêÂ³gicos
+* ê°Å¸Â§Â  Diagramas têÂ©cnicos
+* ê°Å¸âÂº Thumbnails de YouTube
+* ê°Å¸âÂ¼ê¯Â¸Â IlustraêÂ§êÂµes profissionais
+* ê°Å¸ÂÂ¢ Material visual corporativo
 
 ---
 
-# ðŸš€ Qual Ã© a grande diferenÃ§a?
+# ê°Å¸Å¡â¬ Qual êÂ© a grande diferenêÂ§a?
 
-Prompt comum = tentativa Ãºnica
+Prompt comum = tentativa êÂºnica
 Esse sistema = processo estruturado com controle de qualidade
 
-Ele transforma geraÃ§Ã£o de imagem em:
+Ele transforma geraêÂ§êÂ£o de imagem em:
 
-> Uma mini agÃªncia de design automatizada
+> Uma mini agêÂªncia de design automatizada
 
 ---
 
-# ðŸ“ˆ Por que isso importa?
+# ê°Å¸âË Por que isso importa?
 
 Porque:
 
-* A maioria das IAs gera algo â€œokâ€
-* Esse sistema gera algo â€œpublicÃ¡velâ€
+* A maioria das IAs gera algo ê¢â¬Åokê¢â¬Â
+* Esse sistema gera algo ê¢â¬ÅpublicêÂ¡velê¢â¬Â
 
 Ele melhora:
 
 * Estrutura
 * Clareza
-* EstÃ©tica
-* PrecisÃ£o
+* EstêÂ©tica
+* PrecisêÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
-Vou organizar do mais conceitual â†’ mais tÃ©cnico â†’ mais operacional.
+Vou organizar do mais conceitual ê¢â â mais têÂ©cnico ê¢â â mais operacional.
 
 ---
 
-# ðŸ“˜ 1ï¸âƒ£ `paperbanana.md`
+# ê°Å¸âË 1ê¯Â¸Âê¢ÆÂ£ `paperbanana.md`
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## O que Ã©?
+## O que êÂ©?
 
-Ã‰ o **paper cientÃ­fico original do Google** que propÃµe o framework PaperBanana.
+êâ° o **paper cientêÂ­fico original do Google** que propêÂµe o framework PaperBanana.
 
 ## Para que serve?
 
 Ele fornece:
 
 * A arquitetura de 5 agentes
-* O conceito de crÃ­tica iterativa
-* O mÃ©todo de avaliaÃ§Ã£o (4 mÃ©tricas)
-* A lÃ³gica de retrieval + planning + styling + critic loop
-* EvidÃªncias experimentais
+* O conceito de crêÂ­tica iterativa
+* O mêÂ©todo de avaliaêÂ§êÂ£o (4 mêÂ©tricas)
+* A lêÂ³gica de retrieval + planning + styling + critic loop
+* EvidêÂªncias experimentais
 
 ## Em resumo:
 
-Ã‰ a **base teÃ³rica** de tudo.
+êâ° a **base teêÂ³rica** de tudo.
 
-Sem ele, a Banana Squad seria apenas um pipeline de geraÃ§Ã£o comum.
+Sem ele, a Banana Squad seria apenas um pipeline de geraêÂ§êÂ£o comum.
 Com ele, vira um sistema estruturado e validado academicamente.
 
 ---
 
-# ðŸ“‚ 2ï¸âƒ£ `CLAUDE (6).md`
+# ê°Å¸ââ 2ê¯Â¸Âê¢ÆÂ£ `CLAUDE (6).md`
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## O que Ã©?
+## O que êÂ©?
 
-Ã‰ o **arquivo de contexto do projeto no Claude Code**.
+êâ° o **arquivo de contexto do projeto no Claude Code**.
 
-Funciona como o â€œmanual operacionalâ€ do sistema.
+Funciona como o ê¢â¬Åmanual operacionalê¢â¬Â do sistema.
 
 ## O que ele define?
 
 * Como o pipeline funciona
-* Regras obrigatÃ³rias
+* Regras obrigatêÂ³rias
 * Estrutura de pastas
 * Como salvar outputs
 * Como usar a API
 * Regras do Lead
-* Regras de geraÃ§Ã£o
+* Regras de geraêÂ§êÂ£o
 * Como nomear arquivos
-* InstalaÃ§Ã£o de dependÃªncias
-* Modelo padrÃ£o (gemini-3-pro-image-preview)
+* InstalaêÂ§êÂ£o de dependêÂªncias
+* Modelo padrêÂ£o (gemini-3-pro-image-preview)
 
 ## Em resumo:
 
-Ã‰ o **manual prÃ¡tico que transforma a teoria do paper em sistema funcional.**
+êâ° o **manual prêÂ¡tico que transforma a teoria do paper em sistema funcional.**
 
 PaperBanana = teoria
-CLAUDE.md = execuÃ§Ã£o prÃ¡tica
+CLAUDE.md = execuêÂ§êÂ£o prêÂ¡tica
 
 ---
 
-# âš™ï¸ 3ï¸âƒ£ `gemini-3-image-api-guide.md`
+# ê¢Å¡â¢ê¯Â¸Â 3ê¯Â¸Âê¢ÆÂ£ `gemini-3-image-api-guide.md`
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## O que Ã©?
+## O que êÂ©?
 
-Ã‰ o guia tÃ©cnico completo da API do Gemini 3 Pro (Nano Banana).
+êâ° o guia têÂ©cnico completo da API do Gemini 3 Pro (Nano Banana).
 
-## Ele contÃ©m:
+## Ele contêÂ©m:
 
 * Como autenticar
 * Como chamar a API (Python / JS / REST)
@@ -416,58 +416,58 @@ CLAUDE.md = execuÃ§Ã£o prÃ¡tica
 * Multi-imagem
 * Multi-turn chat
 * Google Search grounding
-* ResoluÃ§Ãµes (1K, 2K, 4K)
+* ResoluêÂ§êÂµes (1K, 2K, 4K)
 * Aspect ratios
 * Thinking mode
 * Prompting best practices
-* LimitaÃ§Ãµes
+* LimitaêÂ§êÂµes
 
 ## Em resumo:
 
-Ã‰ o **manual tÃ©cnico da engine de geraÃ§Ã£o**.
+êâ° o **manual têÂ©cnico da engine de geraêÂ§êÂ£o**.
 
-Se CLAUDE.md diz â€œo que fazerâ€,
-o API Guide diz â€œcomo fazerâ€.
+Se CLAUDE.md diz ê¢â¬Åo que fazerê¢â¬Â,
+o API Guide diz ê¢â¬Åcomo fazerê¢â¬Â.
 
 ---
 
-# ðŸ§  4ï¸âƒ£ `spawn-team-prompt.md`
+# ê°Å¸Â§Â  4ê¯Â¸Âê¢ÆÂ£ `spawn-team-prompt.md`
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## O que Ã©?
+## O que êÂ©?
 
-Ã‰ o **mega prompt que cria a Banana Squad dentro do Claude Code**.
+êâ° o **mega prompt que cria a Banana Squad dentro do Claude Code**.
 
 ## O que ele faz?
 
-Quando vocÃª cola ele no Claude:
+Quando vocêÂª cola ele no Claude:
 
 * Cria os agentes
-* Define papÃ©is
+* Define papêÂ©is
 * Define regras
 * Define como eles se comunicam
 * Define como o Lead deve agir
-* Define perguntas obrigatÃ³rias
-* Define fluxo de execuÃ§Ã£o
+* Define perguntas obrigatêÂ³rias
+* Define fluxo de execuêÂ§êÂ£o
 
 ## Em resumo:
 
-Ã‰ o **arquivo que literalmente dÃ¡ vida Ã  equipe de agentes**.
+êâ° o **arquivo que literalmente dêÂ¡ vida êÂ  equipe de agentes**.
 
-Sem ele, nÃ£o existe Banana Squad.
+Sem ele, nêÂ£o existe Banana Squad.
 
 ---
 
-# ðŸŒ 5ï¸âƒ£ `banana-squad.skill`
+# ê°Å¸ÂÅ 5ê¯Â¸Âê¢ÆÂ£ `banana-squad.skill`
 
 (arquivo de skill do Claude Code)
 
-## O que Ã©?
+## O que êÂ©?
 
-Ã‰ a versÃ£o automatizada do spawn-team.
+êâ° a versêÂ£o automatizada do spawn-team.
 
-Transforma o mega prompt em um **comando reutilizÃ¡vel**.
+Transforma o mega prompt em um **comando reutilizêÂ¡vel**.
 
 Exemplo:
 
@@ -480,190 +480,190 @@ Em vez de colar o mega prompt toda vez.
 * Spawna a equipe automaticamente
 * Executa o fluxo
 * Garante shutdown correto
-* Evita desperdÃ­cio de tokens
+* Evita desperdêÂ­cio de tokens
 
 ## Em resumo:
 
-Ã‰ a **versÃ£o â€œprodutoâ€ do sistema**.
+êâ° a **versêÂ£o ê¢â¬Åprodutoê¢â¬Â do sistema**.
 Automatiza o processo.
 
 ---
 
-# ðŸ§© Como todos os arquivos se conectam
+# ê°Å¸Â§Â© Como todos os arquivos se conectam
 
 ```paperbanana.md
-        â†“ (teoria)
+        ê¢â â (teoria)
 CLAUDE.md
-        â†“ (regras prÃ¡ticas)
+        ê¢â â (regras prêÂ¡ticas)
 gemini-3-image-api-guide.md
-        â†“ (implementaÃ§Ã£o tÃ©cnica)
+        ê¢â â (implementaêÂ§êÂ£o têÂ©cnica)
 spawn-team-prompt.md
-        â†“ (criaÃ§Ã£o da equipe)
+        ê¢â â (criaêÂ§êÂ£o da equipe)
 banana-squad.skill
-        â†“ (automaÃ§Ã£o final)```
+        ê¢â â (automaêÂ§êÂ£o final)```
 
 ---
 
-# ðŸ—ï¸ Se fosse comparar com uma empresa
+# ê°Å¸Ââê¯Â¸Â Se fosse comparar com uma empresa
 
 | Arquivo                     | Equivalente                              |
 | --------------------------- | ---------------------------------------- |
-| paperbanana.md              | O artigo cientÃ­fico que explica o mÃ©todo |
+| paperbanana.md              | O artigo cientêÂ­fico que explica o mêÂ©todo |
 | CLAUDE.md                   | O manual interno da empresa              |
-| gemini-3-image-api-guide.md | O manual da mÃ¡quina de produÃ§Ã£o          |
-| spawn-team-prompt.md        | O contrato que define os funcionÃ¡rios    |
-| banana-squad.skill          | O botÃ£o â€œExecutar Sistemaâ€               |
+| gemini-3-image-api-guide.md | O manual da mêÂ¡quina de produêÂ§êÂ£o          |
+| spawn-team-prompt.md        | O contrato que define os funcionêÂ¡rios    |
+| banana-squad.skill          | O botêÂ£o ê¢â¬ÅExecutar Sistemaê¢â¬Â               |
 
 ---
 
-# ðŸŽ¯ Em uma frase cada:
+# ê°Å¸Å½Â¯ Em uma frase cada:
 
-* **paperbanana.md** â†’ A teoria cientÃ­fica.
-* **CLAUDE.md** â†’ As regras do projeto.
-* **gemini-3-image-api-guide.md** â†’ Como usar a API.
-* **spawn-team-prompt.md** â†’ Cria os agentes.
-* **banana-squad.skill** â†’ Automatiza tudo.
+* **paperbanana.md** ê¢â â A teoria cientêÂ­fica.
+* **CLAUDE.md** ê¢â â As regras do projeto.
+* **gemini-3-image-api-guide.md** ê¢â â Como usar a API.
+* **spawn-team-prompt.md** ê¢â â Cria os agentes.
+* **banana-squad.skill** ê¢â â Automatiza tudo.
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
 Planejamento estruturado
-* ðŸŽ¨ PadronizaÃ§Ã£o estÃ©tica
-* ðŸ–¼ï¸ GeraÃ§Ã£o multimodal
-* ðŸ” Loop de crÃ­tica iterativa
+* ê°Å¸Å½Â¨ PadronizaêÂ§êÂ£o estêÂ©tica
+* ê°Å¸âÂ¼ê¯Â¸Â GeraêÂ§êÂ£o multimodal
+* ê°Å¸âÂ Loop de crêÂ­tica iterativa
 
 Resultado:
-â†’ Diagramas acadÃªmicos com qualidade prÃ³xima (e Ã s vezes superior) Ã  humana
-â†’ Processo totalmente automatizÃ¡vel
-â†’ AplicÃ¡vel a qualquer domÃ­nio que exija padrÃµes visuais rÃ­gidos
+ê¢â â Diagramas acadêÂªmicos com qualidade prêÂ³xima (e êÂ s vezes superior) êÂ  humana
+ê¢â â Processo totalmente automatizêÂ¡vel
+ê¢â â AplicêÂ¡vel a qualquer domêÂ­nio que exija padrêÂµes visuais rêÂ­gidos
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
-# ðŸŒ 1. PaperBanana (O Paper CientÃ­fico)
+# ê°Å¸ÂÅ 1. PaperBanana (O Paper CientêÂ­fico)
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## ðŸŽ¯ Objetivo
+## ê°Å¸Å½Â¯ Objetivo
 
-Automatizar a geraÃ§Ã£o de **diagramas metodolÃ³gicos e grÃ¡ficos estatÃ­sticos acadÃªmicos** com qualidade de publicaÃ§Ã£o (ex: NeurIPS).
+Automatizar a geraêÂ§êÂ£o de **diagramas metodolêÂ³gicos e grêÂ¡ficos estatêÂ­sticos acadêÂªmicos** com qualidade de publicaêÂ§êÂ£o (ex: NeurIPS).
 
-## ðŸ§  Problema
+## ê°Å¸Â§Â  Problema
 
 Modelos de IA conseguem:
 
 * Escrever papers
 * Rodar experimentos
-* Gerar cÃ³digo
+* Gerar cêÂ³digo
 
-Mas **nÃ£o conseguem gerar figuras acadÃªmicas com fidelidade e estÃ©tica profissional consistente**.
-
----
-
-## ðŸ—ï¸ Arquitetura Agentic (5 Agentes)
-
-1. **Retriever** â€“ busca referÃªncias relevantes
-2. **Planner** â€“ transforma texto em descriÃ§Ã£o detalhada do diagrama
-3. **Stylist** â€“ aplica diretrizes estÃ©ticas acadÃªmicas
-4. **Visualizer** â€“ gera imagem (ou cÃ³digo para grÃ¡ficos)
-5. **Critic** â€“ avalia e refina em loop iterativo (3 rodadas)
+Mas **nêÂ£o conseguem gerar figuras acadêÂªmicas com fidelidade e estêÂ©tica profissional consistente**.
 
 ---
 
-## ðŸ” Loop de Refinamento
+## ê°Å¸Ââê¯Â¸Â Arquitetura Agentic (5 Agentes)
+
+1. **Retriever** ê¢â¬â busca referêÂªncias relevantes
+2. **Planner** ê¢â¬â transforma texto em descriêÂ§êÂ£o detalhada do diagrama
+3. **Stylist** ê¢â¬â aplica diretrizes estêÂ©ticas acadêÂªmicas
+4. **Visualizer** ê¢â¬â gera imagem (ou cêÂ³digo para grêÂ¡ficos)
+5. **Critic** ê¢â¬â avalia e refina em loop iterativo (3 rodadas)
+
+---
+
+## ê°Å¸âÂ Loop de Refinamento
 
 O Critic:
 
 * Compara com o texto original
 * Corrige erros factuais
-* Ajusta estÃ©tica e clareza
-* Gera nova descriÃ§Ã£o
+* Ajusta estêÂ©tica e clareza
+* Gera nova descriêÂ§êÂ£o
 
-Itera **T = 3 vezes** atÃ© chegar ao resultado final.
+Itera **T = 3 vezes** atêÂ© chegar ao resultado final.
 
 ---
 
-## ðŸ“Š MÃ©tricas de AvaliaÃ§Ã£o
+## ê°Å¸âÅ  MêÂ©tricas de AvaliaêÂ§êÂ£o
 
-Avaliado em 4 dimensÃµes:
+Avaliado em 4 dimensêÂµes:
 
-1. **Faithfulness** (fidelidade ao conteÃºdo)
-2. **Conciseness** (sem poluiÃ§Ã£o visual)
+1. **Faithfulness** (fidelidade ao conteêÂºdo)
+2. **Conciseness** (sem poluiêÂ§êÂ£o visual)
 3. **Readability** (clareza estrutural)
 4. **Aesthetics** (qualidade visual)
 
 Resultado:
-PaperBanana supera baselines em todas as mÃ©tricas (+17% overall).
+PaperBanana supera baselines em todas as mêÂ©tricas (+17% overall).
 
 ---
 
-## ðŸ“ˆ ExtensÃ£o para GrÃ¡ficos EstatÃ­sticos
+## ê°Å¸âË ExtensêÂ£o para GrêÂ¡ficos EstatêÂ­sticos
 
-Para grÃ¡ficos:
+Para grêÂ¡ficos:
 
-* Visualizer gera **cÃ³digo Python (Matplotlib)** ao invÃ©s de imagem direta
-* Critic valida precisÃ£o numÃ©rica
-* Melhor desempenho que geraÃ§Ã£o direta por imagem
+* Visualizer gera **cêÂ³digo Python (Matplotlib)** ao invêÂ©s de imagem direta
+* Critic valida precisêÂ£o numêÂ©rica
+* Melhor desempenho que geraêÂ§êÂ£o direta por imagem
 
 Insight importante:
 
 * **Imagem = mais bonita**
-* **CÃ³digo = mais fiel numericamente**
-* Melhor soluÃ§Ã£o: hÃ­brido
+* **CêÂ³digo = mais fiel numericamente**
+* Melhor soluêÂ§êÂ£o: hêÂ­brido
 
 ---
 
-## âš ï¸ LimitaÃ§Ãµes
+## ê¢Å¡Â ê¯Â¸Â LimitaêÂ§êÂµes
 
-* SaÃ­da Ã© raster (nÃ£o vetorial)
+* SaêÂ­da êÂ© raster (nêÂ£o vetorial)
 * Pequenos erros de conectividade ainda acontecem
-* Trade-off entre padronizaÃ§Ã£o estÃ©tica e diversidade
-* AvaliaÃ§Ã£o automÃ¡tica ainda tem desafios
+* Trade-off entre padronizaêÂ§êÂ£o estêÂ©tica e diversidade
+* AvaliaêÂ§êÂ£o automêÂ¡tica ainda tem desafios
 
 ---
 
-# ðŸ§  2. Banana Squad (ImplementaÃ§Ã£o PrÃ¡tica no Claude Code)
+# ê°Å¸Â§Â  2. Banana Squad (ImplementaêÂ§êÂ£o PrêÂ¡tica no Claude Code)
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-Ã‰ a versÃ£o prÃ¡tica inspirada no PaperBanana.
+êâ° a versêÂ£o prêÂ¡tica inspirada no PaperBanana.
 
-## ðŸ”„ Pipeline
+## ê°Å¸ââ Pipeline
 
-```UsuÃ¡rio
-â†“
-Perguntas obrigatÃ³rias
-â†“
+```UsuêÂ¡rio
+ê¢â â
+Perguntas obrigatêÂ³rias
+ê¢â â
 Research Agent
-â†“
+ê¢â â
 Prompt Architect
-â†“
+ê¢â â
 Generator (Gemini 3 Pro)
-â†“
+ê¢â â
 Critic
-â†“
-5 variaÃ§Ãµes finais```
+ê¢â â
+5 variaêÂ§êÂµes finais```
 
 ---
 
-## ðŸ“Œ Regras CrÃ­ticas
+## ê°Å¸âÅ Regras CrêÂ­ticas
 
-### 1ï¸âƒ£ Sempre perguntar antes de gerar
+### 1ê¯Â¸Âê¢ÆÂ£ Sempre perguntar antes de gerar
 
 * Tema
 * Estilo
 * Aspect ratio
-* ResoluÃ§Ã£o
+* ResoluêÂ§êÂ£o
 * Texto na imagem
-* ReferÃªncia especÃ­fica
+* ReferêÂªncia especêÂ­fica
 * Cores
 * Uso final
 
 ---
 
-### 2ï¸âƒ£ Sempre gerar 5 variaÃ§Ãµes
+### 2ê¯Â¸Âê¢ÆÂ£ Sempre gerar 5 variaêÂ§êÂµes
 
 1. Faithful
 2. Enhanced
@@ -675,7 +675,7 @@ Nunca gerar apenas uma.
 
 ---
 
-### 3ï¸âƒ£ Prompts narrativos (nÃ£o lista de palavras)
+### 3ê¯Â¸Âê¢ÆÂ£ Prompts narrativos (nêÂ£o lista de palavras)
 
 Ruim:
 
@@ -687,40 +687,40 @@ Bom:
 
 ---
 
-### 4ï¸âƒ£ Modelo padrÃ£o
+### 4ê¯Â¸Âê¢ÆÂ£ Modelo padrêÂ£o
 
 `gemini-3-pro-image-preview`
 
-* ResoluÃ§Ã£o padrÃ£o: `"2K"`
-* Aspect ratio padrÃ£o: `"16:9"`
+* ResoluêÂ§êÂ£o padrêÂ£o: `"2K"`
+* Aspect ratio padrêÂ£o: `"16:9"`
 
 ---
 
-# ðŸŽ¨ 3. Gemini 3 Pro Image API (Nano Banana Pro)
+# ê°Å¸Å½Â¨ 3. Gemini 3 Pro Image API (Nano Banana Pro)
 
-ðŸ“„ Fonte: 
+ê°Å¸ââ Fonte: 
 
-## ðŸ”¥ Modelos
+## ê°Å¸âÂ¥ Modelos
 
 | Modelo                     | Uso                   |
 | -------------------------- | --------------------- |
-| gemini-2.5-flash-image     | RÃ¡pido                |
-| gemini-3-pro-image-preview | Profissional (atÃ© 4K) |
+| gemini-2.5-flash-image     | RêÂ¡pido                |
+| gemini-3-pro-image-preview | Profissional (atêÂ© 4K) |
 
 ---
 
-## âš™ï¸ Recursos
+## ê¢Å¡â¢ê¯Â¸Â Recursos
 
-* AtÃ© 14 imagens de referÃªncia
-* GeraÃ§Ã£o e ediÃ§Ã£o
+* AtêÂ© 14 imagens de referêÂªncia
+* GeraêÂ§êÂ£o e ediêÂ§êÂ£o
 * Multi-turn chat
 * Google Search grounding
-* ResoluÃ§Ã£o atÃ© 4K
+* ResoluêÂ§êÂ£o atêÂ© 4K
 * Aspect ratios variados
 
 ---
 
-## ðŸ“ ResoluÃ§Ãµes
+## ê°Å¸âÂ ResoluêÂ§êÂµes
 
 | Tamanho | Pixels aproximados |
 | ------- | ------------------ |
@@ -728,77 +728,77 @@ Bom:
 | 2K      | ~2048px            |
 | 4K      | ~4096px            |
 
-âš ï¸ Deve usar `"2K"` com K maiÃºsculo.
+ê¢Å¡Â ê¯Â¸Â Deve usar `"2K"` com K maiêÂºsculo.
 
 ---
 
-## ðŸ§  Melhor PrÃ¡tica de Prompt
+## ê°Å¸Â§Â  Melhor PrêÂ¡tica de Prompt
 
-* Ser especÃ­fico
-* Usar termos fotogrÃ¡ficos
-* Controlar iluminaÃ§Ã£o
+* Ser especêÂ­fico
+* Usar termos fotogrêÂ¡ficos
+* Controlar iluminaêÂ§êÂ£o
 * Descrever textura
-* Controlar Ã¢ngulo de cÃ¢mera
+* Controlar êÂ¢ngulo de cêÂ¢mera
 * Iterar conversacionalmente
 
 ---
 
-# ðŸŽ¨ 4. Guia EstÃ©tico NeurIPS 2025
+# ê°Å¸Å½Â¨ 4. Guia EstêÂ©tico NeurIPS 2025
 
-O Paper extraiu padrÃµes visuais dominantes:
+O Paper extraiu padrêÂµes visuais dominantes:
 
 ### Diagramas
 
-* PastÃ©is suaves
+* PastêÂ©is suaves
 * Containers arredondados
 * Layout modular
-* Serif para variÃ¡veis matemÃ¡ticas
+* Serif para variêÂ¡veis matemêÂ¡ticas
 * Sans-serif para labels
-* Nada de estilo â€œPowerPoint defaultâ€
+* Nada de estilo ê¢â¬ÅPowerPoint defaultê¢â¬Â
 
-### GrÃ¡ficos
+### GrêÂ¡ficos
 
 * Fundo branco
 * Linhas tracejadas leves
 * Paletas Viridis/Magma (sem Rainbow/Jet)
-* Marcadores geomÃ©tricos em line charts
-* Heatmaps com cÃ©lulas quadradas
+* Marcadores geomêÂ©tricos em line charts
+* Heatmaps com cêÂ©lulas quadradas
 * Legendas internas
 
 ---
 
-# ðŸ† ConclusÃ£o Geral
+# ê°Å¸Ââ  ConclusêÂ£o Geral
 
 O sistema combina:
 
-* ðŸ” RecuperaÃ§Ã£o de referÃªncias
-* ðŸ§ 
+* ê°Å¸âÂ RecuperaêÂ§êÂ£o de referêÂªncias
+* ê°Å¸Â§Â 
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
-estruturado de crÃ­tica
+estruturado de crêÂ­tica
 
-Ã‰ possÃ­vel criar **grÃ¡ficos e imagens profissionais com um Ãºnico prompt**, usando uma arquitetura inteligente de agentes.
-
----
-
-**ARCKHÉ** Â· 2026-02-15
-
-## ðŸŽ¯ Ideia Principal
-
-Combinar **Claude Code Agent Teams** com **Nano Banana (Gemini 3 Pro API)** usando o framework do paper **â€œPaper Bananaâ€** para gerar **ilustraÃ§Ãµes e grÃ¡ficos profissionais com um Ãºnico prompt**, sem precisar de Photoshop ou habilidades de design.
-
-A chave Ã© usar um **time de agentes especializados** que trabalham juntos em um ciclo com **crÃ­tica e iteraÃ§Ã£o**.
+êâ° possêÂ­vel criar **grêÂ¡ficos e imagens profissionais com um êÂºnico prompt**, usando uma arquitetura inteligente de agentes.
 
 ---
 
-# ðŸ“˜ O que Ã© o â€œPaper Bananaâ€?
+**ARCKHê** êÂ· 2026-02-15
 
-Ã‰ um paper do Google que propÃµe tratar geraÃ§Ã£o de imagens como uma **agÃªncia de design com especialistas**, em vez de um Ãºnico modelo tentando fazer tudo.
+## ê°Å¸Å½Â¯ Ideia Principal
 
-## ðŸ”Ž Problema identificado
+Combinar **Claude Code Agent Teams** com **Nano Banana (Gemini 3 Pro API)** usando o framework do paper **ê¢â¬ÅPaper Bananaê¢â¬Â** para gerar **ilustraêÂ§êÂµes e grêÂ¡ficos profissionais com um êÂºnico prompt**, sem precisar de Photoshop ou habilidades de design.
+
+A chave êÂ© usar um **time de agentes especializados** que trabalham juntos em um ciclo com **crêÂ­tica e iteraêÂ§êÂ£o**.
+
+---
+
+# ê°Å¸âË O que êÂ© o ê¢â¬ÅPaper Bananaê¢â¬Â?
+
+êâ° um paper do Google que propêÂµe tratar geraêÂ§êÂ£o de imagens como uma **agêÂªncia de design com especialistas**, em vez de um êÂºnico modelo tentando fazer tudo.
+
+## ê°Å¸âÅ½ Problema identificado
 
 Modelos de IA conseguiam:
 
@@ -806,113 +806,113 @@ Modelos de IA conseguiam:
 * Rodar experimentos
 * Revisar literatura
 
-Mas **nÃ£o conseguiam gerar diagramas cientÃ­ficos com precisÃ£o consistente**.
+Mas **nêÂ£o conseguiam gerar diagramas cientêÂ­ficos com precisêÂ£o consistente**.
 
-## ðŸ’¡ SoluÃ§Ã£o proposta
+## ê°Å¸âÂ¡ SoluêÂ§êÂ£o proposta
 
-Criar um **framework agentic com papÃ©is especializados**:
+Criar um **framework agentic com papêÂ©is especializados**:
 
 1. **Retriever (Pesquisador)**
-   Busca imagens de referÃªncia.
+   Busca imagens de referêÂªncia.
 
 2. **Planner (Planejador)**
-   Converte conceitos em descriÃ§Ãµes visuais detalhadas.
+   Converte conceitos em descriêÂ§êÂµes visuais detalhadas.
 
 3. **Stylist (Estilista)**
-   Aplica diretrizes estÃ©ticas.
+   Aplica diretrizes estêÂ©ticas.
 
 4. **Visualizer (Gerador)**
-   Cria a imagem em mÃºltiplas tentativas.
+   Cria a imagem em mêÂºltiplas tentativas.
 
-5. **Critic (CrÃ­tico)**
+5. **Critic (CrêÂ­tico)**
    Avalia e gera feedback iterativo.
 
 ---
 
-## ðŸ” O Segredo: Loop de CrÃ­tica
+## ê°Å¸âÂ O Segredo: Loop de CrêÂ­tica
 
 O grande insight do paper:
 
-* Sem crÃ­tica â†’ ~45% de precisÃ£o
-* Com 1 a 3 rodadas de crÃ­tica â†’ +10% de melhoria
+* Sem crêÂ­tica ê¢â â ~45% de precisêÂ£o
+* Com 1 a 3 rodadas de crêÂ­tica ê¢â â +10% de melhoria
 
-A crÃ­tica melhora:
+A crêÂ­tica melhora:
 
 * Fidelidade
 * Clareza
-* EstÃ©tica
+* EstêÂ©tica
 * Polimento visual
 
-ðŸ‘‰ **ConclusÃ£o:** O agente crÃ­tico Ã© a arma secreta.
+ê°Å¸ââ° **ConclusêÂ£o:** O agente crêÂ­tico êÂ© a arma secreta.
 
 ---
 
-# ðŸŒ ImplementaÃ§Ã£o: â€œBanana Squadâ€
+# ê°Å¸ÂÅ ImplementaêÂ§êÂ£o: ê¢â¬ÅBanana Squadê¢â¬Â
 
-O autor cria sua prÃ³pria equipe de agentes dentro do Claude Code.
+O autor cria sua prêÂ³pria equipe de agentes dentro do Claude Code.
 
-## ðŸ‘‘ 1. Lead (Orquestrador)
+## ê°Å¸ââ 1. Lead (Orquestrador)
 
-* NÃ£o executa tarefas
-* Faz perguntas de clarificaÃ§Ã£o
+* NêÂ£o executa tarefas
+* Faz perguntas de clarificaêÂ§êÂ£o
 * Direciona trabalho aos agentes
 * Apresenta resultados ranqueados
 
 ---
 
-## ðŸ”¬ 2. Research Agent
+## ê°Å¸âÂ¬ 2. Research Agent
 
-Analisa imagens de referÃªncia e extrai:
+Analisa imagens de referêÂªncia e extrai:
 
 * Estilo
 * Cores
-* ComposiÃ§Ã£o
+* ComposiêÂ§êÂ£o
 * Layout
 * Branding
 * Estrutura visual
 
-TambÃ©m lÃª:
+TambêÂ©m lêÂª:
 
 * Guia da API Gemini
-* DocumentaÃ§Ã£o tÃ©cnica
+* DocumentaêÂ§êÂ£o têÂ©cnica
 
 ---
 
-## ðŸ— 3. Prompt Architect
+## ê°Å¸Ââ 3. Prompt Architect
 
-Cria **5 prompts narrativos detalhados** (nÃ£o lista de palavras-chave).
+Cria **5 prompts narrativos detalhados** (nêÂ£o lista de palavras-chave).
 
 Cada prompt inclui:
 
 * Sujeito
 * Ambiente
-* IluminaÃ§Ã£o
-* Ã‚ngulo de cÃ¢mera
+* IluminaêÂ§êÂ£o
+* êângulo de cêÂ¢mera
 * Mood
 * Texturas
 * Cores
-* ComposiÃ§Ã£o
+* ComposiêÂ§êÂ£o
 
 Objetivo: manter estilo, variar narrativa.
 
 ---
 
-## ðŸŽ¨ 4. Generator Agent
+## ê°Å¸Å½Â¨ 4. Generator Agent
 
 * Usa Gemini 3 Pro via Nano Banana API
 * Gera 5 imagens
-* Salva na pasta â€œoutputsâ€
+* Salva na pasta ê¢â¬Åoutputsê¢â¬Â
 
 ---
 
-## ðŸ§  5. Critic Agent
+## ê°Å¸Â§Â  5. Critic Agent
 
 Avalia em 4 KPIs:
 
-1. **Faithfulness** â†’ Fidelidade ao pedido
-2. **Conciseness** â†’ Sem poluiÃ§Ã£o visual
-3. **Readability** â†’ Clareza e legibilidade
-4. **Beauty** â†’ Qualidade estÃ©tica profissional
+1. **Faithfulness** ê¢â â Fidelidade ao pedido
+2. **Conciseness** ê¢â â Sem poluiêÂ§êÂ£o visual
+3. **Readability** ê¢â â Clareza e legibilidade
+4. **Beauty** ê¢â â Qualidade estêÂ©tica profissional
 
 Depois:
 
@@ -921,45 +921,45 @@ Depois:
 
 ---
 
-# ðŸ”„ Fluxo de Trabalho
+# ê°Å¸ââ Fluxo de Trabalho
 
 Lead
-â†’ Researcher
-â†’ Prompt Architect
-â†’ Generator
-â†” Critic (loop atÃ© satisfatÃ³rio)
+ê¢â â Researcher
+ê¢â â Prompt Architect
+ê¢â â Generator
+ê¢â â Critic (loop atêÂ© satisfatêÂ³rio)
 
 ---
 
-# ðŸŒ Exemplos PrÃ¡ticos
+# ê°Å¸ÅÂ Exemplos PrêÂ¡ticos
 
 O sistema foi usado para:
 
-* Recriar grÃ¡ficos estilo Visual Capitalist
+* Recriar grêÂ¡ficos estilo Visual Capitalist
 * Aplicar o mesmo design a novos temas
-* Criar infogrÃ¡ficos sobre:
+* Criar infogrêÂ¡ficos sobre:
 
   * Consumo global per capita
-  * Investimento em IA atÃ© 2026
-  * EstatÃ­sticas futuras (com pesquisa via web)
+  * Investimento em IA atêÂ© 2026
+  * EstatêÂ­sticas futuras (com pesquisa via web)
 
-Tudo com mÃ­nima intervenÃ§Ã£o manual.
+Tudo com mêÂ­nima intervenêÂ§êÂ£o manual.
 
 ---
 
-# ðŸ§© Estrutura do Projeto
+# ê°Å¸Â§Â© Estrutura do Projeto
 
-Arquivos incluÃ­dos:
+Arquivos incluêÂ­dos:
 
 * Prompt para spawn da equipe
 * Claude.md (contexto do projeto)
 * Guia da API Gemini
-* Pasta de imagens referÃªncia (organizadas por estilo, composiÃ§Ã£o etc.)
-* Pasta â€œoutputsâ€ com todas as variaÃ§Ãµes geradas
+* Pasta de imagens referêÂªncia (organizadas por estilo, composiêÂ§êÂ£o etc.)
+* Pasta ê¢â¬Åoutputsê¢â¬Â com todas as variaêÂ§êÂµes geradas
 
 ---
 
-# âš™ï¸ AutomaÃ§Ã£o com Skill / Slash Command
+# ê¢Å¡â¢ê¯Â¸Â AutomaêÂ§êÂ£o com Skill / Slash Command
 
 Se for repetir o processo:
 
@@ -970,30 +970,30 @@ Se for repetir o processo:
   * Cria time
   * Executa pipeline
   * Apresenta ranking
-  * Faz shutdown automÃ¡tico
+  * Faz shutdown automêÂ¡tico
 
-âš ï¸ Importante:
-Encerrar agentes apÃ³s uso para evitar gasto excessivo de tokens.
+ê¢Å¡Â ê¯Â¸Â Importante:
+Encerrar agentes apêÂ³s uso para evitar gasto excessivo de tokens.
 
 ---
 
-# ðŸ”¥ Principais Insights 
+# ê°Å¸âÂ¥ Principais Insights 
 
-âœ”ï¸ GeraÃ§Ã£o de imagens melhora muito com arquitetura multiagente
-âœ”ï¸ CrÃ­tica iterativa Ã© mais importante que fine-tuning
-âœ”ï¸ Mostrar bons exemplos Ã© melhor que treinar do zero
-âœ”ï¸ Estrutura > Prompt isolado
-âœ”ï¸ Sistema pode ser aplicado a:
+ê¢Åâê¯Â¸Â GeraêÂ§êÂ£o de imagens melhora muito com arquitetura multiagente
+ê¢Åâê¯Â¸Â CrêÂ­tica iterativa êÂ© mais importante que fine-tuning
+ê¢Åâê¯Â¸Â Mostrar bons exemplos êÂ© melhor que treinar do zero
+ê¢Åâê¯Â¸Â Estrutura > Prompt isolado
+ê¢Åâê¯Â¸Â Sistema pode ser aplicado a:
 
 * Thumbnails
 * Diagramas
-* InfogrÃ¡ficos
-* IlustraÃ§Ãµes tÃ©cnicas
+* InfogrêÂ¡ficos
+* IlustraêÂ§êÂµes têÂ©cnicas
 * Design automatizado
 
 ---
 
-# ðŸš€ ConclusÃ£o
+# ê°Å¸Å¡â¬ ConclusêÂ£o
 
 Combinando:
 
@@ -1004,12 +1004,12 @@ Combinando:
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
 **Claude Code Agent Teams** +**Nano Banana**
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKHê** êÂ· 2026-02-15
 
 https://chatgpt.com/c/698e349c-19e0-832c-b895-e44deeae9f3f

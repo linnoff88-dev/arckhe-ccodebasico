@@ -1,48 +1,48 @@
 # /buddy e os Tamagochis
 
-> TÃ³pico 4478 Â· 2 mensagens Ãºteis de 13 totais
+> TêÂ³pico 4478 êÂ· 2 mensagens êÂºteis de 13 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-04-02
+**ARCKHê** êÂ· 2026-04-02
 
-## ðŸš€ Como tirar proveito do `/buddy`
+## ê°Å¸Å¡â¬ Como tirar proveito do `/buddy`
 
-Pense nele como um **modo â€œtrabalhar juntoâ€**, nÃ£o sÃ³ â€œexecutarâ€.
+Pense nele como um **modo ê¢â¬Åtrabalhar juntoê¢â¬Â**, nêÂ£o sêÂ³ ê¢â¬Åexecutarê¢â¬Â.
 
 ### 1. Use como pair programming de verdade
 
-Em vez de dar comandos secos, faÃ§a coisas como:
+Em vez de dar comandos secos, faêÂ§a coisas como:
 
-* â€œbuddy, vamos refatorar esse cÃ³digo?â€
-* â€œbuddy, qual a melhor forma de estruturar isso?â€
-* â€œbuddy, explica antes de mudarâ€
+* ê¢â¬Åbuddy, vamos refatorar esse cêÂ³digo?ê¢â¬Â
+* ê¢â¬Åbuddy, qual a melhor forma de estruturar isso?ê¢â¬Â
+* ê¢â¬Åbuddy, explica antes de mudarê¢â¬Â
 
-ðŸ‘‰ Isso forÃ§a o Claude a:
+ê°Å¸ââ° Isso forêÂ§a o Claude a:
 
-* Raciocinar com vocÃª
-* NÃ£o sair executando direto
+* Raciocinar com vocêÂª
+* NêÂ£o sair executando direto
 * Te ensinar no processo
 
 ---
 
-### 2. PeÃ§a planos antes de executar
+### 2. PeêÂ§a planos antes de executar
 
 Exemplo:
 
-* â€œbuddy, me mostra o plano antes de rodarâ€
-* â€œbuddy, quais sÃ£o os riscos disso?â€
+* ê¢â¬Åbuddy, me mostra o plano antes de rodarê¢â¬Â
+* ê¢â¬Åbuddy, quais sêÂ£o os riscos disso?ê¢â¬Â
 
-ðŸ‘‰ Isso evita cagadas (principalmente com arquivos e git)
+ê°Å¸ââ° Isso evita cagadas (principalmente com arquivos e git)
 
 ---
 
 ### 3. Use para debugging guiado
 
-* â€œbuddy, vamos debuggar isso juntosâ€
-* â€œbuddy, o que vocÃª acha que estÃ¡ errado?â€
+* ê¢â¬Åbuddy, vamos debuggar isso juntosê¢â¬Â
+* ê¢â¬Åbuddy, o que vocêÂª acha que estêÂ¡ errado?ê¢â¬Â
 
-ðŸ‘‰ Ele comeÃ§a a investigar contigo, nÃ£o sÃ³ dar resposta final
+ê°Å¸ââ° Ele comeêÂ§a a investigar contigo, nêÂ£o sêÂ³ dar resposta final
 
 ---
 
@@ -50,39 +50,39 @@ Exemplo:
 
 Funciona muito bem para:
 
-* RefatoraÃ§Ã£o grande
+* RefatoraêÂ§êÂ£o grande
 * Arquitetura de projeto
-* MigraÃ§Ã£o (ex: JS â†’ TS)
+* MigraêÂ§êÂ£o (ex: JS ê¢â â TS)
 * Setup de ambiente
 
 ---
 
-## ðŸ§¸ Sobre â€œtamagotchisâ€ no Claude Code
+## ê°Å¸Â§Â¸ Sobre ê¢â¬Åtamagotchisê¢â¬Â no Claude Code
 
-Esse termo nÃ£o Ã© oficial da Anthropic â€” normalmente a galera usa isso pra se referir a:
+Esse termo nêÂ£o êÂ© oficial da Anthropic ê¢â¬â normalmente a galera usa isso pra se referir a:
 
-ðŸ‘‰ **personas / modos de comportamento do agente**
+ê°Å¸ââ° **personas / modos de comportamento do agente**
 
 No caso do Claude Code, isso inclui:
 
 * `/buddy` (colaborativo)
-* modo padrÃ£o (mais executor)
-* possivelmente outros modos dependendo da versÃ£o/CLI
+* modo padrêÂ£o (mais executor)
+* possivelmente outros modos dependendo da versêÂ£o/CLI
 
 ---
 
-## ðŸ”„ Como â€œmudar os tamagotchisâ€
+## ê°Å¸ââ Como ê¢â¬Åmudar os tamagotchisê¢â¬Â
 
-Depende da versÃ£o do Claude Code, mas geralmente:
+Depende da versêÂ£o do Claude Code, mas geralmente:
 
-### âœ”ï¸ VocÃª troca via comandos
+### ê¢Åâê¯Â¸Â VocêÂª troca via comandos
 
 Exemplo:
 
-* `/buddy` â†’ ativa modo colaborativo
-* sair dele â†’ volta ao modo normal
+* `/buddy` ê¢â â ativa modo colaborativo
+* sair dele ê¢â â volta ao modo normal
 
-Em algumas versÃµes:
+Em algumas versêÂµes:
 
 * `/mode`
 * `/persona`
@@ -90,100 +90,100 @@ Em algumas versÃµes:
 
 ---
 
-## ðŸ§© Como acessar â€œoutrosâ€
+## ê°Å¸Â§Â© Como acessar ê¢â¬Åoutrosê¢â¬Â
 
-Hoje, oficialmente, o principal Ã©:
+Hoje, oficialmente, o principal êÂ©:
 
 * `/buddy`
 
-Outros â€œmodosâ€ podem aparecer como:
+Outros ê¢â¬Åmodosê¢â¬Â podem aparecer como:
 
 * flags na CLI
-* configuraÃ§Ãµes no config
-* atualizaÃ§Ãµes do cc
+* configuraêÂ§êÂµes no config
+* atualizaêÂ§êÂµes do cc
 
-ðŸ‘‰ NÃ£o existe ainda (oficialmente) um sistema tipo â€œescolher personagemâ€ completo
+ê°Å¸ââ° NêÂ£o existe ainda (oficialmente) um sistema tipo ê¢â¬Åescolher personagemê¢â¬Â completo
 
 ---
 
-## âš ï¸ Dica importante
+## ê¢Å¡Â ê¯Â¸Â Dica importante
 
-Se vocÃª quer â€œsimular outros tamagotchisâ€, dÃ¡ pra fazer assim:
+Se vocêÂª quer ê¢â¬Åsimular outros tamagotchisê¢â¬Â, dêÂ¡ pra fazer assim:
 
 Exemplo:
 
-* â€œbuddy, aja como um arquiteto sÃªniorâ€
-* â€œbuddy, seja crÃ­tico e questione tudoâ€
-* â€œbuddy, sÃ³ sugira, nÃ£o execute nadaâ€
+* ê¢â¬Åbuddy, aja como um arquiteto sêÂªniorê¢â¬Â
+* ê¢â¬Åbuddy, seja crêÂ­tico e questione tudoê¢â¬Â
+* ê¢â¬Åbuddy, sêÂ³ sugira, nêÂ£o execute nadaê¢â¬Â
 
-ðŸ‘‰ Isso muda MUITO o comportamento
+ê°Å¸ââ° Isso muda MUITO o comportamento
 
 ---
 
-## âš¡ ResumÃ£o
+## ê¢Å¡Â¡ ResumêÂ£o
 
 * `/buddy` = modo colaborativo (pair programming)
 * Melhor uso = pedir plano, discutir, iterar
-* â€œTamagotchisâ€ = basicamente modos/personas
+* ê¢â¬ÅTamagotchisê¢â¬Â = basicamente modos/personas
 * Troca = via comandos tipo `/buddy` ou reset
-* DÃ¡ pra customizar comportamento via prompt
+* DêÂ¡ pra customizar comportamento via prompt
 
 ---
 
-**ARCKHÉ** Â· 2026-04-02
+**ARCKHê** êÂ· 2026-04-02
 
-O `/buddy` no **Claude Code (cc)** da Anthropic Ã© basicamente um **modo de colaboraÃ§Ã£o assistida** â€” como se vocÃª tivesse um â€œpar-programadorâ€ ativo dentro do terminal.
+O `/buddy` no **Claude Code (cc)** da Anthropic êÂ© basicamente um **modo de colaboraêÂ§êÂ£o assistida** ê¢â¬â como se vocêÂª tivesse um ê¢â¬Åpar-programadorê¢â¬Â ativo dentro do terminal.
 
-### ðŸ’¡ PropÃ³sito principal
+### ê°Å¸âÂ¡ PropêÂ³sito principal
 
 O `/buddy` serve para:
 
-* **Guiar vocÃª passo a passo** em tarefas de cÃ³digo
-* **Explicar decisÃµes enquanto trabalha**
+* **Guiar vocêÂª passo a passo** em tarefas de cêÂ³digo
+* **Explicar decisêÂµes enquanto trabalha**
 * **Sugerir melhorias em tempo real**
 * **Ajudar a depurar (debug) de forma interativa**
 
 ---
 
-### ðŸ§  Como ele funciona na prÃ¡tica
+### ê°Å¸Â§Â  Como ele funciona na prêÂ¡tica
 
-Quando vocÃª ativa o `/buddy`, o Claude deixa de ser sÃ³ reativo e passa a agir mais como:
+Quando vocêÂª ativa o `/buddy`, o Claude deixa de ser sêÂ³ reativo e passa a agir mais como:
 
-> â€œum colega de equipe que pensa junto com vocÃªâ€
+> ê¢â¬Åum colega de equipe que pensa junto com vocêÂªê¢â¬Â
 
 Ele pode:
 
 * Fazer perguntas antes de executar algo
-* Explicar o que vai fazer e por quÃª
-* Propor alternativas (â€œquer fazer assim ou assado?â€)
+* Explicar o que vai fazer e por quêÂª
+* Propor alternativas (ê¢â¬Åquer fazer assim ou assado?ê¢â¬Â)
 * Ajudar a evitar erros antes de rodar comandos perigosos
 
 ---
 
-### ðŸ†š DiferenÃ§a para o modo normal
+### ê°Å¸â Å¡ DiferenêÂ§a para o modo normal
 
-* **Modo normal:** vocÃª pede â†’ ele executa/responde
-* **/buddy****:** ele colabora â†’ discute â†’ sugere â†’ executa com vocÃª
+* **Modo normal:** vocêÂª pede ê¢â â ele executa/responde
+* **/buddy****:** ele colabora ê¢â â discute ê¢â â sugere ê¢â â executa com vocêÂª
 
-Ã‰ mais **interativo e pedagÃ³gico**, menos â€œautomÃ¡ticoâ€.
+êâ° mais **interativo e pedagêÂ³gico**, menos ê¢â¬ÅautomêÂ¡ticoê¢â¬Â.
 
 ---
 
-### ðŸ§‘â€ðŸ’» Quando usar
+### ê°Å¸Â§âê¢â¬Âê°Å¸âÂ» Quando usar
 
 Use `/buddy` quando:
 
-* EstÃ¡ aprendendo algo novo
-* Quer entender melhor o cÃ³digo (nÃ£o sÃ³ gerar)
-* EstÃ¡ fazendo refatoraÃ§Ã£o ou arquitetura
-* Quer mais seguranÃ§a antes de rodar comandos
+* EstêÂ¡ aprendendo algo novo
+* Quer entender melhor o cêÂ³digo (nêÂ£o sêÂ³ gerar)
+* EstêÂ¡ fazendo refatoraêÂ§êÂ£o ou arquitetura
+* Quer mais seguranêÂ§a antes de rodar comandos
 
 Evite se:
 
-* SÃ³ quer executar algo rÃ¡pido e direto
+* SêÂ³ quer executar algo rêÂ¡pido e direto
 
 ---
 
-### âš¡ Resumindo
+### ê¢Å¡Â¡ Resumindo
 
-O `/buddy` transforma o Claude Code em um **pair programmer ativo**, focado em **colaboraÃ§Ã£o, explicaÃ§Ã£o e decisÃµes conscientes**, em vez de sÃ³ execuÃ§Ã£o.
+O `/buddy` transforma o Claude Code em um **pair programmer ativo**, focado em **colaboraêÂ§êÂ£o, explicaêÂ§êÂ£o e decisêÂµes conscientes**, em vez de sêÂ³ execuêÂ§êÂ£o.

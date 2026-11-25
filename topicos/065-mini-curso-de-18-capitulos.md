@@ -1,79 +1,79 @@
 # Mini Curso de 18 Capitulos
 
-> TÃ³pico 65 Â· 5 mensagens Ãºteis de 14 totais
+> TêÂ³pico 65 êÂ· 5 mensagens êÂºteis de 14 totais
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
-**ðŸ“– COMO USAR:
+**ê°Å¸ââ COMO USAR:
 **
-Comece pelo **README.md** para visÃ£o geral
-Siga os capÃ­tulos sequencialmente ou vÃ¡ direto ao seu interesse
-Cada capÃ­tulo Ã© independente para consultas rÃ¡pidas
-Use os exemplos de cÃ³digo como base para seus projetos
-Este minicurso transforma qualquer pessoa em um especialista em Claude Code, desde conceitos bÃ¡sicos atÃ© implementaÃ§Ãµes avanÃ§adas que geram ROI real!
+Comece pelo **README.md** para visêÂ£o geral
+Siga os capêÂ­tulos sequencialmente ou vêÂ¡ direto ao seu interesse
+Cada capêÂ­tulo êÂ© independente para consultas rêÂ¡pidas
+Use os exemplos de cêÂ³digo como base para seus projetos
+Este minicurso transforma qualquer pessoa em um especialista em Claude Code, desde conceitos bêÂ¡sicos atêÂ© implementaêÂ§êÂµes avanêÂ§adas que geram ROI real!
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
-**ðŸ“Š ESTATÃSTICAS IMPRESSIONANTES:
+**ê°Å¸âÅ  ESTATêÂSTICAS IMPRESSIONANTES:
 **
-âœ… **20 arquivos** criados (18 capÃ­tulos + README + estrutura)
-âœ… **35.669 palavras** de conteÃºdo denso e Ãºtil
-âœ… **8.331 linhas** de material didÃ¡tico
-âœ… **336KB** de conhecimento estruturado
+ê¢Åâ¦ **20 arquivos** criados (18 capêÂ­tulos + README + estrutura)
+ê¢Åâ¦ **35.669 palavras** de conteêÂºdo denso e êÂºtil
+ê¢Åâ¦ **8.331 linhas** de material didêÂ¡tico
+ê¢Åâ¦ **336KB** de conhecimento estruturado
 
-**ðŸŽ¯ CARACTERÃSTICAS DO MINICURSO:**
-**Altamente exemplificado** com cÃ³digos prÃ¡ticos
-**FÃ¡cil de aprender** com progressÃ£o didÃ¡tica
-**Cobertura completa** de todas as informaÃ§Ãµes do vÃ­deo
-**ConteÃºdo denso mas Ãºtil** em cada capÃ­tulo
-**Claro, direto e didÃ¡tico** com explicaÃ§Ãµes detalhadas
+**ê°Å¸Å½Â¯ CARACTERêÂSTICAS DO MINICURSO:**
+**Altamente exemplificado** com cêÂ³digos prêÂ¡ticos
+**FêÂ¡cil de aprender** com progressêÂ£o didêÂ¡tica
+**Cobertura completa** de todas as informaêÂ§êÂµes do vêÂ­deo
+**ConteêÂºdo denso mas êÂºtil** em cada capêÂ­tulo
+**Claro, direto e didêÂ¡tico** com explicaêÂ§êÂµes detalhadas
 
-**ðŸ“š ESTRUTURA COMPLETA (18 CAPÃTULOS):
+**ê°Å¸âÅ¡ ESTRUTURA COMPLETA (18 CAPêÂTULOS):
 **
 **PARTE I - FUNDAMENTOS:**
-IntroduÃ§Ã£o e Objetivos
-O que Ã© o Claude Code
-Por que Claude Code Ã© Diferente
+IntroduêÂ§êÂ£o e Objetivos
+O que êÂ© o Claude Code
+Por que Claude Code êÂ© Diferente
 
 **PARTE II - PRIMEIROS PASSOS:**
-4. InstalaÃ§Ã£o e ConfiguraÃ§Ã£o Inicial
+4. InstalaêÂ§êÂ£o e ConfiguraêÂ§êÂ£o Inicial
 5. Primeiro Contato no Terminal
-6. CriaÃ§Ã£o do Primeiro Projeto
+6. CriaêÂ§êÂ£o do Primeiro Projeto
 
-**PARTE III - RECURSOS AVANÃ‡ADOS:**
-7. Planejamento AvanÃ§ado (PRDs)
+**PARTE III - RECURSOS AVANêâ¡ADOS:**
+7. Planejamento AvanêÂ§ado (PRDs)
 8. Agentes e Subagentes
 9. Servidores MCP
-10. Comandos e Modos AvanÃ§ados
+10. Comandos e Modos AvanêÂ§ados
 
-**PARTE IV - ORGANIZAÃ‡ÃƒO:**
-11. OrganizaÃ§Ã£o Modular
-12. Exemplos de AplicaÃ§Ãµes Reais
+**PARTE IV - ORGANIZAêâ¡êÆO:**
+11. OrganizaêÂ§êÂ£o Modular
+12. Exemplos de AplicaêÂ§êÂµes Reais
 
-**PARTE V - INTEGRAÃ‡ÃƒO:**
-13. IntegraÃ§Ãµes e Alternativas
-14. GestÃ£o de Custos e EficiÃªncia
-15. PersonalizaÃ§Ã£o e Hooks
+**PARTE V - INTEGRAêâ¡êÆO:**
+13. IntegraêÂ§êÂµes e Alternativas
+14. GestêÂ£o de Custos e EficiêÂªncia
+15. PersonalizaêÂ§êÂ£o e Hooks
 
-**PARTE VI - AVANÃ‡ADO:**
-16. SeguranÃ§a e Boas PrÃ¡ticas
-17. Casos de Uso AvanÃ§ados
-18. Futuro e TendÃªncias
+**PARTE VI - AVANêâ¡ADO:**
+16. SeguranêÂ§a e Boas PrêÂ¡ticas
+17. Casos de Uso AvanêÂ§ados
+18. Futuro e TendêÂªncias
 
-**ðŸ”¥ DIFERENCIAIS ÃšNICOS:**
-Cada capÃ­tulo Ã© um arquivo individual (fÃ¡cil para melhorias futuras)
-Exemplos prÃ¡ticos reais que substituem SaaS caros
-CÃ³digos funcionais e implementaÃ§Ãµes completas
-EstratÃ©gias de otimizaÃ§Ã£o de custos e ROI
-PreparaÃ§Ã£o para o futuro da IA
+**ê°Å¸âÂ¥ DIFERENCIAIS êÅ¡NICOS:**
+Cada capêÂ­tulo êÂ© um arquivo individual (fêÂ¡cil para melhorias futuras)
+Exemplos prêÂ¡ticos reais que substituem SaaS caros
+CêÂ³digos funcionais e implementaêÂ§êÂµes completas
+EstratêÂ©gias de otimizaêÂ§êÂ£o de custos e ROI
+PreparaêÂ§êÂ£o para o futuro da IA
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 # Minicurso: Claude Code
 
@@ -81,104 +81,104 @@ Guia Estruturado para Iniciantes
 
 ---
 
-## CapÃ­tulo 1 â€“ IntroduÃ§Ã£o e Objetivos
+## CapêÂ­tulo 1 ê¢â¬â IntroduêÂ§êÂ£o e Objetivos
 
-* PÃºblico-alvo: tÃ©cnicos e nÃ£o-tÃ©cnicos
+* PêÂºblico-alvo: têÂ©cnicos e nêÂ£o-têÂ©cnicos
 * O que esperar do minicurso
 * Como o Claude Code simplifica o desenvolvimento
 
 ---
 
-## CapÃ­tulo 2 â€“ O que Ã© o Claude Code
+## CapêÂ­tulo 2 ê¢â¬â O que êÂ© o Claude Code
 
-* DefiniÃ§Ã£o em linguagem acessÃ­vel
-* DiferenÃ§as para ferramentas tradicionais
-* Conceito de â€œvibe codingâ€
-
----
-
-## CapÃ­tulo 3 â€“ Por que Claude Code Ã© diferente
-
-* Subagentes paralelos e colaboraÃ§Ã£o
-* Contexto expandido (atÃ© 1 milhÃ£o de tokens)
-* ComparaÃ§Ã£o com Cursor, Replit e Windsurf
+* DefiniêÂ§êÂ£o em linguagem acessêÂ­vel
+* DiferenêÂ§as para ferramentas tradicionais
+* Conceito de ê¢â¬Åvibe codingê¢â¬Â
 
 ---
 
-## CapÃ­tulo 4 â€“ InstalaÃ§Ã£o e ConfiguraÃ§Ã£o Inicial
+## CapêÂ­tulo 3 ê¢â¬â Por que Claude Code êÂ© diferente
 
-* PrÃ©-requisitos (Node.js)
-* InstalaÃ§Ã£o via terminal e Warp
-* Conta Anthropic (planos disponÃ­veis)
+* Subagentes paralelos e colaboraêÂ§êÂ£o
+* Contexto expandido (atêÂ© 1 milhêÂ£o de tokens)
+* ComparaêÂ§êÂ£o com Cursor, Replit e Windsurf
 
 ---
 
-## CapÃ­tulo 5 â€“ Primeiro Contato no Terminal
+## CapêÂ­tulo 4 ê¢â¬â InstalaêÂ§êÂ£o e ConfiguraêÂ§êÂ£o Inicial
 
-* Comandos bÃ¡sicos: `claude`, `claude run dangerously`
+* PrêÂ©-requisitos (Node.js)
+* InstalaêÂ§êÂ£o via terminal e Warp
+* Conta Anthropic (planos disponêÂ­veis)
+
+---
+
+## CapêÂ­tulo 5 ê¢â¬â Primeiro Contato no Terminal
+
+* Comandos bêÂ¡sicos: `claude`, `claude run dangerously`
 * Alternativas visuais: Warp e Claudia
-* ExecuÃ§Ã£o segura vs modo â€œdangerouslyâ€
+* ExecuêÂ§êÂ£o segura vs modo ê¢â¬Ådangerouslyê¢â¬Â
 
 ---
 
-## CapÃ­tulo 6 â€“ CriaÃ§Ã£o do Primeiro Projeto
+## CapêÂ­tulo 6 ê¢â¬â CriaêÂ§êÂ£o do Primeiro Projeto
 
 * Estrutura inicial (HTML, CSS, JS)
-* Exemplo prÃ¡tico: site â€œPrompt Advisorsâ€
+* Exemplo prêÂ¡tico: site ê¢â¬ÅPrompt Advisorsê¢â¬Â
 * Feedback e ajustes em tempo real
 
 ---
 
-## CapÃ­tulo 7 â€“ Planejamento AvanÃ§ado (PRDs)
+## CapêÂ­tulo 7 ê¢â¬â Planejamento AvanêÂ§ado (PRDs)
 
 * Modo Planning (Claude Opus)
-* CriaÃ§Ã£o de PRDs automÃ¡ticos
+* CriaêÂ§êÂ£o de PRDs automêÂ¡ticos
 * Claude como gerente de produto
 
 ---
 
-## CapÃ­tulo 8 â€“ Agentes e Subagentes
+## CapêÂ­tulo 8 ê¢â¬â Agentes e Subagentes
 
-* CriaÃ§Ã£o de agentes especializados (Designer, QA, PM)
-* Site subagents.cc como repositÃ³rio de prompts
-* OrquestraÃ§Ã£o de tarefas por subagentes
+* CriaêÂ§êÂ£o de agentes especializados (Designer, QA, PM)
+* Site subagents.cc como repositêÂ³rio de prompts
+* OrquestraêÂ§êÂ£o de tarefas por subagentes
 
 ---
 
-## CapÃ­tulo 9 â€“ Servidores MCP (Model Context Protocol)
+## CapêÂ­tulo 9 ê¢â¬â Servidores MCP (Model Context Protocol)
 
 * Conceito de MCP
-* Exemplos prÃ¡ticos: Playwright, Exa, Firecrawl, Cipher
-* ImportaÃ§Ã£o de MCPs e cuidados de seguranÃ§a
+* Exemplos prêÂ¡ticos: Playwright, Exa, Firecrawl, Cipher
+* ImportaêÂ§êÂ£o de MCPs e cuidados de seguranêÂ§a
 
 ---
 
-## CapÃ­tulo 10 â€“ Comandos e Modos AvanÃ§ados
+## CapêÂ­tulo 10 ê¢â¬â Comandos e Modos AvanêÂ§ados
 
 * Principais comandos: `/clear`, `/resume`, `/summarize`, `/security review`, `/output style`
-* Modos de raciocÃ­nio: think, hard think, ultra think
-* CustomizaÃ§Ã£o de comandos
+* Modos de raciocêÂ­nio: think, hard think, ultra think
+* CustomizaêÂ§êÂ£o de comandos
 
 ---
 
-## CapÃ­tulo 11 â€“ OrganizaÃ§Ã£o Modular
+## CapêÂ­tulo 11 ê¢â¬â OrganizaêÂ§êÂ£o Modular
 
-* DivisÃ£o de sessÃµes (design, BD, automaÃ§Ã£o)
-* CriaÃ§Ã£o de arquivos auxiliares (`claude.md`)
-* ReduÃ§Ã£o de alucinaÃ§Ãµes e ganho de eficiÃªncia
+* DivisêÂ£o de sessêÂµes (design, BD, automaêÂ§êÂ£o)
+* CriaêÂ§êÂ£o de arquivos auxiliares (`claude.md`)
+* ReduêÂ§êÂ£o de alucinaêÂ§êÂµes e ganho de eficiêÂªncia
 
 ---
 
-## CapÃ­tulo 12 â€“ Exemplos de AplicaÃ§Ãµes Reais
+## CapêÂ­tulo 12 ê¢â¬â Exemplos de AplicaêÂ§êÂµes Reais
 
 * Websites profissionais
-* AutomaÃ§Ã£o sem Zapier/Make
-* TranscriÃ§Ã£o local sem SaaS pago
-* CriaÃ§Ã£o de agentes/GPTs customizados
+* AutomaêÂ§êÂ£o sem Zapier/Make
+* TranscriêÂ§êÂ£o local sem SaaS pago
+* CriaêÂ§êÂ£o de agentes/GPTs customizados
 
 ---
 
-## CapÃ­tulo 13 â€“ IntegraÃ§Ãµes e Alternativas
+## CapêÂ­tulo 13 ê¢â¬â IntegraêÂ§êÂµes e Alternativas
 
 * Uso com Cursor e VS Code
 * Claudia como front-end visual
@@ -186,51 +186,51 @@ Guia Estruturado para Iniciantes
 
 ---
 
-## CapÃ­tulo 14 â€“ GestÃ£o de Custos e EficiÃªncia
+## CapêÂ­tulo 14 ê¢â¬â GestêÂ£o de Custos e EficiêÂªncia
 
-* RelatÃ³rios de uso de tokens
-* DiferenÃ§a entre Sonnet e Opus
-* EstratÃ©gias para otimizar custos
-
----
-
-## CapÃ­tulo 15 â€“ PersonalizaÃ§Ã£o e Hooks
-
-* Ajuste de estilos de saÃ­da
-* NotificaÃ§Ãµes personalizadas
-* CriaÃ§Ã£o de hooks e comandos prÃ³prios
+* RelatêÂ³rios de uso de tokens
+* DiferenêÂ§a entre Sonnet e Opus
+* EstratêÂ©gias para otimizar custos
 
 ---
 
-## CapÃ­tulo 16 â€“ SeguranÃ§a e Boas PrÃ¡ticas
+## CapêÂ­tulo 15 ê¢â¬â PersonalizaêÂ§êÂ£o e Hooks
+
+* Ajuste de estilos de saêÂ­da
+* NotificaêÂ§êÂµes personalizadas
+* CriaêÂ§êÂ£o de hooks e comandos prêÂ³prios
+
+---
+
+## CapêÂ­tulo 16 ê¢â¬â SeguranêÂ§a e Boas PrêÂ¡ticas
 
 * Auditoria de vulnerabilidades
-* Cuidados com â€œskip permsâ€
+* Cuidados com ê¢â¬Åskip permsê¢â¬Â
 * Limites de agentes e consumo
 
 ---
 
-## CapÃ­tulo 17 â€“ Futuro do Vibe Coding
+## CapêÂ­tulo 17 ê¢â¬â Futuro do Vibe Coding
 
-* Mercado de automaÃ§Ã£o parcial vs total
-* ConvergÃªncia em mega ferramentas
-* CompetiÃ§Ã£o com Cursor e alternativas
+* Mercado de automaêÂ§êÂ£o parcial vs total
+* ConvergêÂªncia em mega ferramentas
+* CompetiêÂ§êÂ£o com Cursor e alternativas
 
 ---
 
-## CapÃ­tulo 18 â€“ ConclusÃ£o e Comunidade
+## CapêÂ­tulo 18 ê¢â¬â ConclusêÂ£o e Comunidade
 
 * Resumo do aprendizado
-* PrÃ³ximos passos do aluno
+* PrêÂ³ximos passos do aluno
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 https://manus.im/app/7GW6SGpgzjcx76wjQTyTVG
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4/c/68a67a48-b9d8-8333-85b0-0e0a63bacb57?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

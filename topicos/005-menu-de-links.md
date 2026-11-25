@@ -1,66 +1,66 @@
 # MENU de LINKS
 
-> TÃ³pico 5 Â· 163 mensagens Ãºteis de 174 totais
+> Tópico 5 · 163 mensagens úteis de 174 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-06-13
+**ARCKH�** · 2026-06-13
 
 WebSite Opus 4.8x Fable 5
 https://t.me/c/3012468959/6435
 
 ---
 
-**ARCKHÉ** Â· 2026-06-13
+**ARCKH�** · 2026-06-13
 
 12 Tops Comandos CCODE
 https://t.me/c/3012468959/6419
 
 ---
 
-**ARCKHÉ** Â· 2026-06-11
+**ARCKH�** · 2026-06-11
 
 Usando o Fable 5 e o Uso do Raciocinio
 https://t.me/c/3012468959/6366
 
 ---
 
-**ARCKHÉ** Â· 2026-06-07
+**ARCKH�** · 2026-06-07
 
 Remotion + ccode
 https://t.me/c/3012468959/6294
 
 ---
 
-**ARCKHÉ** Â· 2026-06-07
+**ARCKH�** · 2026-06-07
 
 30 dias Videos Tiktok MCP Higgsfield
 https://t.me/c/3012468959/6257
 
 ---
 
-**ARCKHÉ** Â· 2026-06-03
+**ARCKH�** · 2026-06-03
 
 Workflows Dinamicos
 https://t.me/c/3012468959/6174
 
 ---
 
-**ARCKHÉ** Â· 2026-06-02
+**ARCKH�** · 2026-06-02
 
 jccode23 - Claude Code do Zero ao Projeto
 https://t.me/c/3012468959/6154
 
 ---
 
-**ARCKHÉ** Â· 2026-06-01
+**ARCKH�** · 2026-06-01
 
 Skill ui-ux-pro-max
 https://t.me/c/3012468959/6141
 
 ---
 
-**ARCKHÉ** Â· 2026-05-26
+**ARCKH�** · 2026-05-26
 
 https://chatgpt.com/c/6a0d03cc-3738-832f-92cc-724318ef7ab8
 
@@ -68,589 +68,589 @@ https://github.com/thedotmack/claude-mem
 
 ---
 
-**ARCKHÉ** Â· 2026-05-23
+**ARCKH�** · 2026-05-23
 
-**Assistente jurÃ­dico para Claude Code
+**Assistente jurídico para Claude Code
 ****https://t.me/c/3012468959/6098**
 
 ---
 
-**ARCKHÉ** Â· 2026-05-23
+**ARCKH�** · 2026-05-23
 
 10x Melhor Claude AIOS 2.1 - /Goal 
 https://t.me/c/3012468959/6063
 
 ---
 
-**ARCKHÉ** Â· 2026-05-23
+**ARCKH�** · 2026-05-23
 
 Claude + Higgsfield = UGC machine
 https://t.me/c/3012468959/6025
 
 ---
 
-**ARCKHÉ** Â· 2026-05-22
+**ARCKH�** · 2026-05-22
 
 Token-Dashboard
 https://t.me/c/3012468959/5999
 
 ---
 
-**ARCKHÉ** Â· 2026-05-20
+**ARCKH�** · 2026-05-20
 
 Impeccable vs frontend-design
 https://t.me/c/3012468959/5975
 
 ---
 
-**ARCKHÉ** Â· 2026-05-19
+**ARCKH�** · 2026-05-19
 
 Karpathy na Anthropic 2026
 https://t.me/c/3012468959/5954
 
 ---
 
-**ARCKHÉ** Â· 2026-05-19
+**ARCKH�** · 2026-05-19
 
 Claude Cowork Marketing
 https://t.me/c/3012468959/5931
 
 ---
 
-**ARCKHÉ** Â· 2026-05-19
+**ARCKH�** · 2026-05-19
 
 Ensinando Claude Cowork
 https://t.me/c/3012468959/5887
 
 ---
 
-**ARCKHÉ** Â· 2026-05-16
+**ARCKH�** · 2026-05-16
 
 Filmes comADOBE e CC
 https://t.me/c/3012468959/5838
 
 ---
 
-**ARCKHÉ** Â· 2026-05-15
+**ARCKH�** · 2026-05-15
 
 Guia CLAUDE md
 https://t.me/c/3012468959/5821
 
 ---
 
-**ARCKHÉ** Â· 2026-05-14
+**ARCKH�** · 2026-05-14
 
 TOP SKILLs e Comandos
 https://t.me/c/3012468959/5800
 
 ---
 
-**ARCKHÉ** Â· 2026-05-14
+**ARCKH�** · 2026-05-14
 
 Universal Prompt Claude md
 https://t.me/c/3012468959/5772
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKH�** · 2026-05-12
 
 5 Niveis de Competencias
 https://t.me/c/3012468959/5704
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKH�** · 2026-05-12
 
-AGENT VIEW - GestÃ£o de Terminais
+AGENT VIEW - Gestêo de Terminais
 https://t.me/c/3012468959/5683
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKH�** · 2026-05-06
 
 Criando Memoria no Projeto
 https://t.me/c/3012468959/5639
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKH�** · 2026-05-06
 
 Crie Projeto no Claude
 https://t.me/c/3012468959/5618
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKH�** · 2026-05-06
 
 6 Top Plugins  Skills
 https://t.me/c/3012468959/5537
 
 ---
 
-**ARCKHÉ** Â· 2026-05-04
+**ARCKH�** · 2026-05-04
 
 15 Dicas do Criador do CC
 https://t.me/c/3012468959/5509
 
 ---
 
-**ARCKHÉ** Â· 2026-05-03
+**ARCKH�** · 2026-05-03
 
 DeepClaudex
 https://t.me/c/3012468959/5483
 
 ---
 
-**ARCKHÉ** Â· 2026-05-03
+**ARCKH�** · 2026-05-03
 
 MultiAgentes
 https://t.me/c/3012468959/5439
 
 ---
 
-**ARCKHÉ** Â· 2026-04-29
+**ARCKH�** · 2026-04-29
 
 session-handoff
 https://t.me/c/3012468959/5272
 
 ---
 
-**ARCKHÉ** Â· 2026-04-28
+**ARCKH�** · 2026-04-28
 
 32 Hacks CCode
 https://t.me/c/3012468959/5390
 
 ---
 
-**ARCKHÉ** Â· 2026-04-27
+**ARCKH�** · 2026-04-27
 
 Claude Code VISION PLUGIN
 https://t.me/c/3012468959/5376
 
 ---
 
-**ARCKHÉ** Â· 2026-04-26
+**ARCKH�** · 2026-04-26
 
-Playwright CLI - NavegaÃ§Ã£o Automatica
+Playwright CLI - Navegaçêo Automatica
 https://t.me/c/3012468959/5358
 
 ---
 
-**ARCKHÉ** Â· 2026-04-26
+**ARCKH�** · 2026-04-26
 
 5 habilidades para Claude Code
 https://t.me/c/3012468959/5337
 
 ---
 
-**ARCKHÉ** Â· 2026-04-21
+**ARCKH�** · 2026-04-21
 
-GestÃ£o de Tokens e Contexto
+Gestêo de Tokens e Contexto
 https://t.me/c/3012468959/5272
 
 ---
 
-**ARCKHÉ** Â· 2026-04-18
+**ARCKH�** · 2026-04-18
 
 System Prompt - Claude Design
 https://t.me/c/3012468959/5209
 
 ---
 
-**ARCKHÉ** Â· 2026-04-18
+**ARCKH�** · 2026-04-18
 
 5 Agentes de Contabilidade
 https://t.me/c/3012468959/5184
 
 ---
 
-**ARCKHÉ** Â· 2026-04-17
+**ARCKH�** · 2026-04-17
 
 Claude Design
 https://t.me/c/3012468959/5142
 
 ---
 
-**ARCKHÉ** Â· 2026-04-17
+**ARCKH�** · 2026-04-17
 
 Trade com o Claude Code
 https://t.me/c/3012468959/5102
 
 ---
 
-**ARCKHÉ** Â· 2026-04-16
+**ARCKH�** · 2026-04-16
 
 Claude OPUS 4.7
 https://t.me/c/3012468959/5054
 
 ---
 
-**ARCKHÉ** Â· 2026-04-15
+**ARCKH�** · 2026-04-15
 
 /routines
 https://t.me/c/3012468959/5029
 
 ---
 
-**ARCKHÉ** Â· 2026-04-14
+**ARCKH�** · 2026-04-14
 
 Claude Code Design
 https://t.me/c/3012468959/5007
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKH�** · 2026-04-12
 
 Site Claude Code + SEEDANCE 2.0
 https://t.me/c/3012468959/4967
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKH�** · 2026-04-12
 
 Crie Sites Melhores q 99%
 https://t.me/c/3012468959/4935
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKH�** · 2026-04-12
 
 Crie Sites Premium com Videos
 https://t.me/c/3012468959/4905
 
 ---
 
-**ARCKHÉ** Â· 2026-04-09
+**ARCKH�** · 2026-04-09
 
 Memoria Permanente
 https://t.me/c/3012468959/4867
 
 ---
 
-**ARCKHÉ** Â· 2026-04-06
+**ARCKH�** · 2026-04-06
 
 /ULTRAPLAN
 https://t.me/c/3012468959/4770
 
 ---
 
-**ARCKHÉ** Â· 2026-04-06
+**ARCKH�** · 2026-04-06
 
 **RAG = Obsidian + Karpathy
 ****https://t.me/c/3012468959/4709**
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKH�** · 2026-04-05
 
-Claude Code - PermissÃµes
+Claude Code - Permissões
 https://t.me/c/3012468959/4678
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKH�** · 2026-04-05
 
 https://t.me/c/3012468959/4657
 Auditoria - Prompts
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKH�** · 2026-04-05
 
 Projetos no Claude Co-work
 https://t.me/c/3012468959/4625
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKH�** · 2026-04-05
 
 Claude Code 99% Free
 https://t.me/c/3012468959/4594
 
 ---
 
-**ARCKHÉ** Â· 2026-04-03
+**ARCKH�** · 2026-04-03
 
 NotebookLM  com o Claude Code
 https://t.me/c/3012468959/4555
 
 ---
 
-**ARCKHÉ** Â· 2026-04-03
+**ARCKH�** · 2026-04-03
 
 OTIMIZANDO  T1, T2, T3
 https://t.me/c/3012468959/4537
 
 ---
 
-**ARCKHÉ** Â· 2026-04-03
+**ARCKH�** · 2026-04-03
 
 Otimize seu CCODE com 2 Comandos
 https://t.me/c/3012468959/4520
 
 ---
 
-**ARCKHÉ** Â· 2026-04-02
+**ARCKH�** · 2026-04-02
 
 CLAUDE-CODE Manual
 https://t.me/c/3012468959/4495
 
 ---
 
-**ARCKHÉ** Â· 2026-04-02
+**ARCKH�** · 2026-04-02
 
 /BUDDY e os Tamagochis
 https://t.me/c/3012468959/4478
 
 ---
 
-**ARCKHÉ** Â· 2026-03-31
+**ARCKH�** · 2026-03-31
 
 Vazamento CLI 2026 - Fontes
 https://t.me/c/3012468959/4418
 
 ---
 
-**ARCKHÉ** Â· 2026-03-31
+**ARCKH�** · 2026-03-31
 
 Vazamento CLI
 https://t.me/c/3012468959/4374
 
 ---
 
-**ARCKHÉ** Â· 2026-03-31
+**ARCKH�** · 2026-03-31
 
 Vazamento do Claude Code
 https://t.me/c/3012468959/4308
 
 ---
 
-**ARCKHÉ** Â· 2026-03-26
+**ARCKH�** · 2026-03-26
 
 ClaudeClaw V4
 https://t.me/c/3650752323/2239
-no ARCKHÉ.VIBE
+no ARCKH�.VIBE
 
 ---
 
-**ARCKHÉ** Â· 2026-03-25
+**ARCKH�** · 2026-03-25
 
 /dsp ( dangerously-skip-permissions) x /auto-mode
 https://t.me/c/3012468959/4215
 
 ---
 
-**ARCKHÉ** Â· 2026-03-25
+**ARCKH�** · 2026-03-25
 
 Times de Agentes
 https://t.me/c/3012468959/4234
 
 ---
 
-**ARCKHÉ** Â· 2026-03-24
+**ARCKH�** · 2026-03-24
 
 Memory 2.0  - Auto Dream
 https://t.me/c/3012468959/4176
 
 ---
 
-**ARCKHÉ** Â· 2026-03-23
+**ARCKH�** · 2026-03-23
 
 CCA - Claude Certificado Arquiteto
 https://t.me/c/3012468959/4129
 
 ---
 
-**ARCKHÉ** Â· 2026-03-22
+**ARCKH�** · 2026-03-22
 
 Claude + Channels - Adeus OpenClaw
 https://t.me/c/3012468959/4091
 
 ---
 
-**ARCKHÉ** Â· 2026-03-21
+**ARCKH�** · 2026-03-21
 
 /fork /by-the-way  e  Contexto fork
 https://t.me/c/3012468959/4072
 
 ---
 
-**ARCKHÉ** Â· 2026-03-20
+**ARCKH�** · 2026-03-20
 
 Claude Code + NEW Gemini  Enbedding 2.0
 https://t.me/c/3012468959/4049
 
 ---
 
-**ARCKHÉ** Â· 2026-03-19
+**ARCKH�** · 2026-03-19
 
-Blotato Redes SociaisÂ´
+Blotato Redes Sociais´
 https://t.me/c/3012468959/4013
 
 ---
 
-**ARCKHÉ** Â· 2026-03-19
+**ARCKH�** · 2026-03-19
 
 Dispacht - Novo Recuros do Cowork
 https://t.me/c/3012468959/3996
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Custos e  Configurando Claude Code
 https://t.me/c/3012468959/5
 
 ---
 
-**ARCKHÉ** Â· 2026-03-16
+**ARCKH�** · 2026-03-16
 
-Segundo CÃ©rebro com Obsidian + Claude Code
+Segundo Cérebro com Obsidian + Claude Code
 https://t.me/c/3012468959/3867
 
 ---
 
-**ARCKHÉ** Â· 2026-03-16
+**ARCKH�** · 2026-03-16
 
 Stitch 2.0 Skills + Claude Code 
 https://t.me/c/3627610270/1498
-Grupo ARCKHÉ.Google
+Grupo ARCKH�.Google
 
 ---
 
-**ARCKHÉ** Â· 2026-03-15
+**ARCKH�** · 2026-03-15
 
 AutoResarch Loop - AutoPesqui`sa
 `https://t.me/c/3012468959/3823
 
 ---
 
-**ARCKHÉ** Â· 2026-03-12
+**ARCKH�** · 2026-03-12
 
 CLAUDE CODE - CCR  - FREE
 https://t.me/c/3012468959/3767
 
 ---
 
-**ARCKHÉ** Â· 2026-03-12
+**ARCKH�** · 2026-03-12
 
 Claude - SEO - GEO
 https://t.me/c/3012468959/3752
 
 ---
 
-**ARCKHÉ** Â· 2026-03-10
+**ARCKH�** · 2026-03-10
 
 Claude COWORK
 https://t.me/c/3012468959/3694
 
 ---
 
-**ARCKHÉ** Â· 2026-03-10
+**ARCKH�** · 2026-03-10
 
 https://chatgpt.com/c/69ace971-06a4-832d-a0c7-35454d760e8a
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKH�** · 2026-03-08
 
-AGENTIC - Novos Talentos de AutomaÃ§Ã£o
+AGENTIC - Novos Talentos de Automaçêo
 https://t.me/c/3012468959/3654
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKH�** · 2026-03-08
 
 6 Pilares do Claude Code
 https://t.me/c/3012468959/3630
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKH�** · 2026-03-07
 
 /loop - Novo Comando do CC2
 https://t.me/c/3012468959/3614
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKH�** · 2026-03-07
 
 Claude Code 2.0 (Scheduled Tasks)
 https://t.me/c/3012468959/3599
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKH�** · 2026-03-07
 
 Skills 2.0 Claude - 5 Skils by Jack
 https://t.me/c/3012468959/3580
 
 ---
 
-**ARCKHÉ** Â· 2026-03-06
+**ARCKH�** · 2026-03-06
 
 Assistente Executivo IA
 https://t.me/c/3012468959/3558
 
 ---
 
-**ARCKHÉ** Â· 2026-03-05
+**ARCKH�** · 2026-03-05
 
 Novas Skills - Habilidades do Claude Code
 https://t.me/c/3012468959/3525
 
 ---
 
-**ARCKHÉ** Â· 2026-03-04
+**ARCKH�** · 2026-03-04
 
 Skill - Video to Web
 https://t.me/c/3012468959/3513
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKH�** · 2026-02-28
 
 MCP NotebookLM
 https://t.me/c/3012468959/3468
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKH�** · 2026-02-28
 
 WAT Framework
 https://t.me/c/3012468959/3442
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKH�** · 2026-02-28
 
 Crie Builder Skills Fundamentos
 https://t.me/c/3012468959/3414
 
 ---
 
-**ARCKHÉ** Â· 2026-02-25
+**ARCKH�** · 2026-02-25
 
 Remote Control CC
 https://t.me/c/3012468959/3382
 
 ---
 
-**ARCKHÉ** Â· 2026-02-25
+**ARCKH�** · 2026-02-25
 
 ClaudeClaw v1 - Assistente Pessoal Local
 https://t.me/c/3012468959/3359
 
 ---
 
-**ARCKHÉ** Â· 2026-02-23
+**ARCKH�** · 2026-02-23
 
 PA AI - Criando um Assistente Pessoal - PA AI
 https://t.me/c/3012468959/3297
 
 ---
 
-**ARCKHÉ** Â· 2026-02-21
+**ARCKH�** · 2026-02-21
 
 Agente Orquestrador Analitico  - AOA
 Conselho Analitico
@@ -658,71 +658,71 @@ https://t.me/c/3012468959/3252
 
 ---
 
-**ARCKHÉ** Â· 2026-02-21
+**ARCKH�** · 2026-02-21
 
 O Time com um Conselho de Agentes
-Conselhao - ARCKHÉ. DEV
+Conselhao - ARCKH�. DEV
 https://t.me/c/2389955773/4667
 
 ---
 
-**ARCKHÉ** Â· 2026-02-20
+**ARCKH�** · 2026-02-20
 
 Criando Agentes com TRIGGER DEV
 https://t.me/c/3012468959/3224
 
 ---
 
-**ARCKHÉ** Â· 2026-02-19
+**ARCKH�** · 2026-02-19
 
 Novos Skills
 https://t.me/c/3012468959/3153
 
 ---
 
-**ARCKHÉ** Â· 2026-02-19
+**ARCKH�** · 2026-02-19
 
 Crie Sites Incriveis com Claude Code
 https://t.me/c/3012468959/3182
 
 ---
 
-**ARCKHÉ** Â· 2026-02-19
+**ARCKH�** · 2026-02-19
 
 Novo Modelo Sonnet 4.6
 https://t.me/c/3012468959/3137
 
 ---
 
-**ARCKHÉ** Â· 2026-02-15
+**ARCKH�** · 2026-02-15
 
 **Claude Code Agent Teams** +**Nano Banana
 ****https://t.me/c/3012468959/3052**
 
 ---
 
-**ARCKHÉ** Â· 2026-02-13
+**ARCKH�** · 2026-02-13
 
 Raspe tudo Que o Firecrawl Faz
 https://t.me/c/3012468959/3019
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKH�** · 2026-02-08
 
 SMA - Surveil My Agents - Monitor de Agentes
 https://t.me/c/3012468959/2960
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKH�** · 2026-02-08
 
 Basico de usar o Claude Code
 https://t.me/c/3012468959/2934
 
 ---
 
-**ARCKHÉ** Â· 2026-01-31
+**ARCKH�** · 2026-01-31
 
 **Use CC Melhor do que 99%
 CC Guide 2026
@@ -730,249 +730,249 @@ CC Guide 2026
 
 ---
 
-**ARCKHÉ** Â· 2026-01-29
+**ARCKH�** · 2026-01-29
 
 ap87 - Claude Code Criando N8N
 https://t.me/c/2494913847/17325
 
-do Grupo ARCKHÉ.N8N
+do Grupo ARCKH�.N8N
 
 ---
 
-**ARCKHÉ** Â· 2026-01-29
+**ARCKH�** · 2026-01-29
 
 n8n-ps - O Sistema Arquiteto de Workflows
 https://t.me/c/2494913847/16710
 
-do GRupo ARCKHÉ.N8N
+do GRupo ARCKH�.N8N
 
 ---
 
-**ARCKHÉ** Â· 2026-01-23
+**ARCKH�** · 2026-01-23
 
 Criando um TIME - Co-Work
 https://t.me/c/3012468959/2802
 
 ---
 
-**ARCKHÉ** Â· 2026-01-23
+**ARCKH�** · 2026-01-23
 
 Modo Deus  no Claude Code
 https://t.me/c/3012468959/2768
 
 ---
 
-**ARCKHÉ** Â· 2026-01-22
+**ARCKH�** · 2026-01-22
 
 ap91 - Domine **95% do Claude Code 30min
 ****https://t.me/c/3012468959/2729**
 
 ---
 
-**ARCKHÉ** Â· 2026-01-22
+**ARCKH�** · 2026-01-22
 
-Crie AnimaÃ§Ãµes ou Videos Remotion-skills
+Crie Animações ou Videos Remotion-skills
 https://t.me/c/3012468959/2709
 
 ---
 
-**ARCKHÉ** Â· 2026-01-20
+**ARCKH�** · 2026-01-20
 
 Skill Agente Vercel
 https://t.me/c/3012468959/2647
 
 ---
 
-**ARCKHÉ** Â· 2026-01-20
+**ARCKH�** · 2026-01-20
 
 Agente Browser Vercel
 https://t.me/c/3012468959/2606
 
 ---
 
-**ARCKHÉ** Â· 2026-01-16
+**ARCKH�** · 2026-01-16
 
 O NotebookLM Reimaginado (com API!)
 https://t.me/c/3012468959/2501
 
 ---
 
-**ARCKHÉ** Â· 2026-01-16
+**ARCKH�** · 2026-01-16
 
 Crie QQ App com CCode N8N
 https://t.me/c/3012468959/2477
 
 ---
 
-**ARCKHÉ** Â· 2026-01-10
+**ARCKH�** · 2026-01-10
 
 13 Dicas para usar o  CCODE
 https://t.me/c/3012468959/2438
 
 ---
 
-**ARCKHÉ** Â· 2026-01-10
+**ARCKH�** · 2026-01-10
 
-MCPs Mais Ãšteis
+MCPs Mais �steis
 https://t.me/c/3012468959/2451
 
 ---
 
-**ARCKHÉ** Â· 2026-01-06
+**ARCKH�** · 2026-01-06
 
 UDPC - Prompt Avancado de Depuracao Claude
 https://t.me/c/3012468959/2404
 
 ---
 
-**ARCKHÉ** Â· 2025-12-23
+**ARCKH�** · 2025-12-23
 
-Claude no Chrome - AutomaÃ§Ã£o do Navegador
+Claude no Chrome - Automaçêo do Navegador
 https://t.me/c/3012468959/2343
 
 ---
 
-**ARCKHÉ** Â· 2025-12-17
+**ARCKH�** · 2025-12-17
 
 nm101 MSFilesA - Claude Skills - Files MS Automation
 https://t.me/c/3012468959/2242
 
 ---
 
-**ARCKHÉ** Â· 2025-12-11
+**ARCKH�** · 2025-12-11
 
 Ebook-Maker
 https://t.me/c/3012468959/2172
 
 ---
 
-**ARCKHÉ** Â· 2025-12-05
+**ARCKH�** · 2025-12-05
 
 Criando Chave Publica SSH
 https://t.me/c/3012468959/2133
 
 ---
 
-**ARCKHÉ** Â· 2025-11-30
+**ARCKH�** · 2025-11-30
 
 Copiando Projetos BOLT, Lovable...
 https://t.me/c/3012468959/2084
 
 ---
 
-**ARCKHÉ** Â· 2025-11-30
+**ARCKH�** · 2025-11-30
 
 MasterClasse 2 do Mark Kashef
 https://t.me/c/3012468959/2060
 
 ---
 
-**ARCKHÉ** Â· 2025-11-21
+**ARCKH�** · 2025-11-21
 
 TLGrupo - Gestao de Comunidade do TELEGRAM
 https://t.me/c/3012468959/2022
 
 ---
 
-**ARCKHÉ** Â· 2025-11-19
+**ARCKH�** · 2025-11-19
 
 m37 - Instant Videos - Sora + Claude
 https://t.me/c/3012468959/1999
 
 ---
 
-**ARCKHÉ** Â· 2025-11-18
+**ARCKH�** · 2025-11-18
 
 Hacks para Arquivos Infinitos
 https://t.me/c/3012468959/1982
 
 ---
 
-**ARCKHÉ** Â· 2025-11-08
+**ARCKH�** · 2025-11-08
 
 Claude Code e GLM 4.6
 https://t.me/c/3012468959/1926
 
 ---
 
-**ARCKHÉ** Â· 2025-11-03
+**ARCKH�** · 2025-11-03
 
-Claude Code como Consultor de SeguranÃ§a
+Claude Code como Consultor de Segurança
 https://t.me/c/3012468959/1908
 
 ---
 
-**ARCKHÉ** Â· 2025-11-02
+**ARCKH�** · 2025-11-02
 
 nm82 - Padrinhos e Afiliados
 https://t.me/c/3012468959/1888
 
 ---
 
-**ARCKHÉ** Â· 2025-10-29
+**ARCKH�** · 2025-10-29
 
 Clinica com BMAD
 https://t.me/c/3012468959/1842
 
 ---
 
-**ARCKHÉ** Â· 2025-10-20
+**ARCKH�** · 2025-10-20
 
 LLM Configurando API
 https://t.me/c/3012468959/1804
 
 ---
 
-**ARCKHÉ** Â· 2025-10-19
+**ARCKH�** · 2025-10-19
 
 Fabrica de SKILLs
 https://t.me/c/3012468959/1786
 
 ---
 
-**ARCKHÉ** Â· 2025-10-18
+**ARCKH�** · 2025-10-18
 
 SKILLS. md  ou Capacidades do Claude
 [https://t.me/c/3012468959/1763](https://t.me/c/3012468959/1763)
 
 ---
 
-**ARCKHÉ** Â· 2025-10-12
+**ARCKH�** · 2025-10-12
 
 Criando e Atualizando GITHUB
 https://t.me/c/3012468959/1735
 
 ---
 
-**ARCKHÉ** Â· 2025-10-08
+**ARCKH�** · 2025-10-08
 
 Dia 20: Projeto Final - App de Notas de Voz
 https://t.me/c/3012468959/1678
 
 ---
 
-**ARCKHÉ** Â· 2025-10-06
+**ARCKH�** · 2025-10-06
 
 Build a Multimodal RAG System on EASY MODE
 https://t.me/c/3012468959/1660
 
 ---
 
-**ARCKHÉ** Â· 2025-10-06
+**ARCKH�** · 2025-10-06
 
 Claude IMAGINE
 https://t.me/c/3012468959/1644
 
 ---
 
-**ARCKHÉ** Â· 2025-10-03
+**ARCKH�** · 2025-10-03
 
 Dia 19 - Claude Code 2.0
 https://t.me/c/3012468959/1607
 
 ---
 
-**ARCKHÉ** Â· 2025-10-03
+**ARCKH�** · 2025-10-03
 
 ap64 - Construa QUALQUER COISA  Claude Sonnet 4.5
 [https://t.me/c/2494913847/14725](https://t.me/c/2494913847/14725)
@@ -980,132 +980,132 @@ N8N
 
 ---
 
-**ARCKHÉ** Â· 2025-10-02
+**ARCKH�** · 2025-10-02
 
 Claude Code 2.0
 https://t.me/c/3012468959/1588
 
 ---
 
-**ARCKHÉ** Â· 2025-09-30
+**ARCKH�** · 2025-09-30
 
 Claude Sonnet 4.5 e Claude Code Agente SDK
 https://t.me/c/3012468959/1532
 
 ---
 
-**ARCKHÉ** Â· 2025-09-28
+**ARCKH�** · 2025-09-28
 
 **Claude Code Agents Prompts + Care Package**
 https://t.me/c/3012468959/1493
 
 ---
 
-**ARCKHÉ** Â· 2025-09-25
+**ARCKH�** · 2025-09-25
 
 Criando Infinitos GPTs
 https://t.me/c/3012468959/1415
 
 ---
 
-**ARCKHÉ** Â· 2025-09-25
+**ARCKH�** · 2025-09-25
 
 MCP no Claude Desktop - Live
 https://t.me/c/3012468959/1361
 
 ---
 
-**ARCKHÉ** Â· 2025-09-25
+**ARCKH�** · 2025-09-25
 
 Claude Desktop MCP
 https://t.me/c/3012468959/1390
 
 ---
 
-**ARCKHÉ** Â· 2025-09-25
+**ARCKH�** · 2025-09-25
 
 Criando Ambientes - Conda x Venv
 https://t.me/c/3012468959/1375
 
 ---
 
-**ARCKHÉ** Â· 2025-09-18
+**ARCKH�** · 2025-09-18
 
 Basico do MCPs
 https://t.me/c/3012468959/1217
 
 ---
 
-**ARCKHÉ** Â· 2025-09-18
+**ARCKH�** · 2025-09-18
 
 Mermaind - Fluxos e Diagramas
 https://t.me/c/3012468959/1165
 
 ---
 
-**ARCKHÉ** Â· 2025-09-18
+**ARCKH�** · 2025-09-18
 
 Praticando O Basico
 https://t.me/c/3012468959/1189
 
 ---
 
-**ARCKHÉ** Â· 2025-09-16
+**ARCKH�** · 2025-09-16
 
 Comando Basicos
 https://t.me/c/3012468959/1051
 
 ---
 
-**ARCKHÉ** Â· 2025-09-14
+**ARCKH�** · 2025-09-14
 
 Mapa Panorama Vibe Coding
 https://t.me/c/3012468959/914
 
 ---
 
-**ARCKHÉ** Â· 2025-09-12
+**ARCKH�** · 2025-09-12
 
 Elite Context Engineering with CCode - Claude Code
 https://t.me/c/3012468959/881
 
 ---
 
-**ARCKHÉ** Â· 2025-09-11
+**ARCKH�** · 2025-09-11
 
-MEGAThink e ULTRAThink (controle OrÃ§amento)
+MEGAThink e ULTRAThink (controle Orçamento)
 https://t.me/c/3012468959/842
 
 ---
 
-**ARCKHÉ** Â· 2025-08-30
+**ARCKH�** · 2025-08-30
 
 Exemplo de um Sistema PETS
 https://t.me/c/3012468959/544
 
 ---
 
-**ARCKHÉ** Â· 2025-08-30
+**ARCKH�** · 2025-08-30
 
 Instalar o Claude Code no Windows
 https://t.me/c/3012468959/573
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKH�** · 2025-08-29
 
 Exemplo de Um Projeto do Zero - Leilao Cavalos
 https://t.me/c/3012468959/498
 
 ---
 
-**ARCKHÉ** Â· 2025-08-25
+**ARCKH�** · 2025-08-25
 
 Dia 1: Claude Code  Construindo do Zero
 https://t.me/c/3012468959/386
 
 Dia 2 - Ponte - De Lovable para Claude Code
- (A EstratÃ©gia da Ponte)
+ (A Estratégia da Ponte)
 https://t.me/c/3012468959/405
 
 Dia 3 -  Claude Code  Flow- Enxames de Agentes 
@@ -1116,7 +1116,7 @@ Dia 4 - Claude Code -
 https://t.me/c/3012468959/608
 
 Dia 5: Construindo no Planejador de Workflows 
-(Grandes AtualizaÃ§Ãµes)
+(Grandes Atualizações)
 https://t.me/c/3012468959/676
 
 Dia 6 - Claude Code Com Supabase MCP
@@ -1155,19 +1155,19 @@ Dia 16: n8n - Python Script Converte
 Dia 17: Servidor MCP Nativo do Chrome
 https://t.me/c/3012468959/1566
 
-Dia 18: GestÃ£o e PadrÃµes de Design de Agentes
+Dia 18: Gestêo e Padrões de Design de Agentes
 [https://t.me/c/3012468959/1549](https://t.me/c/3012468959/1549)
 
 ---
 
-**ARCKHÉ** Â· 2025-08-23
+**ARCKH�** · 2025-08-23
 
 **Build Anything with Claude Code
 ****https://t.me/c/3012468959/305**
 
 ---
 
-**ARCKHÉ** Â· 2025-08-22
+**ARCKH�** · 2025-08-22
 
 Claude Code Parte 1/5
 https://t.me/c/3012468959/224
@@ -1186,35 +1186,35 @@ https://t.me/c/3012468959/1245
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKH�** · 2025-08-21
 
 Claude Code Complete Guide
 https://t.me/c/3012468959/40
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKH�** · 2025-08-21
 
 Analise Video Claude Code para Todos
 https://t.me/c/3012468959/143
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKH�** · 2025-08-21
 
 Mini Curso de 18 Capitulos
 https://t.me/c/3012468959/65
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKH�** · 2025-08-21
 
-O Claude Code - VisÃ£o Geral
+O Claude Code - Visêo Geral
 https://t.me/c/3012468959/52
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKH�** · 2025-08-21
 
 Manual Pratico NMv1
 https://t.me/c/3012468959/8

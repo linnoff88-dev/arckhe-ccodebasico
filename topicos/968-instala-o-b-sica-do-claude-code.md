@@ -1,49 +1,49 @@
-# InstalaÃ§Ã£o BÃ¡sica do Claude Code
+# InstalaêÂ§êÂ£o BêÂ¡sica do Claude Code
 
-> TÃ³pico 968 Â· 19 mensagens Ãºteis de 46 totais
+> TêÂ³pico 968 êÂ· 19 mensagens êÂºteis de 46 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-05-15
+**ARCKHê** êÂ· 2026-05-15
 
 https://claude-agent-2.vercel.app/
 
 ---
 
-**ARCKHÉ** Â· 2026-04-06
+**ARCKHê** êÂ· 2026-04-06
 
-# ðŸ§© ORDEM CERTA pra instalar Claude Code no Windows
+# ê°Å¸Â§Â© ORDEM CERTA pra instalar Claude Code no Windows
 
-## âœ… 1. Instalar o Git (IMPORTANTE)
+## ê¢Åâ¦ 1. Instalar o Git (IMPORTANTE)
 
-ðŸ‘‰ [https://git-scm.com/download/win](https://git-scm.com/download/win)
+ê°Å¸ââ° [https://git-scm.com/download/win](https://git-scm.com/download/win)
 
-* Instala tudo padrÃ£o (Next â†’ Next)
+* Instala tudo padrêÂ£o (Next ê¢â â Next)
 * Isso instala o **Git Bash**, que o Claude precisa
 
 ---
 
-## âœ… 2. Instalar o Node.js
+## ê¢Åâ¦ 2. Instalar o Node.js
 
-ðŸ‘‰ [https://nodejs.org](https://nodejs.org/)
+ê°Å¸ââ° [https://nodejs.org](https://nodejs.org/)
 
-* Baixa a versÃ£o **LTS**
+* Baixa a versêÂ£o **LTS**
 * Instala normal
 
 ---
 
-## âœ… 3. Testar Node
+## ê¢Åâ¦ 3. Testar Node
 
 Abra o terminal e roda:
 
 ```node -v
 npm -v```
 
-Se aparecer versÃ£o â†’ ok âœ…
+Se aparecer versêÂ£o ê¢â â ok ê¢Åâ¦
 
 ---
 
-## âœ… 4. Instalar o Claude Code
+## ê¢Åâ¦ 4. Instalar o Claude Code
 
 No terminal:
 
@@ -51,7 +51,7 @@ No terminal:
 
 --- Se vc tem assinatura usa o OAuth
 
-## âœ… 5. Configurar a API Key
+## ê¢Åâ¦ 5. Configurar a API Key
 
 No PowerShell:
 
@@ -61,15 +61,15 @@ No PowerShell:
 
 ---
 
-## âœ… 6. Testar o Claude
+## ê¢Åâ¦ 6. Testar o Claude
 
 ```claude```
 
 ---
 
-## âš ï¸ 7. Se aparecer erro do Git Bash
+## ê¢Å¡Â ê¯Â¸Â 7. Se aparecer erro do Git Bash
 
-SÃ³ roda isso:
+SêÂ³ roda isso:
 
 ```setx CLAUDE_CODE_GIT_BASH_PATH "C:\Program Files\Git\bin\bash.exe"```
 
@@ -77,33 +77,33 @@ Reabre o terminal e testa de novo.
 
 ---
 
-# ðŸ’» (Opcional, mas MUITO recomendado)
+# ê°Å¸âÂ» (Opcional, mas MUITO recomendado)
 
 ## Instalar VS Code
 
-ðŸ‘‰ [https://code.visualstudio.com/](https://code.visualstudio.com/)
+ê°Å¸ââ° [https://code.visualstudio.com/](https://code.visualstudio.com/)
 
 ---
 
-# ðŸ§  RESUMO RÃPIDO
+# ê°Å¸Â§Â  RESUMO RêÂPIDO
 
-Ordem Ã©:
+Ordem êÂ©:
 
-1. Git âœ…
-2. Node.js âœ…
-3. Claude Code âœ…
-4. API Key âœ…
-5. Testar âœ…
+1. Git ê¢Åâ¦
+2. Node.js ê¢Åâ¦
+3. Claude Code ê¢Åâ¦
+4. API Key ê¢Åâ¦
+5. Testar ê¢Åâ¦
 
 ---
 
-**Tiza** Â· 2026-02-21
+**Tiza** êÂ· 2026-02-21
 
 https://www.youtube.com/live/oR7vkdgnPus?si=rIoWhKCTMOVmI43n
 
 ---
 
-**ARCKHÉ** Â· 2026-02-07
+**ARCKHê** êÂ· 2026-02-07
 
 linux
 
@@ -111,31 +111,31 @@ sudo npm install -g @anthropic-ai/claude-code@latest
 
 ---
 
-**ARCKHÉ** Â· 2026-02-07
+**ARCKHê** êÂ· 2026-02-07
 
 npm install -g @anthropic-ai/claude-code@latest
 
 ---
 
-**ARCKHÉ** Â· 2026-02-07
+**ARCKHê** êÂ· 2026-02-07
 
 **claude --model "opus[1m]"**
 
 ---
 
-**ARCKHÉ** Â· 2026-01-31
+**ARCKHê** êÂ· 2026-01-31
 
 Guia para o Claude Code fazer manutencao no N8N Docker inclusive
 
 ---
 
-**ARCKHÉ** Â· 2025-11-17
+**ARCKHê** êÂ· 2025-11-17
 
 https://claudecode.io/install
 
 ---
 
-**ARCKHÉ** Â· 2025-11-17
+**ARCKHê** êÂ· 2025-11-17
 
 no Linux
 
@@ -149,49 +149,49 @@ claude
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-Quando vocÃª roda `claude-code init`, ele cria uma **pasta oculta `.claude-code`** dentro do diretÃ³rio onde vocÃª estÃ¡.
+Quando vocêÂª roda `claude-code init`, ele cria uma **pasta oculta `.claude-code`** dentro do diretêÂ³rio onde vocêÂª estêÂ¡.
 
-A estrutura bÃ¡sica costuma ser algo assim (pode variar conforme a versÃ£o):
+A estrutura bêÂ¡sica costuma ser algo assim (pode variar conforme a versêÂ£o):
 
 ```.claude-code/
-â”‚
-â”œâ”€â”€ config.json        â†’ Arquivo de configuraÃ§Ã£o principal do workspace
-â”œâ”€â”€ history.json       â†’ HistÃ³rico das interaÃ§Ãµes no projeto
-â”œâ”€â”€ state.json         â†’ Estado atual da sessÃ£o (contexto, arquivos em uso)
-â””â”€â”€ logs/              â†’ Pasta com registros locais```
+ê¢ââ
+ê¢âÅê¢ââ¬ê¢ââ¬ config.json        ê¢â â Arquivo de configuraêÂ§êÂ£o principal do workspace
+ê¢âÅê¢ââ¬ê¢ââ¬ history.json       ê¢â â HistêÂ³rico das interaêÂ§êÂµes no projeto
+ê¢âÅê¢ââ¬ê¢ââ¬ state.json         ê¢â â Estado atual da sessêÂ£o (contexto, arquivos em uso)
+ê¢ââê¢ââ¬ê¢ââ¬ logs/              ê¢â â Pasta com registros locais```
 
 ---
 
 ## O que cada arquivo faz
 
 * c**onfig.json
-**  Guarda informaÃ§Ãµes de configuraÃ§Ã£o do workspace: permissÃµes, preferÃªncias e metadados do projeto.
+**  Guarda informaêÂ§êÂµes de configuraêÂ§êÂ£o do workspace: permissêÂµes, preferêÂªncias e metadados do projeto.
 
 * h**istory.json
-**  MantÃ©m um histÃ³rico das conversas e aÃ§Ãµes feitas dentro daquele workspace (ajuda a retomar contexto depois).
+**  MantêÂ©m um histêÂ³rico das conversas e aêÂ§êÂµes feitas dentro daquele workspace (ajuda a retomar contexto depois).
 
 * s**tate.json
-**  Armazena o estado atual da sessÃ£o (ex.: arquivos abertos, Ãºltimo comando rodado).
+**  Armazena o estado atual da sessêÂ£o (ex.: arquivos abertos, êÂºltimo comando rodado).
 
 * l**ogs/
-**  Pode conter registros detalhados de operaÃ§Ãµes (depende da versÃ£o e se o log estÃ¡ ativado).
+**  Pode conter registros detalhados de operaêÂ§êÂµes (depende da versêÂ£o e se o log estêÂ¡ ativado).
 
 ---
 
 ## Importante
 
-* Esses arquivos n**Ã£o interferem em outros workspaces.**
-* Se vocÃª apagar a pasta .`claude-code,` o Claude Code perde o histÃ³rico/configuraÃ§Ã£o daquele projeto, mas nada acontece com seus arquivos de cÃ³digo â€” sÃ³ precisa rodar c`laude-code init `de novo para recriar.
+* Esses arquivos n**êÂ£o interferem em outros workspaces.**
+* Se vocêÂª apagar a pasta .`claude-code,` o Claude Code perde o histêÂ³rico/configuraêÂ§êÂ£o daquele projeto, mas nada acontece com seus arquivos de cêÂ³digo ê¢â¬â sêÂ³ precisa rodar c`laude-code init `de novo para recriar.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-No momento em que vocÃª inicializa o Claude Code dentro de uma pasta com o comando:
+No momento em que vocêÂª inicializa o Claude Code dentro de uma pasta com o comando:
 
 ```claude-code init```
 
@@ -199,15 +199,15 @@ No momento em que vocÃª inicializa o Claude Code dentro de uma pasta com o com
 
 ## O que ele cria
 
-* Um diretÃ³rio oculto chamado .`claude-code `dentro da pasta onde vocÃª rodou o comando.
-* Dentro dele ficam arquivos de configuraÃ§Ã£o e histÃ³rico local daquele w**orkspace.**
-* Ele sÃ³ cria esses arquivos no d**iretÃ³rio onde vocÃª roda o `init` **â€” nunca espalha pelo sistema todo.
+* Um diretêÂ³rio oculto chamado .`claude-code `dentro da pasta onde vocêÂª rodou o comando.
+* Dentro dele ficam arquivos de configuraêÂ§êÂ£o e histêÂ³rico local daquele w**orkspace.**
+* Ele sêÂ³ cria esses arquivos no d**iretêÂ³rio onde vocêÂª roda o `init` **ê¢â¬â nunca espalha pelo sistema todo.
 
 ---
 
 ## Quando ele cria
 
-1. VocÃª entra numa pasta (exemplo):
+1. VocêÂª entra numa pasta (exemplo):
 
     ```  cd C:\Users\Nei\projetos\site
    
@@ -216,51 +216,51 @@ No momento em que vocÃª inicializa o Claude Code dentro de uma pasta com o com
      ``` claude-code init
    
 3```. Nesse momento ele cria o .cl`aude-code na` pasta sit`e.
- `  Essa pasta Ã© invisÃ­vel no Windows Explorer por padrÃ£o (porque comeÃ§a com `.`), mas vocÃª pode ver se habilitar â€œmostrar arquivos ocultosâ€.
+ `  Essa pasta êÂ© invisêÂ­vel no Windows Explorer por padrêÂ£o (porque comeêÂ§a com `.`), mas vocêÂª pode ver se habilitar ê¢â¬Åmostrar arquivos ocultosê¢â¬Â.
 
 ---
 
-## ObservaÃ§Ãµes
+## ObservaêÂ§êÂµes
 
-* Cada pasta que vocÃª inicializar terÃ¡ o seu .cl**aude-code pr**Ã³prio.
-* Se vocÃª nunca rodar ini`t, e`le nÃ£o cria nada.
-* Mesmo que vocÃª apague esse diretÃ³rio oculto, dÃ¡ pra rodar cla`ude-code init de` novo e recriar.
+* Cada pasta que vocêÂª inicializar terêÂ¡ o seu .cl**aude-code pr**êÂ³prio.
+* Se vocêÂª nunca rodar ini`t, e`le nêÂ£o cria nada.
+* Mesmo que vocêÂª apague esse diretêÂ³rio oculto, dêÂ¡ pra rodar cla`ude-code init de` novo e recriar.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
 O **WSL** significa **Windows Subsystem for Linux**.
 
-Ele Ã© um recurso do Windows que permite vocÃª **rodar um sistema Linux dentro do Windows**, sem precisar de mÃ¡quina virtual ou dual boot.
+Ele êÂ© um recurso do Windows que permite vocêÂª **rodar um sistema Linux dentro do Windows**, sem precisar de mêÂ¡quina virtual ou dual boot.
 
 ---
 
 ## Explicando simples
 
-* Normal: vocÃª teria que instalar o Linux separado em outra partiÃ§Ã£o ou em uma mÃ¡quina virtual.
-* Com o **WSL**, vocÃª abre um terminal no Windows e jÃ¡ estÃ¡ dentro do Linux.
-* Ã‰ como se o Linux rodasse â€œdentroâ€ do Windows, integrado, rÃ¡pido e leve.
+* Normal: vocêÂª teria que instalar o Linux separado em outra partiêÂ§êÂ£o ou em uma mêÂ¡quina virtual.
+* Com o **WSL**, vocêÂª abre um terminal no Windows e jêÂ¡ estêÂ¡ dentro do Linux.
+* êâ° como se o Linux rodasse ê¢â¬Ådentroê¢â¬Â do Windows, integrado, rêÂ¡pido e leve.
 
 ---
 
 ## Para que serve
 
 * Rodar comandos Linux direto no Windows.
-* Usar ferramentas e bibliotecas que sÃ³ existem no Linux.
+* Usar ferramentas e bibliotecas que sêÂ³ existem no Linux.
 * Desenvolver programas que precisam de ambiente Linux (servidores, Node.js, Python, Docker etc).
 
 ---
 
 ## Exemplo
 
-No Windows PowerShell vocÃª digita:
+No Windows PowerShell vocêÂª digita:
 
 `wsl`
 
 E o Windows abre um terminal Linux (Ubuntu, Debian, Fedora, etc).
 
-Dentro dele vocÃª pode rodar:
+Dentro dele vocêÂª pode rodar:
 
 l```s
 pwd
@@ -270,17 +270,17 @@ Tudo igual a um Linux de verdade.
 
 ---
 
-## InstalaÃ§Ã£o rÃ¡pida
+## InstalaêÂ§êÂ£o rêÂ¡pida
 
-Se vocÃª tem Windows 10/11 atualizado:
+Se vocêÂª tem Windows 10/11 atualizado:
 
 ws```l --install
 
-```Depois reinicia o PC, e o Windows instala automaticamente o Ubu**ntu co**mo padrÃ£o.
+```Depois reinicia o PC, e o Windows instala automaticamente o Ubu**ntu co**mo padrêÂ£o.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
 Vou resumir de forma direta e simples como instalar o **Claude Code** em diferentes sistemas operacionais.
 
@@ -288,7 +288,7 @@ Vou resumir de forma direta e simples como instalar o **Claude Code** em diferen
 
 ## Windows
 
-PrÃ©-requisito: jÃ¡ ter **Node.js + npm** instalado.
+PrêÂ©-requisito: jêÂ¡ ter **Node.js + npm** instalado.
 No PowerShell:
 
 ```npm install -g claude-code
@@ -315,7 +315,7 @@ claude-code login
 su```do apt update
 sudo apt install nodejs npm -y
 
-```(ou use nvm para versÃµes mais novas).
+```(ou use nvm para versêÂµes mais novas).
 2\. Depois:
 
 npm``` install -g claude-code
@@ -342,41 +342,41 @@ claude-code login
 
 Resumindo:
 
-* Windows â†’ npm in`stall -g claude-code
-* mac`OS â†’ igual ao Windows, sÃ³ precisa ter Node.
-* Linux/WSL â†’ instale Node e depois o mesmo comando.
+* Windows ê¢â â npm in`stall -g claude-code
+* mac`OS ê¢â â igual ao Windows, sêÂ³ precisa ter Node.
+* Linux/WSL ê¢â â instale Node e depois o mesmo comando.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
 se o claude-code init nao funcionar teste so claude init
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-No Claude Code, vocÃª pode ter quantos **workspaces** quiser na mesma mÃ¡quina, porque cada um fica associado a uma **pasta diferente**.
+No Claude Code, vocêÂª pode ter quantos **workspaces** quiser na mesma mêÂ¡quina, porque cada um fica associado a uma **pasta diferente**.
 
 ---
 
 ## Como funciona
 
 1. **Cada pasta = 1 workspace**
-   O Claude Code nÃ£o mistura os projetos. Se vocÃª rodar `claude-code init` dentro de uma pasta, ele sÃ³ vai trabalhar ali.
+   O Claude Code nêÂ£o mistura os projetos. Se vocêÂª rodar `claude-code init` dentro de uma pasta, ele sêÂ³ vai trabalhar ali.
 
-2. **SeparaÃ§Ã£o automÃ¡tica**
-   Ele cria arquivos de configuraÃ§Ã£o locais (como `.claude-code/`) dentro da pasta. Isso garante que o histÃ³rico, contexto e permissÃµes sejam separados.
+2. **SeparaêÂ§êÂ£o automêÂ¡tica**
+   Ele cria arquivos de configuraêÂ§êÂ£o locais (como `.claude-code/`) dentro da pasta. Isso garante que o histêÂ³rico, contexto e permissêÂµes sejam separados.
 
-3. **MÃºltiplos workspaces na mesma mÃ¡quina**
-   VocÃª pode ter, por exemplo:
+3. **MêÂºltiplos workspaces na mesma mêÂ¡quina**
+   VocêÂª pode ter, por exemplo:
 
    `   C:\Users\Nei\projetos\site-pessoal
    C:\Users\Nei\projetos\app-mobile
    C:\Users\Nei\projetos\api-backend
    `
 
-   Em cada pasta, vocÃª roda:
+   Em cada pasta, vocêÂª roda:
 
     `  claude-code init
    
@@ -385,7 +385,7 @@ No Claude Code, vocÃª pode ter quantos **workspaces** quiser na mesma mÃ¡qui
 
 ---
 
-## Passo a passo para ter vÃ¡rios workspaces
+## Passo a passo para ter vêÂ¡rios workspaces
 
 1. Crie uma nova pasta para cada projeto:
 
@@ -409,33 +409,33 @@ No Claude Code, vocÃª pode ter quantos **workspaces** quiser na mesma mÃ¡qui
 
 ## Dica
 
-Se vocÃª quiser abrir** dois workspaces ao mesmo tempo, pod**e:
+Se vocêÂª quiser abrir** dois workspaces ao mesmo tempo, pod**e:
 
 * Abrir dois terminais diferentes (um em cada pasta).
 * O Claude Code vai manter o contexto separado em cada janela.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-O **workspace** no Claude Code Ã© como uma â€œpasta de trabalhoâ€ onde ele vai atuar.
+O **workspace** no Claude Code êÂ© como uma ê¢â¬Åpasta de trabalhoê¢â¬Â onde ele vai atuar.
 
 Pensa assim:
 
-* Se vocÃª sÃ³ digitar `claude-code chat`, ele conversa de forma solta, sem saber nada dos seus arquivos.
-* Mas quando vocÃª roda `claude-code init` dentro de uma pasta do seu PC, ele cria um **workspace** nessa pasta.
+* Se vocêÂª sêÂ³ digitar `claude-code chat`, ele conversa de forma solta, sem saber nada dos seus arquivos.
+* Mas quando vocêÂª roda `claude-code init` dentro de uma pasta do seu PC, ele cria um **workspace** nessa pasta.
 
 Esse workspace significa que:
 
-1. O Claude Code passa a conhecer os arquivos desse diretÃ³rio (cÃ³digo, docs, configs).
-2. Ele pode **ler, editar e sugerir mudanÃ§as** nos arquivos.
-3. Ele guarda **um histÃ³rico local** das interaÃ§Ãµes, para manter o contexto daquele projeto.
+1. O Claude Code passa a conhecer os arquivos desse diretêÂ³rio (cêÂ³digo, docs, configs).
+2. Ele pode **ler, editar e sugerir mudanêÂ§as** nos arquivos.
+3. Ele guarda **um histêÂ³rico local** das interaêÂ§êÂµes, para manter o contexto daquele projeto.
 
 ---
 
-### Exemplo prÃ¡tico
+### Exemplo prêÂ¡tico
 
-* VocÃª cria uma pasta para seu projeto:
+* VocêÂª cria uma pasta para seu projeto:
 
   ```  mkdir meu-projeto
   cd meu-projeto
@@ -444,42 +444,42 @@ Esse workspace significa que:
 
    ` claude-code init
   
-`* Agora, se vocÃª rodar:
+`* Agora, se vocêÂª rodar:
 
     `claude-code chat
   
 
-`  Ele vai conversar jÃ¡ â€œdentro do projetoâ€, podendo abrir e modificar arquivos da pasta meu`-projeto.
+`  Ele vai conversar jêÂ¡ ê¢â¬Ådentro do projetoê¢â¬Â, podendo abrir e modificar arquivos da pasta meu`-projeto.
 
 `---
 
 ### Em resumo
 
-Um wor**kspace Ã©:**
+Um wor**kspace êÂ©:**
 
 * Um con**texto de projeto.
-*** Onde o Claude Code entende seus arquivos e ajuda vocÃª a pro**gramar, editar, ou documentar de**ntro daquela pasta.
-* VocÃª pode ter vÃ¡rios workspaces diferentes (um por projeto).
+*** Onde o Claude Code entende seus arquivos e ajuda vocêÂª a pro**gramar, editar, ou documentar de**ntro daquela pasta.
+* VocêÂª pode ter vêÂ¡rios workspaces diferentes (um por projeto).
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-Instalar o **Claude Code** no Windows agora que jÃ¡ tem o Node.js.
+Instalar o **Claude Code** no Windows agora que jêÂ¡ tem o Node.js.
 
 ---
 
-## 1. PrÃ©-requisitos
+## 1. PrêÂ©-requisitos
 
-VocÃª jÃ¡ tem o **Node.js** instalado. Isso jÃ¡ inclui o **npm** (gerenciador de pacotes do Node).
+VocêÂª jêÂ¡ tem o **Node.js** instalado. Isso jêÂ¡ inclui o **npm** (gerenciador de pacotes do Node).
 Para conferir, abra o **PowerShell** e digite:
 
 ```node -v
 npm -v```
 
-Se aparecer as versÃµes, estÃ¡ tudo certo.
+Se aparecer as versêÂµes, estêÂ¡ tudo certo.
 
 ---
 
@@ -499,20 +499,20 @@ Esse comando instala a li**nha de comando do Claude Code d**e forma global no Wi
 
 ## 3. Configurar o Claude Code
 
-Depois de instalar, vocÃª precisa configurar sua AP**I Key da Anthropic (**Claude).
+Depois de instalar, vocêÂª precisa configurar sua AP**I Key da Anthropic (**Claude).
 No mesmo terminal:
 
 cl`aude-code login
 
 `Ele vai pedir sua API** Key.
 
-*** Se ainda nÃ£o tem, vocÃª cria uma conta na Anthropic (htt[ps://console.anthropic.com/).
-](https://console.anthropic.com/)* LÃ¡ no Das**hboard â†’ API Keys, g**ere sua chave.
+*** Se ainda nêÂ£o tem, vocêÂª cria uma conta na Anthropic (htt[ps://console.anthropic.com/).
+](https://console.anthropic.com/)* LêÂ¡ no Das**hboard ê¢â â API Keys, g**ere sua chave.
 * Copie e cole no terminal quando ele pedir.
 
 ---
 
-## 4. Testar se estÃ¡ funcionando
+## 4. Testar se estêÂ¡ funcionando
 
 Rode:
 
@@ -528,20 +528,20 @@ Is`so deve abrir o prompt de conversa direto no terminal.
 
 ## 5. (Opcional) Usar junto com pastas/projetos
 
-VocÃª pode iniciar um workspace dentro de um projeto:
+VocêÂª pode iniciar um workspace dentro de um projeto:
 
 claud`e-code init
 
-Iss`o permite o Claude Code acessar seus arquivos e ajudar direto no seu cÃ³digo.
+Iss`o permite o Claude Code acessar seus arquivos e ajudar direto no seu cêÂ³digo.
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
-InstalaÃ§Ã£o BÃ¡sica do Claude Code
+InstalaêÂ§êÂ£o BêÂ¡sica do Claude Code
 
 ---
 
-**ARCKHÉ** Â· 2025-09-15
+**ARCKHê** êÂ· 2025-09-15
 
 https://chatgpt.com/c/68c89c68-b998-8323-a133-af15b73025f4

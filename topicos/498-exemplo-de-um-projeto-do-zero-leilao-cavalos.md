@@ -1,34 +1,34 @@
 # Exemplo de Um Projeto do Zero - Leilao Cavalos
 
-> TÃ³pico 498 Â· 7 mensagens Ãºteis de 20 totais
+> TêÂ³pico 498 êÂ· 7 mensagens êÂºteis de 20 totais
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
 3
 
-com esse passo a passo, vocÃª jÃ¡ tem um sistema prÃ¡tico onde qualquer pessoa pode perguntar em portuguÃªs e receber anÃ¡lises sobre o leilÃ£o de cavalos.
-a forÃ§a do projeto estÃ¡ em **definir perguntas claras, organizar dados simples e ensinar a ia com exemplos**.
+com esse passo a passo, vocêÂª jêÂ¡ tem um sistema prêÂ¡tico onde qualquer pessoa pode perguntar em portuguêÂªs e receber anêÂ¡lises sobre o leilêÂ£o de cavalos.
+a forêÂ§a do projeto estêÂ¡ em **definir perguntas claras, organizar dados simples e ensinar a ia com exemplos**.
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
-**capÃ­tulo 3** em detalhes, com o passo a passo prÃ¡tico completo.
+**capêÂ­tulo 3** em detalhes, com o passo a passo prêÂ¡tico completo.
 
 ---
 
-# capÃ­tulo 3 â€” passo a passo com o exemplo do leilÃ£o de cavalos
+# capêÂ­tulo 3 ê¢â¬â passo a passo com o exemplo do leilêÂ£o de cavalos
 
-este Ã© o guia prÃ¡tico: aqui vocÃª vai ver como transformar as definiÃ§Ãµes (capÃ­tulo 2) em um projeto funcional dentro do **claude code**.
+este êÂ© o guia prêÂ¡tico: aqui vocêÂª vai ver como transformar as definiêÂ§êÂµes (capêÂ­tulo 2) em um projeto funcional dentro do **claude code**.
 
 ---
 
 ## 3.1 definir as perguntas no claude
 
-abra o claude code e escreva para ele quais perguntas vocÃª quer que funcionem.
-isso ajuda a ia a ter clareza desde o inÃ­cio.
+abra o claude code e escreva para ele quais perguntas vocêÂª quer que funcionem.
+isso ajuda a ia a ter clareza desde o inêÂ­cio.
 
 exemplo de perguntas iniciais:
 
@@ -41,7 +41,7 @@ exemplo de perguntas iniciais:
 
 ## 3.2 preparar os dados em csv
 
-crie trÃªs arquivos simples:
+crie trêÂªs arquivos simples:
 
 **horses.csv**
 
@@ -117,29 +117,29 @@ crie o arquivo `mcp.config.json`:
   }
 }```
 
-guarde suas credenciais em `.env` e nÃ£o compartilhe publicamente.
+guarde suas credenciais em `.env` e nêÂ£o compartilhe publicamente.
 
 ---
 
 ## 3.5 ensinar o claude com claude.md
 
-esse Ã© o arquivo mais importante.
-nele, vocÃª dÃ¡ as **regras e exemplos** que a ia vai seguir.
+esse êÂ© o arquivo mais importante.
+nele, vocêÂª dêÂ¡ as **regras e exemplos** que a ia vai seguir.
 
 exemplo:
 
-```# projeto leilÃ£o de cavalos ðŸŽ
+```# projeto leilêÂ£o de cavalos ê°Å¸ÂÅ½
 
-vocÃª estÃ¡ conectado a um banco postgres com dados de cavalos, leilÃµes e pedigree.  
-sua funÃ§Ã£o Ã© transformar perguntas em sql e responder em portuguÃªs claro.  
+vocêÂª estêÂ¡ conectado a um banco postgres com dados de cavalos, leilêÂµes e pedigree.  
+sua funêÂ§êÂ£o êÂ© transformar perguntas em sql e responder em portuguêÂªs claro.  
 
 regras:  
-- "bom cavalo" = pedigree consistente ou vitÃ³rias aos 2 anos ou ganhos acima da mÃ©dia.  
-- "mau negÃ³cio" = preÃ§o alto em leilÃ£o e ganhos baixos.  
+- "bom cavalo" = pedigree consistente ou vitêÂ³rias aos 2 anos ou ganhos acima da mêÂ©dia.  
+- "mau negêÂ³cio" = preêÂ§o alto em leilêÂ£o e ganhos baixos.  
 - sempre use as tabelas horses, auctions e lineage.  
 
 exemplos:  
-usuÃ¡rio: mostre todos os filhos do cavalo storm cat  
+usuêÂ¡rio: mostre todos os filhos do cavalo storm cat  
 sql:
 select h.name
 from horses h
@@ -147,7 +147,7 @@ join lineage l on h.id = l.horse_id
 join horses p on p.id = l.ancestor_id
 where p.name = 'Storm Cat';
 
-usuÃ¡rio: quais cavalos venceram corridas aos 2 anos?  
+usuêÂ¡rio: quais cavalos venceram corridas aos 2 anos?  
 sql:
 select name, wins, best_race
 from horses
@@ -159,7 +159,7 @@ where age_first_win = 2;```
 
 abra o claude code e pergunte:
 
-* â€œquais cavalos foram maus negÃ³cios?â€
+* ê¢â¬Åquais cavalos foram maus negêÂ³cios?ê¢â¬Â
 
 esperado (sql que o claude deve gerar):
 
@@ -170,7 +170,7 @@ where a.price > 500000 and h.earnings < 100000;```
 
 pergunta:
 
-* â€œquais descendentes de galileo venceram aos 2 anos?â€
+* ê¢â¬Åquais descendentes de galileo venceram aos 2 anos?ê¢â¬Â
 
 esperado:
 
@@ -184,17 +184,17 @@ where p.name = 'Galileo' and h.age_first_win = 2;```
 
 ## 3.7 corrigir e refinar
 
-se as respostas nÃ£o estiverem certas:
+se as respostas nêÂ£o estiverem certas:
 
 * ajuste o schema (nomes de campos),
 * adicione mais exemplos no `claude.md`,
-* ensine regras novas de negÃ³cio.
+* ensine regras novas de negêÂ³cio.
 
 ---
 
 ## 3.8 evoluir o projeto
 
-quando o bÃ¡sico funcionar:
+quando o bêÂ¡sico funcionar:
 
 * crie scripts para atualizar os dados automaticamente,
 * adicione filtros mais complexos no claude.md,
@@ -202,139 +202,139 @@ quando o bÃ¡sico funcionar:
 
 ---
 
-## conclusÃ£o do capÃ­tulo
+## conclusêÂ£o do capêÂ­tulo
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
-**capÃ­tulo 2** com mais clareza e exemplos prÃ¡ticos.
+**capêÂ­tulo 2** com mais clareza e exemplos prêÂ¡ticos.
 
 ---
 
-# capÃ­tulo 2 â€” o que levantar antes do projeto
+# capêÂ­tulo 2 ê¢â¬â o que levantar antes do projeto
 
-antes de abrir o claude code e sair testando, Ã© essencial **levantar algumas informaÃ§Ãµes**.
+antes de abrir o claude code e sair testando, êÂ© essencial **levantar algumas informaêÂ§êÂµes**.
 isso garante que a ia entenda o seu contexto e saiba responder as perguntas corretamente.
 
 ---
 
 ## 2.1 definir as perguntas-alvo
 
-primeiro, escreva de forma simples as perguntas que vocÃª quer que o sistema responda.
-isso serve como **bÃºssola do projeto**.
+primeiro, escreva de forma simples as perguntas que vocêÂª quer que o sistema responda.
+isso serve como **bêÂºssola do projeto**.
 
-exemplo (leilÃ£o de cavalos):
+exemplo (leilêÂ£o de cavalos):
 
 * quais cavalos venceram corridas aos 2 anos?
-* quais descendentes de storm cat foram vendidos em leilÃ£o?
+* quais descendentes de storm cat foram vendidos em leilêÂ£o?
 * quais cavalos vendidos por mais de 500 mil tiveram ganhos abaixo de 100 mil?
-* quais cavalos correram mais de 10 vezes e tiveram poucas vitÃ³rias?
+* quais cavalos correram mais de 10 vezes e tiveram poucas vitêÂ³rias?
 
-se vocÃª nÃ£o souber as perguntas certas, o projeto fica sem foco.
+se vocêÂª nêÂ£o souber as perguntas certas, o projeto fica sem foco.
 
 ---
 
-## 2.2 listar os dados disponÃ­veis
+## 2.2 listar os dados disponêÂ­veis
 
-anote quais dados vocÃª jÃ¡ possui e em qual formato eles estÃ£o (planilha, csv, pdf, site).
+anote quais dados vocêÂª jêÂ¡ possui e em qual formato eles estêÂ£o (planilha, csv, pdf, site).
 pense em colunas/tabelas.
 
 exemplo (cavalos):
 
-* horses: nome, pai, mÃ£e, corridas, vitÃ³rias, ganhos, pista, idade da 1Âª vitÃ³ria.
-* auctions: cavalo\_id, preÃ§o, data.
+* horses: nome, pai, mêÂ£e, corridas, vitêÂ³rias, ganhos, pista, idade da 1êÂª vitêÂ³ria.
+* auctions: cavalo\_id, preêÂ§o, data.
 * lineage: cavalo\_id, ancestral\_id.
 
-se os dados nÃ£o existirem ainda, vocÃª precisarÃ¡ extraÃ­-los (ex.: baixar pdfs do site do leilÃ£o).
+se os dados nêÂ£o existirem ainda, vocêÂª precisarêÂ¡ extraêÂ­-los (ex.: baixar pdfs do site do leilêÂ£o).
 
 ---
 
-## 2.3 traduzir regras do domÃ­nio
+## 2.3 traduzir regras do domêÂ­nio
 
-muitas vezes usamos termos abertos que a ia nÃ£o entende.
-por isso, defina **critÃ©rios claros** que o claude pode seguir.
+muitas vezes usamos termos abertos que a ia nêÂ£o entende.
+por isso, defina **critêÂ©rios claros** que o claude pode seguir.
 
 exemplo:
 
-* â€œbom cavaloâ€ = vitÃ³rias aos 2 anos OU ganhos acima da mÃ©dia do lote.
-* â€œmau negÃ³cioâ€ = preÃ§o de venda alto E ganhos baixos.
-* â€œprecocidadeâ€ = vitÃ³ria registrada atÃ© os 2 anos.
+* ê¢â¬Åbom cavaloê¢â¬Â = vitêÂ³rias aos 2 anos OU ganhos acima da mêÂ©dia do lote.
+* ê¢â¬Åmau negêÂ³cioê¢â¬Â = preêÂ§o de venda alto E ganhos baixos.
+* ê¢â¬Åprecocidadeê¢â¬Â = vitêÂ³ria registrada atêÂ© os 2 anos.
 
-essas regras irÃ£o para o `claude.md`.
+essas regras irêÂ£o para o `claude.md`.
 
 ---
 
-## 2.4 planejar a atualizaÃ§Ã£o dos dados
+## 2.4 planejar a atualizaêÂ§êÂ£o dos dados
 
 decida como vai manter os dados atualizados.
-se nÃ£o houver atualizaÃ§Ã£o, as respostas ficam defasadas.
+se nêÂ£o houver atualizaêÂ§êÂ£o, as respostas ficam defasadas.
 
-formas possÃ­veis:
+formas possêÂ­veis:
 
 * **manual**: importar csv atualizado uma vez por semana.
-* **semi-automÃ¡tica**: rodar um script que baixa novos pdfs e atualiza o banco.
-* **automÃ¡tica**: agendar no servidor uma coleta diÃ¡ria.
+* **semi-automêÂ¡tica**: rodar um script que baixa novos pdfs e atualiza o banco.
+* **automêÂ¡tica**: agendar no servidor uma coleta diêÂ¡ria.
 
-exemplo: no leilÃ£o de cavalos, toda vez que sair um novo catÃ¡logo, rodar o parser e atualizar o banco.
+exemplo: no leilêÂ£o de cavalos, toda vez que sair um novo catêÂ¡logo, rodar o parser e atualizar o banco.
 
 ---
 
-## 2.5 definir critÃ©rios de sucesso
+## 2.5 definir critêÂ©rios de sucesso
 
-como saber se o projeto estÃ¡ funcionando?
-crie um checklist simples com mÃ©tricas de acerto.
+como saber se o projeto estêÂ¡ funcionando?
+crie um checklist simples com mêÂ©tricas de acerto.
 
 exemplo:
 
 * o sistema deve responder corretamente 80% das perguntas-alvo.
 * cada resposta deve vir acompanhada do sql gerado (para auditoria).
-* tempo de resposta mÃ¡ximo: 5 segundos.
+* tempo de resposta mêÂ¡ximo: 5 segundos.
 
-se os critÃ©rios forem cumpridos, o projeto estÃ¡ pronto para uso real.
+se os critêÂ©rios forem cumpridos, o projeto estêÂ¡ pronto para uso real.
 
 ---
 
-## 2.6 resumo do capÃ­tulo
+## 2.6 resumo do capêÂ­tulo
 
-antes de abrir o claude, vocÃª precisa ter em mÃ£os:
+antes de abrir o claude, vocêÂª precisa ter em mêÂ£os:
 
 1. perguntas-alvo claras,
-2. lista de dados disponÃ­veis,
-3. regras do domÃ­nio traduzidas em lÃ³gica,
-4. plano de atualizaÃ§Ã£o,
-5. critÃ©rios de sucesso.
+2. lista de dados disponêÂ­veis,
+3. regras do domêÂ­nio traduzidas em lêÂ³gica,
+4. plano de atualizaêÂ§êÂ£o,
+5. critêÂ©rios de sucesso.
 
-com esses 5 pontos definidos, o prÃ³ximo passo Ã© abrir o claude code e seguir o **passo a passo prÃ¡tico** (capÃ­tulo 3).
-
----
-
-**ARCKHÉ** Â· 2025-08-29
-
-**capÃ­tulo 1** para deixÃ¡-lo mais educativo e com mais exemplos prÃ¡ticos.
+com esses 5 pontos definidos, o prêÂ³ximo passo êÂ© abrir o claude code e seguir o **passo a passo prêÂ¡tico** (capêÂ­tulo 3).
 
 ---
 
-# capÃ­tulo 1 â€” a ideia
+**ARCKHê** êÂ· 2025-08-29
 
-## 1.1 o que Ã© o claude code
+**capêÂ­tulo 1** para deixêÂ¡-lo mais educativo e com mais exemplos prêÂ¡ticos.
 
-o **claude code** Ã© um ambiente de desenvolvimento onde vocÃª conversa com a ia como se fosse um colega de equipe. ele entende linguagem natural e consegue:
+---
 
-* escrever cÃ³digo,
+# capêÂ­tulo 1 ê¢â¬â a ideia
+
+## 1.1 o que êÂ© o claude code
+
+o **claude code** êÂ© um ambiente de desenvolvimento onde vocêÂª conversa com a ia como se fosse um colega de equipe. ele entende linguagem natural e consegue:
+
+* escrever cêÂ³digo,
 * conectar em bancos de dados,
 * rodar consultas,
 * e explicar os resultados.
 
-a grande diferenÃ§a Ã© que vocÃª nÃ£o precisa ser programador para usar. basta estruturar bem seus dados e ensinar a ia quais perguntas devem ser respondidas.
+a grande diferenêÂ§a êÂ© que vocêÂª nêÂ£o precisa ser programador para usar. basta estruturar bem seus dados e ensinar a ia quais perguntas devem ser respondidas.
 
 ---
 
 ## 1.2 o papel do mcp (model context protocol)
 
-o **mcp** Ã© o â€œcabo de energiaâ€ que conecta o claude ao mundo externo.
+o **mcp** êÂ© o ê¢â¬Åcabo de energiaê¢â¬Â que conecta o claude ao mundo externo.
 
-* sem mcp, o claude sÃ³ conversa em texto.
+* sem mcp, o claude sêÂ³ conversa em texto.
 * com mcp, ele pode **usar ferramentas reais**, como um banco de dados ou uma api.
 
 no nosso caso, usamos o **mcp postgres**:
@@ -348,7 +348,7 @@ no nosso caso, usamos o **mcp postgres**:
 1. **dados estruturados (csv/sql)**
 
    * os dados precisam estar minimamente organizados (em tabelas).
-   * exemplo: cavalos, leilÃµes, linhagens.
+   * exemplo: cavalos, leilêÂµes, linhagens.
 
 2. **supabase/postgres**
 
@@ -358,40 +358,40 @@ no nosso caso, usamos o **mcp postgres**:
 3. **mcp.config.json**
 
    * arquivo que aponta para o banco.
-   * contÃ©m host, usuÃ¡rio, senha e ssl.
+   * contêÂ©m host, usuêÂ¡rio, senha e ssl.
 
 4. **claude.md**
 
-   * manual de instruÃ§Ãµes para a ia.
-   * define regras, exemplos de consultas e termos do domÃ­nio.
+   * manual de instruêÂ§êÂµes para a ia.
+   * define regras, exemplos de consultas e termos do domêÂ­nio.
 
 5. **conversa com o claude**
 
-   * Ã© aqui que a mÃ¡gica acontece: vocÃª faz perguntas, ele gera sql, roda no banco e devolve a resposta.
+   * êÂ© aqui que a mêÂ¡gica acontece: vocêÂª faz perguntas, ele gera sql, roda no banco e devolve a resposta.
 
 ---
 
-## 1.4 o que vocÃª pode construir com isso
+## 1.4 o que vocêÂª pode construir com isso
 
-o claude code pode ser usado para qualquer projeto em que vocÃª tenha dados estruturados. alguns exemplos:
+o claude code pode ser usado para qualquer projeto em que vocêÂª tenha dados estruturados. alguns exemplos:
 
-* **negÃ³cios**: consultar vendas, clientes e faturamento.
-* **educaÃ§Ã£o**: responder perguntas sobre desempenho de alunos.
-* **esportes**: analisar estatÃ­sticas de jogadores e partidas.
-* **pesquisa**: explorar dados cientÃ­ficos organizados em tabelas.
+* **negêÂ³cios**: consultar vendas, clientes e faturamento.
+* **educaêÂ§êÂ£o**: responder perguntas sobre desempenho de alunos.
+* **esportes**: analisar estatêÂ­sticas de jogadores e partidas.
+* **pesquisa**: explorar dados cientêÂ­ficos organizados em tabelas.
 
-no nosso caso, aplicamos no **leilÃ£o de cavalos**:
+no nosso caso, aplicamos no **leilêÂ£o de cavalos**:
 
-* os dados de pedigree e leilÃµes ficam em tabelas.
+* os dados de pedigree e leilêÂµes ficam em tabelas.
 * o claude gera consultas automaticamente.
-* vocÃª pode descobrir â€œbons cavalosâ€ ou â€œmaus negÃ³ciosâ€ em segundos.
+* vocêÂª pode descobrir ê¢â¬Åbons cavalosê¢â¬Â ou ê¢â¬Åmaus negêÂ³ciosê¢â¬Â em segundos.
 
 ---
 
-## 1.5 exemplo rÃ¡pido (sem detalhes tÃ©cnicos)
+## 1.5 exemplo rêÂ¡pido (sem detalhes têÂ©cnicos)
 
-pergunta do usuÃ¡rio:
-â€œquais cavalos vendidos acima de 500 mil tiveram ganhos abaixo de 100 mil?â€
+pergunta do usuêÂ¡rio:
+ê¢â¬Åquais cavalos vendidos acima de 500 mil tiveram ganhos abaixo de 100 mil?ê¢â¬Â
 
 o claude faz:
 
@@ -402,29 +402,29 @@ where a.price > 500000 and h.earnings < 100000;```
 
 resposta do claude:
 
-* lightning bolt â€” preÃ§o: 600.000 / ganhos: 54.000
-* desert wind â€” preÃ§o: 520.000 / ganhos: 80.000
+* lightning bolt ê¢â¬â preêÂ§o: 600.000 / ganhos: 54.000
+* desert wind ê¢â¬â preêÂ§o: 520.000 / ganhos: 80.000
 
 ---
 
-## 1.6 conclusÃ£o do capÃ­tulo
+## 1.6 conclusêÂ£o do capêÂ­tulo
 
-o claude code funciona como um **tradutor inteligente** entre vocÃª e os seus dados.
+o claude code funciona como um **tradutor inteligente** entre vocêÂª e os seus dados.
 
-* vocÃª fala em portuguÃªs,
+* vocêÂª fala em portuguêÂªs,
 * ele traduz para sql,
 * consulta o banco,
 * e responde de volta de forma clara.
 
-com essa base, qualquer pessoa pode criar um projeto Ãºtil sem programar.
+com essa base, qualquer pessoa pode criar um projeto êÂºtil sem programar.
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
 refinar
 
-se a query nÃ£o funcionar:
+se a query nêÂ£o funcionar:
 
 * revise o schema,
 * adicione exemplos no claude.md,
@@ -432,92 +432,92 @@ se a query nÃ£o funcionar:
 
 ### 8. evoluir o projeto
 
-* automatize a atualizaÃ§Ã£o dos dados,
+* automatize a atualizaêÂ§êÂ£o dos dados,
 * crie um painel para clientes,
-* pense em monetizaÃ§Ã£o (assinatura).
+* pense em monetizaêÂ§êÂ£o (assinatura).
 
 ---
 
-## conclusÃ£o
+## conclusêÂ£o
 
-com esses 3 capÃ­tulos, qualquer pessoa consegue usar o claude code para:
+com esses 3 capêÂ­tulos, qualquer pessoa consegue usar o claude code para:
 
 1. entender a ideia,
 2. definir o que precisa antes,
 3. seguir o passo a passo com dados reais.
 
-no exemplo do leilÃ£o de cavalos, perguntas complexas sobre pedigree e desempenho se transformam em respostas rÃ¡pidas e Ãºteis, sem precisar programar.
+no exemplo do leilêÂ£o de cavalos, perguntas complexas sobre pedigree e desempenho se transformam em respostas rêÂ¡pidas e êÂºteis, sem precisar programar.
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
 # manual de uso do claude code com mcp postgres
 
-## capÃ­tulo 1 â€” a ideia
+## capêÂ­tulo 1 ê¢â¬â a ideia
 
-o claude code permite criar projetos que respondem perguntas em **linguagem natural** usando dados estruturados. vocÃª nÃ£o precisa programar: o claude gera o sql, conecta ao banco e explica os resultados.
+o claude code permite criar projetos que respondem perguntas em **linguagem natural** usando dados estruturados. vocêÂª nêÂ£o precisa programar: o claude gera o sql, conecta ao banco e explica os resultados.
 
 partes principais do claude code:
 
-* **mcp (model context protocol):** conexÃ£o entre o claude e ferramentas externas (ex.: postgres).
+* **mcp (model context protocol):** conexêÂ£o entre o claude e ferramentas externas (ex.: postgres).
 * **mcp postgres:** servidor que permite ao claude escrever e executar sql direto no banco.
-* **claude.md****:** arquivo onde vocÃª ensina as regras do seu projeto (como interpretar termos e exemplos de consultas).
-* **mcp.config.json:** arquivo de configuraÃ§Ã£o que aponta para o seu banco supabase/postgres.
+* **claude.md****:** arquivo onde vocêÂª ensina as regras do seu projeto (como interpretar termos e exemplos de consultas).
+* **mcp.config.json:** arquivo de configuraêÂ§êÂ£o que aponta para o seu banco supabase/postgres.
 
-com essa base, qualquer pessoa pode transformar dados em conhecimento Ãºtil.
+com essa base, qualquer pessoa pode transformar dados em conhecimento êÂºtil.
 
 exemplo de uso:
-no **leilÃ£o de cavalos**, vocÃª pode perguntar:
+no **leilêÂ£o de cavalos**, vocêÂª pode perguntar:
 
-* â€œquais cavalos ganharam corridas aos 2 anos?â€
-* â€œquais descendentes de galileo tiveram vitÃ³rias precoces?â€
-* â€œquais cavalos vendidos por mais de 500 mil tiveram ganhos abaixo de 100 mil?â€
+* ê¢â¬Åquais cavalos ganharam corridas aos 2 anos?ê¢â¬Â
+* ê¢â¬Åquais descendentes de galileo tiveram vitêÂ³rias precoces?ê¢â¬Â
+* ê¢â¬Åquais cavalos vendidos por mais de 500 mil tiveram ganhos abaixo de 100 mil?ê¢â¬Â
 
 ---
 
-## capÃ­tulo 2 â€” o que levantar antes do projeto
+## capêÂ­tulo 2 ê¢â¬â o que levantar antes do projeto
 
-antes de comeÃ§ar no claude code, vocÃª deve definir:
+antes de comeêÂ§ar no claude code, vocêÂª deve definir:
 
 1. **perguntas-alvo**
    escreva 5 a 10 perguntas que o sistema precisa responder.
-   exemplo: listar filhos de um cavalo, encontrar maus negÃ³cios, vitÃ³rias aos 2 anos.
+   exemplo: listar filhos de um cavalo, encontrar maus negêÂ³cios, vitêÂ³rias aos 2 anos.
 
-2. **dados disponÃ­veis**
-   quais colunas e formatos vocÃª tem (csv/sql).
+2. **dados disponêÂ­veis**
+   quais colunas e formatos vocêÂª tem (csv/sql).
    exemplo: horses.csv, auctions.csv, lineage.csv.
 
-3. **regras do domÃ­nio**
-   traduza conceitos abertos em critÃ©rios lÃ³gicos.
-   exemplo: â€œbom cavaloâ€ = vitÃ³rias precoces ou ganhos acima da mÃ©dia.
+3. **regras do domêÂ­nio**
+   traduza conceitos abertos em critêÂ©rios lêÂ³gicos.
+   exemplo: ê¢â¬Åbom cavaloê¢â¬Â = vitêÂ³rias precoces ou ganhos acima da mêÂ©dia.
 
-4. **atualizaÃ§Ã£o**
-   como os dados serÃ£o carregados e mantidos.
-   exemplo: baixar pdfs do site do leilÃ£o 1x por semana.
+4. **atualizaêÂ§êÂ£o**
+   como os dados serêÂ£o carregados e mantidos.
+   exemplo: baixar pdfs do site do leilêÂ£o 1x por semana.
 
-5. **critÃ©rios de sucesso**
-   como validar se estÃ¡ funcionando.
+5. **critêÂ©rios de sucesso**
+   como validar se estêÂ¡ funcionando.
    exemplo: responder corretamente 80% das perguntas-alvo.
 
 ---
 
-## capÃ­tulo 3 â€” passo a passo com o exemplo do leilÃ£o de cavalos
+## capêÂ­tulo 3 ê¢â¬â passo a passo com o exemplo do leilêÂ£o de cavalos
 
 ### 1. definir as perguntas
 
 exemplo:
 
-* listar filhos de um cavalo especÃ­fico.
-* mostrar cavalos com vitÃ³rias aos 2 anos.
-* identificar maus negÃ³cios (preÃ§o alto, ganhos baixos).
+* listar filhos de um cavalo especêÂ­fico.
+* mostrar cavalos com vitêÂ³rias aos 2 anos.
+* identificar maus negêÂ³cios (preêÂ§o alto, ganhos baixos).
 
 ### 2. preparar os dados
 
-trÃªs tabelas mÃ­nimas:
+trêÂªs tabelas mêÂ­nimas:
 
-* **horses**: id, nome, pai, mÃ£e, corridas, vitÃ³rias, ganhos, pista, idade\_da\_primeira\_vitÃ³ria.
-* **auctions**: id, cavalo\_id, preÃ§o, data.
+* **horses**: id, nome, pai, mêÂ£e, corridas, vitêÂ³rias, ganhos, pista, idade\_da\_primeira\_vitêÂ³ria.
+* **auctions**: id, cavalo\_id, preêÂ§o, data.
 * **lineage**: cavalo\_id, ancestral\_id.
 
 salve como `horses.csv`, `auctions.csv`, `lineage.csv`.
@@ -573,18 +573,18 @@ crie `mcp.config.json`:
 
 ### 5. ensinar o claude (`claude.md`)
 
-```# projeto leilÃ£o de cavalos ðŸŽ
+```# projeto leilêÂ£o de cavalos ê°Å¸ÂÅ½
 
-vocÃª estÃ¡ conectado a um banco postgres com dados de cavalos, leilÃµes e pedigree.  
-sua funÃ§Ã£o Ã© transformar perguntas em sql e responder com clareza.
+vocêÂª estêÂ¡ conectado a um banco postgres com dados de cavalos, leilêÂµes e pedigree.  
+sua funêÂ§êÂ£o êÂ© transformar perguntas em sql e responder com clareza.
 
 regras:  
-- "bom cavalo" = pedigree consistente ou vitÃ³rias precoces ou ganhos acima da mÃ©dia.  
-- "mau negÃ³cio" = preÃ§o alto em leilÃ£o e ganhos baixos.  
+- "bom cavalo" = pedigree consistente ou vitêÂ³rias precoces ou ganhos acima da mêÂ©dia.  
+- "mau negêÂ³cio" = preêÂ§o alto em leilêÂ£o e ganhos baixos.  
 - sempre use as tabelas horses, auctions e lineage.  
 
 exemplo:  
-usuÃ¡rio: mostre todos os filhos do cavalo storm cat  
+usuêÂ¡rio: mostre todos os filhos do cavalo storm cat  
 sql:
 select h.name
 from horses h
@@ -596,8 +596,8 @@ where p.name = 'Storm Cat';```
 
 abra o claude e pergunte:
 
-* â€œquais cavalos foram maus negÃ³cios?â€
-* â€œquais descendentes de galileo venceram aos 2 anos?â€
+* ê¢â¬Åquais cavalos foram maus negêÂ³cios?ê¢â¬Â
+* ê¢â¬Åquais descendentes de galileo venceram aos 2 anos?ê¢â¬Â
 
 ele vai gerar sql, rodar no banco e devolver a resposta.
 
@@ -605,6 +605,6 @@ ele vai gerar sql, rodar no banco e devolver a resposta.
 
 ---
 
-**ARCKHÉ** Â· 2025-08-29
+**ARCKHê** êÂ· 2025-08-29
 
 https://chatgpt.com/c/68b0d327-bde4-8328-a5ce-2857a9ac40d4

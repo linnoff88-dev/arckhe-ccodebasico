@@ -1,16 +1,16 @@
 # Custos e Configurando Claude Code
 
-> TÃ³pico 3926 Â· 9 mensagens Ãºteis de 37 totais
+> Tópico 3926 · 9 mensagens úteis de 37 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
-o texto inicial Ã© para deixar o claude code original e os outros para vc poder usar o openrouter ou qq outro
+o texto inicial é para deixar o claude code original e os outros para vc poder usar o openrouter ou qq outro
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Switch Claude Code to use this model: openrouter/free
 
@@ -23,7 +23,7 @@ After saving, I will quit my terminal and open a new one for the change to take 
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Switch Claude Code to use this model: deepseek/deepseek-v3
 
@@ -36,7 +36,7 @@ After saving, I will quit my terminal and open a new one for the change to take 
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Switch Claude Code to use this model: qwen/qwen3-coder-480b
 
@@ -49,7 +49,7 @@ After saving, I will quit my terminal and open a new one for the change to take 
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Switch Claude Code to use this model: mistralai/devstral-small
 
@@ -62,7 +62,7 @@ After saving, I will quit my terminal and open a new one for the change to take 
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Switch Claude Code to use this model: google/gemini-2.5-pro-preview
 
@@ -75,7 +75,7 @@ After saving, I will quit my terminal and open a new one for the change to take 
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Task: Revert Claude Code back to using Claude (Anthropic) as the model.
 Do the following steps in order. Do nothing else.
@@ -122,12 +122,12 @@ Stop there. Do not install anything, do not modify any other files, do not run c
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 ja mudou o Claude tem 1m
 
 ---
 
-**ARCKHÉ** Â· 2026-03-18
+**ARCKH�** · 2026-03-18
 
 Custos e  Configurando Claude Code

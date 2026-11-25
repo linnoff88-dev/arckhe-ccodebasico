@@ -1,261 +1,261 @@
 # Memory 2.0 - Auto Dream
 
-> TÃ³pico 4176 Â· 7 mensagens Ãºteis de 23 totais
+> TêÂ³pico 4176 êÂ· 7 mensagens êÂºteis de 23 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-26
+**ARCKHê** êÂ· 2026-03-26
 
 https://youtu.be/wy9buu5wDhg
 
 ---
 
-**ARCKHÉ** Â· 2026-03-25
+**ARCKHê** êÂ· 2026-03-25
 
-Pelo que foi descoberto no cÃ³digo, o dream roda por projeto â€” ele consolida apenas os arquivos de memÃ³ria do diretÃ³rio .claude/projects/<projeto>/memory/ da sessÃ£o 
+Pelo que foi descoberto no cêÂ³digo, o dream roda por projeto ê¢â¬â ele consolida apenas os arquivos de memêÂ³ria do diretêÂ³rio .claude/projects/<projeto>/memory/ da sessêÂ£o 
   onde foi disparado.                          
                                                                                                                                                                       
-  Ou seja, com 140 projetos, ele sÃ³ vai processar o projeto que vocÃª estiver usando na sessÃ£o que atingir as condiÃ§Ãµes (5+ sessÃµes, 24h+ desde o Ãºltimo dream). NÃ£o   
+  Ou seja, com 140 projetos, ele sêÂ³ vai processar o projeto que vocêÂª estiver usando na sessêÂ£o que atingir as condiêÂ§êÂµes (5+ sessêÂµes, 24h+ desde o êÂºltimo dream). NêÂ£o   
   roda em todos de uma vez.                                                                                                                                           
                                                                                                                                                                       
-  Na prÃ¡tica, os projetos que vocÃª mais usa vÃ£o ser consolidados primeiro. Os que raramente abre provavelmente nunca vÃ£o disparar o dream automaticamente.
+  Na prêÂ¡tica, os projetos que vocêÂª mais usa vêÂ£o ser consolidados primeiro. Os que raramente abre provavelmente nunca vêÂ£o disparar o dream automaticamente.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-25
+**ARCKHê** êÂ· 2026-03-25
 
-Isso Ã© consistente com o que a comunidade reportou â€” o feature flag parece estar sendo liberado gradualmente. Se vocÃª conseguiu ativar no /memory, provavelmente o  
+Isso êÂ© consistente com o que a comunidade reportou ê¢â¬â o feature flag parece estar sendo liberado gradualmente. Se vocêÂª conseguiu ativar no /memory, provavelmente o  
   flag foi habilitado para sua conta por um tempo e depois revertido (rollout parcial/A-B testing).
                                                                                                                                                                       
-  O /dream como slash command nÃ£o Ã© algo que vocÃª executa manualmente â€” ele roda automaticamente em background quando:                                                
-  - Passaram 24h+ desde o Ãºltimo dream                                                                                                                                
-  - Acumularam 5+ sessÃµes                                                                                                                                             
+  O /dream como slash command nêÂ£o êÂ© algo que vocêÂª executa manualmente ê¢â¬â ele roda automaticamente em background quando:                                                
+  - Passaram 24h+ desde o êÂºltimo dream                                                                                                                                
+  - Acumularam 5+ sessêÂµes                                                                                                                                             
                                                                   
-  Se vocÃª ativou o toggle e ele ainda aparece como "on" no /memory, ele deve rodar sozinho quando as condiÃ§Ãµes forem atendidas. O fato do /dream ter sumido da lista  
-  de comandos sugere que a Anthropic estÃ¡ ajustando o rollout.                                                                                                        
+  Se vocêÂª ativou o toggle e ele ainda aparece como "on" no /memory, ele deve rodar sozinho quando as condiêÂ§êÂµes forem atendidas. O fato do /dream ter sumido da lista  
+  de comandos sugere que a Anthropic estêÂ¡ ajustando o rollout.                                                                                                        
    
-  NÃ£o hÃ¡ nada que possamos fazer do nosso lado para forÃ§ar â€” Ã© controlado server-side.
+  NêÂ£o hêÂ¡ nada que possamos fazer do nosso lado para forêÂ§ar ê¢â¬â êÂ© controlado server-side.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-24
+**ARCKHê** êÂ· 2026-03-24
 
-Foi lanÃ§ado o **Memory 2.0 com AutoDream** no Claude Code.**
+Foi lanêÂ§ado o **Memory 2.0 com AutoDream** no Claude Code.**
 
 Como us**ar
 
 abrir **/memory**
 ativar o **AutoDream**
-rodar manualmente com **/dream** quando disponÃ­vel
-em alguns casos ele tambÃ©m pode ser acionado por linguagem natural
+rodar manualmente com **/dream** quando disponêÂ­vel
+em alguns casos ele tambêÂ©m pode ser acionado por linguagem natural
 
 **Local x global**
 
-a **memÃ³ria fica ligada globalmente**
-mas os **arquivos de memÃ³ria sÃ£o locais por projeto**
-ou seja: o recurso existe em todos os projetos, porÃ©m cada projeto mantÃ©m suas prÃ³prias memÃ³rias e seu prÃ³prio histÃ³rico de consolidaÃ§Ã£o
+a **memêÂ³ria fica ligada globalmente**
+mas os **arquivos de memêÂ³ria sêÂ£o locais por projeto**
+ou seja: o recurso existe em todos os projetos, porêÂ©m cada projeto mantêÂ©m suas prêÂ³prias memêÂ³rias e seu prêÂ³prio histêÂ³rico de consolidaêÂ§êÂ£o
 
 O **que ele faz
 
-**revisa sessÃµes passadas
-consolida informaÃ§Ãµes importantes
+**revisa sessêÂµes passadas
+consolida informaêÂ§êÂµes importantes
 remove excessos
-atualiza e compacta os arquivos de memÃ³ria
+atualiza e compacta os arquivos de memêÂ³ria
 
 Re**sultado
 
-**arquivos de memÃ³ria ficam **mais limpos, curtos e Ãºteis**
-o sistema mostra **quais memÃ³rias foram atualizadas**
-tambÃ©m pode mostrar **o que foi adicionado e o que foi removido**
-isso melhora a continuidade entre sessÃµes, reduz repetiÃ§Ã£o e diminui contexto inchado
+**arquivos de memêÂ³ria ficam **mais limpos, curtos e êÂºteis**
+o sistema mostra **quais memêÂ³rias foram atualizadas**
+tambêÂ©m pode mostrar **o que foi adicionado e o que foi removido**
+isso melhora a continuidade entre sessêÂµes, reduz repetiêÂ§êÂ£o e diminui contexto inchado
 
 ---
 
-**ARCKHÉ** Â· 2026-03-24
+**ARCKHê** êÂ· 2026-03-24
 
-atingir determinada quantidade de sessÃµes.
+atingir determinada quantidade de sessêÂµes.
 
-Claro que isso Ã© uma inferÃªncia baseada em discussÃµes no X/Twitter e Reddit, nÃ£o em documentaÃ§Ã£o oficial.
+Claro que isso êÂ© uma inferêÂªncia baseada em discussêÂµes no X/Twitter e Reddit, nêÂ£o em documentaêÂ§êÂ£o oficial.
 
-### 13. Estados possÃ­veis do recurso
+### 13. Estados possêÂ­veis do recurso
 
 O sistema pode mostrar:
 
-* que estÃ¡ rodando;
+* que estêÂ¡ rodando;
 * que nunca rodou;
-* quando rodou pela Ãºltima vez;
+* quando rodou pela êÂºltima vez;
 * ou ficar ocioso, sem tarefas em andamento.
 
-### 14. O que ele altera â€” e o que nÃ£o altera
+### 14. O que ele altera ê¢â¬â e o que nêÂ£o altera
 
-* O AutoDream **sÃ³ mexe nos arquivos de memÃ³ria**.
-* Ele **nÃ£o altera cÃ³digo, scripts ou lÃ³gica do projeto**.
-* No exemplo, as alteraÃ§Ãµes foram em arquivos `.md`.
+* O AutoDream **sêÂ³ mexe nos arquivos de memêÂ³ria**.
+* Ele **nêÂ£o altera cêÂ³digo, scripts ou lêÂ³gica do projeto**.
+* No exemplo, as alteraêÂ§êÂµes foram em arquivos `.md`.
 
 ### 15. Camadas do sistema no Claude Code
 
-Uma visÃ£o se propÃµe em trÃªs camadas:
+Uma visêÂ£o se propêÂµe em trêÂªs camadas:
 
-* **SessÃµes normais**
-  Onde vocÃª conversa, programa, depura e refatora.
+* **SessêÂµes normais**
+  Onde vocêÂª conversa, programa, depura e refatora.
 
 * **AutoMemory**
-  Registra decisÃµes, padrÃµes e contexto importante do projeto/usuÃ¡rio.
+  Registra decisêÂµes, padrêÂµes e contexto importante do projeto/usuêÂ¡rio.
 
 * **AutoDream**
-  Faz a manutenÃ§Ã£o automÃ¡tica dessa memÃ³ria:
+  Faz a manutenêÂ§êÂ£o automêÂ¡tica dessa memêÂ³ria:
   limpa, compacta, reorganiza e melhora tudo em segundo plano.
 
-### 16. Resultado apÃ³s a execuÃ§Ã£o
+### 16. Resultado apêÂ³s a execuêÂ§êÂ£o
 
 Depois de concluir:
 
-* o sistema informa quantos arquivos de memÃ³ria foram atualizados;
-* mostra entradas adicionadas e seÃ§Ãµes removidas;
-* o usuÃ¡rio pode revisar, restaurar ou editar manualmente, se quiser.
+* o sistema informa quantos arquivos de memêÂ³ria foram atualizados;
+* mostra entradas adicionadas e seêÂ§êÂµes removidas;
+* o usuêÂ¡rio pode revisar, restaurar ou editar manualmente, se quiser.
 
 ### 17. Aprendizado progressivo
 
-A expectativa apresentada  Ã© que, com o uso contÃ­nuo:
+A expectativa apresentada  êÂ© que, com o uso contêÂ­nuo:
 
 * o AutoDream fique melhor em distinguir
 
-  * o que Ã© contexto importante;
+  * o que êÂ© contexto importante;
   * o que pode ser descartado.
 
-## ConclusÃ£o 
+## ConclusêÂ£o 
 
-A tese central Ã© que o **AutoDream pode tornar o Claude Code mais consistente entre sessÃµes**, com memÃ³ria mais limpa, Ãºtil e durÃ¡vel. A promessa Ã© menos repetiÃ§Ã£o, menos contexto inflado e uma experiÃªncia mais prÃ³xima de trabalhar com um sistema que â€œlembra de vocÃªâ€ de forma organizada, em vez de apenas acumular histÃ³rico bruto.
+A tese central êÂ© que o **AutoDream pode tornar o Claude Code mais consistente entre sessêÂµes**, com memêÂ³ria mais limpa, êÂºtil e durêÂ¡vel. A promessa êÂ© menos repetiêÂ§êÂ£o, menos contexto inflado e uma experiêÂªncia mais prêÂ³xima de trabalhar com um sistema que ê¢â¬Ålembra de vocêÂªê¢â¬Â de forma organizada, em vez de apenas acumular histêÂ³rico bruto.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-24
+**ARCKHê** êÂ· 2026-03-24
 
 **Memory 2.0 / AutoDream no Claude Code**:
 
 ## Resumo geral
 
-O novo recurso experimental do Claude Code chamado **AutoDream**, que funciona como um processo automÃ¡tico de consolidaÃ§Ã£o da memÃ³ria do sistema. A ideia Ã© parecida com o sono humano: periodicamente, o sistema revisa sessÃµes anteriores, organiza o que aprendeu, remove excessos e mantÃ©m apenas o que Ã© mais Ãºtil para o futuro.
+O novo recurso experimental do Claude Code chamado **AutoDream**, que funciona como um processo automêÂ¡tico de consolidaêÂ§êÂ£o da memêÂ³ria do sistema. A ideia êÂ© parecida com o sono humano: periodicamente, o sistema revisa sessêÂµes anteriores, organiza o que aprendeu, remove excessos e mantêÂ©m apenas o que êÂ© mais êÂºtil para o futuro.
 
-## TÃ³picos abordados
+## TêÂ³picos abordados
 
-### 1. O que Ã© o AutoDream
+### 1. O que êÂ© o AutoDream
 
-* Ã‰ um recurso novo e ainda em rollout/experimental.
-* Ele executa um tipo de **subagente em segundo plano** para revisar e reorganizar arquivos de memÃ³ria.
-* O objetivo Ã© melhorar o **armazenamento de memÃ³ria de longo prazo**.
+* êâ° um recurso novo e ainda em rollout/experimental.
+* Ele executa um tipo de **subagente em segundo plano** para revisar e reorganizar arquivos de memêÂ³ria.
+* O objetivo êÂ© melhorar o **armazenamento de memêÂ³ria de longo prazo**.
 
-### 2. ComparaÃ§Ã£o com memÃ³ria humana
+### 2. ComparaêÂ§êÂ£o com memêÂ³ria humana
 
 * A analogia com o sono:
 
-  * humanos consolidam memÃ³rias enquanto dormem;
-  * o Claude faria algo parecido ao â€œsonharâ€ para reorganizar o que aprendeu.
+  * humanos consolidam memêÂ³rias enquanto dormem;
+  * o Claude faria algo parecido ao ê¢â¬Åsonharê¢â¬Â para reorganizar o que aprendeu.
 
-### 3. Como o recurso aparece na prÃ¡tica
+### 3. Como o recurso aparece na prêÂ¡tica
 
-O status exibe **â€œdreamingâ€** quando o processo estÃ¡ rodando.
-* Ao abrir as tarefas, dÃ¡ para ver que ele:
+O status exibe **ê¢â¬Ådreamingê¢â¬Â** quando o processo estêÂ¡ rodando.
+* Ao abrir as tarefas, dêÂ¡ para ver que ele:
 
-  * procura feedbacks e preferÃªncias do usuÃ¡rio;
-  * revisa sessÃµes recentes;
-  * identifica informaÃ§Ãµes relevantes do projeto;
-  * consolida tudo nos arquivos de memÃ³ria.
+  * procura feedbacks e preferêÂªncias do usuêÂ¡rio;
+  * revisa sessêÂµes recentes;
+  * identifica informaêÂ§êÂµes relevantes do projeto;
+  * consolida tudo nos arquivos de memêÂ³ria.
 
 ### 4. O que o processo faz
 
-* LÃª vÃ¡rias sessÃµes anteriores.
-* Revisa arquivos de memÃ³ria existentes.
+* LêÂª vêÂ¡rias sessêÂµes anteriores.
+* Revisa arquivos de memêÂ³ria existentes.
 * Consolida descobertas novas.
-* **Mescla, poda, atualiza e compacta** os conteÃºdos.
-* Melhora a organizaÃ§Ã£o dos arquivos `.md` de memÃ³ria.
+* **Mescla, poda, atualiza e compacta** os conteêÂºdos.
+* Melhora a organizaêÂ§êÂ£o dos arquivos `.md` de memêÂ³ria.
 
-### 5. DiferenÃ§a entre AutoMemory e AutoDream
+### 5. DiferenêÂ§a entre AutoMemory e AutoDream
 
-* **AutoMemory** jÃ¡ existia e grava contexto do projeto em arquivos como `memory.md`.
-* Esse conteÃºdo costuma ser injetado no comeÃ§o das sessÃµes para dar contexto ao Claude.
-* **AutoDream** vai alÃ©m:
+* **AutoMemory** jêÂ¡ existia e grava contexto do projeto em arquivos como `memory.md`.
+* Esse conteêÂºdo costuma ser injetado no comeêÂ§o das sessêÂµes para dar contexto ao Claude.
+* **AutoDream** vai alêÂ©m:
 
-  * nÃ£o apenas adiciona memÃ³ria;
-  * ele **limpa, compacta, reorganiza e melhora** continuamente essas memÃ³rias.
+  * nêÂ£o apenas adiciona memêÂ³ria;
+  * ele **limpa, compacta, reorganiza e melhora** continuamente essas memêÂ³rias.
 
-### 6. BenefÃ­cios esperados
+### 6. BenefêÂ­cios esperados
 
 Quatro ganhos principais:
 
-* **Menos repetiÃ§Ã£o**
-  O usuÃ¡rio precisa reexplicar menos coisas entre sessÃµes.
+* **Menos repetiêÂ§êÂ£o**
+  O usuêÂ¡rio precisa reexplicar menos coisas entre sessêÂµes.
 
-* **Menos bloat (inchaÃ§o)**
-  O sistema remove excesso de informaÃ§Ã£o e reduz â€œgorduraâ€ contextual.
+* **Menos bloat (inchaêÂ§o)**
+  O sistema remove excesso de informaêÂ§êÂ£o e reduz ê¢â¬Ågorduraê¢â¬Â contextual.
 
 * **Melhor recall**
-  Fica mais fÃ¡cil recuperar o que importa porque hÃ¡ menos ruÃ­do.
+  Fica mais fêÂ¡cil recuperar o que importa porque hêÂ¡ menos ruêÂ­do.
 
-* **Contexto mais limpo e Ãºtil**
-  Em vez de centenas de linhas desnecessÃ¡rias, ficam sÃ³ os pontos durÃ¡veis e relevantes.
+* **Contexto mais limpo e êÂºtil**
+  Em vez de centenas de linhas desnecessêÂ¡rias, ficam sêÂ³ os pontos durêÂ¡veis e relevantes.
 
 ### 7. Onde ativar e usar
 
-* O caminho Ã© **`****/memory****`**.
-* Dentro dessa Ã¡rea aparece a opÃ§Ã£o de editar arquivos de memÃ³ria do Claude.
-* O usuÃ¡rio pode ver:
+* O caminho êÂ© **`****/memory****`**.
+* Dentro dessa êÂ¡rea aparece a opêÂ§êÂ£o de editar arquivos de memêÂ³ria do Claude.
+* O usuêÂ¡rio pode ver:
 
-  * se o AutoDream estÃ¡ ligado;
-  * quando foi executado pela Ãºltima vez;
+  * se o AutoDream estêÂ¡ ligado;
+  * quando foi executado pela êÂºltima vez;
   * se nunca rodou.
-* TambÃ©m Ã© citado o comando **`****/dream****`** para tentar executar manualmente.
+* TambêÂ©m êÂ© citado o comando **`****/dream****`** para tentar executar manualmente.
 
-### 8. Comportamento confuso da execuÃ§Ã£o manual
+### 8. Comportamento confuso da execuêÂ§êÂ£o manual
 
-* Em alguns casos, digitar **`****/dream****`** retorna algo como **â€œunknown skillâ€**.
-* Mesmo assim, o sistema parece comeÃ§ar o processo em segundo plano.
-* TambÃ©m Ã© possÃ­vel acionar com linguagem natural, como â€œrun your autodreamâ€.
+* Em alguns casos, digitar **`****/dream****`** retorna algo como **ê¢â¬Åunknown skillê¢â¬Â**.
+* Mesmo assim, o sistema parece comeêÂ§ar o processo em segundo plano.
+* TambêÂ©m êÂ© possêÂ­vel acionar com linguagem natural, como ê¢â¬Årun your autodreamê¢â¬Â.
 
 ### 9. Escopo por projeto
 
-* A memÃ³ria parece estar **ativada globalmente**, mas cada projeto tem seus **prÃ³prios arquivos de memÃ³ria**.
+* A memêÂ³ria parece estar **ativada globalmente**, mas cada projeto tem seus **prêÂ³prios arquivos de memêÂ³ria**.
 * Em projetos diferentes, o AutoDream trabalha sobre conjuntos diferentes de arquivos.
-* Em alguns projetos ele jÃ¡ rodou; em outros aparece como nunca executado.
+* Em alguns projetos ele jêÂ¡ rodou; em outros aparece como nunca executado.
 
-### 10. Tempo de execuÃ§Ã£o
+### 10. Tempo de execuêÂ§êÂ£o
 
 * Em exemplos , o processo levou cerca de **8 a 10 minutos**.
-* Um projeto pequeno revisou cerca de **13 sessÃµes**.
-* Um projeto maior revisou cerca de **285 sessÃµes**.
-* Mesmo com mais sessÃµes, o tempo nÃ£o aumentou tanto quanto o esperado.
+* Um projeto pequeno revisou cerca de **13 sessêÂµes**.
+* Um projeto maior revisou cerca de **285 sessêÂµes**.
+* Mesmo com mais sessêÂµes, o tempo nêÂ£o aumentou tanto quanto o esperado.
 
 ### 11. Como o AutoDream provavelmente funciona internamente
 
 Um fluxo assim:
 
-1. Coleta informaÃ§Ãµes das sessÃµes.
-2. LÃª os arquivos de memÃ³ria atuais.
-3. Envia isso para um subagente com um â€œdream promptâ€.
+1. Coleta informaêÂ§êÂµes das sessêÂµes.
+2. LêÂª os arquivos de memêÂ³ria atuais.
+3. Envia isso para um subagente com um ê¢â¬Ådream promptê¢â¬Â.
 4. Esse prompt pede para:
 
    * sintetizar aprendizados recentes;
-   * transformar isso em memÃ³rias durÃ¡veis e organizadas;
+   * transformar isso em memêÂ³rias durêÂ¡veis e organizadas;
    * manter limites de tamanho;
-   * tratar `memory.md` como Ã­ndice, nÃ£o como despejo completo de dados.
+   * tratar `memory.md` como êÂ­ndice, nêÂ£o como despejo completo de dados.
 5. Depois disso, o sistema:
 
    * consolida;
    * poda;
    * salva o resultado final.
 
-### 12. Gatilhos possÃ­veis do AutoDream
+### 12. Gatilhos possêÂ­veis do AutoDream
 
-Algumas hipÃ³teses, mas sem confirmaÃ§Ã£o oficial:
+Algumas hipêÂ³teses, mas sem confirmaêÂ§êÂ£o oficial:
 
 * **Por tempo**
   Ex.: a cada 12 horas.
 
-* **Por nÃºmero de sessÃµes**
+* **Por nêÂºmero de sessêÂµes**
   Ex.: ao
 
 ---
 
-**ARCKHÉ** Â· 2026-03-24
+**ARCKHê** êÂ· 2026-03-24
 
 https://chatgpt.com/c/69c2f7ed-18bc-8332-888a-bae7910066a2

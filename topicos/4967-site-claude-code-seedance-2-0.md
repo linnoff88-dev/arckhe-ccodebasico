@@ -1,63 +1,63 @@
 # Site Claude Code + SEEDANCE 2.0
 
-> TÃ³pico 4967 Â· 11 mensagens Ãºteis de 23 totais
+> TêÂ³pico 4967 êÂ· 11 mensagens êÂºteis de 23 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
-Aqui estÃ£o as **principais ferramentas usadas no processo**, organizadas por funÃ§Ã£o:
+Aqui estêÂ£o as **principais ferramentas usadas no processo**, organizadas por funêÂ§êÂ£o:
 
 ---
 
-## ðŸ§  IA / GeraÃ§Ã£o de cÃ³digo
+## ê°Å¸Â§Â  IA / GeraêÂ§êÂ£o de cêÂ³digo
 
 * **Claude (Claude Code)**
-  ðŸ‘‰ https://claude.ai/
+  ê°Å¸ââ° https://claude.ai/
   Usado para:
 
   * criar o site
-  * editar cÃ³digo
+  * editar cêÂ³digo
   * corrigir erros
-  * gerar prompts (imagem e vÃ­deo)
+  * gerar prompts (imagem e vêÂ­deo)
 
 ---
 
-## ðŸŽ¬ AnimaÃ§Ã£o e vÃ­deo (efeito cARCKHÉtogrÃ¡fico)
+## ê°Å¸Å½Â¬ AnimaêÂ§êÂ£o e vêÂ­deo (efeito cARCKHêtogrêÂ¡fico)
 
 * **Kie.ai**** (Seedance 2.0)**
-  ðŸ‘‰ https://kie.ai/
+  ê°Å¸ââ° https://kie.ai/
   Usado para:
 
-  * transformar imagem em vÃ­deo
-  * criar animaÃ§Ãµes em loop
+  * transformar imagem em vêÂ­deo
+  * criar animaêÂ§êÂµes em loop
 
 * **Higgsfield**
-  ðŸ‘‰ https://higgsfield.ai/
+  ê°Å¸ââ° https://higgsfield.ai/
   Usado para:
 
   * gerar imagens
-  * testar geraÃ§Ã£o de vÃ­deo (com limitaÃ§Ãµes)
+  * testar geraêÂ§êÂ£o de vêÂ­deo (com limitaêÂ§êÂµes)
 
 ---
 
-## ðŸ–¼ï¸ GeraÃ§Ã£o de imagem / assets
+## ê°Å¸âÂ¼ê¯Â¸Â GeraêÂ§êÂ£o de imagem / assets
 
 * (mencionado no fluxo)
 
 * **Midjourney** (para logos/exemplos visuais)
-  ðŸ‘‰ https://www.midjourney.com/
+  ê°Å¸ââ° https://www.midjourney.com/
 
-* (tambÃ©m citado dentro do fluxo visual)
+* (tambêÂ©m citado dentro do fluxo visual)
 
-* geraÃ§Ã£o de imagens dentro de plataformas IA
+* geraêÂ§êÂ£o de imagens dentro de plataformas IA
 
 ---
 
-## ðŸ§© Desenvolvimento / execuÃ§Ã£o
+## ê°Å¸Â§Â© Desenvolvimento / execuêÂ§êÂ£o
 
 * **GitHub**
-  ðŸ‘‰ https://github.com/
+  ê°Å¸ââ° https://github.com/
   Usado para:
 
   * armazenar o projeto
@@ -65,148 +65,148 @@ Aqui estÃ£o as **principais ferramentas usadas no processo**, organizadas por 
   * base de templates
 
 * **AntiGravity**
-  ðŸ‘‰ https://antigravity.google/
+  ê°Å¸ââ° https://antigravity.google/
   Usado como:
 
-  * ambiente de execuÃ§Ã£o
+  * ambiente de execuêÂ§êÂ£o
   * rodar e editar o site com IA
 
 ---
 
-## ðŸŽ™ï¸ Controle por voz (opcional)
+## ê°Å¸Å½â¢ê¯Â¸Â Controle por voz (opcional)
 
 * **Glaido**
-  ðŸ‘‰ https://glaido.com/
+  ê°Å¸ââ° https://glaido.com/
   Usado para:
 
   * digitar por voz
-  * interagir mais rÃ¡pido com a IA
+  * interagir mais rêÂ¡pido com a IA
 
 ---
 
-## ðŸš€ PublicaÃ§Ã£o (deploy)
+## ê°Å¸Å¡â¬ PublicaêÂ§êÂ£o (deploy)
 
 * **Vercel**
-  ðŸ‘‰ https://vercel.com/
+  ê°Å¸ââ° https://vercel.com/
   Usado para:
 
   * colocar o site no ar
-  * deploy rÃ¡pido conectado ao GitHub
+  * deploy rêÂ¡pido conectado ao GitHub
 
 ---
 
-## ðŸ” Resumo do stack (fluxo completo)
+## ê°Å¸âÂ Resumo do stack (fluxo completo)
 
-1. **Claude** â†’ cria e edita o site
-2. **GitHub** â†’ guarda o projeto
-3. **Gerador de imagem (Higgsfield/Midjourney)** â†’ cria o visual
-4. **Kie.ai**** (Seedance)** â†’ transforma em vÃ­deo
-5. **Claude novamente** â†’ integra no site
-6. **Vercel** â†’ publica o site
+1. **Claude** ê¢â â cria e edita o site
+2. **GitHub** ê¢â â guarda o projeto
+3. **Gerador de imagem (Higgsfield/Midjourney)** ê¢â â cria o visual
+4. **Kie.ai**** (Seedance)** ê¢â â transforma em vêÂ­deo
+5. **Claude novamente** ê¢â â integra no site
+6. **Vercel** ê¢â â publica o site
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
-animaÃ§Ã£o pareÃ§a um comercial de marca premium.
+animaêÂ§êÂ£o pareêÂ§a um comercial de marca premium.
 ```
 ---
 
-## 7. Prompt para vÃ­deo em loop
+## 7. Prompt para vêÂ­deo em loop
 
 ```text
-Transforme esta imagem em um vÃ­deo curto de produto com aparÃªncia cARCKHÉtogrÃ¡fica.
+Transforme esta imagem em um vêÂ­deo curto de produto com aparêÂªncia cARCKHêtogrêÂ¡fica.
 
-InstruÃ§Ãµes:
-- criar animaÃ§Ã£o suave em loop
-- movimento elegante e contÃ­nuo
+InstruêÂ§êÂµes:
+- criar animaêÂ§êÂ£o suave em loop
+- movimento elegante e contêÂ­nuo
 - manter foco no produto
-- preservar o logo visÃ­vel
-- usar estÃ©tica premium
-- evitar distorÃ§Ãµes
+- preservar o logo visêÂ­vel
+- usar estêÂ©tica premium
+- evitar distorêÂ§êÂµes
 - evitar movimentos agressivos
-- resultado com aparÃªncia de campanha publicitÃ¡ria high-end
+- resultado com aparêÂªncia de campanha publicitêÂ¡ria high-end
 
-ConfiguraÃ§Ã£o desejada:
-- proporÃ§Ã£o: 16:9
-- duraÃ§Ã£o: entre 5 e 7 segundos
+ConfiguraêÂ§êÂ£o desejada:
+- proporêÂ§êÂ£o: 16:9
+- duraêÂ§êÂ£o: entre 5 e 7 segundos
 - qualidade visual alta
 - ideal para hero section de website```
 
 ---
 
-## 8. Prompt para inserir o vÃ­deo no hero do site
+## 8. Prompt para inserir o vêÂ­deo no hero do site
 
-```Adicione este vÃ­deo na hero section do site como elemento principal de fundo.
+```Adicione este vêÂ­deo na hero section do site como elemento principal de fundo.
 
-InstruÃ§Ãµes:
-- o vÃ­deo deve rodar em loop automaticamente
+InstruêÂ§êÂµes:
+- o vêÂ­deo deve rodar em loop automaticamente
 - ele deve ficar bem dimensionado
 - garantir boa performance
 - garantir contraste suficiente com o texto
-- adicionar overlay escuro se necessÃ¡rio
-- manter aparÃªncia premium e cARCKHÉtogrÃ¡fica
-- o texto deve continuar legÃ­vel
+- adicionar overlay escuro se necessêÂ¡rio
+- manter aparêÂªncia premium e cARCKHêtogrêÂ¡fica
+- o texto deve continuar legêÂ­vel
 - o resultado precisa parecer sofisticado e moderno
 
-Se necessÃ¡rio:
-- escureÃ§a levemente as bordas
-- melhore a integraÃ§Ã£o entre vÃ­deo e conteÃºdo
+Se necessêÂ¡rio:
+- escureêÂ§a levemente as bordas
+- melhore a integraêÂ§êÂ£o entre vêÂ­deo e conteêÂºdo
 - ajuste responsividade para desktop e mobile```
 
 ---
 
 ## 9. Prompt para refinamento visual do site
 
-```Refine este site para deixÃ¡-lo com aparÃªncia ainda mais premium.
+```Refine este site para deixêÂ¡-lo com aparêÂªncia ainda mais premium.
 
-Quero que vocÃª melhore:
+Quero que vocêÂª melhore:
 - tipografia
-- espaÃ§amento
+- espaêÂ§amento
 - hierarquia visual
 - contraste
-- composiÃ§Ã£o das seÃ§Ãµes
-- consistÃªncia de cores
-- elegÃ¢ncia geral do layout
+- composiêÂ§êÂ£o das seêÂ§êÂµes
+- consistêÂªncia de cores
+- elegêÂ¢ncia geral do layout
 
 Objetivo:
-Fazer o site parecer mais caro, mais moderno e mais cARCKHÉtogrÃ¡fico.
+Fazer o site parecer mais caro, mais moderno e mais cARCKHêtogrêÂ¡fico.
 
 Evite:
 - exagero de efeitos
 - excesso de elementos
 - visual amador
-- aparÃªncia de template comum
+- aparêÂªncia de template comum
 
-Quero um resultado limpo, refinado, sofisticado e memorÃ¡vel.```
+Quero um resultado limpo, refinado, sofisticado e memorêÂ¡vel.```
 
 ---
 
-## 10. Prompt para melhorar conversÃ£o
+## 10. Prompt para melhorar conversêÂ£o
 
-```Agora otimize este site para conversÃ£o sem perder a estÃ©tica premium.
+```Agora otimize este site para conversêÂ£o sem perder a estêÂ©tica premium.
 
-Quero que vocÃª revise:
+Quero que vocêÂª revise:
 - headline
-- subtÃ­tulo
+- subtêÂ­tulo
 - CTA
-- ordem das seÃ§Ãµes
+- ordem das seêÂ§êÂµes
 - proposta de valor
 - clareza da oferta
-- argumentos de persuasÃ£o
-- fluxo da pÃ¡gina
+- argumentos de persuasêÂ£o
+- fluxo da pêÂ¡gina
 
 Objetivo:
-Transformar o site em uma pÃ¡gina bonita e tambÃ©m eficiente para converter visitantes em leads ou compradores.
+Transformar o site em uma pêÂ¡gina bonita e tambêÂ©m eficiente para converter visitantes em leads ou compradores.
 
 Mantenha:
-- aparÃªncia premium
+- aparêÂªncia premium
 - copy sofisticada
 - layout elegante
 
 Melhore:
 - clareza
-- persuasÃ£o
+- persuasêÂ£o
 - escaneabilidade
 - foco no CTA```
 
@@ -214,97 +214,97 @@ Melhore:
 
 ## 11. Prompt para publicar
 
-```Prepare este projeto para publicaÃ§Ã£o.
+```Prepare este projeto para publicaêÂ§êÂ£o.
 
-Quero que vocÃª:
+Quero que vocêÂª:
 - revise a estrutura final
 - confira responsividade
-- valide links e botÃµes
-- otimize imagens e vÃ­deo
+- valide links e botêÂµes
+- otimize imagens e vêÂ­deo
 - organize os arquivos
 - deixe pronto para deploy
-- publique em um repositÃ³rio
+- publique em um repositêÂ³rio
 - prepare para deploy em plataforma de hospedagem
 
-TambÃ©m verifique:
-- performance bÃ¡sica
+TambêÂ©m verifique:
+- performance bêÂ¡sica
 - legibilidade
-- consistÃªncia visual
-- funcionamento da hero com vÃ­deo```
+- consistêÂªncia visual
+- funcionamento da hero com vêÂ­deo```
 
 ## Prompt mestre completo
 
-Se quiser fazer tudo com um sÃ³ prompt:
+Se quiser fazer tudo com um sêÂ³ prompt:
 
-```Quero criar uma landing page premium e cARCKHÉtogrÃ¡fica para [marca/produto].
+```Quero criar uma landing page premium e cARCKHêtogrêÂ¡fica para [marca/produto].
 
 Objetivo:
-Construir um site visualmente impactante, sofisticado e com cara de projeto high-end, mas tambÃ©m pensado para conversÃ£o.
+Construir um site visualmente impactante, sofisticado e com cara de projeto high-end, mas tambêÂ©m pensado para conversêÂ£o.
 
-Quero que vocÃª:
-1. crie a estrutura base da pÃ¡gina
-2. defina uma direÃ§Ã£o visual premium
+Quero que vocêÂª:
+1. crie a estrutura base da pêÂ¡gina
+2. defina uma direêÂ§êÂ£o visual premium
 3. escreva a copy principal
 4. sugira uma hero section forte
-5. prepare o site para receber um vÃ­deo cARCKHÉtogrÃ¡fico de produto
+5. prepare o site para receber um vêÂ­deo cARCKHêtogrêÂ¡fico de produto
 6. refine o layout para parecer uma marca cara
 7. mantenha boa responsividade
-8. otimize a pÃ¡gina para CTA e conversÃ£o
+8. otimize a pêÂ¡gina para CTA e conversêÂ£o
 
 Contexto:
 - nicho: [descreva]
-- pÃºblico: [descreva]
+- pêÂºblico: [descreva]
 - estilo: [moderno, dark, clean, editorial, luxuoso]
 - cores: [descreva]
 - produto principal: [descreva]
 - proposta principal: [descreva]
 
-DireÃ§Ã£o criativa:
-Quero uma estÃ©tica cARCKHÉtogrÃ¡fica, elegante, moderna, aspiracional e premium. O site deve parecer algo de alto valor percebido, com visual memorÃ¡vel e execuÃ§Ã£o refinada.
+DireêÂ§êÂ£o criativa:
+Quero uma estêÂ©tica cARCKHêtogrêÂ¡fica, elegante, moderna, aspiracional e premium. O site deve parecer algo de alto valor percebido, com visual memorêÂ¡vel e execuêÂ§êÂ£o refinada.
 
 Evite:
-- aparÃªncia genÃ©rica
-- seÃ§Ãµes desnecessÃ¡rias
+- aparêÂªncia genêÂ©rica
+- seêÂ§êÂµes desnecessêÂ¡rias
 - texto fraco
-- layout poluÃ­do
+- layout poluêÂ­do
 - estilo de template comum```
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
-Aqui estÃ£o **prompts prontos em PT-BR**, organizados por etapa.
+Aqui estêÂ£o **prompts prontos em PT-BR**, organizados por etapa.
 
 ## 1. Prompt para criar a estrutura base do site
 
-```Crie uma landing page premium para [tipo de negÃ³cio/produto].
+```Crie uma landing page premium para [tipo de negêÂ³cio/produto].
 
 Objetivo:
-Quero um site com aparÃªncia sofisticada, moderna e cARCKHÉtogrÃ¡fica, com foco em conversÃ£o.
+Quero um site com aparêÂªncia sofisticada, moderna e cARCKHêtogrêÂ¡fica, com foco em conversêÂ£o.
 
 Contexto da marca:
 - Nicho: [descreva]
-- PÃºblico-alvo: [descreva]
-- Posicionamento: [premium / moderno / luxuoso / tecnolÃ³gico / minimalista]
+- PêÂºblico-alvo: [descreva]
+- Posicionamento: [premium / moderno / luxuoso / tecnolêÂ³gico / minimalista]
 - Tom da marca: [elegante, ousado, refinado, futurista]
 - Cores principais: [descreva]
-- Estilo visual: [clean, dark, editorial, high-end, cARCKHÉtic]
+- Estilo visual: [clean, dark, editorial, high-end, cARCKHêtic]
 
 Estrutura desejada:
 - Hero section
 - Prova social
-- BenefÃ­cios principais
-- SeÃ§Ã£o de destaque visual
+- BenefêÂ­cios principais
+- SeêÂ§êÂ£o de destaque visual
 - CTA final
-- RodapÃ©
+- RodapêÂ©
 
-InstruÃ§Ãµes:
+InstruêÂ§êÂµes:
 - Crie um layout visualmente impactante
 - Use tipografia forte e elegante
-- DÃª prioridade para contraste, espaÃ§amento e hierarquia visual
-- FaÃ§a o resultado parecer uma marca cara
+- DêÂª prioridade para contraste, espaêÂ§amento e hierarquia visual
+- FaêÂ§a o resultado parecer uma marca cara
 - Escreva copy curta, forte e aspiracional
-- NÃ£o use visual genÃ©rico
+- NêÂ£o use visual genêÂ©rico
 - Quero um resultado com cara de site de marca premium```
 
 ---
@@ -313,43 +313,43 @@ InstruÃ§Ãµes:
 
 ```Pegue este template e transforme-o completamente para uma marca de [nicho].
 
-Quero que vocÃª:
+Quero que vocêÂª:
 - reescreva todos os textos
 - adapte o branding
 - altere a identidade visual
 - mude as cores para [paleta]
-- ajuste fontes, espaÃ§amentos e seÃ§Ãµes
-- deixe o site com aparÃªncia premium e cARCKHÉtogrÃ¡fica
+- ajuste fontes, espaêÂ§amentos e seêÂ§êÂµes
+- deixe o site com aparêÂªncia premium e cARCKHêtogrêÂ¡fica
 - mantenha boa usabilidade e responsividade
 
-DireÃ§Ã£o criativa:
-Quero uma estÃ©tica moderna, refinada, impactante e com forte percepÃ§Ã£o de valor. O site deve parecer algo que uma empresa cobraria caro para entregar.
+DireêÂ§êÂ£o criativa:
+Quero uma estêÂ©tica moderna, refinada, impactante e com forte percepêÂ§êÂ£o de valor. O site deve parecer algo que uma empresa cobraria caro para entregar.
 
 Evite:
-- aparÃªncia de template genÃ©rico
-- excesso de informaÃ§Ã£o
-- visual poluÃ­do
-- seÃ§Ãµes desnecessÃ¡rias
+- aparêÂªncia de template genêÂ©rico
+- excesso de informaêÂ§êÂ£o
+- visual poluêÂ­do
+- seêÂ§êÂµes desnecessêÂ¡rias
 
 Priorize:
 - hero forte
 - CTA claro
-- visual memorÃ¡vel
-- composiÃ§Ã£o elegante```
+- visual memorêÂ¡vel
+- composiêÂ§êÂ£o elegante```
 
 ---
 
 ## 3. Prompt para gerar a copy do site
 
-```Escreva a copy completa de uma landing page premium para [produto/marca/serviÃ§o].
+```Escreva a copy completa de uma landing page premium para [produto/marca/serviêÂ§o].
 
 Quero os textos para:
 - headline principal
-- subtÃ­tulo
-- botÃ£o principal
+- subtêÂ­tulo
+- botêÂ£o principal
 - prova social
-- benefÃ­cios
-- seÃ§Ã£o de diferenciais
+- benefêÂ­cios
+- seêÂ§êÂ£o de diferenciais
 - CTA final
 
 Tom:
@@ -360,13 +360,13 @@ Tom:
 - moderno
 
 Objetivo:
-Fazer o visitante sentir que estÃ¡ diante de uma marca premium, inovadora e desejÃ¡vel.
+Fazer o visitante sentir que estêÂ¡ diante de uma marca premium, inovadora e desejêÂ¡vel.
 
 Evite:
-- clichÃªs vazios
+- clichêÂªs vazios
 - exageros infantis
 - texto longo demais
-- linguagem genÃ©rica
+- linguagem genêÂ©rica
 
 Quero frases curtas, elegantes e fortes.```
 
@@ -374,56 +374,56 @@ Quero frases curtas, elegantes e fortes.```
 
 ## 4. Prompt para gerar a imagem principal do produto
 
-```Crie um prompt de imagem cARCKHÉtogrÃ¡fica para um [produto principal].
+```Crie um prompt de imagem cARCKHêtogrêÂ¡fica para um [produto principal].
 
-CaracterÃ­sticas do produto:
-- Tipo: [ex: pacote de cafÃ©, perfume, carro, garrafa, tÃªnis]
+CaracterêÂ­sticas do produto:
+- Tipo: [ex: pacote de cafêÂ©, perfume, carro, garrafa, têÂªnis]
 - Cor principal: [cor]
-- Cor secundÃ¡ria: [cor]
-- Material/acabamento: [fosco, metÃ¡lico, vidro, couro, premium]
-- Logo: [descreva ou diga que haverÃ¡ logo]
+- Cor secundêÂ¡ria: [cor]
+- Material/acabamento: [fosco, metêÂ¡lico, vidro, couro, premium]
+- Logo: [descreva ou diga que haverêÂ¡ logo]
 
-DireÃ§Ã£o visual:
-- aparÃªncia cARCKHÉtogrÃ¡fica
-- iluminaÃ§Ã£o dramÃ¡tica
-- composiÃ§Ã£o premium
+DireêÂ§êÂ£o visual:
+- aparêÂªncia cARCKHêtogrêÂ¡fica
+- iluminaêÂ§êÂ£o dramêÂ¡tica
+- composiêÂ§êÂ£o premium
 - fundo sofisticado
-- sensaÃ§Ã£o de marca cara
-- visual publicitÃ¡rio de alto nÃ­vel
+- sensaêÂ§êÂ£o de marca cara
+- visual publicitêÂ¡rio de alto nêÂ­vel
 - foco extremo no produto
 - resultado elegante, moderno e luxuoso
 
-Quero que o prompt descreva a cena como se fosse uma campanha visual de alto padrÃ£o.```
+Quero que o prompt descreva a cena como se fosse uma campanha visual de alto padrêÂ£o.```
 
 ---
 
 ## 5. Prompt para incluir logotipo no produto
 
-```Use esta imagem como referÃªncia e gere uma nova versÃ£o do produto com o logotipo aplicado de forma elegante e realista.
+```Use esta imagem como referêÂªncia e gere uma nova versêÂ£o do produto com o logotipo aplicado de forma elegante e realista.
 
-InstruÃ§Ãµes:
+InstruêÂ§êÂµes:
 - o logotipo deve aparecer claramente
 - ele deve parecer integrado ao design do produto
-- mantenha aparÃªncia premium
-- preserve iluminaÃ§Ã£o, textura e acabamento
-- nÃ£o deixe o logo artificial ou mal encaixado
-- o resultado deve parecer uma peÃ§a real de branding
+- mantenha aparêÂªncia premium
+- preserve iluminaêÂ§êÂ£o, textura e acabamento
+- nêÂ£o deixe o logo artificial ou mal encaixado
+- o resultado deve parecer uma peêÂ§a real de branding
 
-Quero um visual sofisticado, comercial e cARCKHÉtogrÃ¡fico.```
+Quero um visual sofisticado, comercial e cARCKHêtogrêÂ¡fico.```
 
 ---
 
-## 6. Prompt para criar o movimento da animaÃ§Ã£o
+## 6. Prompt para criar o movimento da animaêÂ§êÂ£o
 
 ```text
-Crie um prompt de animaÃ§Ã£o para este produto.
+Crie um prompt de animaêÂ§êÂ£o para este produto.
 
 Quero que o objeto:
-- gire suavemente no prÃ³prio eixo
-- tenha movimento cARCKHÉtogrÃ¡fico
-- pareÃ§a elegante e premium
+- gire suavemente no prêÂ³prio eixo
+- tenha movimento cARCKHêtogrêÂ¡fico
+- pareêÂ§a elegante e premium
 - mantenha estabilidade visual
-- comece e termine em posiÃ§Ã£o semelhante para facilitar loop
+- comece e termine em posiêÂ§êÂ£o semelhante para facilitar loop
 - tenha movimento fluido, sem cortes bruscos
 - preserve a identidade visual do produto
 
@@ -438,7 +438,7 @@ Quero que a
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
 precisa causar impacto imediato.
 
@@ -446,36 +446,36 @@ precisa causar impacto imediato.
 
 ### 14. Refine o restante do site
 
-Com a hero pronta, continue melhorando as outras seÃ§Ãµes.
+Com a hero pronta, continue melhorando as outras seêÂ§êÂµes.
 
 Ajuste:
 
 * tipografia
-* espaÃ§amento
+* espaêÂ§amento
 * imagens
-* consistÃªncia visual
-* microanimaÃ§Ãµes
+* consistêÂªncia visual
+* microanimaêÂ§êÂµes
 * blocos de prova social
-* benefÃ­cios
-* chamadas para aÃ§Ã£o
+* benefêÂ­cios
+* chamadas para aêÂ§êÂ£o
 
-O objetivo Ã© deixar o resto da pÃ¡gina no mesmo nÃ­vel do topo.
+O objetivo êÂ© deixar o resto da pêÂ¡gina no mesmo nêÂ­vel do topo.
 
 ---
 
-### 15. FaÃ§a otimizaÃ§Ãµes finais
+### 15. FaêÂ§a otimizaêÂ§êÂµes finais
 
 Antes de publicar, valide:
 
 * carregamento
 * responsividade
-* proporÃ§Ãµes do vÃ­deo
+* proporêÂ§êÂµes do vêÂ­deo
 * clareza da mensagem
 * ortografia
-* experiÃªncia mobile
-* coerÃªncia da marca
+* experiêÂªncia mobile
+* coerêÂªncia da marca
 
-Se necessÃ¡rio, comprima vÃ­deo e imagens para nÃ£o deixar o site pesado.
+Se necessêÂ¡rio, comprima vêÂ­deo e imagens para nêÂ£o deixar o site pesado.
 
 ---
 
@@ -483,16 +483,16 @@ Se necessÃ¡rio, comprima vÃ­deo e imagens para nÃ£o deixar o site pesado.
 
 Com tudo pronto:
 
-* envie o projeto para um repositÃ³rio
+* envie o projeto para um repositêÂ³rio
 * conecte a plataforma de deploy
 * importe o projeto
 * publique
 
-Depois, revise a versÃ£o online para ver se estÃ¡ tudo funcionando corretamente.
+Depois, revise a versêÂ£o online para ver se estêÂ¡ tudo funcionando corretamente.
 
 ---
 
-### 17. Pense em conversÃ£o, nÃ£o sÃ³ beleza
+### 17. Pense em conversêÂ£o, nêÂ£o sêÂ³ beleza
 
 Depois que o site estiver bonito, ajuste o que realmente ajuda a vender:
 
@@ -501,9 +501,9 @@ Depois que o site estiver bonito, ajuste o que realmente ajuda a vender:
 * proposta de valor
 * prova social
 * estrutura de leitura
-* foco no objetivo da pÃ¡gina
+* foco no objetivo da pêÂ¡gina
 
-Um site cARCKHÉtogrÃ¡fico chama atenÃ§Ã£o, mas o que faz diferenÃ§a Ã© transformar atenÃ§Ã£o em aÃ§Ã£o.
+Um site cARCKHêtogrêÂ¡fico chama atenêÂ§êÂ£o, mas o que faz diferenêÂ§a êÂ© transformar atenêÂ§êÂ£o em aêÂ§êÂ£o.
 
 ---
 
@@ -511,30 +511,30 @@ Um site cARCKHÉtogrÃ¡fico chama atenÃ§Ã£o, mas o que faz diferenÃ§a Ã�
 
 O processo completo fica assim:
 
-**ideia do site â†’ estrutura base â†’ personalizaÃ§Ã£o â†’ imagem principal â†’ logo â†’ animaÃ§Ã£o â†’ vÃ­deo em loop â†’ hero section â†’ refinamento â†’ publicaÃ§Ã£o â†’ otimizaÃ§Ã£o para conversÃ£o**
+**ideia do site ê¢â â estrutura base ê¢â â personalizaêÂ§êÂ£o ê¢â â imagem principal ê¢â â logo ê¢â â animaêÂ§êÂ£o ê¢â â vêÂ­deo em loop ê¢â â hero section ê¢â â refinamento ê¢â â publicaêÂ§êÂ£o ê¢â â otimizaêÂ§êÂ£o para conversêÂ£o**
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
-Aqui estÃ¡ o **passo a passo em BR**, de forma prÃ¡tica:
+Aqui estêÂ¡ o **passo a passo em BR**, de forma prêÂ¡tica:
 
 ### 1. Defina a ideia do site
 
-Escolha o tipo de negÃ³cio e o visual que vocÃª quer criar.
+Escolha o tipo de negêÂ³cio e o visual que vocêÂª quer criar.
 Exemplos:
 
-* marca de cafÃ© premium
+* marca de cafêÂ© premium
 * empresa de carros de luxo
 * produto de tecnologia
 * marca fashion
 
-TambÃ©m defina:
+TambêÂ©m defina:
 
 * estilo visual
 * cores principais
-* seÃ§Ãµes da pÃ¡gina
-* texto do botÃ£o principal
+* seêÂ§êÂµes da pêÂ¡gina
+* texto do botêÂ£o principal
 
 ---
 
@@ -542,7 +542,7 @@ TambÃ©m defina:
 
 Comece com um modelo inicial de site.
 
-VocÃª pode fazer isso de dois jeitos:
+VocêÂª pode fazer isso de dois jeitos:
 
 * usar um template pronto
 * usar um gerador de prompt para montar a estrutura da landing page
@@ -551,35 +551,35 @@ Monte pelo menos:
 
 * hero section
 * prova social
-* benefÃ­cios ou recursos
-* rodapÃ©
+* benefêÂ­cios ou recursos
+* rodapêÂ©
 
 Se fizer sentido, adicione:
 
 * FAQ
-* formulÃ¡rio
-* seÃ§Ã£o de contato
+* formulêÂ¡rio
+* seêÂ§êÂ£o de contato
 * CTA final
 
 ---
 
-### 3. Leve essa estrutura para o ambiente de cÃ³digo
+### 3. Leve essa estrutura para o ambiente de cêÂ³digo
 
-Abra o projeto no ambiente onde vai editar o site e peÃ§a para a IA:
+Abra o projeto no ambiente onde vai editar o site e peêÂ§a para a IA:
 
 * baixar ou montar o projeto
 * trocar o tema visual
-* adaptar o conteÃºdo ao nicho escolhido
+* adaptar o conteêÂºdo ao nicho escolhido
 * alterar paleta de cores
 * ajustar textos e layout
 
-A ideia aqui Ã© sair de um template genÃ©rico para uma versÃ£o com identidade visual prÃ³pria.
+A ideia aqui êÂ© sair de um template genêÂ©rico para uma versêÂ£o com identidade visual prêÂ³pria.
 
 ---
 
 ### 4. Teste o site base
 
-Rode a prÃ©via e veja se tudo carregou certo.
+Rode a prêÂ©via e veja se tudo carregou certo.
 
 Confira:
 
@@ -587,11 +587,11 @@ Confira:
 * textos
 * imagens
 * contraste
-* navegaÃ§Ã£o
+* navegaêÂ§êÂ£o
 * responsividade
 
-Se aparecer erro, copie a mensagem e peÃ§a a correÃ§Ã£o.
-Esse ajuste inicial Ã© importante antes de partir para a parte cARCKHÉtogrÃ¡fica.
+Se aparecer erro, copie a mensagem e peêÂ§a a correêÂ§êÂ£o.
+Esse ajuste inicial êÂ© importante antes de partir para a parte cARCKHêtogrêÂ¡fica.
 
 ---
 
@@ -605,9 +605,9 @@ Pode ser:
 * embalagem
 * carro
 * objeto 3D
-* sÃ­mbolo da marca
+* sêÂ­mbolo da marca
 
-Esse elemento vai aparecer com movimento no topo da pÃ¡gina, entÃ£o ele precisa ser visualmente forte.
+Esse elemento vai aparecer com movimento no topo da pêÂ¡gina, entêÂ£o ele precisa ser visualmente forte.
 
 ---
 
@@ -620,53 +620,53 @@ Inclua:
 * objeto principal
 * cores
 * estilo premium
-* iluminaÃ§Ã£o
-* clima cARCKHÉtogrÃ¡fico
-* composiÃ§Ã£o
+* iluminaêÂ§êÂ£o
+* clima cARCKHêtogrêÂ¡fico
+* composiêÂ§êÂ£o
 * fundo
 * acabamento visual
 
-Exemplo de direÃ§Ã£o:
+Exemplo de direêÂ§êÂ£o:
 
 * produto elegante
 * fundo escuro
-* luz dramÃ¡tica
-* aparÃªncia sofisticada
+* luz dramêÂ¡tica
+* aparêÂªncia sofisticada
 * foco comercial
 
 ---
 
 ### 7. Adicione o logo da marca
 
-Se quiser personalizar mais, peÃ§a para incluir o logotipo no produto ou embalagem.
+Se quiser personalizar mais, peêÂ§a para incluir o logotipo no produto ou embalagem.
 
 Isso ajuda a:
 
 * deixar o projeto com cara de cliente real
-* reforÃ§ar branding
-* aumentar percepÃ§Ã£o de valor
+* reforêÂ§ar branding
+* aumentar percepêÂ§êÂ£o de valor
 
 ---
 
 ### 8. Gere a imagem final
 
-Com o prompt pronto, gere algumas opÃ§Ãµes de imagem e escolha a melhor.
+Com o prompt pronto, gere algumas opêÂ§êÂµes de imagem e escolha a melhor.
 
 Observe:
 
 * qualidade visual
-* coerÃªncia com a marca
+* coerêÂªncia com a marca
 * enquadramento
 * legibilidade do logo
-* impacto estÃ©tico
+* impacto estêÂ©tico
 
 Escolha a que mais combina com a hero section.
 
 ---
 
-### 9. Defina o formato ideal da peÃ§a visual
+### 9. Defina o formato ideal da peêÂ§a visual
 
-Antes de animar, pense onde essa mÃ­dia vai entrar no layout.
+Antes de animar, pense onde essa mêÂ­dia vai entrar no layout.
 
 Use formato:
 
@@ -678,50 +678,50 @@ Isso evita retrabalho depois.
 
 ---
 
-### 10. Crie o prompt de animaÃ§Ã£o
+### 10. Crie o prompt de animaêÂ§êÂ£o
 
-Agora transforme a imagem estÃ¡tica em uma instruÃ§Ã£o de movimento.
+Agora transforme a imagem estêÂ¡tica em uma instruêÂ§êÂ£o de movimento.
 
-PeÃ§a algo como:
+PeêÂ§a algo como:
 
-* rotaÃ§Ã£o suave no eixo
-* movimento contÃ­nuo
-* inÃ­cio e fim parecidos
+* rotaêÂ§êÂ£o suave no eixo
+* movimento contêÂ­nuo
+* inêÂ­cio e fim parecidos
 * loop elegante
 * sem movimento brusco
 
-O objetivo Ã© fazer um vÃ­deo curto que rode em repetiÃ§Ã£o sem parecer quebrado.
+O objetivo êÂ© fazer um vêÂ­deo curto que rode em repetiêÂ§êÂ£o sem parecer quebrado.
 
 ---
 
-### 11. Gere o vÃ­deo curto em loop
+### 11. Gere o vêÂ­deo curto em loop
 
 Use a imagem como frame inicial e final, quando a ferramenta permitir.
 
 Configure:
 
-* proporÃ§Ã£o adequada, como 16:9
-* duraÃ§Ã£o curta, como 5 a 7 segundos
-* resoluÃ§Ã£o suficiente para web
+* proporêÂ§êÂ£o adequada, como 16:9
+* duraêÂ§êÂ£o curta, como 5 a 7 segundos
+* resoluêÂ§êÂ£o suficiente para web
 * movimento suave e refinado
 
-No fim, vocÃª terÃ¡ uma animaÃ§Ã£o com cara premium para usar no topo do site.
+No fim, vocêÂª terêÂ¡ uma animaêÂ§êÂ£o com cara premium para usar no topo do site.
 
 ---
 
-### 12. Insira o vÃ­deo na hero section
+### 12. Insira o vêÂ­deo na hero section
 
-Coloque o vÃ­deo como fundo ou elemento principal da primeira dobra da pÃ¡gina.
+Coloque o vêÂ­deo como fundo ou elemento principal da primeira dobra da pêÂ¡gina.
 
-PeÃ§a para:
+PeêÂ§a para:
 
-* deixar o vÃ­deo em loop
+* deixar o vêÂ­deo em loop
 * ajustar tamanho correto
 * manter boa performance
 * garantir leitura do texto por cima
 * aplicar contraste suficiente
 
-Se necessÃ¡rio, adicione:
+Se necessêÂ¡rio, adicione:
 
 * overlay escuro
 * blur leve
@@ -731,116 +731,116 @@ Isso melhora muito o resultado visual.
 
 ---
 
-### 13. Ajuste a composiÃ§Ã£o da dobra principal
+### 13. Ajuste a composiêÂ§êÂ£o da dobra principal
 
-Depois de inserir o vÃ­deo, refine a hero section.
+Depois de inserir o vêÂ­deo, refine a hero section.
 
 Revise:
 
-* tÃ­tulo
-* subtÃ­tulo
-* botÃ£o principal
+* têÂ­tulo
+* subtêÂ­tulo
+* botêÂ£o principal
 * alinhamento
 * contraste
-* sensaÃ§Ã£o premium
+* sensaêÂ§êÂ£o premium
 
-Essa Ã© a Ã¡rea mais importante do site, entÃ£o
-
----
-
-**ARCKHÉ** Â· 2026-04-12
-
-Como criar **sites com visual cARCKHÉtogrÃ¡fico e aparÃªncia premium**, usando uma combinaÃ§Ã£o de geraÃ§Ã£o de cÃ³digo, prompts visuais e animaÃ§Ãµes em vÃ­deo. A ideia central Ã© montar pÃ¡ginas que pareÃ§am sofisticadas o bastante para serem vendidas por valores altos, sem depender de editores complexos ou construtores caros.
-
-O processo Ã© dividido em **trÃªs etapas principais**. A primeira Ã© criar a **base do site**. Isso pode ser feito de duas formas: usando um template pronto de repositÃ³rio ou usando um construtor de prompts para gerar a estrutura da pÃ¡gina com base no tipo de negÃ³cio, estilo visual, seÃ§Ãµes desejadas e chamada para aÃ§Ã£o. Os exemplos usados incluem uma marca de cafÃ© e uma empresa de carros de luxo. A proposta Ã© comeÃ§ar com um layout funcional e bonito, que sirva como ponto de partida.
-
-Depois de gerar essa base, o prÃ³ximo passo Ã© **ajustar o site dentro do ambiente de cÃ³digo**. O fluxo mostrado consiste em abrir o projeto, pedir alteraÃ§Ãµes visuais, adaptar branding, cores, tema e conteÃºdo, e corrigir erros quando o site nÃ£o carrega corretamente. A ideia Ã© iterar rapidamente conversando com a IA atÃ© chegar em um resultado visual sÃ³lido.
-
-A segunda etapa Ã© criar o **elemento cARCKHÉtogrÃ¡fico principal**, que Ã© uma animaÃ§Ã£o em vÃ­deo para destacar o herÃ³i da pÃ¡gina. Para isso, primeiro Ã© gerado um **prompt de imagem** detalhado, descrevendo o produto, o estilo visual, as cores e o clima desejado. O exemplo central Ã© um pacote de cafÃ© em tons de rosa e preto, com aparÃªncia elegante e cARCKHÉtogrÃ¡fica.
-
-Em seguida, essa imagem pode receber um **logotipo**, para simular algo mais prÃ³ximo de uma marca real. O vÃ­deo explica que isso ajuda a personalizar o material para clientes ou projetos fictÃ­cios. Depois, a partir da imagem pronta, Ã© criado um **prompt de animaÃ§Ã£o**, normalmente pedindo um movimento suave, como rotaÃ§Ã£o no prÃ³prio eixo, mantendo comeÃ§o e fim coerentes para looping.
-
-O conteÃºdo tambÃ©m destaca que a escolha do **formato da imagem** depende do layout do site. Em alguns casos vale usar algo mais horizontal, em outros algo mais quadrado, dependendo de onde a mÃ­dia vai aparecer na pÃ¡gina.
-
-A terceira etapa Ã© transformar essa imagem em **vÃ­deo curto em loop** e inserir isso como fundo da seÃ§Ã£o principal do site. O vÃ­deo comenta sobre plataformas que permitem gerar esse movimento com frame inicial e final, alÃ©m de opÃ§Ãµes de resoluÃ§Ã£o, duraÃ§Ã£o, proporÃ§Ã£o e recursos extras como imagens, vÃ­deos ou Ã¡udios de referÃªncia. O objetivo Ã© produzir uma animaÃ§Ã£o curta, elegante e contÃ­nua.
-
-Depois que o vÃ­deo estÃ¡ pronto, ele Ã© adicionado ao site como **background da hero section**, com atenÃ§Ã£o para contraste entre vÃ­deo e texto, proporÃ§Ãµes corretas e repetiÃ§Ã£o suave. TambÃ©m aparece uma dica visual importante: escurecer as bordas da composiÃ§Ã£o para melhorar a integraÃ§Ã£o entre o vÃ­deo e o restante do design.
-
-Na parte final, o vÃ­deo mostra como fazer a **publicaÃ§Ã£o do projeto**. O fluxo Ã© enviar o site para um repositÃ³rio e depois publicar em uma plataforma de deploy. TambÃ©m menciona a conexÃ£o com CLI, importaÃ§Ã£o do projeto e configuraÃ§Ã£o de variÃ¡veis de ambiente, caso o site tenha recursos extras como chat ou integraÃ§Ãµes.
-
-Por fim, o vÃ­deo alerta para um ponto importante: **nÃ£o basta o site ser bonito**. Um visual impressionante chama atenÃ§Ã£o, mas o que realmente importa Ã© que ele **converta visitantes em compradores**. Por isso, alÃ©m da estÃ©tica cARCKHÉtogrÃ¡fica, Ã© essencial usar boa estrutura, wireframes corretos e organizaÃ§Ã£o estratÃ©gica da pÃ¡gina.
-
-Em resumo, os tÃ³picos centrais sÃ£o:
-
-* criaÃ§Ã£o de sites premium com ajuda de IA
-* uso de templates ou prompts para estruturar pÃ¡ginas
-* personalizaÃ§Ã£o visual rÃ¡pida via cÃ³digo
-* geraÃ§Ã£o de imagens cARCKHÉtogrÃ¡ficas para produtos
-* inclusÃ£o de logotipos e identidade visual
-* transformaÃ§Ã£o dessas imagens em vÃ­deos curtos em loop
-* inserÃ§Ã£o do vÃ­deo como destaque principal do site
-* publicaÃ§Ã£o do projeto online
-* importÃ¢ncia de unir beleza visual com conversÃ£o
+Essa êÂ© a êÂ¡rea mais importante do site, entêÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
+
+Como criar **sites com visual cARCKHêtogrêÂ¡fico e aparêÂªncia premium**, usando uma combinaêÂ§êÂ£o de geraêÂ§êÂ£o de cêÂ³digo, prompts visuais e animaêÂ§êÂµes em vêÂ­deo. A ideia central êÂ© montar pêÂ¡ginas que pareêÂ§am sofisticadas o bastante para serem vendidas por valores altos, sem depender de editores complexos ou construtores caros.
+
+O processo êÂ© dividido em **trêÂªs etapas principais**. A primeira êÂ© criar a **base do site**. Isso pode ser feito de duas formas: usando um template pronto de repositêÂ³rio ou usando um construtor de prompts para gerar a estrutura da pêÂ¡gina com base no tipo de negêÂ³cio, estilo visual, seêÂ§êÂµes desejadas e chamada para aêÂ§êÂ£o. Os exemplos usados incluem uma marca de cafêÂ© e uma empresa de carros de luxo. A proposta êÂ© comeêÂ§ar com um layout funcional e bonito, que sirva como ponto de partida.
+
+Depois de gerar essa base, o prêÂ³ximo passo êÂ© **ajustar o site dentro do ambiente de cêÂ³digo**. O fluxo mostrado consiste em abrir o projeto, pedir alteraêÂ§êÂµes visuais, adaptar branding, cores, tema e conteêÂºdo, e corrigir erros quando o site nêÂ£o carrega corretamente. A ideia êÂ© iterar rapidamente conversando com a IA atêÂ© chegar em um resultado visual sêÂ³lido.
+
+A segunda etapa êÂ© criar o **elemento cARCKHêtogrêÂ¡fico principal**, que êÂ© uma animaêÂ§êÂ£o em vêÂ­deo para destacar o herêÂ³i da pêÂ¡gina. Para isso, primeiro êÂ© gerado um **prompt de imagem** detalhado, descrevendo o produto, o estilo visual, as cores e o clima desejado. O exemplo central êÂ© um pacote de cafêÂ© em tons de rosa e preto, com aparêÂªncia elegante e cARCKHêtogrêÂ¡fica.
+
+Em seguida, essa imagem pode receber um **logotipo**, para simular algo mais prêÂ³ximo de uma marca real. O vêÂ­deo explica que isso ajuda a personalizar o material para clientes ou projetos fictêÂ­cios. Depois, a partir da imagem pronta, êÂ© criado um **prompt de animaêÂ§êÂ£o**, normalmente pedindo um movimento suave, como rotaêÂ§êÂ£o no prêÂ³prio eixo, mantendo comeêÂ§o e fim coerentes para looping.
+
+O conteêÂºdo tambêÂ©m destaca que a escolha do **formato da imagem** depende do layout do site. Em alguns casos vale usar algo mais horizontal, em outros algo mais quadrado, dependendo de onde a mêÂ­dia vai aparecer na pêÂ¡gina.
+
+A terceira etapa êÂ© transformar essa imagem em **vêÂ­deo curto em loop** e inserir isso como fundo da seêÂ§êÂ£o principal do site. O vêÂ­deo comenta sobre plataformas que permitem gerar esse movimento com frame inicial e final, alêÂ©m de opêÂ§êÂµes de resoluêÂ§êÂ£o, duraêÂ§êÂ£o, proporêÂ§êÂ£o e recursos extras como imagens, vêÂ­deos ou êÂ¡udios de referêÂªncia. O objetivo êÂ© produzir uma animaêÂ§êÂ£o curta, elegante e contêÂ­nua.
+
+Depois que o vêÂ­deo estêÂ¡ pronto, ele êÂ© adicionado ao site como **background da hero section**, com atenêÂ§êÂ£o para contraste entre vêÂ­deo e texto, proporêÂ§êÂµes corretas e repetiêÂ§êÂ£o suave. TambêÂ©m aparece uma dica visual importante: escurecer as bordas da composiêÂ§êÂ£o para melhorar a integraêÂ§êÂ£o entre o vêÂ­deo e o restante do design.
+
+Na parte final, o vêÂ­deo mostra como fazer a **publicaêÂ§êÂ£o do projeto**. O fluxo êÂ© enviar o site para um repositêÂ³rio e depois publicar em uma plataforma de deploy. TambêÂ©m menciona a conexêÂ£o com CLI, importaêÂ§êÂ£o do projeto e configuraêÂ§êÂ£o de variêÂ¡veis de ambiente, caso o site tenha recursos extras como chat ou integraêÂ§êÂµes.
+
+Por fim, o vêÂ­deo alerta para um ponto importante: **nêÂ£o basta o site ser bonito**. Um visual impressionante chama atenêÂ§êÂ£o, mas o que realmente importa êÂ© que ele **converta visitantes em compradores**. Por isso, alêÂ©m da estêÂ©tica cARCKHêtogrêÂ¡fica, êÂ© essencial usar boa estrutura, wireframes corretos e organizaêÂ§êÂ£o estratêÂ©gica da pêÂ¡gina.
+
+Em resumo, os têÂ³picos centrais sêÂ£o:
+
+* criaêÂ§êÂ£o de sites premium com ajuda de IA
+* uso de templates ou prompts para estruturar pêÂ¡ginas
+* personalizaêÂ§êÂ£o visual rêÂ¡pida via cêÂ³digo
+* geraêÂ§êÂ£o de imagens cARCKHêtogrêÂ¡ficas para produtos
+* inclusêÂ£o de logotipos e identidade visual
+* transformaêÂ§êÂ£o dessas imagens em vêÂ­deos curtos em loop
+* inserêÂ§êÂ£o do vêÂ­deo como destaque principal do site
+* publicaêÂ§êÂ£o do projeto online
+* importêÂ¢ncia de unir beleza visual com conversêÂ£o
+
+---
+
+**ARCKHê** êÂ· 2026-04-12
 
 https://easywebsitebuilder.tech/
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
 https://github.com/ItsssssJack/Gorgeous-websites.-
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
-j163. ðŸ§  Claude Code + SeedDance 2 = Sites de $10k
+j163. ê°Å¸Â§Â  Claude Code + SeedDance 2 = Sites de $10k
 
 
-Claude Code + SeedDance 2.0 = Sites cARCKHÉtogrÃ¡ficos de $10k
+Claude Code + SeedDance 2.0 = Sites cARCKHêtogrêÂ¡ficos de $10k
 
-Como construir esses sites cARCKHÉtogrÃ¡ficos passo a passo:
+Como construir esses sites cARCKHêtogrêÂ¡ficos passo a passo:
 
-ðŸ—ï¸ Template de site no GitHub que vocÃª pode copiar em segundos
+ê°Å¸Ââê¯Â¸Â Template de site no GitHub que vocêÂª pode copiar em segundos
 
-ðŸ§  Skill de looping do Claude Code para gerar prompts de vÃ­deo cARCKHÉtogrÃ¡ficos
+ê°Å¸Â§Â  Skill de looping do Claude Code para gerar prompts de vêÂ­deo cARCKHêtogrêÂ¡ficos
 
-â˜• Crie animaÃ§Ãµes com qualquer logotipo
+ê¢Ëâ¢ Crie animaêÂ§êÂµes com qualquer logotipo
 
-ðŸ’» Sites cARCKHÉtogrÃ¡ficos lindos
+ê°Å¸âÂ» Sites cARCKHêtogrêÂ¡ficos lindos
 
 **Softwares principais**
 
-â˜ï¸ Claude: [https://claude.ai/](https://claude.ai/)
+ê¢ËÂê¯Â¸Â Claude: [https://claude.ai/](https://claude.ai/)
 
-ðŸŽ™ï¸ Glaido: [https://glaido.com/](https://glaido.com/)
+ê°Å¸Å½â¢ê¯Â¸Â Glaido: [https://glaido.com/](https://glaido.com/)
 
-ðŸš€ AntiGravity: [https://antigravity.google/](https://antigravity.google/)
+ê°Å¸Å¡â¬ AntiGravity: [https://antigravity.google/](https://antigravity.google/)
 
-ðŸ“ GitHub: [https://github.com/](https://github.com/)
+ê°Å¸âÂ GitHub: [https://github.com/](https://github.com/)
 
-ðŸ‘¾ Kie: [https://kie.ai/](https://kie.ai/)
+ê°Å¸âÂ¾ Kie: [https://kie.ai/](https://kie.ai/)
 
-ðŸ‘Š Higgsfield: [https://higgsfield.ai/](https://higgsfield.ai/)
+ê°Å¸âÅ  Higgsfield: [https://higgsfield.ai/](https://higgsfield.ai/)
 
 **Recursos**
 
-ðŸ¤© Site incrÃ­vel
-ðŸ“ˆ Construtor de prompts para sites
-ðŸ©µ Skill SeedDance
+ê°Å¸Â¤Â© Site incrêÂ­vel
+ê°Å¸âË Construtor de prompts para sites
+ê°Å¸Â©Âµ Skill SeedDance
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
 Site Claude Code + SEEDANCE 2.0
 
 ---
 
-**ARCKHÉ** Â· 2026-04-12
+**ARCKHê** êÂ· 2026-04-12
 
 https://chatgpt.com/c/69dc1c2d-7358-832e-a191-4e17aa53d2d8

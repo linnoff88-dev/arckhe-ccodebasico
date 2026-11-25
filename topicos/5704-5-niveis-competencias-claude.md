@@ -1,10 +1,10 @@
 # 5 Niveis Competencias Claude
 
-> TÃ³pico 5704 Â· 20 mensagens Ãºteis de 45 totais
+> TêÂ³pico 5704 êÂ· 20 mensagens êÂºteis de 45 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 s
 
@@ -20,9 +20,9 @@ Depois disso, ajuste e repita por algumas semanas.
 
 ---
 
-# Prompt-base para criar uma rotina NÃ­vel 5
+# Prompt-base para criar uma rotina NêÂ­vel 5
 
-```Quero transformar esta tarefa em uma rotina autÃ´noma.
+```Quero transformar esta tarefa em uma rotina autêÂ´noma.
 
 Tarefa:
 [descreva a tarefa]
@@ -30,22 +30,22 @@ Tarefa:
 Gatilho:
 [quando deve rodar]
 
-Fontes de informaÃ§Ã£o:
+Fontes de informaêÂ§êÂ£o:
 [o que pode acessar]
 
-AÃ§Ãµes permitidas:
+AêÂ§êÂµes permitidas:
 [o que pode fazer]
 
-AÃ§Ãµes proibidas:
+AêÂ§êÂµes proibidas:
 [o que nunca deve fazer]
 
-Quando pedir aprovaÃ§Ã£o humana:
-[condiÃ§Ãµes]
+Quando pedir aprovaêÂ§êÂ£o humana:
+[condiêÂ§êÂµes]
 
 Formato da entrega:
-[modelo de saÃ­da]
+[modelo de saêÂ­da]
 
-NotificaÃ§Ã£o:
+NotificaêÂ§êÂ£o:
 [onde deve avisar]
 
 Logs:
@@ -54,212 +54,212 @@ Logs:
 Limite:
 [tempo, tokens ou escopo]
 
-Antes de configurar, revise os riscos e sugira regras de seguranÃ§a.```
+Antes de configurar, revise os riscos e sugira regras de seguranêÂ§a.```
 
 ---
 
-# Resumo do NÃ­vel 5
+# Resumo do NêÂ­vel 5
 
-O NÃ­vel 5 Ã© o estÃ¡gio em que Claude deixa de ser â€œalgo que vocÃª usaâ€ e passa a ser â€œalgo que operaâ€.
+O NêÂ­vel 5 êÂ© o estêÂ¡gio em que Claude deixa de ser ê¢â¬Åalgo que vocêÂª usaê¢â¬Â e passa a ser ê¢â¬Åalgo que operaê¢â¬Â.
 
 Ele pode:
 
 * rodar na nuvem;
 * responder a eventos;
 * acionar fluxos;
-* revisar cÃ³digo;
-* gerar relatÃ³rios;
-* preparar reuniÃµes;
+* revisar cêÂ³digo;
+* gerar relatêÂ³rios;
+* preparar reuniêÂµes;
 * enviar alertas;
 * coordenar agentes;
 * funcionar como infraestrutura.
 
-Mas o avanÃ§o deve ser gradual.
+Mas o avanêÂ§o deve ser gradual.
 
 Primeiro leitura.
 Depois rascunho.
-Depois aÃ§Ã£o com aprovaÃ§Ã£o.
-SÃ³ entÃ£o autonomia controlada.
+Depois aêÂ§êÂ£o com aprovaêÂ§êÂ£o.
+SêÂ³ entêÂ£o autonomia controlada.
 
-O objetivo nÃ£o Ã© deixar a IA solta.
+O objetivo nêÂ£o êÂ© deixar a IA solta.
 
-O objetivo Ã© construir um sistema confiÃ¡vel, com regras, limites, logs e supervisÃ£o.
+O objetivo êÂ© construir um sistema confiêÂ¡vel, com regras, limites, logs e supervisêÂ£o.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 odar, confirme:
 
-* qual Ã© o gatilho;
-* qual Ã© o escopo;
+* qual êÂ© o gatilho;
+* qual êÂ© o escopo;
 * quais dados ela pode acessar;
-* quais aÃ§Ãµes ela pode executar;
-* quais aÃ§Ãµes sÃ£o proibidas;
-* quando deve pedir aprovaÃ§Ã£o humana;
-* como vocÃª serÃ¡ notificado;
-* onde os logs serÃ£o salvos;
+* quais aêÂ§êÂµes ela pode executar;
+* quais aêÂ§êÂµes sêÂ£o proibidas;
+* quando deve pedir aprovaêÂ§êÂ£o humana;
+* como vocêÂª serêÂ¡ notificado;
+* onde os logs serêÂ£o salvos;
 * como interromper a rotina;
-* como revisar o histÃ³rico;
-* qual Ã© o orÃ§amento de tokens;
-* qual Ã© o plano em caso de erro.
+* como revisar o histêÂ³rico;
+* qual êÂ© o orêÂ§amento de tokens;
+* qual êÂ© o plano em caso de erro.
 
 ---
 
-# Regras prÃ¡ticas para automaÃ§Ãµes autÃ´nomas
+# Regras prêÂ¡ticas para automaêÂ§êÂµes autêÂ´nomas
 
 Use estas regras como base:
 
 ```Regras gerais:
-1. Nunca apague arquivos sem aprovaÃ§Ã£o humana.
-2. Nunca envie mensagens externas sem aprovaÃ§Ã£o humana.
-3. Nunca faÃ§a deploy sem confirmaÃ§Ã£o explÃ­cita.
-4. Nunca aprove mudanÃ§as crÃ­ticas automaticamente.
+1. Nunca apague arquivos sem aprovaêÂ§êÂ£o humana.
+2. Nunca envie mensagens externas sem aprovaêÂ§êÂ£o humana.
+3. Nunca faêÂ§a deploy sem confirmaêÂ§êÂ£o explêÂ­cita.
+4. Nunca aprove mudanêÂ§as crêÂ­ticas automaticamente.
 5. Sempre registre o que foi feito.
 6. Sempre avise quando encontrar erro.
-7. Sempre pare em caso de dÃºvida.
+7. Sempre pare em caso de dêÂºvida.
 8. Sempre respeite o escopo definido.```
 
 ---
 
-# Onde o NÃ­vel 5 gera mais valor
+# Onde o NêÂ­vel 5 gera mais valor
 
-O NÃ­vel 5 Ã© especialmente Ãºtil para:
+O NêÂ­vel 5 êÂ© especialmente êÂºtil para:
 
-* equipes tÃ©cnicas;
-* agÃªncias;
-* freelancers avanÃ§ados;
+* equipes têÂ©cnicas;
+* agêÂªncias;
+* freelancers avanêÂ§ados;
 * empresas com muitos processos repetitivos;
 * times que recebem muitos PRs;
-* negÃ³cios com relatÃ³rios recorrentes;
-* operaÃ§Ãµes com atendimento e documentos;
+* negêÂ³cios com relatêÂ³rios recorrentes;
+* operaêÂ§êÂµes com atendimento e documentos;
 * projetos que precisam de monitoramento constante.
 
 ---
 
-# O que vender no NÃ­vel 5
+# O que vender no NêÂ­vel 5
 
-Se vocÃª trabalha com serviÃ§os, o NÃ­vel 5 permite vender soluÃ§Ãµes mais estratÃ©gicas.
+Se vocêÂª trabalha com serviêÂ§os, o NêÂ­vel 5 permite vender soluêÂ§êÂµes mais estratêÂ©gicas.
 
 Exemplos:
 
-* revisÃ£o automÃ¡tica de PRs;
-* agente de relatÃ³rio semanal;
-* agente de briefing de reuniÃµes;
+* revisêÂ£o automêÂ¡tica de PRs;
+* agente de relatêÂ³rio semanal;
+* agente de briefing de reuniêÂµes;
 * monitor de tarefas pendentes;
-* auditor de dependÃªncias;
-* triagem automÃ¡tica de tickets;
-* agente de documentaÃ§Ã£o;
-* automaÃ§Ã£o de onboarding;
-* agente de anÃ¡lise de documentos;
+* auditor de dependêÂªncias;
+* triagem automêÂ¡tica de tickets;
+* agente de documentaêÂ§êÂ£o;
+* automaêÂ§êÂ£o de onboarding;
+* agente de anêÂ¡lise de documentos;
 * sistema de alertas inteligentes.
 
-Aqui vocÃª nÃ£o vende â€œpromptâ€.
+Aqui vocêÂª nêÂ£o vende ê¢â¬Åpromptê¢â¬Â.
 
-VocÃª vende **infraestrutura de trabalho**.
+VocêÂª vende **infraestrutura de trabalho**.
 
 ---
 
-# Erros comuns no NÃ­vel 5
+# Erros comuns no NêÂ­vel 5
 
 ## 1. Dar autonomia demais cedo demais
 
-Comece com leitura e resumo. Depois avance para escrita. SÃ³ depois para aÃ§Ãµes externas.
+Comece com leitura e resumo. Depois avance para escrita. SêÂ³ depois para aêÂ§êÂµes externas.
 
-## 2. NÃ£o ter logs
+## 2. NêÂ£o ter logs
 
-Toda automaÃ§Ã£o precisa registrar o que fez.
+Toda automaêÂ§êÂ£o precisa registrar o que fez.
 
-## 3. NÃ£o ter botÃ£o de parada
+## 3. NêÂ£o ter botêÂ£o de parada
 
-VocÃª precisa saber como pausar ou desligar a rotina.
+VocêÂª precisa saber como pausar ou desligar a rotina.
 
-## 4. NÃ£o separar ambientes
+## 4. NêÂ£o separar ambientes
 
-Nunca teste automaÃ§Ã£o direto em produÃ§Ã£o sem validaÃ§Ã£o.
+Nunca teste automaêÂ§êÂ£o direto em produêÂ§êÂ£o sem validaêÂ§êÂ£o.
 
-## 5. NÃ£o definir limites
+## 5. NêÂ£o definir limites
 
-Sem limite de escopo e orÃ§amento, agentes podem gastar demais ou agir alÃ©m do necessÃ¡rio.
+Sem limite de escopo e orêÂ§amento, agentes podem gastar demais ou agir alêÂ©m do necessêÂ¡rio.
 
 ## 6. Confiar sem observar
 
-No comeÃ§o, observe por semanas.
+No comeêÂ§o, observe por semanas.
 
 ## 7. Automatizar processos ruins
 
-Se o processo manual Ã© confuso, a automaÃ§Ã£o vai amplificar a confusÃ£o.
+Se o processo manual êÂ© confuso, a automaêÂ§êÂ£o vai amplificar a confusêÂ£o.
 
 Primeiro organize o processo, depois automatize.
 
 ---
 
-# Como saber que vocÃª domina o NÃ­vel 5
+# Como saber que vocêÂª domina o NêÂ­vel 5
 
-VocÃª estÃ¡ no NÃ­vel 5 quando:
+VocêÂª estêÂ¡ no NêÂ­vel 5 quando:
 
-* tem rotinas que rodam sem vocÃª iniciar manualmente;
+* tem rotinas que rodam sem vocêÂª iniciar manualmente;
 * Claude reage a eventos;
-* existem hooks de seguranÃ§a;
-* tarefas tÃªm logs e notificaÃ§Ãµes;
-* vocÃª usa canais externos para acionar ou acompanhar;
-* agentes tÃªm escopo claro;
-* existem limites de orÃ§amento;
-* vocÃª comeÃ§a com baixo risco e aumenta autonomia aos poucos;
-* Claude trabalha mesmo quando vocÃª nÃ£o estÃ¡ presente;
-* vocÃª pensa em sistemas, nÃ£o em conversas.
+* existem hooks de seguranêÂ§a;
+* tarefas têÂªm logs e notificaêÂ§êÂµes;
+* vocêÂª usa canais externos para acionar ou acompanhar;
+* agentes têÂªm escopo claro;
+* existem limites de orêÂ§amento;
+* vocêÂª comeêÂ§a com baixo risco e aumenta autonomia aos poucos;
+* Claude trabalha mesmo quando vocêÂª nêÂ£o estêÂ¡ presente;
+* vocêÂª pensa em sistemas, nêÂ£o em conversas.
 
 ---
 
 # Resultado esperado
 
-No NÃ­vel 5, vocÃª ganha:
+No NêÂ­vel 5, vocêÂª ganha:
 
-* automaÃ§Ã£o contÃ­nua;
-* reduÃ§Ã£o de tarefas repetitivas;
+* automaêÂ§êÂ£o contêÂ­nua;
+* reduêÂ§êÂ£o de tarefas repetitivas;
 * monitoramento ativo;
-* respostas mais rÃ¡pidas a eventos;
-* revisÃ£o tÃ©cnica constante;
-* relatÃ³rios automÃ¡ticos;
-* operaÃ§Ã£o mais escalÃ¡vel;
-* menos dependÃªncia da sua presenÃ§a;
-* capacidade de criar produtos e serviÃ§os mais avanÃ§ados.
+* respostas mais rêÂ¡pidas a eventos;
+* revisêÂ£o têÂ©cnica constante;
+* relatêÂ³rios automêÂ¡ticos;
+* operaêÂ§êÂ£o mais escalêÂ¡vel;
+* menos dependêÂªncia da sua presenêÂ§a;
+* capacidade de criar produtos e serviêÂ§os mais avanêÂ§ados.
 
-Esse Ã© o nÃ­vel em que Claude passa a ser uma camada de infraestrutura dentro do trabalho.
+Esse êÂ© o nêÂ­vel em que Claude passa a ser uma camada de infraestrutura dentro do trabalho.
 
 ---
 
-# Plano prÃ¡tico de 7 dias para comeÃ§ar o NÃ­vel 5
+# Plano prêÂ¡tico de 7 dias para comeêÂ§ar o NêÂ­vel 5
 
-## Dia 1 â€” Escolha uma rotina simples
+## Dia 1 ê¢â¬â Escolha uma rotina simples
 
 Escolha algo de baixo risco.
 
 Exemplo:
 
-```Resumo diÃ¡rio das tarefas pendentes.```
+```Resumo diêÂ¡rio das tarefas pendentes.```
 
-## Dia 2 â€” Defina escopo
+## Dia 2 ê¢â¬â Defina escopo
 
 Escreva:
 
 * o que pode ler;
 * o que pode fazer;
-* o que nÃ£o pode fazer;
+* o que nêÂ£o pode fazer;
 * quando deve parar.
 
-## Dia 3 â€” Crie o formato de saÃ­da
+## Dia 3 ê¢â¬â Crie o formato de saêÂ­da
 
 Defina um modelo fixo.
 
 Exemplo:
 
 ```1. Resumo do dia
-2. PendÃªncias
+2. PendêÂªncias
 3. Riscos
-4. AÃ§Ãµes recomendadas```
+4. AêÂ§êÂµes recomendadas```
 
-## Dia 4 â€” Adicione notificaÃ§Ã£o
+## Dia 4 ê¢â¬â Adicione notificaêÂ§êÂ£o
 
 Escolha onde receber:
 
@@ -269,121 +269,121 @@ Escolha onde receber:
 * arquivo;
 * painel.
 
-## Dia 5 â€” Rode manualmente
+## Dia 5 ê¢â¬â Rode manualmente
 
 Antes de automatizar, execute como teste.
 
-## Dia 6 â€” Agende com supervisÃ£o
+## Dia 6 ê¢â¬â Agende com supervisêÂ£o
 
-FaÃ§a rodar automaticamente, mas sem enviar para terceiros.
+FaêÂ§a rodar automaticamente, mas sem enviar para terceiros.
 
-## Dia 7 â€” Revise log
+## Dia 7 ê¢â¬â Revise log
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 to: avalia estrutura geral
-2. SeguranÃ§a: procura vulnerabilidades
+2. SeguranêÂ§a: procura vulnerabilidades
 3. Testes: verifica cobertura
-4. UX: avalia fluxo do usuÃ¡rio
-5. DocumentaÃ§Ã£o: confere clareza
+4. UX: avalia fluxo do usuêÂ¡rio
+5. DocumentaêÂ§êÂ£o: confere clareza
 
-O agente lÃ­der deve consolidar as conclusÃµes e entregar um plano priorizado.
+O agente lêÂ­der deve consolidar as conclusêÂµes e entregar um plano priorizado.
 ```
 ---
 
-# 11. Descobrir e reaproveitar o que jÃ¡ existe
+# 11. Descobrir e reaproveitar o que jêÂ¡ existe
 
-No NÃ­vel 5, a habilidade mais importante nÃ£o Ã© criar tudo do zero.
+No NêÂ­vel 5, a habilidade mais importante nêÂ£o êÂ© criar tudo do zero.
 
-Ã‰ saber encontrar e adaptar:
+êâ° saber encontrar e adaptar:
 
 * skills existentes;
 * MCP servers;
 * templates;
-* automaÃ§Ãµes prontas;
-* repositÃ³rios open-source;
+* automaêÂ§êÂµes prontas;
+* repositêÂ³rios open-source;
 * exemplos de agentes;
-* integraÃ§Ãµes comunitÃ¡rias.
+* integraêÂ§êÂµes comunitêÂ¡rias.
 
-A lÃ³gica Ã©:
+A lêÂ³gica êÂ©:
 
-> Primeiro descubra se jÃ¡ existe algo parecido. Depois adapte ao seu contexto.
+> Primeiro descubra se jêÂ¡ existe algo parecido. Depois adapte ao seu contexto.
 
 Isso economiza tempo e reduz erro.
 
 ---
 
-# Como implementar o NÃ­vel 5 com seguranÃ§a
+# Como implementar o NêÂ­vel 5 com seguranêÂ§a
 
-O maior desafio do NÃ­vel 5 nÃ£o Ã© tÃ©cnico.
+O maior desafio do NêÂ­vel 5 nêÂ£o êÂ© têÂ©cnico.
 
-Ã‰ **confianÃ§a**.
+êâ° **confianêÂ§a**.
 
-VocÃª nÃ£o deve comeÃ§ar dando autonomia total para Claude em tarefas crÃ­ticas.
+VocêÂª nêÂ£o deve comeêÂ§ar dando autonomia total para Claude em tarefas crêÂ­ticas.
 
 Comece pequeno.
 
 ---
 
-## Etapa 1 â€” Rotina de baixo risco
+## Etapa 1 ê¢â¬â Rotina de baixo risco
 
 Exemplo:
 
 ```text
-Todo dia Ã s 8h, gere um resumo das tarefas pendentes e envie apenas para mim.```
+Todo dia êÂ s 8h, gere um resumo das tarefas pendentes e envie apenas para mim.```
 
-CaracterÃ­sticas de uma boa primeira rotina:
+CaracterêÂ­sticas de uma boa primeira rotina:
 
-* nÃ£o envia nada para clientes;
-* nÃ£o altera arquivos importantes;
-* nÃ£o apaga nada;
-* nÃ£o faz deploy;
-* apenas lÃª, resume e informa.
+* nêÂ£o envia nada para clientes;
+* nêÂ£o altera arquivos importantes;
+* nêÂ£o apaga nada;
+* nêÂ£o faz deploy;
+* apenas lêÂª, resume e informa.
 
 ---
 
-## Etapa 2 â€” Rotina com validaÃ§Ã£o humana
+## Etapa 2 ê¢â¬â Rotina com validaêÂ§êÂ£o humana
 
 Exemplo:
 
 ```Quando um pull request for aberto:
-1. Revise o cÃ³digo.
-2. Gere comentÃ¡rios sugeridos.
-3. NÃ£o publique automaticamente.
-4. Envie para minha aprovaÃ§Ã£o.```
+1. Revise o cêÂ³digo.
+2. Gere comentêÂ¡rios sugeridos.
+3. NêÂ£o publique automaticamente.
+4. Envie para minha aprovaêÂ§êÂ£o.```
 
-Aqui Claude trabalha, mas vocÃª aprova antes.
+Aqui Claude trabalha, mas vocêÂª aprova antes.
 
 ---
 
-## Etapa 3 â€” AÃ§Ã£o automÃ¡tica limitada
+## Etapa 3 ê¢â¬â AêÂ§êÂ£o automêÂ¡tica limitada
 
 Exemplo:
 
-```Quando uma tarefa for concluÃ­da:
+```Quando uma tarefa for concluêÂ­da:
 1. Atualize o status no quadro.
 2. Envie resumo para o canal interno.
-3. NÃ£o altere cÃ³digo.
-4. NÃ£o envie mensagem externa.```
+3. NêÂ£o altere cêÂ³digo.
+4. NêÂ£o envie mensagem externa.```
 
 ---
 
-## Etapa 4 â€” Autonomia maior
+## Etapa 4 ê¢â¬â Autonomia maior
 
-Somente depois de semanas de execuÃ§Ã£o confiÃ¡vel, vocÃª libera aÃ§Ãµes mais fortes.
+Somente depois de semanas de execuêÂ§êÂ£o confiêÂ¡vel, vocêÂª libera aêÂ§êÂµes mais fortes.
 
 Exemplo:
 
-```Se o PR alterar apenas documentaÃ§Ã£o:
+```Se o PR alterar apenas documentaêÂ§êÂ£o:
 1. Revise automaticamente.
 2. Rode checks.
-3. Comente aprovaÃ§Ã£o se tudo estiver correto.```
+3. Comente aprovaêÂ§êÂ£o se tudo estiver correto.```
 
 ---
 
-# Exemplo prÃ¡tico completo: revisÃ£o automÃ¡tica de PR
+# Exemplo prêÂ¡tico completo: revisêÂ£o automêÂ¡tica de PR
 
 ## Objetivo
 
@@ -396,107 +396,107 @@ Novo PR aberto no GitHub.
 ## Fluxo
 
 1. Claude recebe evento do PR.
-2. LÃª arquivos alterados.
+2. LêÂª arquivos alterados.
 3. Verifica riscos.
-4. Roda checklist de revisÃ£o.
-5. Gera comentÃ¡rios.
-6. Envia para aprovaÃ§Ã£o humana ou publica conforme regra.
+4. Roda checklist de revisêÂ£o.
+5. Gera comentêÂ¡rios.
+6. Envia para aprovaêÂ§êÂ£o humana ou publica conforme regra.
 7. Registra resumo.
 
-## Regras de seguranÃ§a
+## Regras de seguranêÂ§a
 
 ```Regras:
-1. Nunca aprove PRs automaticamente se houver alteraÃ§Ã£o em autenticaÃ§Ã£o, pagamento ou permissÃµes.
+1. Nunca aprove PRs automaticamente se houver alteraêÂ§êÂ£o em autenticaêÂ§êÂ£o, pagamento ou permissêÂµes.
 2. Nunca rode comandos destrutivos.
 3. Se detectar segredo, token ou credencial, pare e avise imediatamente.
-4. Se houver mudanÃ§a em banco de dados, peÃ§a revisÃ£o humana.
-5. Se os testes falharem, nÃ£o aprove.```
+4. Se houver mudanêÂ§a em banco de dados, peêÂ§a revisêÂ£o humana.
+5. Se os testes falharem, nêÂ£o aprove.```
 
 ## Resultado esperado
 
-VocÃª ganha uma revisÃ£o inicial sempre que alguÃ©m abre PR.
+VocêÂª ganha uma revisêÂ£o inicial sempre que alguêÂ©m abre PR.
 
 ---
 
-# Exemplo prÃ¡tico completo: briefing automÃ¡tico de reuniÃ£o
+# Exemplo prêÂ¡tico completo: briefing automêÂ¡tico de reuniêÂ£o
 
 ## Objetivo
 
-Preparar briefing antes de reuniÃµes.
+Preparar briefing antes de reuniêÂµes.
 
 ## Gatilho
 
-Nova reuniÃ£o no calendÃ¡rio ou reuniÃ£o do dia seguinte.
+Nova reuniêÂ£o no calendêÂ¡rio ou reuniêÂ£o do dia seguinte.
 
 ## Fluxo
 
 1. Claude identifica participantes.
 2. Busca documentos relacionados.
-3. Resume histÃ³rico.
-4. Lista pendÃªncias.
+3. Resume histêÂ³rico.
+4. Lista pendêÂªncias.
 5. Sugere perguntas.
 6. Gera um briefing.
-7. Envia para vocÃª antes da reuniÃ£o.
+7. Envia para vocêÂª antes da reuniêÂ£o.
 
 ## Prompt da rotina
 
-```Para cada reuniÃ£o de amanhÃ£, gere um briefing com:
+```Para cada reuniêÂ£o de amanhêÂ£, gere um briefing com:
 
-1. Nome da reuniÃ£o
+1. Nome da reuniêÂ£o
 2. Participantes
 3. Contexto conhecido
-4. Ãšltimas decisÃµes
-5. PendÃªncias
+4. êÅ¡ltimas decisêÂµes
+5. PendêÂªncias
 6. Riscos
 7. Perguntas recomendadas
-8. PrÃ³ximos passos sugeridos
+8. PrêÂ³ximos passos sugeridos
 
 Envie apenas para mim.```
 
 ---
 
-# Exemplo prÃ¡tico completo: relatÃ³rio semanal autÃ´nomo
+# Exemplo prêÂ¡tico completo: relatêÂ³rio semanal autêÂ´nomo
 
 ## Objetivo
 
-Gerar relatÃ³rio semanal sem intervenÃ§Ã£o manual.
+Gerar relatêÂ³rio semanal sem intervenêÂ§êÂ£o manual.
 
 ## Gatilho
 
-Toda sexta-feira Ã s 16h.
+Toda sexta-feira êÂ s 16h.
 
 ## Fluxo
 
-1. Verificar tarefas concluÃ­das.
-2. Verificar pendÃªncias.
+1. Verificar tarefas concluêÂ­das.
+2. Verificar pendêÂªncias.
 3. Agrupar por projeto.
 4. Destacar riscos.
-5. Gerar relatÃ³rio.
-6. Enviar para revisÃ£o.
+5. Gerar relatêÂ³rio.
+6. Enviar para revisêÂ£o.
 
 ## Prompt da rotina
 
-```Toda sexta-feira Ã s 16h, gere um relatÃ³rio semanal.
+```Toda sexta-feira êÂ s 16h, gere um relatêÂ³rio semanal.
 
 Formato:
 1. Resumo executivo
 2. Entregas da semana
-3. PendÃªncias
+3. PendêÂªncias
 4. Riscos
-5. PrÃ³ximas aÃ§Ãµes
-6. Itens que precisam da minha decisÃ£o
+5. PrêÂ³ximas aêÂ§êÂµes
+6. Itens que precisam da minha decisêÂ£o
 
-NÃ£o envie para clientes. Envie apenas para mim.```
-
----
-
-# Checklist de seguranÃ§a do NÃ­vel 5
-
-Antes de colocar uma rotina autÃ´noma para rodar,
+NêÂ£o envie para clientes. Envie apenas para mim.```
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+# Checklist de seguranêÂ§a do NêÂ­vel 5
+
+Antes de colocar uma rotina autêÂ´noma para rodar,
+
+---
+
+**ARCKHê** êÂ· 2026-05-12
 
 a do terminal ou do app principal.
 
@@ -508,29 +508,29 @@ Exemplos de canais:
 * Slack;
 * webhooks;
 * painel interno;
-* app prÃ³prio.
+* app prêÂ³prio.
 
 Existem dois modelos.
 
-## Canal de mÃ£o Ãºnica
+## Canal de mêÂ£o êÂºnica
 
 Um evento externo aciona Claude.
 
 Exemplo:
 
-```Quando uma reuniÃ£o for criada no calendÃ¡rio, acione Claude para preparar um briefing.```
+```Quando uma reuniêÂ£o for criada no calendêÂ¡rio, acione Claude para preparar um briefing.```
 
-## Canal de mÃ£o dupla
+## Canal de mêÂ£o dupla
 
-VocÃª conversa com Claude por outro canal.
+VocêÂª conversa com Claude por outro canal.
 
 Exemplo:
 
-VocÃª manda pelo Telegram:
+VocêÂª manda pelo Telegram:
 
 ```Revise o PR mais recente do projeto X e me mande um resumo.```
 
-Claude executa no ambiente configurado e responde no prÃ³prio canal.
+Claude executa no ambiente configurado e responde no prêÂ³prio canal.
 
 ---
 
@@ -538,241 +538,241 @@ Claude executa no ambiente configurado e responde no prÃ³prio canal.
 
 **Headless mode** significa rodar Claude sem uma interface de conversa aberta.
 
-VocÃª passa uma instruÃ§Ã£o, Claude executa, devolve resultado e pode encaminhar para outro sistema.
+VocêÂª passa uma instruêÂ§êÂ£o, Claude executa, devolve resultado e pode encaminhar para outro sistema.
 
 Exemplo conceitual:
 
 ```claude -p "Analise os erros do log e gere um resumo"```
 
-PossÃ­veis usos:
+PossêÂ­veis usos:
 
 * enviar resultado para Slack;
 * gravar em arquivo;
 * alimentar outro agente;
-* criar relatÃ³rio;
+* criar relatêÂ³rio;
 * atualizar painel;
 * registrar em sistema de monitoramento.
 
-Esse formato Ã© Ãºtil quando Claude vira parte de um fluxo automatizado.
+Esse formato êÂ© êÂºtil quando Claude vira parte de um fluxo automatizado.
 
 ---
 
 # 6. Usar Agent SDK
 
-O **Agent SDK** permite criar produtos ou sistemas prÃ³prios usando Claude como motor.
+O **Agent SDK** permite criar produtos ou sistemas prêÂ³prios usando Claude como motor.
 
-Em vez de usar Claude apenas como usuÃ¡rio, vocÃª passa a construir ferramentas sobre ele.
+Em vez de usar Claude apenas como usuêÂ¡rio, vocêÂª passa a construir ferramentas sobre ele.
 
 Exemplos:
 
 * agente de atendimento;
-* agente de anÃ¡lise documental;
-* agente de revisÃ£o de cÃ³digo;
+* agente de anêÂ¡lise documental;
+* agente de revisêÂ£o de cêÂ³digo;
 * agente financeiro;
-* agente de relatÃ³rios;
+* agente de relatêÂ³rios;
 * agente de pesquisa;
-* agente de operaÃ§Ãµes internas.
+* agente de operaêÂ§êÂµes internas.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
-VocÃª cria um sistema onde o usuÃ¡rio envia um PDF, e o agente:
+VocêÂª cria um sistema onde o usuêÂ¡rio envia um PDF, e o agente:
 
-1. lÃª o documento;
-2. extrai informaÃ§Ãµes importantes;
-3. compara com uma polÃ­tica interna;
+1. lêÂª o documento;
+2. extrai informaêÂ§êÂµes importantes;
+3. compara com uma polêÂ­tica interna;
 4. gera parecer;
 5. salva resultado;
-6. avisa o responsÃ¡vel.
+6. avisa o responsêÂ¡vel.
 
 ---
 
 # 7. Usar controle remoto
 
-O controle remoto permite acompanhar ou acionar sessÃµes a partir de outro dispositivo.
+O controle remoto permite acompanhar ou acionar sessêÂµes a partir de outro dispositivo.
 
 Exemplos:
 
 * iniciar tarefa pelo celular;
-* acompanhar execuÃ§Ã£o no navegador;
+* acompanhar execuêÂ§êÂ£o no navegador;
 * aprovar uma etapa fora do computador;
 * receber QR code ou link de acesso;
-* continuar monitorando enquanto estÃ¡ longe.
+* continuar monitorando enquanto estêÂ¡ longe.
 
 Uso real:
 
-VocÃª sai para caminhar, mas continua podendo mandar:
+VocêÂª sai para caminhar, mas continua podendo mandar:
 
-```Verifique se os testes passaram e me avise se precisar de aprovaÃ§Ã£o.```
+```Verifique se os testes passaram e me avise se precisar de aprovaêÂ§êÂ£o.```
 
 ---
 
-# 8. Consolidar memÃ³ria
+# 8. Consolidar memêÂ³ria
 
-No NÃ­vel 5, memÃ³ria mal organizada vira risco.
+No NêÂ­vel 5, memêÂ³ria mal organizada vira risco.
 
 Com o tempo, agentes podem acumular:
 
-* informaÃ§Ãµes contraditÃ³rias;
+* informaêÂ§êÂµes contraditêÂ³rias;
 * dados antigos;
 * duplicatas;
-* decisÃµes ultrapassadas;
-* referÃªncias vagas como â€œontemâ€ ou â€œsemana passadaâ€.
+* decisêÂµes ultrapassadas;
+* referêÂªncias vagas como ê¢â¬Åontemê¢â¬Â ou ê¢â¬Åsemana passadaê¢â¬Â.
 
-A consolidaÃ§Ã£o de memÃ³ria serve para limpar e organizar isso.
+A consolidaêÂ§êÂ£o de memêÂ³ria serve para limpar e organizar isso.
 
 Exemplos do que ela faz:
 
-* remove fatos contraditÃ³rios;
-* junta informaÃ§Ãµes duplicadas;
+* remove fatos contraditêÂ³rios;
+* junta informaêÂ§êÂµes duplicadas;
 * transforma datas relativas em datas reais;
-* arquiva informaÃ§Ãµes obsoletas;
-* mantÃ©m apenas regras Ãºteis;
-* reduz ruÃ­do entre sessÃµes.
+* arquiva informaêÂ§êÂµes obsoletas;
+* mantêÂ©m apenas regras êÂºteis;
+* reduz ruêÂ­do entre sessêÂµes.
 
-Prompt prÃ¡tico:
+Prompt prêÂ¡tico:
 
-```Revise os arquivos de memÃ³ria deste projeto.
+```Revise os arquivos de memêÂ³ria deste projeto.
 
 Tarefas:
 1. Remova duplicatas.
-2. Marque informaÃ§Ãµes contraditÃ³rias.
+2. Marque informaêÂ§êÂµes contraditêÂ³rias.
 3. Atualize datas relativas para datas absolutas.
-4. Separe fatos atuais de histÃ³ricos.
-5. Gere um resumo das mudanÃ§as.```
+4. Separe fatos atuais de histêÂ³ricos.
+5. Gere um resumo das mudanêÂ§as.```
 
 ---
 
-# 9. Definir orÃ§amento de tarefa
+# 9. Definir orêÂ§amento de tarefa
 
-Em agentes autÃ´nomos, custo e tempo podem sair do controle.
+Em agentes autêÂ´nomos, custo e tempo podem sair do controle.
 
-Por isso, o NÃ­vel 5 exige **task budgets**: limites para uma execuÃ§Ã£o.
+Por isso, o NêÂ­vel 5 exige **task budgets**: limites para uma execuêÂ§êÂ£o.
 
 Exemplo:
 
-```Execute esta anÃ¡lise com orÃ§amento mÃ¡ximo de 80.000 tokens.
+```Execute esta anêÂ¡lise com orêÂ§amento mêÂ¡ximo de 80.000 tokens.
 Priorize:
-1. SeguranÃ§a
-2. Bugs crÃ­ticos
+1. SeguranêÂ§a
+2. Bugs crêÂ­ticos
 3. Testes ausentes
-4. DocumentaÃ§Ã£o apenas se sobrar orÃ§amento```
+4. DocumentaêÂ§êÂ£o apenas se sobrar orêÂ§amento```
 
-A ideia Ã© fazer o agente se autorregular:
+A ideia êÂ© fazer o agente se autorregular:
 
-* pensar melhor no inÃ­cio;
+* pensar melhor no inêÂ­cio;
 * evitar loops;
 * priorizar o mais importante;
 * encerrar com resumo;
-* nÃ£o gastar indefinidamente.
+* nêÂ£o gastar indefinidamente.
 
 ---
 
 # 10. Criar equipes de agentes
 
-No NÃ­vel 5, vocÃª pode usar mÃºltiplos agentes especializados coordenados por um agente lÃ­der.
+No NêÂ­vel 5, vocêÂª pode usar mêÂºltiplos agentes especializados coordenados por um agente lêÂ­der.
 
 Exemplo de equipe:
 
-* agente lÃ­der;
-* agente de seguranÃ§a;
+* agente lêÂ­der;
+* agente de seguranêÂ§a;
 * agente de testes;
-* agente de documentaÃ§Ã£o;
+* agente de documentaêÂ§êÂ£o;
 * agente de UX;
 * agente de performance;
 * agente de arquitetura.
 
-Diferente de subagentes simples, uma equipe pode compartilhar descobertas, dividir tarefas e comparar conclusÃµes.
+Diferente de subagentes simples, uma equipe pode compartilhar descobertas, dividir tarefas e comparar conclusêÂµes.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
 ```text
-Monte uma equipe de agentes para revisar este novo mÃ³dulo.
+Monte uma equipe de agentes para revisar este novo mêÂ³dulo.
 
-PapÃ©is:
+PapêÂ©is:
 1. Arquite
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-## NÃ­vel 5 â€” Arquiteto
+## NêÂ­vel 5 ê¢â¬â Arquiteto
 
-O **NÃ­vel 5** Ã© quando Claude deixa de ser apenas uma ferramenta que vocÃª abre para trabalhar e passa a funcionar como **infraestrutura autÃ´noma**.
+O **NêÂ­vel 5** êÂ© quando Claude deixa de ser apenas uma ferramenta que vocêÂª abre para trabalhar e passa a funcionar como **infraestrutura autêÂ´noma**.
 
-Aqui, Claude pode rodar tarefas mesmo quando vocÃª nÃ£o estÃ¡ na frente do computador, reagir a eventos, executar rotinas, revisar cÃ³digo, enviar notificaÃ§Ãµes e coordenar agentes.
+Aqui, Claude pode rodar tarefas mesmo quando vocêÂª nêÂ£o estêÂ¡ na frente do computador, reagir a eventos, executar rotinas, revisar cêÂ³digo, enviar notificaêÂ§êÂµes e coordenar agentes.
 
 Em termos simples:
 
-> No NÃ­vel 4, Claude trabalha como uma equipe tÃ©cnica quando vocÃª aciona.
-> No NÃ­vel 5, Claude trabalha como um sistema autÃ´nomo, com regras, gatilhos e supervisÃ£o.
+> No NêÂ­vel 4, Claude trabalha como uma equipe têÂ©cnica quando vocêÂª aciona.
+> No NêÂ­vel 5, Claude trabalha como um sistema autêÂ´nomo, com regras, gatilhos e supervisêÂ£o.
 
 ---
 
-# O que caracteriza o NÃ­vel 5
+# O que caracteriza o NêÂ­vel 5
 
-O NÃ­vel 5 Ã© marcado por:
+O NêÂ­vel 5 êÂ© marcado por:
 
 * rotinas na nuvem;
-* automaÃ§Ãµes acionadas por eventos;
-* hooks de seguranÃ§a;
+* automaêÂ§êÂµes acionadas por eventos;
+* hooks de seguranêÂ§a;
 * canais externos de controle;
-* execuÃ§Ã£o sem interface humana;
+* execuêÂ§êÂ£o sem interface humana;
 * agentes especializados;
-* controle de orÃ§amento;
+* controle de orêÂ§amento;
 * monitoramento;
-* confianÃ§a gradual.
+* confianêÂ§a gradual.
 
-Esse Ã© o nÃ­vel em que Claude vira uma espÃ©cie de **operaÃ§Ã£o sempre ligada**.
+Esse êÂ© o nêÂ­vel em que Claude vira uma espêÂ©cie de **operaêÂ§êÂ£o sempre ligada**.
 
 ---
 
-# A grande mudanÃ§a do NÃ­vel 5
+# A grande mudanêÂ§a do NêÂ­vel 5
 
-A mudanÃ§a principal Ã© sair de:
+A mudanêÂ§a principal êÂ© sair de:
 
-> â€œClaude, faÃ§a esta tarefa agora.â€
+> ê¢â¬ÅClaude, faêÂ§a esta tarefa agora.ê¢â¬Â
 
 Para:
 
-> â€œClaude, execute esta tarefa automaticamente quando este evento acontecer.â€
+> ê¢â¬ÅClaude, execute esta tarefa automaticamente quando este evento acontecer.ê¢â¬Â
 
 Exemplos:
 
 * quando abrirem um pull request, Claude revisa;
-* toda segunda-feira, Claude faz auditoria de dependÃªncias;
-* todo dia Ã s 8h, Claude gera um resumo do backlog;
-* quando uma reuniÃ£o for marcada, Claude prepara um briefing;
-* quando um relatÃ³rio chegar, Claude processa e envia um resumo.
+* toda segunda-feira, Claude faz auditoria de dependêÂªncias;
+* todo dia êÂ s 8h, Claude gera um resumo do backlog;
+* quando uma reuniêÂ£o for marcada, Claude prepara um briefing;
+* quando um relatêÂ³rio chegar, Claude processa e envia um resumo.
 
-Aqui vocÃª deixa de operar Claude manualmente e passa a desenhar **sistemas de trabalho autÃ´nomos**.
+Aqui vocêÂª deixa de operar Claude manualmente e passa a desenhar **sistemas de trabalho autêÂ´nomos**.
 
 ---
 
-# Para que serve na prÃ¡tica
+# Para que serve na prêÂ¡tica
 
 ## 1. Rodar rotinas na nuvem
 
-As **Cloud Routines** sÃ£o configuraÃ§Ãµes salvas que rodam no ambiente da nuvem, sem depender do seu computador ligado.
+As **Cloud Routines** sêÂ£o configuraêÂ§êÂµes salvas que rodam no ambiente da nuvem, sem depender do seu computador ligado.
 
-No NÃ­vel 3, tarefas agendadas ainda dependiam do desktop aberto.
+No NêÂ­vel 3, tarefas agendadas ainda dependiam do desktop aberto.
 
-No NÃ­vel 5, a rotina pode rodar independentemente.
+No NêÂ­vel 5, a rotina pode rodar independentemente.
 
-Exemplos prÃ¡ticos:
+Exemplos prêÂ¡ticos:
 
-```Toda segunda-feira Ã s 8h, revise as dependÃªncias do projeto e gere um relatÃ³rio.```
+```Toda segunda-feira êÂ s 8h, revise as dependêÂªncias do projeto e gere um relatêÂ³rio.```
 
-```Todo dia Ã s 17h, resuma o que mudou no repositÃ³rio e envie para mim.```
+```Todo dia êÂ s 17h, resuma o que mudou no repositêÂ³rio e envie para mim.```
 
-```Toda sexta-feira, analise tarefas pendentes e gere uma lista de prioridades para a prÃ³xima semana.```
+```Toda sexta-feira, analise tarefas pendentes e gere uma lista de prioridades para a prêÂ³xima semana.```
 
-Uso real: Claude passa a executar rotinas previsÃ­veis sem vocÃª precisar lembrar.
+Uso real: Claude passa a executar rotinas previsêÂ­veis sem vocêÂª precisar lembrar.
 
 ---
 
 ## 2. Acionar Claude por eventos
 
-No NÃ­vel 5, Claude pode ser acionado por acontecimentos externos.
+No NêÂ­vel 5, Claude pode ser acionado por acontecimentos externos.
 
 Exemplos:
 
@@ -781,51 +781,51 @@ Exemplos:
 * novo arquivo em uma pasta;
 * nova linha em uma planilha;
 * novo e-mail recebido;
-* formulÃ¡rio preenchido;
-* reuniÃ£o criada no calendÃ¡rio;
+* formulêÂ¡rio preenchido;
+* reuniêÂ£o criada no calendêÂ¡rio;
 * chamada de API;
 * mensagem em um canal.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
-```Quando um novo pull request for aberto, revise o cÃ³digo e publique comentÃ¡rios com:
-1. PossÃ­veis bugs
-2. Problemas de seguranÃ§a
+```Quando um novo pull request for aberto, revise o cêÂ³digo e publique comentêÂ¡rios com:
+1. PossêÂ­veis bugs
+2. Problemas de seguranêÂ§a
 3. Pontos de melhoria
-4. SugestÃµes de testes```
+4. SugestêÂµes de testes```
 
-Esse tipo de automaÃ§Ã£o muda o papel de Claude: ele deixa de ser reativo a vocÃª e passa a ser reativo ao sistema.
+Esse tipo de automaêÂ§êÂ£o muda o papel de Claude: ele deixa de ser reativo a vocêÂª e passa a ser reativo ao sistema.
 
 ---
 
-# 3. Usar hooks como trilhos de seguranÃ§a
+# 3. Usar hooks como trilhos de seguranêÂ§a
 
-**Hooks** sÃ£o regras que disparam antes, durante ou depois de certas aÃ§Ãµes.
+**Hooks** sêÂ£o regras que disparam antes, durante ou depois de certas aêÂ§êÂµes.
 
 Eles servem para controlar riscos.
 
-## Tipos prÃ¡ticos de hooks
+## Tipos prêÂ¡ticos de hooks
 
 ### Pre-tool-use hook
 
 Roda antes de Claude usar uma ferramenta ou executar um comando.
 
-Serve para bloquear aÃ§Ãµes perigosas.
+Serve para bloquear aêÂ§êÂµes perigosas.
 
 Exemplo:
 
-```Antes de qualquer comando que apague arquivos, peÃ§a confirmaÃ§Ã£o humana.
+```Antes de qualquer comando que apague arquivos, peêÂ§a confirmaêÂ§êÂ£o humana.
 Bloqueie automaticamente comandos como rm -rf, delete recursive ou reset hard.```
 
 ### Post-edit hook
 
 Roda depois que Claude edita arquivos.
 
-Serve para formatar, validar ou registrar mudanÃ§as.
+Serve para formatar, validar ou registrar mudanêÂ§as.
 
 Exemplo:
 
-```Depois de qualquer ediÃ§Ã£o de cÃ³digo:
+```Depois de qualquer ediêÂ§êÂ£o de cêÂ³digo:
 1. Rode o formatador
 2. Rode lint
 3. Registre os arquivos alterados```
@@ -834,7 +834,7 @@ Exemplo:
 
 Roda quando uma tarefa termina.
 
-Serve para notificar vocÃª.
+Serve para notificar vocêÂª.
 
 Exemplo:
 
@@ -842,17 +842,17 @@ Exemplo:
 1. O que foi feito
 2. Arquivos alterados
 3. Testes executados
-4. PendÃªncias```
+4. PendêÂªncias```
 
 ### Response hook
 
 Roda quando Claude responde.
 
-Serve para alertar vocÃª quando precisa voltar Ã  sessÃ£o.
+Serve para alertar vocêÂª quando precisa voltar êÂ  sessêÂ£o.
 
 Exemplo:
 
-```Quando Claude precisar de aprovaÃ§Ã£o humana, envie uma notificaÃ§Ã£o.```
+```Quando Claude precisar de aprovaêÂ§êÂ£o humana, envie uma notificaêÂ§êÂ£o.```
 
 ---
 
@@ -862,34 +862,34 @@ Exemplo:
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-altere a lÃ³gica principal sem justificar.
+altere a lêÂ³gica principal sem justificar.
 ```
 ---
 
-## Exemplo 4: RevisÃ£o de seguranÃ§a
+## Exemplo 4: RevisêÂ£o de seguranêÂ§a
 
 ```text
-Revise este mÃ³dulo como especialista em seguranÃ§a.
+Revise este mêÂ³dulo como especialista em seguranêÂ§a.
 
 Verifique:
-1. Dados sensÃ­veis expostos
-2. Falta de validaÃ§Ã£o
-3. Riscos de permissÃ£o
-4. DependÃªncias perigosas
+1. Dados sensêÂ­veis expostos
+2. Falta de validaêÂ§êÂ£o
+3. Riscos de permissêÂ£o
+4. DependêÂªncias perigosas
 5. Logs indevidos
 
-Entregue recomendaÃ§Ãµes priorizadas por risco.```
+Entregue recomendaêÂ§êÂµes priorizadas por risco.```
 
 ---
 
-## Exemplo 5: RefatoraÃ§Ã£o
+## Exemplo 5: RefatoraêÂ§êÂ£o
 
 ```Refatore este componente sem alterar o comportamento.
 
 Objetivos:
-1. Reduzir repetiÃ§Ã£o
+1. Reduzir repetiêÂ§êÂ£o
 2. Melhorar nomes
 3. Separar responsabilidades
 4. Manter compatibilidade
@@ -897,7 +897,7 @@ Objetivos:
 
 ---
 
-# Checklist antes de deixar Claude alterar cÃ³digo
+# Checklist antes de deixar Claude alterar cêÂ³digo
 
 Antes de aprovar uma tarefa, confira:
 
@@ -908,50 +908,50 @@ Antes de aprovar uma tarefa, confira:
 * explicou riscos;
 * criou branch ou worktree;
 * sabe como testar;
-* nÃ£o vai mexer fora do escopo;
-* nÃ£o vai adicionar dependÃªncias sem permissÃ£o;
+* nêÂ£o vai mexer fora do escopo;
+* nêÂ£o vai adicionar dependêÂªncias sem permissêÂ£o;
 * vai entregar resumo final.
 
 ---
 
 # Como isso ajuda em trabalho com clientes
 
-No NÃ­vel 4, vocÃª jÃ¡ consegue entregar trabalhos de valor maior, porque sai do campo de â€œautomaÃ§Ã£o simplesâ€ e entra em **sistemas completos**.
+No NêÂ­vel 4, vocêÂª jêÂ¡ consegue entregar trabalhos de valor maior, porque sai do campo de ê¢â¬ÅautomaêÂ§êÂ£o simplesê¢â¬Â e entra em **sistemas completos**.
 
-Exemplos de entregas vendÃ¡veis:
+Exemplos de entregas vendêÂ¡veis:
 
 * sistema interno para controle de atendimento;
 * painel de indicadores;
-* automaÃ§Ã£o com API;
+* automaêÂ§êÂ£o com API;
 * portal simples para cliente;
 * dashboard de vendas;
-* integraÃ§Ã£o entre ferramentas;
+* integraêÂ§êÂ£o entre ferramentas;
 * chatbot com base de conhecimento;
-* protÃ³tipo funcional;
+* protêÂ³tipo funcional;
 * melhoria de sistema existente;
-* revisÃ£o tÃ©cnica de projeto.
+* revisêÂ£o têÂ©cnica de projeto.
 
-Aqui os projetos podem chegar a valores muito maiores porque vocÃª entrega algo mais robusto e tÃ©cnico.
+Aqui os projetos podem chegar a valores muito maiores porque vocêÂª entrega algo mais robusto e têÂ©cnico.
 
 ---
 
-# Erros comuns no NÃ­vel 4
+# Erros comuns no NêÂ­vel 4
 
 ## 1. Deixar Claude codar sem plano
 
-Sempre peÃ§a planejamento primeiro.
+Sempre peêÂ§a planejamento primeiro.
 
-## 2. Usar uma sessÃ£o longa demais
+## 2. Usar uma sessêÂ£o longa demais
 
-SessÃµes longas acumulam ruÃ­do. Use `/compact`, `/branch` ou nova sessÃ£o.
+SessêÂµes longas acumulam ruêÂ­do. Use `/compact`, `/branch` ou nova sessêÂ£o.
 
-## 3. NÃ£o testar
+## 3. NêÂ£o testar
 
-Se nÃ£o testou, nÃ£o terminou.
+Se nêÂ£o testou, nêÂ£o terminou.
 
 ## 4. Misturar muitas tarefas
 
-Uma sessÃ£o deve ter um objetivo claro.
+Uma sessêÂ£o deve ter um objetivo claro.
 
 Ruim:
 
@@ -959,64 +959,64 @@ Ruim:
 
 Melhor:
 
-```Melhore o fluxo de cadastro de clientes sem alterar o mÃ³dulo de propostas.```
+```Melhore o fluxo de cadastro de clientes sem alterar o mêÂ³dulo de propostas.```
 
-## 5. NÃ£o usar controle de versÃ£o
+## 5. NêÂ£o usar controle de versêÂ£o
 
-Sem branch, sem histÃ³rico e sem revisÃ£o, o risco aumenta.
+Sem branch, sem histêÂ³rico e sem revisêÂ£o, o risco aumenta.
 
-## 6. NÃ£o documentar decisÃµes
+## 6. NêÂ£o documentar decisêÂµes
 
-Quando Claude toma uma decisÃ£o tÃ©cnica importante, registre.
+Quando Claude toma uma decisêÂ£o têÂ©cnica importante, registre.
 
-## 7. NÃ£o atualizar o `claude.md`
+## 7. NêÂ£o atualizar o `claude.md`
 
-Se Claude errou e vocÃª nÃ£o transformou o erro em regra, ele pode repetir.
+Se Claude errou e vocêÂª nêÂ£o transformou o erro em regra, ele pode repetir.
 
 ---
 
-# Como saber que vocÃª domina o NÃ­vel 4
+# Como saber que vocêÂª domina o NêÂ­vel 4
 
-VocÃª estÃ¡ no NÃ­vel 4 quando:
+VocêÂª estêÂ¡ no NêÂ­vel 4 quando:
 
 * usa Claude Code com projetos reais;
 * tem `claude.md` nos projetos;
-* pede plano antes de execuÃ§Ã£o;
+* pede plano antes de execuêÂ§êÂ£o;
 * trabalha com branches ou worktrees;
-* usa subagentes para revisÃ£o, testes e documentaÃ§Ã£o;
-* roda validaÃ§Ãµes antes de aceitar entregas;
+* usa subagentes para revisêÂ£o, testes e documentaêÂ§êÂ£o;
+* roda validaêÂ§êÂµes antes de aceitar entregas;
 * cria comandos personalizados;
-* consegue trabalhar com vÃ¡rias sessÃµes em paralelo;
+* consegue trabalhar com vêÂ¡rias sessêÂµes em paralelo;
 * gera PRs bem descritos;
-* mantÃ©m documentaÃ§Ã£o do projeto atualizada;
-* usa Claude como uma equipe tÃ©cnica, nÃ£o apenas como assistente.
+* mantêÂ©m documentaêÂ§êÂ£o do projeto atualizada;
+* usa Claude como uma equipe têÂ©cnica, nêÂ£o apenas como assistente.
 
 ---
 
 # Resultado esperado
 
-No NÃ­vel 4, vocÃª ganha:
+No NêÂ­vel 4, vocêÂª ganha:
 
 * velocidade de desenvolvimento;
-* qualidade tÃ©cnica;
+* qualidade têÂ©cnica;
 * entregas mais completas;
 * capacidade de trabalhar em paralelo;
-* reduÃ§Ã£o de retrabalho;
-* documentaÃ§Ã£o melhor;
-* revisÃ£o mais estruturada;
-* projetos vendÃ¡veis de maior valor.
+* reduêÂ§êÂ£o de retrabalho;
+* documentaêÂ§êÂ£o melhor;
+* revisêÂ£o mais estruturada;
+* projetos vendêÂ¡veis de maior valor.
 
-A promessa deste nÃ­vel Ã© sair de pequenas tarefas e comeÃ§ar a construir **sistemas reais**.
+A promessa deste nêÂ­vel êÂ© sair de pequenas tarefas e comeêÂ§ar a construir **sistemas reais**.
 
 ---
 
-# Limite do NÃ­vel 4
+# Limite do NêÂ­vel 4
 
-O limite do NÃ­vel 4 Ã© que vocÃª ainda coordena tudo manualmente.
+O limite do NêÂ­vel 4 êÂ© que vocêÂª ainda coordena tudo manualmente.
 
-VocÃª precisa:
+VocêÂª precisa:
 
-* iniciar sessÃµes;
+* iniciar sessêÂµes;
 * aprovar etapas;
 * revisar resultados;
 * disparar comandos;
@@ -1024,17 +1024,17 @@ VocÃª precisa:
 * pedir auditorias;
 * acompanhar tarefas recorrentes.
 
-Quando vocÃª percebe que estÃ¡ repetindo sempre os mesmos ciclos tÃ©cnicos, chega o momento de avanÃ§ar para o **NÃ­vel 5 â€” Arquiteto**, onde entram rotinas na nuvem, hooks, agentes autÃ´nomos e automaÃ§Ãµes que rodam mesmo quando vocÃª nÃ£o estÃ¡ presente.
+Quando vocêÂª percebe que estêÂ¡ repetindo sempre os mesmos ciclos têÂ©cnicos, chega o momento de avanêÂ§ar para o **NêÂ­vel 5 ê¢â¬â Arquiteto**, onde entram rotinas na nuvem, hooks, agentes autêÂ´nomos e automaêÂ§êÂµes que rodam mesmo quando vocêÂª nêÂ£o estêÂ¡ presente.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 rquivos principais alterados
 4. Como testar
 5. Riscos
 6. Checklist
-7. PrÃ³ximos passos
+7. PrêÂ³ximos passos
 
 Use linguagem objetiva e profissional.
 ```
@@ -1042,130 +1042,130 @@ Use linguagem objetiva e profissional.
 
 # 12. Usar `/compact` para controlar contexto
 
-SessÃµes longas ficam pesadas.
+SessêÂµes longas ficam pesadas.
 
-O comando `/compact` resume o histÃ³rico antigo para manter a conversa utilizÃ¡vel.
+O comando `/compact` resume o histêÂ³rico antigo para manter a conversa utilizêÂ¡vel.
 
 Use antes de o contexto ficar cheio.
 
 Exemplo:
 
 ```text
-Compacte o histÃ³rico mantendo:
+Compacte o histêÂ³rico mantendo:
 1. Objetivo do projeto
-2. DecisÃµes tomadas
+2. DecisêÂµes tomadas
 3. Arquivos alterados
-4. PendÃªncias
+4. PendêÂªncias
 5. Regras importantes```
 
 ---
 
 # 13. Usar `/context`
 
-O comando `/context` ajuda a entender onde os tokens estÃ£o sendo usados.
+O comando `/context` ajuda a entender onde os tokens estêÂ£o sendo usados.
 
-Use quando a sessÃ£o parecer pesada ou confusa.
+Use quando a sessêÂ£o parecer pesada ou confusa.
 
 Pergunte:
 
-```Mostre onde o contexto estÃ¡ sendo consumido e sugira o que pode ser compactado ou movido para documentaÃ§Ã£o.```
+```Mostre onde o contexto estêÂ¡ sendo consumido e sugira o que pode ser compactado ou movido para documentaêÂ§êÂ£o.```
 
 ---
 
 # 14. Usar `/rewind` quando a tentativa deu errado
 
-Quando Claude entra por um caminho ruim, nÃ£o fique corrigindo infinitamente dentro da mesma linha de raciocÃ­nio.
+Quando Claude entra por um caminho ruim, nêÂ£o fique corrigindo infinitamente dentro da mesma linha de raciocêÂ­nio.
 
 Use rewind para voltar antes do erro.
 
-A lÃ³gica Ã©:
+A lêÂ³gica êÂ©:
 
 * tentativa ruim;
 * volta ao ponto anterior;
 * tenta outro caminho;
-* evita poluir o contexto com correÃ§Ãµes desnecessÃ¡rias.
+* evita poluir o contexto com correêÂ§êÂµes desnecessêÂ¡rias.
 
 ---
 
 # 15. Usar `/branch` para testar alternativas
 
-Quando houver duas formas possÃ­veis de resolver, crie uma branch da conversa.
+Quando houver duas formas possêÂ­veis de resolver, crie uma branch da conversa.
 
 Exemplo:
 
-```Crie uma branch para testar uma soluÃ§Ã£o simples.
-Depois criaremos outra branch para testar uma soluÃ§Ã£o mais robusta.```
+```Crie uma branch para testar uma soluêÂ§êÂ£o simples.
+Depois criaremos outra branch para testar uma soluêÂ§êÂ£o mais robusta.```
 
-Isso permite comparar abordagens sem misturar raciocÃ­nios.
+Isso permite comparar abordagens sem misturar raciocêÂ­nios.
 
 ---
 
 # 16. Usar `/btw` para perguntas paralelas
 
-Se vocÃª precisa perguntar algo rÃ¡pido sem quebrar o fluxo principal:
+Se vocêÂª precisa perguntar algo rêÂ¡pido sem quebrar o fluxo principal:
 
-```/btw O que esta funÃ§Ã£o faz?```
+```/btw O que esta funêÂ§êÂ£o faz?```
 
-Assim vocÃª tira uma dÃºvida sem mudar a direÃ§Ã£o da tarefa principal.
+Assim vocêÂª tira uma dêÂºvida sem mudar a direêÂ§êÂ£o da tarefa principal.
 
 ---
 
 # 17. Usar output styles
 
-VocÃª pode adaptar o estilo de resposta conforme a tarefa.
+VocêÂª pode adaptar o estilo de resposta conforme a tarefa.
 
 Exemplos:
 
-* revisor de cÃ³digo;
-* arquiteto tÃ©cnico;
+* revisor de cêÂ³digo;
+* arquiteto têÂ©cnico;
 * professor;
 * modo direto;
 * documentador;
-* analista de seguranÃ§a.
+* analista de seguranêÂ§a.
 
 Exemplo:
 
-```Use um estilo de resposta como revisor tÃ©cnico sÃªnior: direto, crÃ­tico e focado em riscos.```
+```Use um estilo de resposta como revisor têÂ©cnico sêÂªnior: direto, crêÂ­tico e focado em riscos.```
 
 ---
 
-# Processo ideal para uma tarefa no NÃ­vel 4
+# Processo ideal para uma tarefa no NêÂ­vel 4
 
 Use este fluxo:
 
-## Etapa 1 â€” Preparar contexto
+## Etapa 1 ê¢â¬â Preparar contexto
 
 ```Leia o claude.md e os arquivos relevantes antes de responder.```
 
-## Etapa 2 â€” Planejar
+## Etapa 2 ê¢â¬â Planejar
 
-```Antes de implementar, apresente o plano e espere minha aprovaÃ§Ã£o.```
+```Antes de implementar, apresente o plano e espere minha aprovaêÂ§êÂ£o.```
 
-## Etapa 3 â€” Implementar
+## Etapa 3 ê¢â¬â Implementar
 
 ```Implemente somente o que foi aprovado.```
 
-## Etapa 4 â€” Testar
+## Etapa 4 ê¢â¬â Testar
 
-```Rode testes, lint e verificaÃ§Ãµes disponÃ­veis.```
+```Rode testes, lint e verificaêÂ§êÂµes disponêÂ­veis.```
 
-## Etapa 5 â€” Revisar
+## Etapa 5 ê¢â¬â Revisar
 
-```Revise seu prÃ³prio trabalho e corrija problemas encontrados.```
+```Revise seu prêÂ³prio trabalho e corrija problemas encontrados.```
 
-## Etapa 6 â€” Documentar
+## Etapa 6 ê¢â¬â Documentar
 
-```Atualize documentaÃ§Ã£o se necessÃ¡rio.```
+```Atualize documentaêÂ§êÂ£o se necessêÂ¡rio.```
 
-## Etapa 7 â€” Entregar
+## Etapa 7 ê¢â¬â Entregar
 
-```Entregue um resumo final com arquivos alterados, testes feitos e prÃ³ximos passos.```
+```Entregue um resumo final com arquivos alterados, testes feitos e prêÂ³ximos passos.```
 
 ---
 
 # Prompt completo para Claude Code
 
-```Leia o claude.md antes de comeÃ§ar.
+```Leia o claude.md antes de comeêÂ§ar.
 
 Tarefa:
 [descreva a tarefa]
@@ -1176,24 +1176,24 @@ Antes de implementar:
 3. Proponha um plano.
 4. Liste arquivos que pretende alterar.
 5. Aponte riscos.
-6. FaÃ§a perguntas se houver ambiguidade.
+6. FaêÂ§a perguntas se houver ambiguidade.
 
 Depois que eu aprovar:
-1. Implemente em uma branch prÃ³pria.
+1. Implemente em uma branch prêÂ³pria.
 2. Rode lint e testes.
 3. Verifique o resultado.
 4. Corrija erros encontrados.
-5. Gere uma descriÃ§Ã£o de PR.
-6. Atualize documentaÃ§Ã£o se necessÃ¡rio.
+5. Gere uma descriêÂ§êÂ£o de PR.
+6. Atualize documentaêÂ§êÂ£o se necessêÂ¡rio.
 7. Entregue um resumo final.```
 
 ---
 
-# Exemplos prÃ¡ticos de uso
+# Exemplos prêÂ¡ticos de uso
 
 ## Exemplo 1: Criar uma feature
 
-```Crie uma Ã¡rea de clientes no sistema.
+```Crie uma êÂ¡rea de clientes no sistema.
 
 Requisitos:
 1. Listar clientes
@@ -1208,15 +1208,15 @@ Antes de implementar, analise a arquitetura e proponha o plano.```
 
 ## Exemplo 2: Corrigir bug
 
-```Existe um erro no login quando o usuÃ¡rio tenta recuperar senha.
+```Existe um erro no login quando o usuêÂ¡rio tenta recuperar senha.
 
 Investigue:
 1. Onde o erro acontece
-2. Qual arquivo estÃ¡ envolvido
-3. Qual Ã© a causa provÃ¡vel
+2. Qual arquivo estêÂ¡ envolvido
+3. Qual êÂ© a causa provêÂ¡vel
 4. Como corrigir com o menor impacto
 
-Depois implemente a correÃ§Ã£o e rode os testes.```
+Depois implemente a correêÂ§êÂ£o e rode os testes.```
 
 ---
 
@@ -1227,70 +1227,70 @@ Crie testes para o fluxo de propostas.
 
 Inclua:
 1. Cadastro de proposta
-2. AlteraÃ§Ã£o de status
-3. ValidaÃ§Ã£o de campos obrigatÃ³rios
+2. AlteraêÂ§êÂ£o de status
+3. ValidaêÂ§êÂ£o de campos obrigatêÂ³rios
 4. Filtro por cliente
 
-NÃ£o
+NêÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-## NÃ­vel 4 â€” AvanÃ§ado
+## NêÂ­vel 4 ê¢â¬â AvanêÂ§ado
 
-O **NÃ­vel 4** comeÃ§a quando Claude deixa de ser apenas um executor de tarefas e passa a funcionar como uma **equipe tÃ©cnica coordenada**, especialmente usando **Claude Code**.
+O **NêÂ­vel 4** comeêÂ§a quando Claude deixa de ser apenas um executor de tarefas e passa a funcionar como uma **equipe têÂ©cnica coordenada**, especialmente usando **Claude Code**.
 
-Aqui, o foco nÃ£o Ã© mais sÃ³ pedir respostas, criar arquivos ou organizar pastas. O foco passa a ser construir, revisar, testar, versionar e melhorar sistemas reais.
+Aqui, o foco nêÂ£o êÂ© mais sêÂ³ pedir respostas, criar arquivos ou organizar pastas. O foco passa a ser construir, revisar, testar, versionar e melhorar sistemas reais.
 
 Em termos simples:
 
-> No NÃ­vel 3, Claude faz tarefas no computador.
-> No NÃ­vel 4, Claude trabalha como uma equipe tÃ©cnica em projetos estruturados.
+> No NêÂ­vel 3, Claude faz tarefas no computador.
+> No NêÂ­vel 4, Claude trabalha como uma equipe têÂ©cnica em projetos estruturados.
 
 ---
 
-# O que caracteriza o NÃ­vel 4
+# O que caracteriza o NêÂ­vel 4
 
-O NÃ­vel 4 Ã© marcado por:
+O NêÂ­vel 4 êÂ© marcado por:
 
 * Claude Code;
 * trabalho em projetos de software;
-* controle de versÃ£o;
-* planejamento antes da execuÃ§Ã£o;
-* mÃºltiplas sessÃµes em paralelo;
+* controle de versêÂ£o;
+* planejamento antes da execuêÂ§êÂ£o;
+* mêÂºltiplas sessêÂµes em paralelo;
 * subagentes especializados;
-* testes e validaÃ§Ã£o;
+* testes e validaêÂ§êÂ£o;
 * comandos personalizados;
-* melhoria contÃ­nua do contexto do projeto.
+* melhoria contêÂ­nua do contexto do projeto.
 
-Aqui Claude deixa de ser â€œum assistenteâ€ e comeÃ§a a parecer uma pequena equipe de engenharia.
+Aqui Claude deixa de ser ê¢â¬Åum assistenteê¢â¬Â e comeêÂ§a a parecer uma pequena equipe de engenharia.
 
 ---
 
-# A grande mudanÃ§a do NÃ­vel 4
+# A grande mudanêÂ§a do NêÂ­vel 4
 
-A mudanÃ§a principal Ã© sair de:
+A mudanêÂ§a principal êÂ© sair de:
 
-> â€œClaude, execute esta tarefa.â€
+> ê¢â¬ÅClaude, execute esta tarefa.ê¢â¬Â
 
 Para:
 
-> â€œClaude, planeje, implemente, teste, valide e me entregue uma soluÃ§Ã£o revisÃ¡vel.â€
+> ê¢â¬ÅClaude, planeje, implemente, teste, valide e me entregue uma soluêÂ§êÂ£o revisêÂ¡vel.ê¢â¬Â
 
-Essa diferenÃ§a Ã© enorme.
+Essa diferenêÂ§a êÂ© enorme.
 
-No NÃ­vel 3, vocÃª delega tarefas.
+No NêÂ­vel 3, vocêÂª delega tarefas.
 
-No NÃ­vel 4, vocÃª delega **ciclos tÃ©cnicos completos**.
+No NêÂ­vel 4, vocêÂª delega **ciclos têÂ©cnicos completos**.
 
 ---
 
-# Para que serve na prÃ¡tica
+# Para que serve na prêÂ¡tica
 
 ## 1. Criar sistemas e ferramentas reais
 
-No NÃ­vel 4, Claude pode ajudar a construir projetos mais completos.
+No NêÂ­vel 4, Claude pode ajudar a construir projetos mais completos.
 
 Exemplos:
 
@@ -1298,14 +1298,14 @@ Exemplos:
 * sites;
 * landing pages;
 * sistemas internos;
-* automaÃ§Ãµes com backend;
-* integraÃ§Ãµes com APIs;
+* automaêÂ§êÂµes com backend;
+* integraêÂ§êÂµes com APIs;
 * aplicativos simples;
-* painÃ©is administrativos;
+* painêÂ©is administrativos;
 * ferramentas para clientes;
 * scripts robustos;
-* extensÃµes;
-* protÃ³tipos funcionais.
+* extensêÂµes;
+* protêÂ³tipos funcionais.
 
 Exemplo de pedido:
 
@@ -1315,51 +1315,51 @@ Preciso de:
 1. Cadastro de clientes
 2. Status da proposta
 3. Valor estimado
-4. PrÃ³xima aÃ§Ã£o
+4. PrêÂ³xima aêÂ§êÂ£o
 5. Filtro por etapa
-6. ExportaÃ§Ã£o em CSV
+6. ExportaêÂ§êÂ£o em CSV
 
 Antes de implementar, analise a estrutura do projeto e me apresente um plano.```
 
 ---
 
-## 2. Trabalhar com planejamento antes da execuÃ§Ã£o
+## 2. Trabalhar com planejamento antes da execuêÂ§êÂ£o
 
-Um erro comum Ã© pedir para Claude sair codando imediatamente.
+Um erro comum êÂ© pedir para Claude sair codando imediatamente.
 
-No NÃ­vel 4, vocÃª usa **modo de planejamento**.
+No NêÂ­vel 4, vocêÂª usa **modo de planejamento**.
 
-A lÃ³gica Ã©:
+A lêÂ³gica êÂ©:
 
 1. Claude analisa o projeto.
 2. Identifica arquivos relevantes.
-3. PropÃµe um plano.
-4. Faz perguntas se necessÃ¡rio.
-5. VocÃª aprova.
-6. SÃ³ entÃ£o ele executa.
+3. PropêÂµe um plano.
+4. Faz perguntas se necessêÂ¡rio.
+5. VocêÂª aprova.
+6. SêÂ³ entêÂ£o ele executa.
 
-Prompt prÃ¡tico:
+Prompt prêÂ¡tico:
 
 ```Antes de alterar qualquer arquivo, entre em modo planejamento.
 
 Analise o projeto e me entregue:
 1. O que precisa ser feito
-2. Quais arquivos serÃ£o alterados
+2. Quais arquivos serêÂ£o alterados
 3. Riscos
 4. Perguntas importantes
 5. Plano passo a passo
 
-NÃ£o implemente nada atÃ© eu aprovar.```
+NêÂ£o implemente nada atêÂ© eu aprovar.```
 
-Isso reduz erros, alteraÃ§Ãµes desnecessÃ¡rias e retrabalho.
+Isso reduz erros, alteraêÂ§êÂµes desnecessêÂ¡rias e retrabalho.
 
 ---
 
 # 3. Usar o arquivo `claude.md`
 
-O `claude.md` Ã© um dos elementos mais importantes do NÃ­vel 4.
+O `claude.md` êÂ© um dos elementos mais importantes do NêÂ­vel 4.
 
-Ele funciona como um **manual do projeto** que Claude lÃª no inÃ­cio de cada sessÃ£o.
+Ele funciona como um **manual do projeto** que Claude lêÂª no inêÂ­cio de cada sessêÂ£o.
 
 ## O que colocar no `claude.md`
 
@@ -1367,7 +1367,7 @@ Exemplo:
 
 ```# Projeto
 
-Este projeto Ã© uma aplicaÃ§Ã£o para controle de propostas comerciais.
+Este projeto êÂ© uma aplicaêÂ§êÂ£o para controle de propostas comerciais.
 
 ## Objetivo
 
@@ -1380,31 +1380,31 @@ Ajudar consultores a registrar clientes, acompanhar propostas e visualizar oport
 - Backend: Node.js
 - Banco: Supabase
 
-## ConvenÃ§Ãµes
+## ConvenêÂ§êÂµes
 
 - Componentes em `/src/components`
-- PÃ¡ginas em `/src/pages`
-- FunÃ§Ãµes utilitÃ¡rias em `/src/lib`
+- PêÂ¡ginas em `/src/pages`
+- FunêÂ§êÂµes utilitêÂ¡rias em `/src/lib`
 - Usar nomes claros e descritivos
 - Evitar arquivos muito longos
 
-## PreferÃªncias
+## PreferêÂªncias
 
-- Respostas em portuguÃªs do Brasil
-- CÃ³digo limpo e comentado apenas quando necessÃ¡rio
-- Priorizar soluÃ§Ãµes simples
-- NÃ£o criar dependÃªncias novas sem justificar
+- Respostas em portuguêÂªs do Brasil
+- CêÂ³digo limpo e comentado apenas quando necessêÂ¡rio
+- Priorizar soluêÂ§êÂµes simples
+- NêÂ£o criar dependêÂªncias novas sem justificar
 
 ## Regras
 
 - Nunca sobrescrever arquivos sem verificar antes
-- Sempre rodar testes quando possÃ­vel
+- Sempre rodar testes quando possêÂ­vel
 - Sempre explicar o que foi alterado
-- NÃ£o usar dados fictÃ­cios em produÃ§Ã£o```
+- NêÂ£o usar dados fictêÂ­cios em produêÂ§êÂ£o```
 
 ---
 
-## Regra prÃ¡tica
+## Regra prêÂ¡tica
 
 Mantenha o `claude.md` curto.
 
@@ -1416,7 +1416,7 @@ Idealmente:
 * com menos de 200 linhas;
 * sem excesso de detalhes.
 
-Se tiver informaÃ§Ãµes longas, coloque em arquivos separados, por exemplo:
+Se tiver informaêÂ§êÂµes longas, coloque em arquivos separados, por exemplo:
 
 ```/docs/regras-de-negocio.md
 /docs/design-system.md
@@ -1425,62 +1425,62 @@ Se tiver informaÃ§Ãµes longas, coloque em arquivos separados, por exemplo:
 E no `claude.md`, apenas referencie:
 
 ```markdown
-Para regras de negÃ³cio detalhadas,
+Para regras de negêÂ³cio detalhadas,
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 esumo executivo
 2. Atividades realizadas
-3. PendÃªncias
+3. PendêÂªncias
 4. Riscos
-5. PrÃ³ximos passos
+5. PrêÂ³ximos passos
 
-Salve o resultado em outputs como relatÃ³rio_semana_atual.md.
+Salve o resultado em outputs como relatêÂ³rio_semana_atual.md.
 ```
 ---
 
-## Exemplo 3: Preparar reuniÃ£o
+## Exemplo 3: Preparar reuniêÂ£o
 
 Prompt:
 
 ```text
-Prepare um briefing para minha reuniÃ£o de amanhÃ£.
+Prepare um briefing para minha reuniêÂ£o de amanhêÂ£.
 
 Leia:
 - notas do projeto
-- Ãºltimos documentos
-- pendÃªncias abertas
-- mensagens relevantes, se disponÃ­veis
+- êÂºltimos documentos
+- pendêÂªncias abertas
+- mensagens relevantes, se disponêÂ­veis
 
 Gere:
 1. Resumo do contexto
-2. Principais decisÃµes anteriores
-3. Pontos de atenÃ§Ã£o
-4. Perguntas para fazer na reuniÃ£o
-5. PrÃ³ximas aÃ§Ãµes sugeridas```
+2. Principais decisêÂµes anteriores
+3. Pontos de atenêÂ§êÂ£o
+4. Perguntas para fazer na reuniêÂ£o
+5. PrêÂ³ximas aêÂ§êÂµes sugeridas```
 
 ---
 
-## Exemplo 4: Criar apresentaÃ§Ã£o
+## Exemplo 4: Criar apresentaêÂ§êÂ£o
 
 Prompt:
 
-```Com base nos arquivos desta pasta, crie uma apresentaÃ§Ã£o de 8 slides.
+```Com base nos arquivos desta pasta, crie uma apresentaêÂ§êÂ£o de 8 slides.
 
 Estrutura:
-1. TÃ­tulo
+1. TêÂ­tulo
 2. Problema
 3. Contexto
-4. SoluÃ§Ã£o proposta
-5. BenefÃ­cios
-6. Plano de execuÃ§Ã£o
-7. PrÃ³ximos passos
+4. SoluêÂ§êÂ£o proposta
+5. BenefêÂ­cios
+6. Plano de execuêÂ§êÂ£o
+7. PrêÂ³ximos passos
 8. Encerramento
 
 Use linguagem clara e profissional.
-Salve a apresentaÃ§Ã£o em outputs.```
+Salve a apresentaêÂ§êÂ£o em outputs.```
 
 ---
 
@@ -1492,64 +1492,64 @@ Prompt:
 
 Entregue:
 1. Etapas do atendimento
-2. ResponsÃ¡vel por cada etapa
-3. Mensagens padrÃ£o
-4. Pontos de automaÃ§Ã£o possÃ­veis
+2. ResponsêÂ¡vel por cada etapa
+3. Mensagens padrêÂ£o
+4. Pontos de automaêÂ§êÂ£o possêÂ­veis
 5. Checklist operacional```
 
 ---
 
 # O que muda no seu trabalho
 
-No NÃ­vel 3, vocÃª comeÃ§a a delegar blocos inteiros de trabalho.
+No NêÂ­vel 3, vocêÂª comeêÂ§a a delegar blocos inteiros de trabalho.
 
 Antes:
 
-VocÃª lia arquivos, organizava dados, copiava trechos, montava documentos e salvava manualmente.
+VocêÂª lia arquivos, organizava dados, copiava trechos, montava documentos e salvava manualmente.
 
 Agora:
 
-VocÃª define o resultado, dÃ¡ acesso ao material e Claude executa boa parte do processo.
+VocêÂª define o resultado, dêÂ¡ acesso ao material e Claude executa boa parte do processo.
 
 ---
 
 # Cuidados importantes
 
-## 1. DÃª permissÃµes com cuidado
+## 1. DêÂª permissêÂµes com cuidado
 
-Claude sÃ³ deve acessar pastas necessÃ¡rias.
+Claude sêÂ³ deve acessar pastas necessêÂ¡rias.
 
 Evite dar acesso amplo demais sem necessidade.
 
 Melhor:
 
-â€œTrabalhe apenas nesta pasta do projeto.â€
+ê¢â¬ÅTrabalhe apenas nesta pasta do projeto.ê¢â¬Â
 
 Pior:
 
-â€œUse meu computador inteiro.â€
+ê¢â¬ÅUse meu computador inteiro.ê¢â¬Â
 
 ---
 
 ## 2. Proteja templates
 
-Templates devem ser somente leitura na prÃ¡tica.
+Templates devem ser somente leitura na prêÂ¡tica.
 
 Sempre diga:
 
-â€œNÃ£o edite os templates. FaÃ§a cÃ³pias.â€
+ê¢â¬ÅNêÂ£o edite os templates. FaêÂ§a cêÂ³pias.ê¢â¬Â
 
 ---
 
-## 3. Nunca deixe apagar arquivos sem confirmaÃ§Ã£o
+## 3. Nunca deixe apagar arquivos sem confirmaêÂ§êÂ£o
 
 Inclua sempre esta regra:
 
-â€œNÃ£o apague nada sem minha confirmaÃ§Ã£o.â€
+ê¢â¬ÅNêÂ£o apague nada sem minha confirmaêÂ§êÂ£o.ê¢â¬Â
 
 ---
 
-## 4. PeÃ§a relatÃ³rio final
+## 4. PeêÂ§a relatêÂ³rio final
 
 Ao concluir, Claude deve dizer:
 
@@ -1558,17 +1558,17 @@ Ao concluir, Claude deve dizer:
 * quais arquivos criou;
 * onde salvou;
 * quais problemas encontrou;
-* o que precisa de revisÃ£o humana.
+* o que precisa de revisêÂ£o humana.
 
 ---
 
 ## 5. Comece com tarefas de baixo risco
 
-NÃ£o comece automatizando algo sensÃ­vel.
+NêÂ£o comece automatizando algo sensêÂ­vel.
 
 Comece com:
 
-* organizar cÃ³pias de arquivos;
+* organizar cêÂ³pias de arquivos;
 * gerar resumos;
 * criar rascunhos;
 * montar checklists;
@@ -1579,121 +1579,121 @@ Depois avance para tarefas mais importantes.
 
 ---
 
-# Como saber que vocÃª domina o NÃ­vel 3
+# Como saber que vocêÂª domina o NêÂ­vel 3
 
-VocÃª estÃ¡ no NÃ­vel 3 quando:
+VocêÂª estêÂ¡ no NêÂ­vel 3 quando:
 
 * Claude consegue trabalhar com suas pastas;
-* vocÃª usa skills para tarefas repetidas;
-* vocÃª tem estrutura de entradas e outputs;
-* vocÃª gera entregÃ¡veis com menos intervenÃ§Ã£o;
-* vocÃª usa Claude para organizar arquivos;
-* vocÃª agenda tarefas simples;
-* vocÃª aciona trabalhos pelo desktop ou celular;
-* vocÃª comeÃ§a a pensar em processos, nÃ£o apenas prompts.
+* vocêÂª usa skills para tarefas repetidas;
+* vocêÂª tem estrutura de entradas e outputs;
+* vocêÂª gera entregêÂ¡veis com menos intervenêÂ§êÂ£o;
+* vocêÂª usa Claude para organizar arquivos;
+* vocêÂª agenda tarefas simples;
+* vocêÂª aciona trabalhos pelo desktop ou celular;
+* vocêÂª comeêÂ§a a pensar em processos, nêÂ£o apenas prompts.
 
 ---
 
 # Resultado esperado
 
-No NÃ­vel 3, vocÃª pode economizar **10 horas ou mais por semana**, principalmente em tarefas operacionais.
+No NêÂ­vel 3, vocêÂª pode economizar **10 horas ou mais por semana**, principalmente em tarefas operacionais.
 
-VocÃª ganha:
+VocêÂª ganha:
 
-* organizaÃ§Ã£o;
-* execuÃ§Ã£o;
-* padronizaÃ§Ã£o;
-* repetiÃ§Ã£o de processos;
-* geraÃ§Ã£o de entregÃ¡veis;
+* organizaêÂ§êÂ£o;
+* execuêÂ§êÂ£o;
+* padronizaêÂ§êÂ£o;
+* repetiêÂ§êÂ£o de processos;
+* geraêÂ§êÂ£o de entregêÂ¡veis;
 * menos retrabalho;
 * mais capacidade de atender clientes;
-* base para vender automaÃ§Ãµes simples.
+* base para vender automaêÂ§êÂµes simples.
 
 ---
 
-# Limite do NÃ­vel 3
+# Limite do NêÂ­vel 3
 
-O limite Ã© que ainda falta rigor tÃ©cnico completo.
+O limite êÂ© que ainda falta rigor têÂ©cnico completo.
 
-Claude pode executar tarefas, mas para sistemas mais complexos vocÃª ainda precisa de:
+Claude pode executar tarefas, mas para sistemas mais complexos vocêÂª ainda precisa de:
 
-* controle de versÃ£o;
-* revisÃ£o de cÃ³digo;
+* controle de versêÂ£o;
+* revisêÂ£o de cêÂ³digo;
 * ambientes isolados;
 * testes;
 * branches;
 * subagentes especializados;
-* validaÃ§Ã£o mais robusta.
+* validaêÂ§êÂ£o mais robusta.
 
-Quando vocÃª comeÃ§a a precisar de engenharia real, mÃºltiplas sessÃµes paralelas e projetos tÃ©cnicos mais sÃ©rios, entra no **NÃ­vel 4 â€” AvanÃ§ado**, com Claude Code.
-
----
-
-**ARCKHÉ** Â· 2026-05-12
-
-## NÃ­vel 3 â€” IntermediÃ¡rio
-
-O **NÃ­vel 3** comeÃ§a quando Claude deixa de ser apenas um ambiente de conversa e passa a **executar tarefas prÃ¡ticas no computador**, com acesso controlado a arquivos, pastas, skills e rotinas.
-
-Ã‰ o ponto em que vocÃª comeÃ§a a pensar menos em â€œme dÃª uma respostaâ€ e mais em:
-
-> â€œClaude, faÃ§a esse trabalho para mim.â€
+Quando vocêÂª comeêÂ§a a precisar de engenharia real, mêÂºltiplas sessêÂµes paralelas e projetos têÂ©cnicos mais sêÂ©rios, entra no **NêÂ­vel 4 ê¢â¬â AvanêÂ§ado**, com Claude Code.
 
 ---
 
-# O que caracteriza o NÃ­vel 3
+**ARCKHê** êÂ· 2026-05-12
 
-No NÃ­vel 1, Claude responde perguntas.
+## NêÂ­vel 3 ê¢â¬â IntermediêÂ¡rio
 
-No NÃ­vel 2, Claude trabalha com projetos, memÃ³ria e documentos.
+O **NêÂ­vel 3** comeêÂ§a quando Claude deixa de ser apenas um ambiente de conversa e passa a **executar tarefas prêÂ¡ticas no computador**, com acesso controlado a arquivos, pastas, skills e rotinas.
 
-No **NÃ­vel 3**, Claude comeÃ§a a atuar como um **colega operacional**, capaz de organizar arquivos, executar fluxos, aplicar modelos, gerar entregÃ¡veis e repetir processos com menos supervisÃ£o.
+êâ° o ponto em que vocêÂª comeêÂ§a a pensar menos em ê¢â¬Åme dêÂª uma respostaê¢â¬Â e mais em:
+
+> ê¢â¬ÅClaude, faêÂ§a esse trabalho para mim.ê¢â¬Â
+
+---
+
+# O que caracteriza o NêÂ­vel 3
+
+No NêÂ­vel 1, Claude responde perguntas.
+
+No NêÂ­vel 2, Claude trabalha com projetos, memêÂ³ria e documentos.
+
+No **NêÂ­vel 3**, Claude comeêÂ§a a atuar como um **colega operacional**, capaz de organizar arquivos, executar fluxos, aplicar modelos, gerar entregêÂ¡veis e repetir processos com menos supervisêÂ£o.
 
 Exemplo simples:
 
-VocÃª nÃ£o pede apenas:
+VocêÂª nêÂ£o pede apenas:
 
-â€œComo eu organizo essa pasta?â€
+ê¢â¬ÅComo eu organizo essa pasta?ê¢â¬Â
 
-VocÃª pede:
+VocêÂª pede:
 
-â€œOrganize essa pasta por tipo de arquivo, renomeie os documentos seguindo este padrÃ£o e gere um resumo do que encontrou.â€
+ê¢â¬ÅOrganize essa pasta por tipo de arquivo, renomeie os documentos seguindo este padrêÂ£o e gere um resumo do que encontrou.ê¢â¬Â
 
 ---
 
-# A grande mudanÃ§a do NÃ­vel 3
+# A grande mudanêÂ§a do NêÂ­vel 3
 
-A mudanÃ§a principal Ã© sair de:
+A mudanêÂ§a principal êÂ© sair de:
 
-â€œClaude, me diga o que fazer.â€
+ê¢â¬ÅClaude, me diga o que fazer.ê¢â¬Â
 
 Para:
 
-â€œClaude, vÃ¡ lÃ¡ e faÃ§a.â€
+ê¢â¬ÅClaude, vêÂ¡ lêÂ¡ e faêÂ§a.ê¢â¬Â
 
-Isso muda completamente o valor da ferramenta, porque ela passa a economizar nÃ£o sÃ³ tempo de pensamento, mas tambÃ©m **tempo de execuÃ§Ã£o**.
+Isso muda completamente o valor da ferramenta, porque ela passa a economizar nêÂ£o sêÂ³ tempo de pensamento, mas tambêÂ©m **tempo de execuêÂ§êÂ£o**.
 
 ---
 
-# Para que serve na prÃ¡tica
+# Para que serve na prêÂ¡tica
 
 ## 1. Organizar arquivos e pastas
 
-Uma das aplicaÃ§Ãµes mais Ãºteis do NÃ­vel 3 Ã© deixar Claude trabalhar com arquivos reais.
+Uma das aplicaêÂ§êÂµes mais êÂºteis do NêÂ­vel 3 êÂ© deixar Claude trabalhar com arquivos reais.
 
-Exemplos prÃ¡ticos:
+Exemplos prêÂ¡ticos:
 
-â€œAnalise esta pasta de PDFs e separe por assunto.â€
+ê¢â¬ÅAnalise esta pasta de PDFs e separe por assunto.ê¢â¬Â
 
-â€œRenomeie os arquivos usando o padrÃ£o: data_cliente_tipo.â€
+ê¢â¬ÅRenomeie os arquivos usando o padrêÂ£o: data_cliente_tipo.ê¢â¬Â
 
-â€œCrie uma pasta para cada cliente e mova os arquivos correspondentes.â€
+ê¢â¬ÅCrie uma pasta para cada cliente e mova os arquivos correspondentes.ê¢â¬Â
 
-â€œLeia os documentos e gere um Ã­ndice com resumo de cada um.â€
+ê¢â¬ÅLeia os documentos e gere um êÂ­ndice com resumo de cada um.ê¢â¬Â
 
-â€œEncontre arquivos duplicados ou mal nomeados.â€
+ê¢â¬ÅEncontre arquivos duplicados ou mal nomeados.ê¢â¬Â
 
-Uso real: vocÃª transforma uma pasta bagunÃ§ada em uma estrutura organizada.
+Uso real: vocêÂª transforma uma pasta bagunêÂ§ada em uma estrutura organizada.
 
 ---
 
@@ -1703,167 +1703,167 @@ Claude pode ajudar a analisar, resumir, converter e reorganizar documentos.
 
 Exemplos:
 
-â€œLeia todos os PDFs desta pasta e gere um resumo executivo.â€
+ê¢â¬ÅLeia todos os PDFs desta pasta e gere um resumo executivo.ê¢â¬Â
 
-â€œExtraia as principais decisÃµes desses documentos.â€
+ê¢â¬ÅExtraia as principais decisêÂµes desses documentos.ê¢â¬Â
 
-â€œTransforme esses textos em um relatÃ³rio.â€
+ê¢â¬ÅTransforme esses textos em um relatêÂ³rio.ê¢â¬Â
 
-â€œCompare estes dois documentos e destaque diferenÃ§as.â€
+ê¢â¬ÅCompare estes dois documentos e destaque diferenêÂ§as.ê¢â¬Â
 
-â€œCrie uma versÃ£o final mais clara e profissional.â€
+ê¢â¬ÅCrie uma versêÂ£o final mais clara e profissional.ê¢â¬Â
 
-Uso real: vocÃª delega leitura, triagem e organizaÃ§Ã£o de informaÃ§Ã£o.
+Uso real: vocêÂª delega leitura, triagem e organizaêÂ§êÂ£o de informaêÂ§êÂ£o.
 
 ---
 
-## 3. Criar entregÃ¡veis a partir de arquivos
+## 3. Criar entregêÂ¡veis a partir de arquivos
 
-No NÃ­vel 3, Claude pode produzir arquivos mais completos com base em materiais existentes.
+No NêÂ­vel 3, Claude pode produzir arquivos mais completos com base em materiais existentes.
 
 Exemplos:
 
-â€œCom base nesses PDFs, crie uma apresentaÃ§Ã£o de 10 slides.â€
+ê¢â¬ÅCom base nesses PDFs, crie uma apresentaêÂ§êÂ£o de 10 slides.ê¢â¬Â
 
-â€œTransforme essas anotaÃ§Ãµes em um documento formal.â€
+ê¢â¬ÅTransforme essas anotaêÂ§êÂµes em um documento formal.ê¢â¬Â
 
-â€œMonte uma planilha com os dados encontrados nesses arquivos.â€
+ê¢â¬ÅMonte uma planilha com os dados encontrados nesses arquivos.ê¢â¬Â
 
-â€œCrie um resumo em Markdown com links para os arquivos originais.â€
+ê¢â¬ÅCrie um resumo em Markdown com links para os arquivos originais.ê¢â¬Â
 
-â€œGere uma proposta comercial usando este briefing e este modelo.â€
+ê¢â¬ÅGere uma proposta comercial usando este briefing e este modelo.ê¢â¬Â
 
-Uso real: Claude pega materiais brutos e transforma em algo utilizÃ¡vel.
+Uso real: Claude pega materiais brutos e transforma em algo utilizêÂ¡vel.
 
 ---
 
-## 4. Usar skills reutilizÃ¡veis
+## 4. Usar skills reutilizêÂ¡veis
 
-Skills sÃ£o instruÃ§Ãµes ou fluxos padronizados que Claude pode repetir.
+Skills sêÂ£o instruêÂ§êÂµes ou fluxos padronizados que Claude pode repetir.
 
-Pense em skills como â€œreceitas de trabalhoâ€.
+Pense em skills como ê¢â¬Åreceitas de trabalhoê¢â¬Â.
 
 Exemplos de skills:
 
-* relatÃ³rio semanal;
-* anÃ¡lise de contrato;
-* resumo de reuniÃ£o;
-* revisÃ£o de proposta;
-* criaÃ§Ã£o de apresentaÃ§Ã£o;
-* anÃ¡lise de planilha;
-* organizaÃ§Ã£o de pasta;
-* geraÃ§Ã£o de roteiro;
+* relatêÂ³rio semanal;
+* anêÂ¡lise de contrato;
+* resumo de reuniêÂ£o;
+* revisêÂ£o de proposta;
+* criaêÂ§êÂ£o de apresentaêÂ§êÂ£o;
+* anêÂ¡lise de planilha;
+* organizaêÂ§êÂ£o de pasta;
+* geraêÂ§êÂ£o de roteiro;
 * checklist de entrega.
 
-A vantagem Ã© que vocÃª nÃ£o precisa explicar o processo completo toda vez.
+A vantagem êÂ© que vocêÂª nêÂ£o precisa explicar o processo completo toda vez.
 
-VocÃª pode dizer:
+VocêÂª pode dizer:
 
-â€œUse a skill de relatÃ³rio semanal para gerar o relatÃ³rio desta pasta.â€
+ê¢â¬ÅUse a skill de relatêÂ³rio semanal para gerar o relatêÂ³rio desta pasta.ê¢â¬Â
 
 Ou:
 
-â€œUse o fluxo de proposta comercial com esses arquivos.â€
+ê¢â¬ÅUse o fluxo de proposta comercial com esses arquivos.ê¢â¬Â
 
 ---
 
-# Exemplo prÃ¡tico de skill simples
+# Exemplo prêÂ¡tico de skill simples
 
 Uma skill pode dizer:
 
-```Quando eu pedir um relatÃ³rio semanal:
+```Quando eu pedir um relatêÂ³rio semanal:
 
 1. Leia os arquivos da pasta indicada.
-2. Separe informaÃ§Ãµes por cliente.
+2. Separe informaêÂ§êÂµes por cliente.
 3. Liste atividades realizadas.
-4. Liste pendÃªncias.
+4. Liste pendêÂªncias.
 5. Destaque riscos.
 6. Gere um resumo executivo.
-7. Salve o resultado na pasta de saÃ­da.```
+7. Salve o resultado na pasta de saêÂ­da.```
 
-Depois, em vez de explicar tudo, vocÃª sÃ³ pede:
+Depois, em vez de explicar tudo, vocêÂª sêÂ³ pede:
 
-â€œGere o relatÃ³rio semanal da pasta Projeto X.â€
+ê¢â¬ÅGere o relatêÂ³rio semanal da pasta Projeto X.ê¢â¬Â
 
 ---
 
 # 5. Automatizar tarefas recorrentes
 
-No NÃ­vel 3, vocÃª comeÃ§a a agendar ou repetir tarefas com menos esforÃ§o.
+No NêÂ­vel 3, vocêÂª comeêÂ§a a agendar ou repetir tarefas com menos esforêÂ§o.
 
 Exemplos:
 
-â€œTodo dia Ã s 8h, gere um resumo das tarefas de hoje.â€
+ê¢â¬ÅTodo dia êÂ s 8h, gere um resumo das tarefas de hoje.ê¢â¬Â
 
-â€œToda sexta, prepare um relatÃ³rio semanal.â€
+ê¢â¬ÅToda sexta, prepare um relatêÂ³rio semanal.ê¢â¬Â
 
-â€œToda segunda, revise a pasta de clientes e me diga o que estÃ¡ pendente.â€
+ê¢â¬ÅToda segunda, revise a pasta de clientes e me diga o que estêÂ¡ pendente.ê¢â¬Â
 
-â€œUma vez por mÃªs, organize os arquivos novos da
+ê¢â¬ÅUma vez por mêÂªs, organize os arquivos novos da
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 um novo projeto:
 
-```Quero configurar este projeto para trabalhar de forma contÃ­nua.
+```Quero configurar este projeto para trabalhar de forma contêÂ­nua.
 
 Primeiro, me ajude a organizar o contexto ideal.
 
-O objetivo deste projeto Ã©: [explique].
+O objetivo deste projeto êÂ©: [explique].
 
-Meu pÃºblico ou uso principal Ã©: [explique].
+Meu pêÂºblico ou uso principal êÂ©: [explique].
 
-Quero que vocÃª me ajude principalmente com:
+Quero que vocêÂª me ajude principalmente com:
 1. [tarefa 1]
 2. [tarefa 2]
 3. [tarefa 3]
 
-Meu tom preferido Ã©: [tom].
+Meu tom preferido êÂ©: [tom].
 
-Antes de comeÃ§ar a produzir, faÃ§a uma lista dos documentos e informaÃ§Ãµes que eu deveria adicionar a este projeto.```
+Antes de comeêÂ§ar a produzir, faêÂ§a uma lista dos documentos e informaêÂ§êÂµes que eu deveria adicionar a este projeto.```
 
 ---
 
-# Erros comuns no NÃ­vel 2
+# Erros comuns no NêÂ­vel 2
 
-## 1. Criar projetos genÃ©ricos demais
+## 1. Criar projetos genêÂ©ricos demais
 
 Ruim:
 
-â€œMeu projeto geralâ€
+ê¢â¬ÅMeu projeto geralê¢â¬Â
 
 Melhor:
 
-â€œConteÃºdo para Instagramâ€
+ê¢â¬ÅConteêÂºdo para Instagramê¢â¬Â
 
-â€œPropostas de automaÃ§Ã£oâ€
+ê¢â¬ÅPropostas de automaêÂ§êÂ£oê¢â¬Â
 
-â€œEstudos sobre Claudeâ€
+ê¢â¬ÅEstudos sobre Claudeê¢â¬Â
 
-â€œProcessos internosâ€
+ê¢â¬ÅProcessos internosê¢â¬Â
 
-Quanto mais especÃ­fico, melhor.
+Quanto mais especêÂ­fico, melhor.
 
 ---
 
-## 2. NÃ£o adicionar documentos
+## 2. NêÂ£o adicionar documentos
 
 Um projeto sem documentos vira quase um chat comum.
 
-O ideal Ã© colocar materiais que sirvam como base.
+O ideal êÂ© colocar materiais que sirvam como base.
 
 ---
 
-## 3. NÃ£o escrever instruÃ§Ãµes fixas
+## 3. NêÂ£o escrever instruêÂ§êÂµes fixas
 
-Sem instruÃ§Ã£o, Claude pode responder de forma inconsistente.
+Sem instruêÂ§êÂ£o, Claude pode responder de forma inconsistente.
 
-VocÃª precisa explicar:
+VocêÂª precisa explicar:
 
-* qual Ã© o objetivo;
-* qual Ã© o tom;
+* qual êÂ© o objetivo;
+* qual êÂ© o tom;
 * quais formatos prefere;
 * o que deve evitar.
 
@@ -1873,90 +1873,90 @@ VocÃª precisa explicar:
 
 Evite colocar tudo no mesmo lugar.
 
-Um projeto para conteÃºdo, outro para clientes, outro para estudos.
+Um projeto para conteêÂºdo, outro para clientes, outro para estudos.
 
-Isso mantÃ©m o contexto limpo.
-
----
-
-## 5. NÃ£o revisar os resultados
-
-Mesmo com contexto, vocÃª deve validar o que Claude produziu.
-
-O NÃ­vel 2 melhora qualidade, mas nÃ£o elimina supervisÃ£o.
+Isso mantêÂ©m o contexto limpo.
 
 ---
 
-# Como saber que vocÃª domina o NÃ­vel 2
+## 5. NêÂ£o revisar os resultados
 
-VocÃª estÃ¡ dominando este nÃ­vel quando:
+Mesmo com contexto, vocêÂª deve validar o que Claude produziu.
 
-* nÃ£o precisa repetir o mesmo contexto toda hora;
-* seus projetos tÃªm documentos Ãºteis;
-* Claude jÃ¡ responde no seu estilo;
-* vocÃª consegue recuperar ideias antigas;
-* vocÃª gera arquivos e entregÃ¡veis com mais rapidez;
+O NêÂ­vel 2 melhora qualidade, mas nêÂ£o elimina supervisêÂ£o.
+
+---
+
+# Como saber que vocêÂª domina o NêÂ­vel 2
+
+VocêÂª estêÂ¡ dominando este nêÂ­vel quando:
+
+* nêÂ£o precisa repetir o mesmo contexto toda hora;
+* seus projetos têÂªm documentos êÂºteis;
+* Claude jêÂ¡ responde no seu estilo;
+* vocêÂª consegue recuperar ideias antigas;
+* vocêÂª gera arquivos e entregêÂ¡veis com mais rapidez;
 * suas respostas ficam mais consistentes;
-* vocÃª usa Claude como ambiente de trabalho, nÃ£o apenas como chat.
+* vocêÂª usa Claude como ambiente de trabalho, nêÂ£o apenas como chat.
 
 ---
 
 # Resultado esperado
 
-No NÃ­vel 2, Claude comeÃ§a a economizar **5 horas ou mais por semana**, porque vocÃª deixa de reconstruir contexto manualmente.
+No NêÂ­vel 2, Claude comeêÂ§a a economizar **5 horas ou mais por semana**, porque vocêÂª deixa de reconstruir contexto manualmente.
 
-VocÃª ganha principalmente:
+VocêÂª ganha principalmente:
 
 * velocidade;
-* consistÃªncia;
-* organizaÃ§Ã£o;
+* consistêÂªncia;
+* organizaêÂ§êÂ£o;
 * reaproveitamento de conhecimento;
-* produÃ§Ã£o de arquivos;
-* integraÃ§Ã£o com ferramentas;
+* produêÂ§êÂ£o de arquivos;
+* integraêÂ§êÂ£o com ferramentas;
 * menos retrabalho.
 
 ---
 
-# Caminho para o NÃ­vel 3
+# Caminho para o NêÂ­vel 3
 
-O limite do NÃ­vel 2 Ã© que Claude ainda depende muito de vocÃª para executar tarefas fora do chat.
+O limite do NêÂ­vel 2 êÂ© que Claude ainda depende muito de vocêÂª para executar tarefas fora do chat.
 
-VocÃª ainda precisa:
+VocêÂª ainda precisa:
 
 * baixar arquivos;
 * mover documentos;
 * copiar respostas;
 * colar em ferramentas;
 * organizar pastas;
-* executar aÃ§Ãµes manualmente.
+* executar aêÂ§êÂµes manualmente.
 
-Quando vocÃª comeÃ§ar a pensar:
+Quando vocêÂª comeêÂ§ar a pensar:
 
-â€œEu queria que Claude simplesmente fizesse isso no meu computadorâ€¦â€
+ê¢â¬ÅEu queria que Claude simplesmente fizesse isso no meu computadorê¢â¬Â¦ê¢â¬Â
 
-vocÃª estÃ¡ pronto para o **NÃ­vel 3 â€” IntermediÃ¡rio**, onde entram acesso a arquivos, execuÃ§Ã£o de tarefas, skills e automaÃ§Ãµes locais.
+vocêÂª estêÂ¡ pronto para o **NêÂ­vel 3 ê¢â¬â IntermediêÂ¡rio**, onde entram acesso a arquivos, execuêÂ§êÂ£o de tarefas, skills e automaêÂ§êÂµes locais.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-m exemplos prÃ¡ticos e sem enrolaÃ§Ã£o.â€
+m exemplos prêÂ¡ticos e sem enrolaêÂ§êÂ£o.ê¢â¬Â
 
 ---
 
 ## 2. Busca em conversas anteriores
 
-Em planos pagos, Claude pode buscar informaÃ§Ãµes em conversas antigas.
+Em planos pagos, Claude pode buscar informaêÂ§êÂµes em conversas antigas.
 
-Isso ajuda quando vocÃª quer recuperar decisÃµes, ideias ou detalhes jÃ¡ discutidos.
+Isso ajuda quando vocêÂª quer recuperar decisêÂµes, ideias ou detalhes jêÂ¡ discutidos.
 
 Exemplos:
 
-â€œQual foi a estrutura de proposta que criamos na semana passada?â€
+ê¢â¬ÅQual foi a estrutura de proposta que criamos na semana passada?ê¢â¬Â
 
-â€œRecupere a ideia de roteiro sobre automaÃ§Ã£o que discutimos.â€
+ê¢â¬ÅRecupere a ideia de roteiro sobre automaêÂ§êÂ£o que discutimos.ê¢â¬Â
 
-â€œO que decidimos sobre o projeto X?â€
+ê¢â¬ÅO que decidimos sobre o projeto X?ê¢â¬Â
 
 Esse recurso reduz muito o retrabalho.
 
@@ -1975,91 +1975,91 @@ Exemplos:
 * Notion;
 * Calendar.
 
-Uso prÃ¡tico:
+Uso prêÂ¡tico:
 
-â€œProcure no Drive o documento mais recente sobre esse projeto e resuma os pontos principais.â€
+ê¢â¬ÅProcure no Drive o documento mais recente sobre esse projeto e resuma os pontos principais.ê¢â¬Â
 
-â€œVerifique meus e-mails sobre esse cliente e me diga o histÃ³rico.â€
+ê¢â¬ÅVerifique meus e-mails sobre esse cliente e me diga o histêÂ³rico.ê¢â¬Â
 
-â€œResuma as mensagens recentes do canal do projeto.â€
+ê¢â¬ÅResuma as mensagens recentes do canal do projeto.ê¢â¬Â
 
-A grande vantagem Ã© parar de copiar e colar tudo manualmente.
+A grande vantagem êÂ© parar de copiar e colar tudo manualmente.
 
 ---
 
-## 4. CriaÃ§Ã£o de arquivos
+## 4. CriaêÂ§êÂ£o de arquivos
 
-No NÃ­vel 2, Claude pode ajudar a gerar entregÃ¡veis reais.
+No NêÂ­vel 2, Claude pode ajudar a gerar entregêÂ¡veis reais.
 
 Exemplos:
 
 * documentos;
 * PDFs;
-* apresentaÃ§Ãµes;
+* apresentaêÂ§êÂµes;
 * planilhas;
-* relatÃ³rios;
+* relatêÂ³rios;
 * propostas;
 * checklists;
 * roteiros;
 * modelos de e-mail.
 
-Uso prÃ¡tico:
+Uso prêÂ¡tico:
 
-â€œCrie uma proposta comercial em formato de documento com base neste briefing.â€
+ê¢â¬ÅCrie uma proposta comercial em formato de documento com base neste briefing.ê¢â¬Â
 
-â€œMonte uma planilha de controle de leads.â€
+ê¢â¬ÅMonte uma planilha de controle de leads.ê¢â¬Â
 
-â€œCrie uma apresentaÃ§Ã£o com 8 slides sobre esse tema.â€
+ê¢â¬ÅCrie uma apresentaêÂ§êÂ£o com 8 slides sobre esse tema.ê¢â¬Â
 
-Aqui Claude comeÃ§a a deixar de ser apenas conversa e vira ferramenta de produÃ§Ã£o.
+Aqui Claude comeêÂ§a a deixar de ser apenas conversa e vira ferramenta de produêÂ§êÂ£o.
 
 ---
 
 ## 5. Artifacts
 
-Artifacts sÃ£o espaÃ§os onde Claude pode criar algo mais estruturado, como:
+Artifacts sêÂ£o espaêÂ§os onde Claude pode criar algo mais estruturado, como:
 
-* pÃ¡ginas simples;
-* protÃ³tipos;
+* pêÂ¡ginas simples;
+* protêÂ³tipos;
 * calculadoras;
 * dashboards;
 * ferramentas internas;
 * checklists interativos;
-* modelos reutilizÃ¡veis.
+* modelos reutilizêÂ¡veis.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
-â€œCrie um painel simples para eu acompanhar tarefas de clientes.â€
+ê¢â¬ÅCrie um painel simples para eu acompanhar tarefas de clientes.ê¢â¬Â
 
 Ou:
 
-â€œCrie uma calculadora de orÃ§amento para meus serviÃ§os.â€
+ê¢â¬ÅCrie uma calculadora de orêÂ§amento para meus serviêÂ§os.ê¢â¬Â
 
 ---
 
-## 6. Visuais e grÃ¡ficos
+## 6. Visuais e grêÂ¡ficos
 
-Claude pode ajudar a criar grÃ¡ficos, comparaÃ§Ãµes e diagramas.
+Claude pode ajudar a criar grêÂ¡ficos, comparaêÂ§êÂµes e diagramas.
 
 Exemplos:
 
-â€œTransforme essa tabela em um grÃ¡fico.â€
+ê¢â¬ÅTransforme essa tabela em um grêÂ¡fico.ê¢â¬Â
 
-â€œCrie um diagrama mostrando esse processo.â€
+ê¢â¬ÅCrie um diagrama mostrando esse processo.ê¢â¬Â
 
-â€œCompare essas trÃªs opÃ§Ãµes em uma matriz.â€
+ê¢â¬ÅCompare essas trêÂªs opêÂ§êÂµes em uma matriz.ê¢â¬Â
 
-â€œMonte um fluxo visual de atendimento ao cliente.â€
+ê¢â¬ÅMonte um fluxo visual de atendimento ao cliente.ê¢â¬Â
 
-Isso Ã© Ãºtil para apresentaÃ§Ãµes, decisÃµes e explicaÃ§Ãµes.
+Isso êÂ© êÂºtil para apresentaêÂ§êÂµes, decisêÂµes e explicaêÂ§êÂµes.
 
 ---
 
-# Como usar o NÃ­vel 2 no dia a dia
+# Como usar o NêÂ­vel 2 no dia a dia
 
-## Exemplo 1: Projeto de conteÃºdo
+## Exemplo 1: Projeto de conteêÂºdo
 
-VocÃª cria um projeto chamado **ConteÃºdo IA**.
+VocêÂª cria um projeto chamado **ConteêÂºdo IA**.
 
 Adiciona:
 
@@ -2067,299 +2067,299 @@ Adiciona:
 * exemplos de posts;
 * temas principais;
 * tom de voz;
-* pÃºblico-alvo.
+* pêÂºblico-alvo.
 
 Depois pode pedir:
 
-â€œCrie 5 posts sobre automaÃ§Ã£o para pequenos negÃ³cios seguindo meu estilo.â€
+ê¢â¬ÅCrie 5 posts sobre automaêÂ§êÂ£o para pequenos negêÂ³cios seguindo meu estilo.ê¢â¬Â
 
-â€œTransforme esse vÃ­deo em 3 posts e 1 roteiro curto.â€
+ê¢â¬ÅTransforme esse vêÂ­deo em 3 posts e 1 roteiro curto.ê¢â¬Â
 
-â€œMonte um calendÃ¡rio editorial para a prÃ³xima semana.â€
+ê¢â¬ÅMonte um calendêÂ¡rio editorial para a prêÂ³xima semana.ê¢â¬Â
 
 ---
 
 ## Exemplo 2: Projeto de clientes
 
-VocÃª cria um projeto chamado **Propostas Comerciais**.
+VocêÂª cria um projeto chamado **Propostas Comerciais**.
 
 Adiciona:
 
 * modelo de proposta;
-* lista de serviÃ§os;
-* preÃ§os;
+* lista de serviêÂ§os;
+* preêÂ§os;
 * diferenciais;
 * perguntas frequentes;
 * exemplos de propostas antigas.
 
 Depois pede:
 
-â€œCrie uma proposta para um cliente que precisa organizar atendimento com IA.â€
+ê¢â¬ÅCrie uma proposta para um cliente que precisa organizar atendimento com IA.ê¢â¬Â
 
-â€œAdapte essa proposta para um cliente pequeno, com linguagem mais simples.â€
+ê¢â¬ÅAdapte essa proposta para um cliente pequeno, com linguagem mais simples.ê¢â¬Â
 
-â€œGere uma versÃ£o curta para WhatsApp.â€
+ê¢â¬ÅGere uma versêÂ£o curta para WhatsApp.ê¢â¬Â
 
 ---
 
 ## Exemplo 3: Projeto de estudos
 
-VocÃª cria um projeto chamado **Estudos de IA**.
+VocêÂª cria um projeto chamado **Estudos de IA**.
 
 Adiciona:
 
 * PDFs;
-* transcriÃ§Ãµes;
-* anotaÃ§Ãµes;
+* transcriêÂ§êÂµes;
+* anotaêÂ§êÂµes;
 * livros;
 * aulas.
 
 Depois pede:
 
-â€œResuma este material em linguagem simples.â€
+ê¢â¬ÅResuma este material em linguagem simples.ê¢â¬Â
 
-â€œCrie perguntas para eu revisar.â€
+ê¢â¬ÅCrie perguntas para eu revisar.ê¢â¬Â
 
-â€œMonte um plano de estudo de 7 dias.â€
+ê¢â¬ÅMonte um plano de estudo de 7 dias.ê¢â¬Â
 
-â€œExplique os conceitos mais difÃ­ceis com exemplos.â€
+ê¢â¬ÅExplique os conceitos mais difêÂ­ceis com exemplos.ê¢â¬Â
 
 ---
 
-# Checklist para configurar bem o NÃ­vel 2
+# Checklist para configurar bem o NêÂ­vel 2
 
 Crie pelo menos 1 projeto com:
 
 1. **Nome claro**
 
-   Exemplo: â€œConteÃºdoâ€, â€œClientesâ€, â€œEstudosâ€, â€œPropostasâ€.
+   Exemplo: ê¢â¬ÅConteêÂºdoê¢â¬Â, ê¢â¬ÅClientesê¢â¬Â, ê¢â¬ÅEstudosê¢â¬Â, ê¢â¬ÅPropostasê¢â¬Â.
 
 2. **Objetivo do projeto**
 
    Explique para que aquele projeto existe.
 
-3. **InstruÃ§Ãµes fixas**
+3. **InstruêÂ§êÂµes fixas**
 
    Diga como Claude deve responder.
 
-4. **Documentos de referÃªncia**
+4. **Documentos de referêÂªncia**
 
    Adicione materiais que Claude deve usar.
 
 5. **Formatos preferidos**
 
-   Exemplo: resumo, checklist, roteiro, tabela, plano de aÃ§Ã£o.
+   Exemplo: resumo, checklist, roteiro, tabela, plano de aêÂ§êÂ£o.
 
 6. **Tom de voz**
 
-   Exemplo: direto, profissional, simples, persuasivo, didÃ¡tico.
+   Exemplo: direto, profissional, simples, persuasivo, didêÂ¡tico.
 
 7. **Regras do que evitar**
 
-   Exemplo: nÃ£o usar linguagem exagerada, nÃ£o inventar dados, nÃ£o escrever textos longos demais.
+   Exemplo: nêÂ£o usar linguagem exagerada, nêÂ£o inventar dados, nêÂ£o escrever textos longos demais.
 
 ---
 
-# Prompt prÃ¡tico para comeÃ§ar o NÃ­vel 2
+# Prompt prêÂ¡tico para comeêÂ§ar o NêÂ­vel 2
 
 Use este prompt dentro de
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-## NÃ­vel 2 â€” Iniciante
+## NêÂ­vel 2 ê¢â¬â Iniciante
 
-O **NÃ­vel 2** comeÃ§a quando vocÃª para de usar Claude apenas como um chat solto e passa a organizar o trabalho em **projetos, contexto, memÃ³ria e integraÃ§Ãµes**.
+O **NêÂ­vel 2** comeêÂ§a quando vocêÂª para de usar Claude apenas como um chat solto e passa a organizar o trabalho em **projetos, contexto, memêÂ³ria e integraêÂ§êÂµes**.
 
-Aqui, Claude deixa de ser um assistente que responde perguntas isoladas e comeÃ§a a funcionar como um **assistente com continuidade**.
+Aqui, Claude deixa de ser um assistente que responde perguntas isoladas e comeêÂ§a a funcionar como um **assistente com continuidade**.
 
 ---
 
-# O que caracteriza o NÃ­vel 2
+# O que caracteriza o NêÂ­vel 2
 
-No NÃ­vel 1, vocÃª precisa explicar tudo de novo em cada conversa.
+No NêÂ­vel 1, vocêÂª precisa explicar tudo de novo em cada conversa.
 
-No NÃ­vel 2, vocÃª comeÃ§a a criar ambientes organizados para cada tipo de trabalho.
+No NêÂ­vel 2, vocêÂª comeêÂ§a a criar ambientes organizados para cada tipo de trabalho.
 
 Exemplo:
 
 * um projeto para sua empresa;
-* um projeto para criaÃ§Ã£o de conteÃºdo;
+* um projeto para criaêÂ§êÂ£o de conteêÂºdo;
 * um projeto para atendimento a clientes;
 * um projeto para estudo;
-* um projeto para automaÃ§Ãµes;
+* um projeto para automaêÂ§êÂµes;
 * um projeto para propostas comerciais.
 
-Dentro de cada projeto, Claude jÃ¡ entende melhor o contexto, os documentos, o objetivo e o estilo esperado.
+Dentro de cada projeto, Claude jêÂ¡ entende melhor o contexto, os documentos, o objetivo e o estilo esperado.
 
 ---
 
-# A grande mudanÃ§a do NÃ­vel 2
+# A grande mudanêÂ§a do NêÂ­vel 2
 
-A mudanÃ§a principal Ã© sair disso:
+A mudanêÂ§a principal êÂ© sair disso:
 
-â€œClaude, vou explicar tudo de novoâ€¦â€
+ê¢â¬ÅClaude, vou explicar tudo de novoê¢â¬Â¦ê¢â¬Â
 
 E passar para isso:
 
-â€œClaude, continue a partir do que jÃ¡ combinamos no projeto.â€
+ê¢â¬ÅClaude, continue a partir do que jêÂ¡ combinamos no projeto.ê¢â¬Â
 
-Esse Ã© o ponto em que Claude comeÃ§a a economizar tempo de verdade, porque vocÃª reduz a repetiÃ§Ã£o.
+Esse êÂ© o ponto em que Claude comeêÂ§a a economizar tempo de verdade, porque vocêÂª reduz a repetiêÂ§êÂ£o.
 
 ---
 
-# Para que serve na prÃ¡tica
+# Para que serve na prêÂ¡tica
 
-## 1. Criar projetos por Ã¡rea de trabalho
+## 1. Criar projetos por êÂ¡rea de trabalho
 
-Projetos sÃ£o como pastas inteligentes.
+Projetos sêÂ£o como pastas inteligentes.
 
-VocÃª pode separar seu uso por tema.
+VocêÂª pode separar seu uso por tema.
 
-Exemplos prÃ¡ticos:
+Exemplos prêÂ¡ticos:
 
-**Projeto: ConteÃºdo**
+**Projeto: ConteêÂºdo**
 
 * ideias de posts;
-* roteiros de vÃ­deos;
+* roteiros de vêÂ­deos;
 * legendas;
-* calendÃ¡rios editoriais;
+* calendêÂ¡rios editoriais;
 * resumo de lives;
-* adaptaÃ§Ã£o de conteÃºdo longo em conteÃºdo curto.
+* adaptaêÂ§êÂ£o de conteêÂºdo longo em conteêÂºdo curto.
 
 **Projeto: Clientes**
 
 * propostas;
 * respostas;
-* histÃ³rico de necessidades;
+* histêÂ³rico de necessidades;
 * modelos de mensagens;
 * documentos de briefing.
 
-**Projeto: NegÃ³cio**
+**Projeto: NegêÂ³cio**
 
 * planejamento;
 * processos;
-* estratÃ©gias;
-* anÃ¡lises;
-* documentos de referÃªncia.
+* estratêÂ©gias;
+* anêÂ¡lises;
+* documentos de referêÂªncia.
 
 **Projeto: Estudos**
 
 * resumos;
-* exercÃ­cios;
-* explicaÃ§Ãµes;
+* exercêÂ­cios;
+* explicaêÂ§êÂµes;
 * mapas mentais;
-* revisÃµes.
+* revisêÂµes.
 
-A vantagem Ã© que cada projeto pode ter seu prÃ³prio contexto.
+A vantagem êÂ© que cada projeto pode ter seu prêÂ³prio contexto.
 
 ---
 
-## 2. Adicionar documentos de referÃªncia
+## 2. Adicionar documentos de referêÂªncia
 
-No NÃ­vel 2, vocÃª comeÃ§a a alimentar Claude com materiais importantes.
+No NêÂ­vel 2, vocêÂª comeêÂ§a a alimentar Claude com materiais importantes.
 
 Exemplos:
 
 * PDFs;
 * manuais;
-* apresentaÃ§Ãµes;
-* transcriÃ§Ãµes;
+* apresentaêÂ§êÂµes;
+* transcriêÂ§êÂµes;
 * planilhas;
-* documentos de estratÃ©gia;
+* documentos de estratêÂ©gia;
 * guias de marca;
 * modelos de proposta;
-* polÃ­ticas internas;
+* polêÂ­ticas internas;
 * perguntas frequentes;
 * textos antigos.
 
-Com isso, Claude passa a responder com base nos seus prÃ³prios materiais, nÃ£o apenas em conhecimento genÃ©rico.
+Com isso, Claude passa a responder com base nos seus prêÂ³prios materiais, nêÂ£o apenas em conhecimento genêÂ©rico.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
-VocÃª adiciona um documento com a descriÃ§Ã£o dos seus serviÃ§os.
+VocêÂª adiciona um documento com a descriêÂ§êÂ£o dos seus serviêÂ§os.
 
 Depois pede:
 
-â€œCrie uma proposta comercial para um cliente de pequeno porte usando os serviÃ§os descritos no material do projeto.â€
+ê¢â¬ÅCrie uma proposta comercial para um cliente de pequeno porte usando os serviêÂ§os descritos no material do projeto.ê¢â¬Â
 
 A resposta tende a ficar muito mais alinhada.
 
 ---
 
-## 3. Criar uma instruÃ§Ã£o fixa do projeto
+## 3. Criar uma instruêÂ§êÂ£o fixa do projeto
 
-Cada projeto deve ter uma orientaÃ§Ã£o clara.
+Cada projeto deve ter uma orientaêÂ§êÂ£o clara.
 
-VocÃª pode escrever algo como:
+VocêÂª pode escrever algo como:
 
-â€œVocÃª Ã© meu assistente para criaÃ§Ã£o de conteÃºdo. Responda em portuguÃªs do Brasil, com tom claro, direto e profissional. Sempre que eu pedir um roteiro, organize em abertura, desenvolvimento e chamada final. Evite linguagem exagerada. Priorize exemplos prÃ¡ticos.â€
+ê¢â¬ÅVocêÂª êÂ© meu assistente para criaêÂ§êÂ£o de conteêÂºdo. Responda em portuguêÂªs do Brasil, com tom claro, direto e profissional. Sempre que eu pedir um roteiro, organize em abertura, desenvolvimento e chamada final. Evite linguagem exagerada. Priorize exemplos prêÂ¡ticos.ê¢â¬Â
 
-Isso evita repetir preferÃªncias toda vez.
+Isso evita repetir preferêÂªncias toda vez.
 
 ---
 
-# Modelo prÃ¡tico de instruÃ§Ã£o para projeto
+# Modelo prêÂ¡tico de instruêÂ§êÂ£o para projeto
 
-VocÃª pode copiar e adaptar:
+VocêÂª pode copiar e adaptar:
 
-```VocÃª Ã© meu assistente para [Ã¡rea do projeto].
+```VocêÂª êÂ© meu assistente para [êÂ¡rea do projeto].
 
 Contexto:
-Eu trabalho com [explique o negÃ³cio, projeto ou objetivo].
+Eu trabalho com [explique o negêÂ³cio, projeto ou objetivo].
 
 Seu papel:
 Me ajudar a [principais tarefas].
 
 Tom de resposta:
-Claro, direto, profissional e prÃ¡tico.
+Claro, direto, profissional e prêÂ¡tico.
 
-PreferÃªncias:
-- Use portuguÃªs do Brasil.
-- Organize respostas em tÃ³picos.
-- DÃª exemplos aplicÃ¡veis.
-- Evite respostas genÃ©ricas.
-- Quando faltar informaÃ§Ã£o, faÃ§a uma suposiÃ§Ã£o razoÃ¡vel e avise.
+PreferêÂªncias:
+- Use portuguêÂªs do Brasil.
+- Organize respostas em têÂ³picos.
+- DêÂª exemplos aplicêÂ¡veis.
+- Evite respostas genêÂ©ricas.
+- Quando faltar informaêÂ§êÂ£o, faêÂ§a uma suposiêÂ§êÂ£o razoêÂ¡vel e avise.
 
-Formatos Ãºteis:
+Formatos êÂºteis:
 - Checklists
 - Roteiros
 - Resumos
-- Planos de aÃ§Ã£o
+- Planos de aêÂ§êÂ£o
 - Tabelas simples
 - Mensagens prontas```
 
 ---
 
-# Recursos principais do NÃ­vel 2
+# Recursos principais do NêÂ­vel 2
 
-## 1. MemÃ³ria
+## 1. MemêÂ³ria
 
-A memÃ³ria permite que Claude lembre preferÃªncias, estilo de trabalho e informaÃ§Ãµes recorrentes.
+A memêÂ³ria permite que Claude lembre preferêÂªncias, estilo de trabalho e informaêÂ§êÂµes recorrentes.
 
-Exemplos do que pode ser Ãºtil lembrar:
+Exemplos do que pode ser êÂºtil lembrar:
 
-* vocÃª prefere respostas em portuguÃªs;
-* vocÃª gosta de explicaÃ§Ãµes prÃ¡ticas;
-* vocÃª trabalha com determinados tipos de projeto;
-* vocÃª prefere textos diretos;
-* vocÃª costuma criar conteÃºdo em formato de roteiro;
-* vocÃª quer evitar linguagem muito tÃ©cnica.
+* vocêÂª prefere respostas em portuguêÂªs;
+* vocêÂª gosta de explicaêÂ§êÂµes prêÂ¡ticas;
+* vocêÂª trabalha com determinados tipos de projeto;
+* vocêÂª prefere textos diretos;
+* vocêÂª costuma criar conteêÂºdo em formato de roteiro;
+* vocêÂª quer evitar linguagem muito têÂ©cnica.
 
-Uso prÃ¡tico:
+Uso prêÂ¡tico:
 
-â€œLembre que eu prefiro respostas
+ê¢â¬ÅLembre que eu prefiro respostas
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-retorno ainda hoje. NÃ£o quero parecer defensivo.â€
+retorno ainda hoje. NêÂ£o quero parecer defensivo.ê¢â¬Â
 
-Esse prompt Ã© muito melhor do que:
+Esse prompt êÂ© muito melhor do que:
 
-â€œResponda esse cliente.â€
+ê¢â¬ÅResponda esse cliente.ê¢â¬Â
 
 ---
 
@@ -2367,92 +2367,92 @@ Esse prompt Ã© muito melhor do que:
 
 ## Para e-mail
 
-â€œEscreva um e-mail profissional para [pessoa] dizendo que [situaÃ§Ã£o]. Quero um tom educado, direto e cordial. Termine com uma chamada para resposta.â€
+ê¢â¬ÅEscreva um e-mail profissional para [pessoa] dizendo que [situaêÂ§êÂ£o]. Quero um tom educado, direto e cordial. Termine com uma chamada para resposta.ê¢â¬Â
 
 ## Para resumo
 
-â€œResuma o texto abaixo em 5 tÃ³picos principais. Depois, destaque as 3 aÃ§Ãµes prÃ¡ticas que eu deveria tomar.â€
+ê¢â¬ÅResuma o texto abaixo em 5 têÂ³picos principais. Depois, destaque as 3 aêÂ§êÂµes prêÂ¡ticas que eu deveria tomar.ê¢â¬Â
 
-## Para explicaÃ§Ã£o
+## Para explicaêÂ§êÂ£o
 
-â€œExplique esse assunto como se eu fosse iniciante. Use uma analogia simples e depois dÃª um exemplo prÃ¡tico.â€
+ê¢â¬ÅExplique esse assunto como se eu fosse iniciante. Use uma analogia simples e depois dêÂª um exemplo prêÂ¡tico.ê¢â¬Â
 
 ## Para ideias
 
-â€œCrie 10 ideias de conteÃºdo sobre [tema] para [pÃºblico]. Quero ideias simples, Ãºteis e com tÃ­tulos chamativos.â€
+ê¢â¬ÅCrie 10 ideias de conteêÂºdo sobre [tema] para [pêÂºblico]. Quero ideias simples, êÂºteis e com têÂ­tulos chamativos.ê¢â¬Â
 
-## Para revisÃ£o
+## Para revisêÂ£o
 
-â€œRevise o texto abaixo. Corrija erros, melhore a clareza e mantenha meu estilo natural.â€
+ê¢â¬ÅRevise o texto abaixo. Corrija erros, melhore a clareza e mantenha meu estilo natural.ê¢â¬Â
 
-## Para transformar conteÃºdo
+## Para transformar conteêÂºdo
 
-â€œTransforme esse texto em um roteiro curto para vÃ­deo de atÃ© 60 segundos, com abertura forte, desenvolvimento e fechamento.â€
+ê¢â¬ÅTransforme esse texto em um roteiro curto para vêÂ­deo de atêÂ© 60 segundos, com abertura forte, desenvolvimento e fechamento.ê¢â¬Â
 
 ---
 
-# A dica mais importante do NÃ­vel 1: usar screenshots
+# A dica mais importante do NêÂ­vel 1: usar screenshots
 
-Muita gente perde tempo digitando o que estÃ¡ vendo na tela.
+Muita gente perde tempo digitando o que estêÂ¡ vendo na tela.
 
-Em vez disso, envie uma captura de tela e peÃ§a:
+Em vez disso, envie uma captura de tela e peêÂ§a:
 
-â€œAnalise essa tela e me diga o que estÃ¡ errado.â€
+ê¢â¬ÅAnalise essa tela e me diga o que estêÂ¡ errado.ê¢â¬Â
 
-â€œExplique o que aparece nessa imagem.â€
+ê¢â¬ÅExplique o que aparece nessa imagem.ê¢â¬Â
 
-â€œTransforme essa tela em um checklist.â€
+ê¢â¬ÅTransforme essa tela em um checklist.ê¢â¬Â
 
-â€œMe ajude a responder com base nessa conversa.â€
+ê¢â¬ÅMe ajude a responder com base nessa conversa.ê¢â¬Â
 
-â€œResuma os dados dessa imagem.â€
+ê¢â¬ÅResuma os dados dessa imagem.ê¢â¬Â
 
 Isso economiza tempo porque Claude consegue interpretar imagens, textos visuais, tabelas, interfaces e prints.
 
 ---
 
-# O que vocÃª jÃ¡ consegue ganhar nesse nÃ­vel
+# O que vocêÂª jêÂ¡ consegue ganhar nesse nêÂ­vel
 
-Mesmo sem usar recursos avanÃ§ados, vocÃª jÃ¡ pode economizar tempo em:
+Mesmo sem usar recursos avanêÂ§ados, vocêÂª jêÂ¡ pode economizar tempo em:
 
 * respostas de e-mail;
-* criaÃ§Ã£o de textos;
+* criaêÂ§êÂ£o de textos;
 * resumos;
-* revisÃ£o de conteÃºdo;
+* revisêÂ£o de conteêÂºdo;
 * ideias para posts;
-* explicaÃ§Ãµes;
-* organizaÃ§Ã£o de pensamentos;
-* pequenas tarefas tÃ©cnicas.
+* explicaêÂ§êÂµes;
+* organizaêÂ§êÂ£o de pensamentos;
+* pequenas tarefas têÂ©cnicas.
 
-Um usuÃ¡rio bem organizado no NÃ­vel 1 pode economizar facilmente **20 a 30 minutos por dia**.
+Um usuêÂ¡rio bem organizado no NêÂ­vel 1 pode economizar facilmente **20 a 30 minutos por dia**.
 
 ---
 
-# Limite do NÃ­vel 1
+# Limite do NêÂ­vel 1
 
-O problema Ã© que tudo depende de vocÃª repetir contexto toda vez.
+O problema êÂ© que tudo depende de vocêÂª repetir contexto toda vez.
 
-VocÃª precisa explicar novamente:
+VocêÂª precisa explicar novamente:
 
-quem vocÃª Ã©;
+quem vocêÂª êÂ©;
 
-qual Ã© seu negÃ³cio;
+qual êÂ© seu negêÂ³cio;
 
 qual tom prefere;
 
-qual projeto estÃ¡ trabalhando;
+qual projeto estêÂ¡ trabalhando;
 
-quais decisÃµes jÃ¡ tomou;
+quais decisêÂµes jêÂ¡ tomou;
 
-quais documentos sÃ£o importantes.
+quais documentos sêÂ£o importantes.
 
-Por isso, o NÃ­vel 1 Ã© bom para tarefas rÃ¡pidas, mas ruim para trabalhos contÃ­nuos.
+Por isso, o NêÂ­vel 1 êÂ© bom para tarefas rêÂ¡pidas, mas ruim para trabalhos contêÂ­nuos.
 
-Quando vocÃª percebe que estÃ¡ digitando sempre as mesmas instruÃ§Ãµes, Ã© sinal de que chegou a hora de ir para o **NÃ­vel 2: Projetos, memÃ³ria e integraÃ§Ãµes**.
+Quando vocêÂª percebe que estêÂ¡ digitando sempre as mesmas instruêÂ§êÂµes, êÂ© sinal de que chegou a hora de ir para o **NêÂ­vel 2: Projetos, memêÂ³ria e integraêÂ§êÂµes**.
 
 ---
 
-# ExercÃ­cio prÃ¡tico para dominar o NÃ­vel 1
+# ExercêÂ­cio prêÂ¡tico para dominar o NêÂ­vel 1
 
 Durante um dia, use Claude para 5 tarefas pequenas:
 
@@ -2464,246 +2464,246 @@ Durante um dia, use Claude para 5 tarefas pequenas:
 
 Depois veja quais tarefas realmente economizaram tempo.
 
-Essas tarefas repetidas viram candidatas para o prÃ³ximo nÃ­vel.
+Essas tarefas repetidas viram candidatas para o prêÂ³ximo nêÂ­vel.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-## NÃ­vel 1 â€” Entusiasta
+## NêÂ­vel 1 ê¢â¬â Entusiasta
 
-O **NÃ­vel 1** Ã© o estÃ¡gio inicial de uso do Claude. Aqui, a pessoa usa a IA como um **chat inteligente para tarefas rÃ¡pidas**, sem ainda aproveitar recursos mais avanÃ§ados como projetos, memÃ³ria, conectores, automaÃ§Ãµes ou organizaÃ§Ã£o de contexto.
+O **NêÂ­vel 1** êÂ© o estêÂ¡gio inicial de uso do Claude. Aqui, a pessoa usa a IA como um **chat inteligente para tarefas rêÂ¡pidas**, sem ainda aproveitar recursos mais avanêÂ§ados como projetos, memêÂ³ria, conectores, automaêÂ§êÂµes ou organizaêÂ§êÂ£o de contexto.
 
-Ã‰ o uso mais simples, mas jÃ¡ pode gerar muito ganho se for bem aplicado.
+êâ° o uso mais simples, mas jêÂ¡ pode gerar muito ganho se for bem aplicado.
 
 ---
 
-# O que caracteriza o NÃ­vel 1
+# O que caracteriza o NêÂ­vel 1
 
-No NÃ­vel 1, vocÃª normalmente faz algo assim:
+No NêÂ­vel 1, vocêÂª normalmente faz algo assim:
 
 Abre o Claude, digita uma pergunta, recebe uma resposta, copia o que precisa e fecha a conversa.
 
-Ã‰ um uso parecido com:
+êâ° um uso parecido com:
 
-â€œMe ajude a escrever isso.â€
+ê¢â¬ÅMe ajude a escrever isso.ê¢â¬Â
 
-â€œExplique esse texto.â€
+ê¢â¬ÅExplique esse texto.ê¢â¬Â
 
-â€œResuma esse conteÃºdo.â€
+ê¢â¬ÅResuma esse conteêÂºdo.ê¢â¬Â
 
-â€œCrie uma ideia para mim.â€
+ê¢â¬ÅCrie uma ideia para mim.ê¢â¬Â
 
-â€œCorrija esse e-mail.â€
+ê¢â¬ÅCorrija esse e-mail.ê¢â¬Â
 
-â€œFaÃ§a um roteiro simples.â€
+ê¢â¬ÅFaêÂ§a um roteiro simples.ê¢â¬Â
 
 Ou seja, Claude funciona como um **assistente pontual**, usado sob demanda.
 
 ---
 
-# Para que serve na prÃ¡tica
+# Para que serve na prêÂ¡tica
 
-O NÃ­vel 1 Ã© Ã³timo para tarefas pequenas, rÃ¡pidas e repetitivas do dia a dia.
+O NêÂ­vel 1 êÂ© êÂ³timo para tarefas pequenas, rêÂ¡pidas e repetitivas do dia a dia.
 
 ## 1. Escrever melhor
 
-VocÃª pode usar Claude para transformar ideias soltas em textos mais claros.
+VocêÂª pode usar Claude para transformar ideias soltas em textos mais claros.
 
-Exemplos prÃ¡ticos:
+Exemplos prêÂ¡ticos:
 
-â€œEscreva uma mensagem educada para responder um cliente.â€
+ê¢â¬ÅEscreva uma mensagem educada para responder um cliente.ê¢â¬Â
 
-â€œTransforme essas ideias em um e-mail profissional.â€
+ê¢â¬ÅTransforme essas ideias em um e-mail profissional.ê¢â¬Â
 
-â€œReescreva esse texto de forma mais simples.â€
+ê¢â¬ÅReescreva esse texto de forma mais simples.ê¢â¬Â
 
-â€œMelhore esse parÃ¡grafo sem mudar o sentido.â€
+ê¢â¬ÅMelhore esse parêÂ¡grafo sem mudar o sentido.ê¢â¬Â
 
-â€œFaÃ§a uma versÃ£o mais curta e direta.â€
+ê¢â¬ÅFaêÂ§a uma versêÂ£o mais curta e direta.ê¢â¬Â
 
-Uso real: vocÃª escreve de forma bruta, Claude organiza, melhora o tom e deixa pronto para enviar.
+Uso real: vocêÂª escreve de forma bruta, Claude organiza, melhora o tom e deixa pronto para enviar.
 
 ---
 
-## 2. Resumir conteÃºdos
+## 2. Resumir conteêÂºdos
 
-VocÃª pode colar textos, transcriÃ§Ãµes, artigos, PDFs curtos ou anotaÃ§Ãµes e pedir um resumo.
+VocêÂª pode colar textos, transcriêÂ§êÂµes, artigos, PDFs curtos ou anotaêÂ§êÂµes e pedir um resumo.
 
 Exemplos:
 
-â€œResuma esse texto em tÃ³picos.â€
+ê¢â¬ÅResuma esse texto em têÂ³picos.ê¢â¬Â
 
-â€œMe diga as ideias principais.â€
+ê¢â¬ÅMe diga as ideias principais.ê¢â¬Â
 
-â€œExplique como se eu fosse iniciante.â€
+ê¢â¬ÅExplique como se eu fosse iniciante.ê¢â¬Â
 
-â€œTransforme isso em um checklist.â€
+ê¢â¬ÅTransforme isso em um checklist.ê¢â¬Â
 
-â€œSepare o que Ã© importante do que Ã© secundÃ¡rio.â€
+ê¢â¬ÅSepare o que êÂ© importante do que êÂ© secundêÂ¡rio.ê¢â¬Â
 
-Uso real: em vez de ler tudo com atenÃ§Ã£o desde o comeÃ§o, vocÃª pede uma visÃ£o geral e depois aprofunda onde importa.
+Uso real: em vez de ler tudo com atenêÂ§êÂ£o desde o comeêÂ§o, vocêÂª pede uma visêÂ£o geral e depois aprofunda onde importa.
 
 ---
 
-## 3. Explicar assuntos difÃ­ceis
+## 3. Explicar assuntos difêÂ­ceis
 
 Claude pode funcionar como um professor particular.
 
 Exemplos:
 
-â€œExplique isso de forma simples.â€
+ê¢â¬ÅExplique isso de forma simples.ê¢â¬Â
 
-â€œMe dÃª uma analogia.â€
+ê¢â¬ÅMe dêÂª uma analogia.ê¢â¬Â
 
-â€œExplique passo a passo.â€
+ê¢â¬ÅExplique passo a passo.ê¢â¬Â
 
-â€œQual Ã© a diferenÃ§a entre esses dois conceitos?â€
+ê¢â¬ÅQual êÂ© a diferenêÂ§a entre esses dois conceitos?ê¢â¬Â
 
-â€œMe dÃª exemplos prÃ¡ticos.â€
+ê¢â¬ÅMe dêÂª exemplos prêÂ¡ticos.ê¢â¬Â
 
-Uso real: quando vocÃª encontra um termo tÃ©cnico, uma ideia confusa ou um texto complexo, Claude simplifica.
+Uso real: quando vocêÂª encontra um termo têÂ©cnico, uma ideia confusa ou um texto complexo, Claude simplifica.
 
 ---
 
 ## 4. Criar ideias
 
-Claude pode ajudar em brainstorms rÃ¡pidos.
+Claude pode ajudar em brainstorms rêÂ¡pidos.
 
 Exemplos:
 
-â€œMe dÃª 10 ideias de posts sobre esse tema.â€
+ê¢â¬ÅMe dêÂª 10 ideias de posts sobre esse tema.ê¢â¬Â
 
-â€œCrie nomes para uma sÃ©rie de vÃ­deos.â€
+ê¢â¬ÅCrie nomes para uma sêÂ©rie de vêÂ­deos.ê¢â¬Â
 
-â€œSugira tÃ­tulos para uma apresentaÃ§Ã£o.â€
+ê¢â¬ÅSugira têÂ­tulos para uma apresentaêÂ§êÂ£o.ê¢â¬Â
 
-â€œCrie ideias de imagens para esse conteÃºdo.â€
+ê¢â¬ÅCrie ideias de imagens para esse conteêÂºdo.ê¢â¬Â
 
-â€œMe ajude a pensar em uma campanha simples.â€
+ê¢â¬ÅMe ajude a pensar em uma campanha simples.ê¢â¬Â
 
-Uso real: vocÃª usa Claude para sair do bloqueio criativo e comeÃ§ar com vÃ¡rias opÃ§Ãµes.
+Uso real: vocêÂª usa Claude para sair do bloqueio criativo e comeêÂ§ar com vêÂ¡rias opêÂ§êÂµes.
 
 ---
 
 ## 5. Corrigir e revisar
 
-VocÃª pode pedir revisÃ£o de textos.
+VocêÂª pode pedir revisêÂ£o de textos.
 
 Exemplos:
 
-â€œCorrija erros de portuguÃªs.â€
+ê¢â¬ÅCorrija erros de portuguêÂªs.ê¢â¬Â
 
-â€œDeixe esse texto mais profissional.â€
+ê¢â¬ÅDeixe esse texto mais profissional.ê¢â¬Â
 
-â€œMelhore a clareza.â€
+ê¢â¬ÅMelhore a clareza.ê¢â¬Â
 
-â€œRemova repetiÃ§Ãµes.â€
+ê¢â¬ÅRemova repetiêÂ§êÂµes.ê¢â¬Â
 
-â€œDeixe mais persuasivo.â€
+ê¢â¬ÅDeixe mais persuasivo.ê¢â¬Â
 
-Uso real: Claude vira um revisor rÃ¡pido antes de vocÃª publicar, enviar ou apresentar algo.
+Uso real: Claude vira um revisor rêÂ¡pido antes de vocêÂª publicar, enviar ou apresentar algo.
 
 ---
 
-## 6. Criar pequenos scripts ou fÃ³rmulas
+## 6. Criar pequenos scripts ou fêÂ³rmulas
 
-Mesmo no NÃ­vel 1, Claude pode ajudar com coisas tÃ©cnicas simples.
+Mesmo no NêÂ­vel 1, Claude pode ajudar com coisas têÂ©cnicas simples.
 
 Exemplos:
 
-â€œCrie uma fÃ³rmula de Excel para calcular comissÃ£o.â€
+ê¢â¬ÅCrie uma fêÂ³rmula de Excel para calcular comissêÂ£o.ê¢â¬Â
 
-â€œFaÃ§a um script simples para renomear arquivos.â€
+ê¢â¬ÅFaêÂ§a um script simples para renomear arquivos.ê¢â¬Â
 
-â€œExplique esse erro.â€
+ê¢â¬ÅExplique esse erro.ê¢â¬Â
 
-â€œMe ajude a montar uma planilha bÃ¡sica.â€
+ê¢â¬ÅMe ajude a montar uma planilha bêÂ¡sica.ê¢â¬Â
 
-Uso real: vocÃª resolve pequenos problemas sem depender de alguÃ©m tÃ©cnico.
+Uso real: vocêÂª resolve pequenos problemas sem depender de alguêÂ©m têÂ©cnico.
 
 ---
 
-# O maior erro do NÃ­vel 1
+# O maior erro do NêÂ­vel 1
 
-O erro comum Ã© usar Claude como se fosse apenas um Google melhorado.
+O erro comum êÂ© usar Claude como se fosse apenas um Google melhorado.
 
-A pessoa pergunta algo genÃ©rico, recebe uma resposta genÃ©rica e para ali.
+A pessoa pergunta algo genêÂ©rico, recebe uma resposta genêÂ©rica e para ali.
 
 Exemplo fraco:
 
-â€œMe ajude com marketing.â€
+ê¢â¬ÅMe ajude com marketing.ê¢â¬Â
 
 Exemplo melhor:
 
-â€œTenho uma pequena empresa local. Quero divulgar um serviÃ§o novo no Instagram. Crie 5 ideias de posts com tom simples, direto e voltado para clientes que ainda nÃ£o conhecem a soluÃ§Ã£o.â€
+ê¢â¬ÅTenho uma pequena empresa local. Quero divulgar um serviêÂ§o novo no Instagram. Crie 5 ideias de posts com tom simples, direto e voltado para clientes que ainda nêÂ£o conhecem a soluêÂ§êÂ£o.ê¢â¬Â
 
-A diferenÃ§a estÃ¡ no **contexto**.
+A diferenêÂ§a estêÂ¡ no **contexto**.
 
-Quanto mais contexto vocÃª dÃ¡, melhor a resposta.
+Quanto mais contexto vocêÂª dêÂ¡, melhor a resposta.
 
 ---
 
-# Como usar bem no NÃ­vel 1
+# Como usar bem no NêÂ­vel 1
 
-## FÃ³rmula prÃ¡tica de prompt
+## FêÂ³rmula prêÂ¡tica de prompt
 
 Use esta estrutura:
 
-**Contexto + objetivo + formato + tom + restriÃ§Ãµes**
+**Contexto + objetivo + formato + tom + restriêÂ§êÂµes**
 
 Exemplo:
 
-â€œEu preciso responder um cliente que reclamou de atraso na entrega. Quero uma mensagem educada, curta e profissional. O objetivo Ã© pedir desculpas, explicar que estamos verificando e prometer
+ê¢â¬ÅEu preciso responder um cliente que reclamou de atraso na entrega. Quero uma mensagem educada, curta e profissional. O objetivo êÂ© pedir desculpas, explicar que estamos verificando e prometer
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 de estourar o limite.
 
-Ã‰ Ãºtil para controlar custo em agentes autÃ´nomos.
+êâ° êÂºtil para controlar custo em agentes autêÂ´nomos.
 
 ## 9. Agent Teams
 
-Equipes de agentes sÃ£o grupos de Claudes especializados coordenados por um agente lÃ­der.
+Equipes de agentes sêÂ£o grupos de Claudes especializados coordenados por um agente lêÂ­der.
 
-Diferente dos subagentes simples, eles podem conversar entre si, compartilhar tarefas, debater e desafiar conclusÃµes.
+Diferente dos subagentes simples, eles podem conversar entre si, compartilhar tarefas, debater e desafiar conclusêÂµes.
 
-Ã‰ poderoso, mas consome muitos tokens.
+êâ° poderoso, mas consome muitos tokens.
 
-## 10. Descobrir o que jÃ¡ existe
+## 10. Descobrir o que jêÂ¡ existe
 
-No nÃ­vel 5, a habilidade mais importante nÃ£o Ã© construir tudo do zero. Ã‰ encontrar skills, MCP servers, marketplaces, repositÃ³rios e soluÃ§Ãµes jÃ¡ existentes, depois adaptar ao seu caso.
+No nêÂ­vel 5, a habilidade mais importante nêÂ£o êÂ© construir tudo do zero. êâ° encontrar skills, MCP servers, marketplaces, repositêÂ³rios e soluêÂ§êÂµes jêÂ¡ existentes, depois adaptar ao seu caso.
 
-O grande obstÃ¡culo deste nÃ­vel nÃ£o Ã© tÃ©cnico, Ã© confianÃ§a. As pessoas hesitam em deixar uma IA rodar enquanto estÃ£o dormindo ou longe do computador.
+O grande obstêÂ¡culo deste nêÂ­vel nêÂ£o êÂ© têÂ©cnico, êÂ© confianêÂ§a. As pessoas hesitam em deixar uma IA rodar enquanto estêÂ£o dormindo ou longe do computador.
 
-A soluÃ§Ã£o Ã© comeÃ§ar com rotinas de baixo risco, como um resumo diÃ¡rio enviado apenas para vocÃª. Depois de ver funcionando por semanas, vocÃª ganha confianÃ§a para automatizar tarefas maiores.
-
----
-
-# Ideia central do vÃ­deo
-
-A evoluÃ§Ã£o nÃ£o Ã© apenas â€œusar melhor o chatâ€. Ã‰ mudar a forma como vocÃª trabalha:
-
-No nÃ­vel 1, Claude responde perguntas.
-
-No nÃ­vel 2, Claude lembra, organiza e entrega arquivos.
-
-No nÃ­vel 3, Claude executa tarefas no seu computador.
-
-No nÃ­vel 4, Claude trabalha como uma equipe tÃ©cnica paralela.
-
-No nÃ­vel 5, Claude vira infraestrutura autÃ´noma rodando na nuvem.
-
-O conselho final Ã© avanÃ§ar gradualmente, comeÃ§ando com tarefas simples, criando estrutura, confiando aos poucos e sÃ³ depois automatizando processos maiores.
+A soluêÂ§êÂ£o êÂ© comeêÂ§ar com rotinas de baixo risco, como um resumo diêÂ¡rio enviado apenas para vocêÂª. Depois de ver funcionando por semanas, vocêÂª ganha confianêÂ§a para automatizar tarefas maiores.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+# Ideia central do vêÂ­deo
 
-/compact`: resume histÃ³rico antigo;
-* `/context`: mostra onde os tokens estÃ£o sendo usados.
+A evoluêÂ§êÂ£o nêÂ£o êÂ© apenas ê¢â¬Åusar melhor o chatê¢â¬Â. êâ° mudar a forma como vocêÂª trabalha:
+
+No nêÂ­vel 1, Claude responde perguntas.
+
+No nêÂ­vel 2, Claude lembra, organiza e entrega arquivos.
+
+No nêÂ­vel 3, Claude executa tarefas no seu computador.
+
+No nêÂ­vel 4, Claude trabalha como uma equipe têÂ©cnica paralela.
+
+No nêÂ­vel 5, Claude vira infraestrutura autêÂ´noma rodando na nuvem.
+
+O conselho final êÂ© avanêÂ§ar gradualmente, comeêÂ§ando com tarefas simples, criando estrutura, confiando aos poucos e sêÂ³ depois automatizando processos maiores.
+
+---
+
+**ARCKHê** êÂ· 2026-05-12
+
+/compact`: resume histêÂ³rico antigo;
+* `/context`: mostra onde os tokens estêÂ£o sendo usados.
 
 Usar isso de forma preventiva melhora desempenho e reduz custo.
 
@@ -2711,13 +2711,13 @@ Usar isso de forma preventiva melhora desempenho e reduz custo.
 
 Auto mode reduz a necessidade de aprovar comandos seguros o tempo todo.
 
-`/focus` oculta passos intermediÃ¡rios e mostra mais diretamente o resultado final.
+`/focus` oculta passos intermediêÂ¡rios e mostra mais diretamente o resultado final.
 
-Isso ajuda a gerenciar vÃ¡rias sessÃµes paralelas sem ficar â€œbabÃ¡â€ da IA.
+Isso ajuda a gerenciar vêÂ¡rias sessêÂµes paralelas sem ficar ê¢â¬ÅbabêÂ¡ê¢â¬Â da IA.
 
-## 8. Loop de verificaÃ§Ã£o
+## 8. Loop de verificaêÂ§êÂ£o
 
-Um dos hÃ¡bitos mais importantes Ã© dar a Claude uma forma de testar o prÃ³prio trabalho.
+Um dos hêÂ¡bitos mais importantes êÂ© dar a Claude uma forma de testar o prêÂ³prio trabalho.
 
 Exemplos:
 
@@ -2732,45 +2732,45 @@ Isso melhora muito a qualidade das entregas.
 
 ## 9. Comandos personalizados
 
-Se vocÃª digita o mesmo prompt mais de uma vez, ele deve virar um comando.
+Se vocêÂª digita o mesmo prompt mais de uma vez, ele deve virar um comando.
 
 Exemplo:
 
 * `/commit-push-pr`;
-* comando de revisÃ£o;
-* comando de documentaÃ§Ã£o;
+* comando de revisêÂ£o;
+* comando de documentaêÂ§êÂ£o;
 * comando de deploy;
-* comando de anÃ¡lise.
+* comando de anêÂ¡lise.
 
 Esses comandos podem ser compartilhados com equipes.
 
 ## 10. Ferramentas adicionais
 
-Outros comandos Ãºteis:
+Outros comandos êÂºteis:
 
 * `/rewind` ou Esc duas vezes: remove uma tentativa ruim do contexto;
-* `/btw`: faz uma pergunta rÃ¡pida sem quebrar o fluxo;
-* `/branch`: cria uma ramificaÃ§Ã£o da conversa;
-* `/insights`: analisa padrÃµes de uso do mÃªs anterior;
+* `/btw`: faz uma pergunta rêÂ¡pida sem quebrar o fluxo;
+* `/branch`: cria uma ramificaêÂ§êÂ£o da conversa;
+* `/insights`: analisa padrêÂµes de uso do mêÂªs anterior;
 * `/output style new`: muda o estilo de resposta do Claude Code.
 
-Neste nÃ­vel, Claude deixa de ser assistente e vira uma equipe tÃ©cnica. Ã‰ o nÃ­vel em que freelancers e agÃªncias comeÃ§am a entregar projetos de US$ 5 mil a US$ 15 mil, porque passam a construir sistemas reais, nÃ£o apenas automaÃ§Ãµes simples.
+Neste nêÂ­vel, Claude deixa de ser assistente e vira uma equipe têÂ©cnica. êâ° o nêÂ­vel em que freelancers e agêÂªncias comeêÂ§am a entregar projetos de US$ 5 mil a US$ 15 mil, porque passam a construir sistemas reais, nêÂ£o apenas automaêÂ§êÂµes simples.
 
-O limite Ã© que o usuÃ¡rio ainda precisa coordenar muita coisa manualmente. O prÃ³ximo passo Ã© automatizar tarefas repetitivas na nuvem.
+O limite êÂ© que o usuêÂ¡rio ainda precisa coordenar muita coisa manualmente. O prêÂ³ximo passo êÂ© automatizar tarefas repetitivas na nuvem.
 
 ---
 
-# NÃ­vel 5 â€” Arquiteto
+# NêÂ­vel 5 ê¢â¬â Arquiteto
 
-No nÃ­vel 5, Claude deixa de depender do seu computador ou da sua presenÃ§a. Ele roda como infraestrutura autÃ´noma na nuvem.
+No nêÂ­vel 5, Claude deixa de depender do seu computador ou da sua presenêÂ§a. Ele roda como infraestrutura autêÂ´noma na nuvem.
 
-Exemplo: alguÃ©m abre um pull request enquanto vocÃª estÃ¡ fora. Claude detecta, revisa o cÃ³digo, comenta sugestÃµes e finaliza a anÃ¡lise sem vocÃª abrir o laptop.
+Exemplo: alguêÂ©m abre um pull request enquanto vocêÂª estêÂ¡ fora. Claude detecta, revisa o cêÂ³digo, comenta sugestêÂµes e finaliza a anêÂ¡lise sem vocêÂª abrir o laptop.
 
-Principais recursos deste nÃ­vel:
+Principais recursos deste nêÂ­vel:
 
 ## 1. Cloud routines
 
-SÃ£o configuraÃ§Ãµes salvas de Claude Code que rodam na nuvem.
+SêÂ£o configuraêÂ§êÂµes salvas de Claude Code que rodam na nuvem.
 
 Podem ser acionadas por:
 
@@ -2780,25 +2780,25 @@ Podem ser acionadas por:
 
 Exemplos:
 
-* triagem diÃ¡ria de backlog;
-* auditoria semanal de dependÃªncias;
-* revisÃ£o automÃ¡tica de pull requests;
-* preparaÃ§Ã£o de briefing para reuniÃ£o.
+* triagem diêÂ¡ria de backlog;
+* auditoria semanal de dependêÂªncias;
+* revisêÂ£o automêÂ¡tica de pull requests;
+* preparaêÂ§êÂ£o de briefing para reuniêÂ£o.
 
-Aqui Claude vira infraestrutura, nÃ£o apenas ferramenta.
+Aqui Claude vira infraestrutura, nêÂ£o apenas ferramenta.
 
 ## 2. Hooks
 
-Hooks sÃ£o trilhos de seguranÃ§a acionados em eventos especÃ­ficos.
+Hooks sêÂ£o trilhos de seguranêÂ§a acionados em eventos especêÂ­ficos.
 
 Exemplos:
 
-* bloquear comandos perigosos antes da execuÃ§Ã£o;
+* bloquear comandos perigosos antes da execuêÂ§êÂ£o;
 * formatar automaticamente arquivos editados;
-* enviar alerta no Slack ao terminar uma sessÃ£o longa;
+* enviar alerta no Slack ao terminar uma sessêÂ£o longa;
 * notificar quando Claude responder.
 
-Eles transformam uma demo interessante em algo confiÃ¡vel para produÃ§Ã£o.
+Eles transformam uma demo interessante em algo confiêÂ¡vel para produêÂ§êÂ£o.
 
 ## 3. Channels
 
@@ -2812,82 +2812,82 @@ Channels permitem controlar Claude fora do terminal, por:
 Existem dois tipos:
 
 * eventos externos acionam Claude;
-* vocÃª conversa com Claude por mensagem e ele trabalha no cÃ³digo real.
+* vocêÂª conversa com Claude por mensagem e ele trabalha no cêÂ³digo real.
 
 ## 4. Headless mode
 
-Claude Code pode rodar sem sessÃ£o humana. VocÃª passa um prompt, recebe uma saÃ­da e pode enviar o resultado para Slack, Datadog ou outro agente.
+Claude Code pode rodar sem sessêÂ£o humana. VocêÂª passa um prompt, recebe uma saêÂ­da e pode enviar o resultado para Slack, Datadog ou outro agente.
 
 ## 5. Agent SDK
 
-Permite criar produtos prÃ³prios em Python ou TypeScript usando o motor do Claude Code.
+Permite criar produtos prêÂ³prios em Python ou TypeScript usando o motor do Claude Code.
 
-Aqui o usuÃ¡rio deixa de ser apenas operador e passa a construir sistemas sobre Claude.
+Aqui o usuêÂ¡rio deixa de ser apenas operador e passa a construir sistemas sobre Claude.
 
 ## 6. Remote Control
 
-Permite controlar uma sessÃ£o local do Claude Code pelo celular ou navegador. A sessÃ£o continua rodando no computador, mas o celular funciona como controle remoto.
+Permite controlar uma sessêÂ£o local do Claude Code pelo celular ou navegador. A sessêÂ£o continua rodando no computador, mas o celular funciona como controle remoto.
 
 ## 7. Memory Consolidation / Autodream
 
-Ã‰ um subagente em segundo plano que organiza arquivos de memÃ³ria entre sessÃµes.
+êâ° um subagente em segundo plano que organiza arquivos de memêÂ³ria entre sessêÂµes.
 
 Ele pode:
 
-* apagar fatos contraditÃ³rios;
+* apagar fatos contraditêÂ³rios;
 * juntar duplicatas;
 * converter datas relativas em datas reais;
-* reduzir informaÃ§Ãµes obsoletas.
+* reduzir informaêÂ§êÂµes obsoletas.
 
-A ideia Ã© impedir que o sistema acumule memÃ³ria ruim com o tempo.
+A ideia êÂ© impedir que o sistema acumule memêÂ³ria ruim com o tempo.
 
 ## 8. Task Budgets
 
-Permite definir um orÃ§amento de tokens para uma execuÃ§Ã£o inteira. O agente regula seu prÃ³prio uso e encerra de forma mais controlada antes
+Permite definir um orêÂ§amento de tokens para uma execuêÂ§êÂ£o inteira. O agente regula seu prêÂ³prio uso e encerra de forma mais controlada antes
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
-##   â€œTodos os nÃ­veis de Claude explicadosâ€
+##   ê¢â¬ÅTodos os nêÂ­veis de Claude explicadosê¢â¬Â
 
-Os **5 nÃ­veis de domÃ­nio do Claude**, indo do uso bÃ¡sico em chat atÃ© automaÃ§Ãµes autÃ´nomas rodando na nuvem. A ideia central Ã© que cada nÃ­vel desbloqueia uma forma mais poderosa de trabalhar com IA.
+Os **5 nêÂ­veis de domêÂ­nio do Claude**, indo do uso bêÂ¡sico em chat atêÂ© automaêÂ§êÂµes autêÂ´nomas rodando na nuvem. A ideia central êÂ© que cada nêÂ­vel desbloqueia uma forma mais poderosa de trabalhar com IA.
 
 ---
 
-# NÃ­vel 1 â€” Entusiasta
+# NêÂ­vel 1 ê¢â¬â Entusiasta
 
-Neste nÃ­vel, a pessoa usa Claude como um chat comum: abre, faz uma pergunta, recebe uma resposta e fecha a aba.
+Neste nêÂ­vel, a pessoa usa Claude como um chat comum: abre, faz uma pergunta, recebe uma resposta e fecha a aba.
 
-Usos tÃ­picos:
+Usos têÂ­picos:
 
 * escrever e-mails;
 * criar scripts simples;
 * explicar textos;
-* responder dÃºvidas rÃ¡pidas;
+* responder dêÂºvidas rêÂ¡pidas;
 * economizar cerca de 30 minutos por dia.
 
-O erro comum Ã© tratar Claude como uma â€œbarra de pesquisa que escreve parÃ¡grafosâ€. A pessoa ainda nÃ£o usa contexto, projetos, memÃ³ria, arquivos ou integraÃ§Ãµes.
+O erro comum êÂ© tratar Claude como uma ê¢â¬Åbarra de pesquisa que escreve parêÂ¡grafosê¢â¬Â. A pessoa ainda nêÂ£o usa contexto, projetos, memêÂ³ria, arquivos ou integraêÂ§êÂµes.
 
-Um upgrade simples Ã© **colar screenshots**, porque Claude consegue ler imagens. Muitas pessoas perdem tempo descrevendo algo que poderiam mostrar em uma captura de tela.
+Um upgrade simples êÂ© **colar screenshots**, porque Claude consegue ler imagens. Muitas pessoas perdem tempo descrevendo algo que poderiam mostrar em uma captura de tela.
 
-Para avanÃ§ar ao prÃ³ximo nÃ­vel, a recomendaÃ§Ã£o Ã© criar o primeiro **projeto**: escolher uma Ã¡rea recorrente, adicionar documentos de referÃªncia e escrever instruÃ§Ãµes sobre quem vocÃª Ã© e como quer que Claude responda.
+Para avanêÂ§ar ao prêÂ³ximo nêÂ­vel, a recomendaêÂ§êÂ£o êÂ© criar o primeiro **projeto**: escolher uma êÂ¡rea recorrente, adicionar documentos de referêÂªncia e escrever instruêÂ§êÂµes sobre quem vocêÂª êÂ© e como quer que Claude responda.
 
 ---
 
-# NÃ­vel 2 â€” Iniciante
+# NêÂ­vel 2 ê¢â¬â Iniciante
 
-O centro do nÃ­vel 2 sÃ£o os **Projetos**. Eles permitem que Claude tenha continuidade, acesse documentos e mantenha contexto sobre um trabalho especÃ­fico.
+O centro do nêÂ­vel 2 sêÂ£o os **Projetos**. Eles permitem que Claude tenha continuidade, acesse documentos e mantenha contexto sobre um trabalho especêÂ­fico.
 
-Aqui Claude deixa de ser uma ferramenta sem memÃ³ria e passa a funcionar como um assistente com histÃ³rico, referÃªncias e contexto.
+Aqui Claude deixa de ser uma ferramenta sem memêÂ³ria e passa a funcionar como um assistente com histêÂ³rico, referêÂªncias e contexto.
 
-Principais recursos deste nÃ­vel:
+Principais recursos deste nêÂ­vel:
 
-## 1. MemÃ³ria e busca em conversas anteriores
+## 1. MemêÂ³ria e busca em conversas anteriores
 
-Claude pode lembrar seu papel, preferÃªncias e decisÃµes tomadas em conversas passadas. A memÃ³ria estÃ¡ disponÃ­vel em todos os planos, enquanto a busca detalhada em chats antigos Ã© paga.
+Claude pode lembrar seu papel, preferêÂªncias e decisêÂµes tomadas em conversas passadas. A memêÂ³ria estêÂ¡ disponêÂ­vel em todos os planos, enquanto a busca detalhada em chats antigos êÂ© paga.
 
-Isso evita comeÃ§ar do zero toda vez.
+Isso evita comeêÂ§ar do zero toda vez.
 
 ## 2. Conectores
 
@@ -2900,86 +2900,86 @@ Claude pode se conectar a ferramentas como:
 * Notion;
 * Calendar.
 
-Com isso, em vez de copiar e colar conteÃºdo, vocÃª pode pedir para Claude buscar documentos, resumir conversas, consultar agenda ou encontrar informaÃ§Ãµes diretamente nas ferramentas.
+Com isso, em vez de copiar e colar conteêÂºdo, vocêÂª pode pedir para Claude buscar documentos, resumir conversas, consultar agenda ou encontrar informaêÂ§êÂµes diretamente nas ferramentas.
 
-## 3. CriaÃ§Ã£o de arquivos
+## 3. CriaêÂ§êÂ£o de arquivos
 
 Claude pode gerar arquivos reais, como:
 
-* planilhas Excel com fÃ³rmulas;
-* apresentaÃ§Ãµes PowerPoint;
+* planilhas Excel com fêÂ³rmulas;
+* apresentaêÂ§êÂµes PowerPoint;
 * documentos Word;
 * PDFs.
 
-Isso transforma o chat em uma ferramenta de entrega, nÃ£o apenas de brainstorming.
+Isso transforma o chat em uma ferramenta de entrega, nêÂ£o apenas de brainstorming.
 
 ## 4. Artifacts com armazenamento persistente
 
-Artifacts deixam de ser apenas prÃ©vias de cÃ³digo ou interfaces simples. Eles podem salvar dados entre sessÃµes, chamar a API do Claude e ser publicados por link.
+Artifacts deixam de ser apenas prêÂ©vias de cêÂ³digo ou interfaces simples. Eles podem salvar dados entre sessêÂµes, chamar a API do Claude e ser publicados por link.
 
-Isso permite criar ferramentas internas simples, como rastreadores, formulÃ¡rios e painÃ©is, sem programar.
+Isso permite criar ferramentas internas simples, como rastreadores, formulêÂ¡rios e painêÂ©is, sem programar.
 
 ## 5. Visuais inline
 
-Claude pode criar grÃ¡ficos e diagramas dentro da conversa. Esses visuais sÃ£o interativos, podem ser ajustados durante o chat e ajudam a entender dados ou comparar opÃ§Ãµes.
+Claude pode criar grêÂ¡ficos e diagramas dentro da conversa. Esses visuais sêÂ£o interativos, podem ser ajustados durante o chat e ajudam a entender dados ou comparar opêÂ§êÂµes.
 
-A diferenÃ§a para artifacts Ã© que os visuais inline vivem apenas na conversa e nÃ£o sÃ£o salvos como arquivos permanentes.
+A diferenêÂ§a para artifacts êÂ© que os visuais inline vivem apenas na conversa e nêÂ£o sêÂ£o salvos como arquivos permanentes.
 
 ## 6. Add-ons no Microsoft Office
 
-Claude tambÃ©m pode funcionar dentro de Excel, PowerPoint e Word.
+Claude tambêÂ©m pode funcionar dentro de Excel, PowerPoint e Word.
 
 Ele pode:
 
 * analisar planilhas;
-* explicar fÃ³rmulas;
+* explicar fêÂ³rmulas;
 * editar premissas;
 * criar slides respeitando marca, layout e fonte;
 * trabalhar com documentos do Word;
 * compartilhar contexto entre apps do Office.
 
-Neste nÃ­vel, o usuÃ¡rio pode economizar mais de 5 horas por semana. O limite Ã© que Claude ainda nÃ£o age diretamente no computador: vocÃª ainda precisa copiar, executar e organizar muita coisa manualmente.
+Neste nêÂ­vel, o usuêÂ¡rio pode economizar mais de 5 horas por semana. O limite êÂ© que Claude ainda nêÂ£o age diretamente no computador: vocêÂª ainda precisa copiar, executar e organizar muita coisa manualmente.
 
-O caminho para o prÃ³ximo nÃ­vel Ã© parar de tentar fazer tudo pelo chat e usar o **Claude Desktop com Cowork**.
+O caminho para o prêÂ³ximo nêÂ­vel êÂ© parar de tentar fazer tudo pelo chat e usar o **Claude Desktop com Cowork**.
 
 ---
 
-# NÃ­vel 3 â€” IntermediÃ¡rio
+# NêÂ­vel 3 ê¢â¬â IntermediêÂ¡rio
 
-Neste nÃ­vel, Claude comeÃ§a a agir como um colega de trabalho digital. Em vez de apenas explicar o que fazer, ele pode executar tarefas em arquivos e pastas autorizadas.
+Neste nêÂ­vel, Claude comeêÂ§a a agir como um colega de trabalho digital. Em vez de apenas explicar o que fazer, ele pode executar tarefas em arquivos e pastas autorizadas.
 
-Exemplo: vocÃª aponta para uma pasta bagunÃ§ada com PDFs, imagens, faturas e documentos, e pede para Claude organizar tudo por tipo, renomear arquivos e gerar um resumo.
+Exemplo: vocêÂª aponta para uma pasta bagunêÂ§ada com PDFs, imagens, faturas e documentos, e pede para Claude organizar tudo por tipo, renomear arquivos e gerar um resumo.
 
-Principais recursos deste nÃ­vel:
+Principais recursos deste nêÂ­vel:
 
 ## 1. Acesso ao sistema de arquivos
 
-Claude Cowork roda em uma mÃ¡quina virtual isolada, mas pode ler, editar, criar e organizar arquivos nas pastas que vocÃª permitir.
+Claude Cowork roda em uma mêÂ¡quina virtual isolada, mas pode ler, editar, criar e organizar arquivos nas pastas que vocêÂª permitir.
 
-Ele nÃ£o toca
+Ele nêÂ£o toca
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 **Ideia central  **
 
-A evoluÃ§Ã£o nÃ£o Ã© apenas â€œusar melhor o chatâ€. Ã‰ mudar a forma como vocÃª trabalha:
+A evoluêÂ§êÂ£o nêÂ£o êÂ© apenas ê¢â¬Åusar melhor o chatê¢â¬Â. êâ° mudar a forma como vocêÂª trabalha:
 
-No nÃ­vel 1, Claude responde perguntas.
+No nêÂ­vel 1, Claude responde perguntas.
 
-No nÃ­vel 2, Claude lembra, organiza e entrega arquivos.
+No nêÂ­vel 2, Claude lembra, organiza e entrega arquivos.
 
-No nÃ­vel 3, Claude executa tarefas no seu computador.
+No nêÂ­vel 3, Claude executa tarefas no seu computador.
 
-No nÃ­vel 4, Claude trabalha como uma equipe tÃ©cnica paralela.
+No nêÂ­vel 4, Claude trabalha como uma equipe têÂ©cnica paralela.
 
-No nÃ­vel 5, Claude vira infraestrutura autÃ´noma rodando na nuvem.
+No nêÂ­vel 5, Claude vira infraestrutura autêÂ´noma rodando na nuvem.
 
-O conselho final Ã© avanÃ§ar gradualmente, comeÃ§ando com tarefas simples, criando estrutura, confiando aos poucos e sÃ³ depois automatizando processos maiores.
+O conselho final êÂ© avanêÂ§ar gradualmente, comeêÂ§ando com tarefas simples, criando estrutura, confiando aos poucos e sêÂ³ depois automatizando processos maiores.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-12
+**ARCKHê** êÂ· 2026-05-12
 
 https://chatgpt.com/c/6a038fb8-a594-8329-a387-b5e9ead15c0f

@@ -1,272 +1,272 @@
 # Analise Video Claude Code para Todos
 
-> TÃ³pico 143 Â· 7 mensagens Ãºteis de 17 totais
+> TêÂ³pico 143 êÂ· 7 mensagens êÂºteis de 17 totais
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
-## 9. InstruÃ§Ãµes de Boas PrÃ¡ticas
+## 9. InstruêÂ§êÂµes de Boas PrêÂ¡ticas
 
-* Construir **modularmente**: separar sessÃµes para design, banco de dados, automaÃ§Ã£o etc.
-* Usar Claude + Cursor juntos para â€œsegunda opiniÃ£oâ€.
-* NÃ£o exagerar no nÃºmero de agentes (comeÃ§ar com 1 ou 2).
-* Criar memÃ³ria persistente com arquivos .md ou bancos vetoriais (Cipher MCP).
+* Construir **modularmente**: separar sessêÂµes para design, banco de dados, automaêÂ§êÂ£o etc.
+* Usar Claude + Cursor juntos para ê¢â¬Åsegunda opiniêÂ£oê¢â¬Â.
+* NêÂ£o exagerar no nêÂºmero de agentes (comeêÂ§ar com 1 ou 2).
+* Criar memêÂ³ria persistente com arquivos .md ou bancos vetoriais (Cipher MCP).
 * Reavaliar ferramentas a cada 1-3 meses (Claude, Cursor, etc.).
 
 ---
 
 Resumindo:
 
-* **InstalaÃ§Ã£o e setup** (Node.js, Warp, Cursor).
+* **InstalaêÂ§êÂ£o e setup** (Node.js, Warp, Cursor).
 * **Comandos principais** (/clear, /init, /compact, /security review).
 * **Modos de uso** (Ask mode, Planning mode, Auto accept).
 * **MCPs** (Playwright, Exa, Firecrawl).
 * **Agentes** (UI, PM, etc.).
-* **OrganizaÃ§Ã£o** (arquivos .md, memÃ³ria, checklists).
-* **Feedback e testes** (capturas, relatÃ³rios, automaÃ§Ã£o de QA).
-* **Boas prÃ¡ticas** (modularidade, poucos agentes, economia de tokens).
+* **OrganizaêÂ§êÂ£o** (arquivos .md, memêÂ³ria, checklists).
+* **Feedback e testes** (capturas, relatêÂ³rios, automaêÂ§êÂ£o de QA).
+* **Boas prêÂ¡ticas** (modularidade, poucos agentes, economia de tokens).
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
-**instruÃ§Ãµes prÃ¡ticas** que o vÃ­deo fornece e organizei em **categorias**, para vocÃª enxergar claramente quais sÃ£o os tipos de comandos, passos e prÃ¡ticas.
+**instruêÂ§êÂµes prêÂ¡ticas** que o vêÂ­deo fornece e organizei em **categorias**, para vocêÂª enxergar claramente quais sêÂ£o os tipos de comandos, passos e prêÂ¡ticas.
 
 ---
 
-## 1. InstruÃ§Ãµes de InstalaÃ§Ã£o e ConfiguraÃ§Ã£o
+## 1. InstruêÂ§êÂµes de InstalaêÂ§êÂ£o e ConfiguraêÂ§êÂ£o
 
 * Baixar e instalar Node.js (nodejs.org).
-* Pesquisar â€œClaude Code downloadâ€ no Google e baixar o pacote.
-* Instalar Warp Terminal (para quem nÃ£o gosta do terminal padrÃ£o).
+* Pesquisar ê¢â¬ÅClaude Code downloadê¢â¬Â no Google e baixar o pacote.
+* Instalar Warp Terminal (para quem nêÂ£o gosta do terminal padrêÂ£o).
 * Rodar o comando `claude` no terminal para iniciar.
-* Usar `claude dangerously skip perms` para executar sem pedir permissÃµes.
+* Usar `claude dangerously skip perms` para executar sem pedir permissêÂµes.
 * Fazer login na conta Anthropic (plano Plus ou Max).
-* Instalar Claude Code em Cursor ou VS Code via extensÃ£o.
+* Instalar Claude Code em Cursor ou VS Code via extensêÂ£o.
 
 ---
 
-## 2. InstruÃ§Ãµes de Uso Inicial (primeiros passos)
+## 2. InstruêÂ§êÂµes de Uso Inicial (primeiros passos)
 
 * Criar uma pasta nova para projetos.
-* Rodar o comando `claude` no terminal para abrir sessÃ£o.
-* Usar `claude run dangerously` para rodar direto sem confirmaÃ§Ã£o.
-* Pedir em linguagem natural: â€œBuild me a small website forâ€¦â€ e deixar o Claude criar arquivos (HTML, CSS, JS).
-* Usar comandos de navegaÃ§Ã£o no projeto: abrir, fechar, criar novas janelas e projetos no Cursor.
+* Rodar o comando `claude` no terminal para abrir sessêÂ£o.
+* Usar `claude run dangerously` para rodar direto sem confirmaêÂ§êÂ£o.
+* Pedir em linguagem natural: ê¢â¬ÅBuild me a small website forê¢â¬Â¦ê¢â¬Â e deixar o Claude criar arquivos (HTML, CSS, JS).
+* Usar comandos de navegaêÂ§êÂ£o no projeto: abrir, fechar, criar novas janelas e projetos no Cursor.
 
 ---
 
-## 3. InstruÃ§Ãµes de Comandos / Slash Commands
+## 3. InstruêÂ§êÂµes de Comandos / Slash Commands
 
-* `/clear` â†’ criar nova conversa.
-* `/compact` â†’ comprimir conversa para liberar espaÃ§o na janela de contexto.
-* `/init` â†’ gerar automaticamente um arquivo .md com informaÃ§Ãµes do projeto.
-* `/exit` â†’ sair da sessÃ£o.
-* `/res` â†’ retomar conversa anterior (mas nÃ£o recomendado, pode gerar alucinaÃ§Ãµes).
-* `/memory` â†’ criar arquivo de memÃ³ria para guardar preferÃªncias.
-* `/output style` â†’ configurar estilo de resposta (verbose, conciso, aprendizado, etc.).
-* `/security review` â†’ auditar projeto em busca de vulnerabilidades.
-
----
-
-## 4. InstruÃ§Ãµes de Modos de Trabalho
-
-* **Ask mode (Shift + Tab)** â†’ conversar sem escrever cÃ³digo, sÃ³ perguntas.
-* **Planning mode (Opus plan mode)** â†’ usar modelo mais forte para planejar tarefas e criar PRDs.
-* **Auto accept edits** â†’ aceitar mudanÃ§as sem pedir permissÃ£o a cada passo.
-* Usar â€œ@â€ para direcionar o Claude a olhar apenas um arquivo especÃ­fico (ex.: `@index.html`).
-* Usar raciocÃ­nio configurÃ¡vel: `think`, `think hard`, `think harder`, `ultrathink`.
+* `/clear` ê¢â â criar nova conversa.
+* `/compact` ê¢â â comprimir conversa para liberar espaêÂ§o na janela de contexto.
+* `/init` ê¢â â gerar automaticamente um arquivo .md com informaêÂ§êÂµes do projeto.
+* `/exit` ê¢â â sair da sessêÂ£o.
+* `/res` ê¢â â retomar conversa anterior (mas nêÂ£o recomendado, pode gerar alucinaêÂ§êÂµes).
+* `/memory` ê¢â â criar arquivo de memêÂ³ria para guardar preferêÂªncias.
+* `/output style` ê¢â â configurar estilo de resposta (verbose, conciso, aprendizado, etc.).
+* `/security review` ê¢â â auditar projeto em busca de vulnerabilidades.
 
 ---
 
-## 5. InstruÃ§Ãµes para OrganizaÃ§Ã£o e DocumentaÃ§Ã£o
+## 4. InstruêÂ§êÂµes de Modos de Trabalho
+
+* **Ask mode (Shift + Tab)** ê¢â â conversar sem escrever cêÂ³digo, sêÂ³ perguntas.
+* **Planning mode (Opus plan mode)** ê¢â â usar modelo mais forte para planejar tarefas e criar PRDs.
+* **Auto accept edits** ê¢â â aceitar mudanêÂ§as sem pedir permissêÂ£o a cada passo.
+* Usar ê¢â¬Å@ê¢â¬Â para direcionar o Claude a olhar apenas um arquivo especêÂ­fico (ex.: `@index.html`).
+* Usar raciocêÂ­nio configurêÂ¡vel: `think`, `think hard`, `think harder`, `ultrathink`.
+
+---
+
+## 5. InstruêÂ§êÂµes para OrganizaêÂ§êÂ£o e DocumentaêÂ§êÂ£o
 
 * Criar arquivos .md como **centro de comando** do projeto (claude.md).
-* Pedir para Claude listar funÃ§Ãµes de cada arquivo do projeto e salvar como checklist.
-* Criar pasta `external` para armazenar resumos, preferÃªncias e histÃ³rico do projeto.
-* Usar markdown para guardar estilo de design, fontes, cores, boas prÃ¡ticas, etc.
+* Pedir para Claude listar funêÂ§êÂµes de cada arquivo do projeto e salvar como checklist.
+* Criar pasta `external` para armazenar resumos, preferêÂªncias e histêÂ³rico do projeto.
+* Usar markdown para guardar estilo de design, fontes, cores, boas prêÂ¡ticas, etc.
 
 ---
 
-## 6. InstruÃ§Ãµes para MCP (Model Context Protocol)
+## 6. InstruêÂ§êÂµes para MCP (Model Context Protocol)
 
 * Usar `claude mcp add` para instalar novos MCP servers.
 * Exemplos:
 
   * Playwright MCP (testes de navegador).
-  * Exa MCP (pesquisa web avanÃ§ada).
+  * Exa MCP (pesquisa web avanêÂ§ada).
   * Firecrawl MCP (web scraping).
-* Usar `claude mcp add from desktop` para importar MCPs jÃ¡ usados no Claude Desktop.
-* Verificar MCPs ativos com `claude mcp list` (implÃ­cito no vÃ­deo).
-* Reabrir sessÃ£o caso o MCP nÃ£o esteja aparecendo.
+* Usar `claude mcp add from desktop` para importar MCPs jêÂ¡ usados no Claude Desktop.
+* Verificar MCPs ativos com `claude mcp list` (implêÂ­cito no vêÂ­deo).
+* Reabrir sessêÂ£o caso o MCP nêÂ£o esteja aparecendo.
 
 ---
 
-## 7. InstruÃ§Ãµes para CriaÃ§Ã£o e GestÃ£o de Agentes
+## 7. InstruêÂ§êÂµes para CriaêÂ§êÂ£o e GestêÂ£o de Agentes
 
-* `/agents` â†’ criar e gerenciar agentes.
-* Escolher se agente serÃ¡ global ou apenas para o projeto atual.
-* Exemplo de agente: **UI Designer Agent** (responsÃ¡vel pelo design).
+* `/agents` ê¢â â criar e gerenciar agentes.
+* Escolher se agente serêÂ¡ global ou apenas para o projeto atual.
+* Exemplo de agente: **UI Designer Agent** (responsêÂ¡vel pelo design).
 * Exemplo de agente: **Project Manager Agent** (organiza tarefas e to-do list).
-* Atribuir cores diferentes a cada agente para identificaÃ§Ã£o.
+* Atribuir cores diferentes a cada agente para identificaêÂ§êÂ£o.
 * Definir modelo de cada agente (Sonnet ou Opus).
 * Usar prompts prontos de sites como subagents.cc.
 
 ---
 
-## 8. InstruÃ§Ãµes para Testes, Feedback e IteraÃ§Ãµes
+## 8. InstruêÂ§êÂµes para Testes, Feedback e IteraêÂ§êÂµes
 
-* Usar MCP Playwright para testar automaticamente formulÃ¡rios, navegaÃ§Ã£o e responsividade.
+* Usar MCP Playwright para testar automaticamente formulêÂ¡rios, navegaêÂ§êÂ£o e responsividade.
 * Fazer capturas de tela e enviar para Claude corrigir erros visuais.
-* Dar feedback em linguagem natural (â€œtexto estÃ¡ estranhoâ€, â€œmenu sobrepÃµe tÃ­tulosâ€, etc.).
-* Usar relatÃ³rios de uso (`npx cc cloud code usage @latest`) para medir consumo de tokens e custos.
+* Dar feedback em linguagem natural (ê¢â¬Åtexto estêÂ¡ estranhoê¢â¬Â, ê¢â¬Åmenu sobrepêÂµe têÂ­tulosê¢â¬Â, etc.).
+* Usar relatêÂ³rios de uso (`npx cc cloud code usage @latest`) para medir consumo de tokens e custos.
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 ## Outros assuntos 
 
-1. **ComparaÃ§Ã£o com outras ferramentas**
+1. **ComparaêÂ§êÂ£o com outras ferramentas**
 
    * Cursor, Windsurf, Replit, Bold, Lovable, Base44.
    * Como funcionam de forma mais sequencial (0 a 30% do projeto).
-   * Possibilidade de exportar para Claude Code para levar ao nÃ­vel de produÃ§Ã£o.
+   * Possibilidade de exportar para Claude Code para levar ao nêÂ­vel de produêÂ§êÂ£o.
 
-2. **Mercado e tendÃªncias**
+2. **Mercado e tendêÂªncias**
 
-   * A ideia de ferramentas que vÃ£o de 0 a 30% (rÃ¡pidas, mas limitadas).
+   * A ideia de ferramentas que vêÂ£o de 0 a 30% (rêÂ¡pidas, mas limitadas).
    * Ferramentas mais profundas, como Claude Code, levando de 20 a 100%.
-   * Expectativa de que surja um â€œmega toolâ€ que vai de 0 a 100%.
-   * PrevisÃ£o de competiÃ§Ã£o forte nos prÃ³ximos 6 a 12 meses.
+   * Expectativa de que surja um ê¢â¬Åmega toolê¢â¬Â que vai de 0 a 100%.
+   * PrevisêÂ£o de competiêÂ§êÂ£o forte nos prêÂ³ximos 6 a 12 meses.
 
 3. **Planos pagos e custos**
 
-   * Claude Plus (US\$20/mÃªs, limitado).
-   * Planos Max (US\$100â€“200/mÃªs, recomendados para uso pesado).
+   * Claude Plus (US\$20/mêÂªs, limitado).
+   * Planos Max (US\$100ê¢â¬â200/mêÂªs, recomendados para uso pesado).
    * Riscos de usar modelos caros como Opus sem controle (custos altos).
-   * RelatÃ³rios de uso (tokens, cache, eficiÃªncia).
+   * RelatêÂ³rios de uso (tokens, cache, eficiêÂªncia).
 
 4. **Filosofia de uso e mindset**
 
-   * O autor evita â€œhypesâ€ atÃ© ver se a tecnologia tem longevidade.
-   * PreferÃªncia por resultado (outcomes) em vez de â€œtorcida por ferramentasâ€.
-   * Claude como ferramenta que â€œensina por osmoseâ€ (vocÃª aprende engenharia sem perceber).
-   * Construir de forma modular (design separado de banco de dados, automaÃ§Ã£o, etc.).
+   * O autor evita ê¢â¬Åhypesê¢â¬Â atêÂ© ver se a tecnologia tem longevidade.
+   * PreferêÂªncia por resultado (outcomes) em vez de ê¢â¬Åtorcida por ferramentasê¢â¬Â.
+   * Claude como ferramenta que ê¢â¬Åensina por osmoseê¢â¬Â (vocêÂª aprende engenharia sem perceber).
+   * Construir de forma modular (design separado de banco de dados, automaêÂ§êÂ£o, etc.).
 
-5. **Aprendizado para nÃ£o tÃ©cnicos**
+5. **Aprendizado para nêÂ£o têÂ©cnicos**
 
    * Enfatiza que mesmo leigos podem usar Claude Code.
-   * Claude explica conceitos em inglÃªs simples.
-   * O processo de construir projetos reais ajuda a aprender engenharia de software de forma prÃ¡tica.
+   * Claude explica conceitos em inglêÂªs simples.
+   * O processo de construir projetos reais ajuda a aprender engenharia de software de forma prêÂ¡tica.
 
 6. **Comunidade e ecossistema**
 
-   * ImportÃ¢ncia da comunidade em torno do Claude Code.
+   * ImportêÂ¢ncia da comunidade em torno do Claude Code.
    * Surgimento de wrappers (como Claudia e GenSpark Super Agent).
    * Recursos de terceiros (subagents.cc, exemplos prontos de agentes).
 
-7. **VisÃ£o de futuro do ecossistema de IA**
+7. **VisêÂ£o de futuro do ecossistema de IA**
 
-   * EvoluÃ§Ã£o do Model Context Protocol (MCP).
-   * Possibilidade de agentes autÃ´nomos coordenados com MCPs.
-   * ExpansÃ£o de ferramentas de design, QA, automaÃ§Ã£o.
-   * ReduÃ§Ã£o da dependÃªncia de SaaS pagos, substituÃ­dos por construÃ§Ãµes prÃ³prias.
+   * EvoluêÂ§êÂ£o do Model Context Protocol (MCP).
+   * Possibilidade de agentes autêÂ´nomos coordenados com MCPs.
+   * ExpansêÂ£o de ferramentas de design, QA, automaêÂ§êÂ£o.
+   * ReduêÂ§êÂ£o da dependêÂªncia de SaaS pagos, substituêÂ­dos por construêÂ§êÂµes prêÂ³prias.
 
-8. **Exemplos prÃ¡ticos de aplicaÃ§Ãµes**
+8. **Exemplos prêÂ¡ticos de aplicaêÂ§êÂµes**
 
-   * Transcritor de Ã¡udio local (substituindo assinatura paga).
-   * CriaÃ§Ã£o de sites de consultoria.
-   * AutomaÃ§Ã£o de testes de qualidade em sites.
+   * Transcritor de êÂ¡udio local (substituindo assinatura paga).
+   * CriaêÂ§êÂ£o de sites de consultoria.
+   * AutomaêÂ§êÂ£o de testes de qualidade em sites.
    * Uso de Claude para gerar workflows em JSON (Make, n8n, etc.).
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 ## O Claude / Claude Code
 
-1. **Claude Code Ã© um â€œparadigm shiftâ€**
+1. **Claude Code êÂ© um ê¢â¬Åparadigm shiftê¢â¬Â**
 
    * Diferente de outras ferramentas de vibe coding.
-   * Mais prÃ³ximo de agentes semi-autÃ´nomos que trabalham em paralelo.
+   * Mais prêÂ³ximo de agentes semi-autêÂ´nomos que trabalham em paralelo.
 
 2. **Sub-agentes e paralelismo**
 
-   * Cada sub-agente tem sua prÃ³pria janela de contexto.
+   * Cada sub-agente tem sua prêÂ³pria janela de contexto.
    * Podem rodar em paralelo, acelerando o desenvolvimento.
 
 3. **Janelas de contexto gigantes**
 
-   * Sonnet passou de 200k para 1 milhÃ£o de tokens.
-   * Permite trabalhar em projetos de nÃ­vel de produÃ§Ã£o sem reiniciar sessÃµes.
+   * Sonnet passou de 200k para 1 milhêÂ£o de tokens.
+   * Permite trabalhar em projetos de nêÂ­vel de produêÂ§êÂ£o sem reiniciar sessêÂµes.
 
-4. **Modelos Claude disponÃ­veis**
+4. **Modelos Claude disponêÂ­veis**
 
    * Claude Sonnet (agora com 1M tokens).
    * Claude Opus (mais poderoso, usado em planning mode).
-   * Uso estratÃ©gico: Sonnet para execuÃ§Ã£o, Opus para planejamento.
+   * Uso estratêÂ©gico: Sonnet para execuêÂ§êÂ£o, Opus para planejamento.
 
 5. **Claude Code como parceiro de desenvolvimento**
 
-   * Ajuda a planejar (PRDs, documentaÃ§Ã£o de requisitos).
-   * ConstrÃ³i cÃ³digo em to-do list, mostrando passo a passo.
-   * Explica o que faz em linguagem natural, Ãºtil atÃ© para nÃ£o tÃ©cnicos.
+   * Ajuda a planejar (PRDs, documentaêÂ§êÂ£o de requisitos).
+   * ConstrêÂ³i cêÂ³digo em to-do list, mostrando passo a passo.
+   * Explica o que faz em linguagem natural, êÂºtil atêÂ© para nêÂ£o têÂ©cnicos.
 
 6. **Claude como alternativa a SaaS pagos**
 
    * Permite recriar ferramentas que normalmente seriam assinaturas mensais.
-   * Exemplo: transcriÃ§Ã£o local, automaÃ§Ã£o simples, websites, plataformas personalizadas.
+   * Exemplo: transcriêÂ§êÂ£o local, automaêÂ§êÂ£o simples, websites, plataformas personalizadas.
 
 7. **Claude Code + Cursor**
 
    * Autor recomenda usar os dois juntos, porque se complementam.
-   * Cursor como ambiente e Claude Code como motor principal de criaÃ§Ã£o.
+   * Cursor como ambiente e Claude Code como motor principal de criaêÂ§êÂ£o.
 
 8. **Claude e MCP (Model Context Protocol)**
 
    * Anthropic foi pioneira no protocolo.
-   * Permite conectar serviÃ§os e APIs de forma unificada.
-   * Claude Code integra nativamente MCPs para expandir funÃ§Ãµes.
+   * Permite conectar serviêÂ§os e APIs de forma unificada.
+   * Claude Code integra nativamente MCPs para expandir funêÂ§êÂµes.
 
-9. **Claude e MemÃ³ria**
+9. **Claude e MemêÂ³ria**
 
-   * Pode criar arquivos .md ou usar MCPs para manter memÃ³ria de estilo, preferÃªncias e histÃ³rico.
-   * PersistÃªncia entre sessÃµes aumenta a eficiÃªncia.
+   * Pode criar arquivos .md ou usar MCPs para manter memêÂ³ria de estilo, preferêÂªncias e histêÂ³rico.
+   * PersistêÂªncia entre sessêÂµes aumenta a eficiêÂªncia.
 
-10. **Claude como ecossistema em evoluÃ§Ã£o**
+10. **Claude como ecossistema em evoluêÂ§êÂ£o**
 
-    * AtualizaÃ§Ãµes constantes da Anthropic.
+    * AtualizaêÂ§êÂµes constantes da Anthropic.
     * Forte comunidade em torno da ferramenta.
-    * TendÃªncia de se tornar um dos â€œmega playersâ€ do coding assistido.
+    * TendêÂªncia de se tornar um dos ê¢â¬Åmega playersê¢â¬Â do coding assistido.
 
-11. **Claude nÃ£o Ã© time A ou B (Cursor vs Claude)**
+11. **Claude nêÂ£o êÂ© time A ou B (Cursor vs Claude)**
 
-    * Autor reforÃ§a: nÃ£o se trata de torcida por ferramentas.
-    * O importante Ã© o resultado, e Claude hoje acelera mais.
+    * Autor reforêÂ§a: nêÂ£o se trata de torcida por ferramentas.
+    * O importante êÂ© o resultado, e Claude hoje acelera mais.
 
 12. **Claude como base para agentes**
 
-    * Capaz de rodar mÃºltiplos agentes especializados em paralelo.
+    * Capaz de rodar mêÂºltiplos agentes especializados em paralelo.
     * Pode ser expandido com prompts prontos (subagents.cc).
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 https://www.youtube.com/watch?v=A0SV-DExypQ
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 Analise Video Claude Code para Todos
 
 ---
 
-**ARCKHÉ** Â· 2025-08-21
+**ARCKHê** êÂ· 2025-08-21
 
 https://chatgpt.com/c/68a70042-31f0-832d-a1de-a66109d00fe7

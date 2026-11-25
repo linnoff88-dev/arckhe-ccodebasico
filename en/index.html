@@ -4,13 +4,13 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Claude Code Basics â€” Complete Course | ARCKHÉ AI</title>
+<title>Claude Code Basics ê¢â¬â Complete Course | ARCKHê AI</title>
 <meta content="Complete Claude Code course in 6 tracks: installation and basics, building from scratch, context and commands, skills and memory, MCP and integrations, agents and Cowork." name="description"/>
-<meta content="ccodebasico" name="ARCKHÉ-course"/>
+<meta content="ccodebasico" name="ARCKHê-course"/>
 <!-- ANTI-FOUC: PRIMEIRO no head, antes de tudo -->
 <script>
     try {
-      var p = JSON.parse(localStorage.getItem('ARCKHÉ.prefs') || '{}');
+      var p = JSON.parse(localStorage.getItem('ARCKHê.prefs') || '{}');
       if (p.dark === false) document.documentElement.classList.remove('dark');
       else document.documentElement.classList.add('dark');
       if (p.theme) document.documentElement.setAttribute('data-theme', p.theme);
@@ -105,16 +105,16 @@
     [id] { scroll-margin-top: 72px; }
   </style>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="./" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../es/" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      NAV
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
 <div class="flex items-center gap-3 min-w-0">
 <a class="text-primary font-black text-xl tracking-tight" href="#">Claude Code Basics</a>
 <span class="text-dark-600 hidden sm:inline">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium hidden sm:inline" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
 <div class="flex items-center gap-1.5 flex-wrap">
 <a class="text-xs px-2.5 py-1.5 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/30 transition font-medium" href="curso/trilha1/">T1 Basics</a>
@@ -130,9 +130,9 @@
 </div>
 </div>
 </nav>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      HERO
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="relative py-16 px-4 overflow-hidden">
 <div class="absolute inset-0 bg-gradient-to-br from-emerald-900/20 via-dark-900 to-dark-900 pointer-events-none"></div>
 <div class="max-w-6xl mx-auto relative">
@@ -140,21 +140,21 @@
 <div>
 <div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded-full text-xs font-semibold mb-4">
 <svg class="w-3 h-3" fill="currentColor" viewbox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-          6 Tracks Â· 125 Topics Â· Claude Code Channel
+          6 Tracks êÂ· 125 Topics êÂ· Claude Code Channel
         </div>
 <h1 class="text-4xl sm:text-5xl font-black tracking-tight mb-4">
 <span class="text-primary">Claude Code</span> Basic
         </h1>
 <p class="text-xl text-neutral-300 mb-2">Complete course on Anthropic's coding agent.</p>
-<p class="text-sm text-neutral-400 mb-8">Installation Â· Commands Â· Context Â· Skills &amp; Memory Â· MCP Â· Agents &amp; Cowork</p>
+<p class="text-sm text-neutral-400 mb-8">Installation êÂ· Commands êÂ· Context êÂ· Skills &amp; Memory êÂ· MCP êÂ· Agents &amp; Cowork</p>
 <div class="flex flex-wrap gap-3">
-<a class="px-5 py-2.5 rounded-xl bg-primary text-dark-900 font-bold text-sm hover:bg-yellow-300 transition" href="curso/trilha1/">Start with the Basics â†’</a>
+<a class="px-5 py-2.5 rounded-xl bg-primary text-dark-900 font-bold text-sm hover:bg-yellow-300 transition" href="curso/trilha1/">Start with the Basics ê¢â â</a>
 <a class="px-5 py-2.5 rounded-xl bg-dark-700 text-neutral-300 font-medium text-sm hover:bg-dark-600 transition border border-dark-600" href="https://t.me/c/3012468959" target="_blank">Telegram Channel</a>
 </div>
 </div>
 <!-- SVG Hero: 6 trilhas em fan-out -->
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-4 overflow-hidden">
-<svg aria-label="Claude Code â€” 6 learning tracks branching out from the central agent" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
+<svg aria-label="Claude Code ê¢â¬â 6 learning tracks branching out from the central agent" class="w-full h-auto" font-family="Inter,sans-serif" role="img" viewbox="0 0 700 260" xmlns="http://www.w3.org/2000/svg">
 <defs>
 <lineargradient id="lp-grad" x1="0" x2="1" y1="0" y2="1">
 <stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop>
@@ -170,7 +170,7 @@
 <rect fill="url(#lp-grid)" height="260" width="700"></rect>
 <!-- Center CLAUDE CODE node -->
 <rect fill="url(#lp-grad)" filter="url(#lp-glow)" height="46" rx="12" width="168" x="266" y="107"></rect>
-<text fill="#022c22" font-size="13" font-weight="700" text-anchor="middle" x="350" y="127">âœ³ CLAUDE CODE</text>
+<text fill="#022c22" font-size="13" font-weight="700" text-anchor="middle" x="350" y="127">ê¢ÅÂ³ CLAUDE CODE</text>
 <text fill="#064e3b" font-size="9" text-anchor="middle" x="350" y="143">agent in the terminal</text>
 <!-- Left branches -->
 <path class="wf-a" d="M266,120 C200,120 180,42 90,42" fill="none" opacity="0.65" stroke="#34d399" stroke-width="1.8"></path>
@@ -205,9 +205,9 @@
 </div>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      TRAIL CARDS
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <h2 class="text-2xl font-bold mb-2">Choose your track</h2>
 <p class="text-neutral-400 text-sm mb-8">Each track is an independent journey. Start with T1 if you're just getting started.</p>
@@ -218,11 +218,11 @@
 <span class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T1</span>
 <span class="text-emerald-400 text-xs font-semibold uppercase tracking-wider">TRACK 1</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-emerald-400 transition mb-2">ðŸŸ¢ Basics &amp; Installation</h3>
+<h3 class="text-xl font-bold group-hover:text-emerald-400 transition mb-2">ê°Å¸Å¸Â¢ Basics &amp; Installation</h3>
 <p class="text-sm text-neutral-400 mb-4 leading-relaxed">From zero to your first project: install on Windows/macOS/Linux, sign in, essential commands, plan mode, permissions, and CLAUDE.md.</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">8 modules Â· ~55 min</span>
-<span class="text-xs text-emerald-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">8 modules êÂ· ~55 min</span>
+<span class="text-xs text-emerald-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 <!-- T2 Blue -->
@@ -231,11 +231,11 @@
 <span class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 border border-blue-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T2</span>
 <span class="text-blue-400 text-xs font-semibold uppercase tracking-wider">TRACK 2</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-blue-400 transition mb-2">ðŸ”µ Building from Scratch</h3>
-<p class="text-sm text-neutral-400 mb-4 leading-relaxed">The channelâ€™s day-by-day series: from your first app to a planner for workflows, dashboards, and real projects (LeilÃ£o, PETS, Build Anything).</p>
+<h3 class="text-xl font-bold group-hover:text-blue-400 transition mb-2">ê°Å¸âÂµ Building from Scratch</h3>
+<p class="text-sm text-neutral-400 mb-4 leading-relaxed">The channelê¢â¬â¢s day-by-day series: from your first app to a planner for workflows, dashboards, and real projects (LeilêÂ£o, PETS, Build Anything).</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">7 modules Â· ~50 min</span>
-<span class="text-xs text-blue-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">7 modules êÂ· ~50 min</span>
+<span class="text-xs text-blue-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 <!-- T3 Purple -->
@@ -244,11 +244,11 @@
 <span class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 border border-purple-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T3</span>
 <span class="text-purple-400 text-xs font-semibold uppercase tracking-wider">TRACK 3</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-purple-400 transition mb-2">ðŸŸ£ Context &amp; Commands</h3>
+<h3 class="text-xl font-bold group-hover:text-purple-400 transition mb-2">ê°Å¸Å¸Â£ Context &amp; Commands</h3>
 <p class="text-sm text-neutral-400 mb-4 leading-relaxed">Master context: /loop, /fork, plan mode, token management, the 6 pillars, 32 hacks, and the 15 tips from Claude Code's creator.</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">6 modules Â· ~50 min</span>
-<span class="text-xs text-purple-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">6 modules êÂ· ~50 min</span>
+<span class="text-xs text-purple-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 <!-- T4 Amber -->
@@ -257,11 +257,11 @@
 <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T4</span>
 <span class="text-amber-400 text-xs font-semibold uppercase tracking-wider">TRACK 4</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-amber-400 transition mb-2">ðŸŸ¡ Skills, Plugins &amp; Memory</h3>
+<h3 class="text-xl font-bold group-hover:text-amber-400 transition mb-2">ê°Å¸Å¸Â¡ Skills, Plugins &amp; Memory</h3>
 <p class="text-sm text-neutral-400 mb-4 leading-relaxed">Extend Claude Code: create and use Skills, plugins, the Vision plugin, permanent memory (Memory 2.0), and the definitive guide to CLAUDE.md.</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">6 modules Â· ~45 min</span>
-<span class="text-xs text-amber-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">6 modules êÂ· ~45 min</span>
+<span class="text-xs text-amber-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 <!-- T5 Teal -->
@@ -270,11 +270,11 @@
 <span class="w-10 h-10 rounded-xl bg-teal-500/20 text-teal-400 border border-teal-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T5</span>
 <span class="text-teal-400 text-xs font-semibold uppercase tracking-wider">TRACK 5</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-teal-400 transition mb-2">ðŸŸ¢ MCP &amp; Integrations</h3>
+<h3 class="text-xl font-bold group-hover:text-teal-400 transition mb-2">ê°Å¸Å¸Â¢ MCP &amp; Integrations</h3>
 <p class="text-sm text-neutral-400 mb-4 leading-relaxed">Connect to the world: MCP servers (NotebookLM, Supabase, Firecrawl, Playwright), free models (CCR, Ollama), Routines, and usage monitors.</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">6 modules Â· ~50 min</span>
-<span class="text-xs text-teal-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">6 modules êÂ· ~50 min</span>
+<span class="text-xs text-teal-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 <!-- T6 Rose -->
@@ -283,18 +283,18 @@
 <span class="w-10 h-10 rounded-xl bg-rose-500/20 text-rose-400 border border-rose-500/30 flex items-center justify-center font-bold text-sm flex-shrink-0">T6</span>
 <span class="text-rose-400 text-xs font-semibold uppercase tracking-wider">TRACK 6</span>
 </div>
-<h3 class="text-xl font-bold group-hover:text-rose-400 transition mb-2">ðŸ”´ Agents &amp; Cowork</h3>
+<h3 class="text-xl font-bold group-hover:text-rose-400 transition mb-2">ê°Å¸âÂ´ Agents &amp; Cowork</h3>
 <p class="text-sm text-neutral-400 mb-4 leading-relaxed">Multi-agent systems and automation: agent teams, orchestration, Claude Cowork, second brain (Obsidian + RAG), and applied projects.</p>
 <div class="flex items-center justify-between">
-<span class="text-xs text-neutral-500">6 modules Â· ~55 min</span>
-<span class="text-xs text-rose-400 group-hover:translate-x-1 transition-transform inline-block">Get Started â†’</span>
+<span class="text-xs text-neutral-500">6 modules êÂ· ~55 min</span>
+<span class="text-xs text-rose-400 group-hover:translate-x-1 transition-transform inline-block">Get Started ê¢â â</span>
 </div>
 </a>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      STATS / CTA
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
 <div class="bg-dark-800 rounded-2xl border border-dark-600 p-5 text-center">
@@ -315,25 +315,25 @@
 </div>
 </div>
 <div class="text-center">
-<p class="text-neutral-500 text-sm">Content extracted and curated from the channel <a class="text-emerald-400 hover:text-emerald-300" href="https://t.me/c/3012468959" target="_blank">Claude Code (ARCKHÉ) on Telegram</a></p>
+<p class="text-neutral-500 text-sm">Content extracted and curated from the channel <a class="text-emerald-400 hover:text-emerald-300" href="https://t.me/c/3012468959" target="_blank">Claude Code (ARCKHê) on Telegram</a></p>
 </div>
 </section>
-<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+<!-- ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â
      FOOTER
-â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
+ê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Âê¢â¢Â -->
 <footer class="border-t border-dark-700 py-10 px-4">
 <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
 <div class="flex items-center gap-3">
 <span class="text-primary font-black text-lg">Claude Code Basics</span>
 <span class="text-dark-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
 </div>
-<p class="text-sm text-neutral-500 text-center">Channel <a class="text-emerald-400 hover:text-emerald-300" href="https://t.me/c/3012468959" target="_blank">Claude Code (ARCKHÉ)</a> Â· 125 topics Â· 2026</p>
-<p class="text-xs text-neutral-600">Curated from 1090 messages Â· ARCKHÉ AI</p>
+<p class="text-sm text-neutral-500 text-center">Channel <a class="text-emerald-400 hover:text-emerald-300" href="https://t.me/c/3012468959" target="_blank">Claude Code (ARCKHê)</a> êÂ· 125 topics êÂ· 2026</p>
+<p class="text-xs text-neutral-600">Curated from 1090 messages êÂ· ARCKHê AI</p>
 </div>
-<!-- ARCKHÉ-backlink:v1 -->
-<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHÉ AI/cursos/163-claude-code-basico-curso-completo/" style="color:inherit;text-decoration:underline">Complete course details on ARCKHÉ AI</a> Â· <a href="https://www.ARCKHÉ AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guide: how to learn artificial intelligence</a></p>
-<!-- /ARCKHÉ-backlink:v1 -->
+<!-- ARCKHê-backlink:v1 -->
+<p style="display:block;width:100%;text-align:center;font-size:.85rem;margin:.75rem 0 0;opacity:.85"><a href="https://www.ARCKHê AI/cursos/163-claude-code-basico-curso-completo/" style="color:inherit;text-decoration:underline">Complete course details on ARCKHê AI</a> êÂ· <a href="https://www.ARCKHê AI/aprender-inteligencia-artificial/" style="color:inherit;text-decoration:underline">Guide: how to learn artificial intelligence</a></p>
+<!-- /ARCKHê-backlink:v1 -->
 </footer>
 <script>
   function toggleTheme() {
@@ -341,7 +341,7 @@
     const isDark = html.classList.toggle('dark');
     document.getElementById('icon-sun').classList.toggle('hidden', isDark);
     document.getElementById('icon-moon').classList.toggle('hidden', !isDark);
-    try { localStorage.setItem('ARCKHÉ.prefs', JSON.stringify({dark: isDark})); } catch(e){}
+    try { localStorage.setItem('ARCKHê.prefs', JSON.stringify({dark: isDark})); } catch(e){}
   }
   (function() {
     const isDark = document.documentElement.classList.contains('dark');

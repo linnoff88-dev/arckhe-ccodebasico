@@ -1,28 +1,28 @@
 # Claude Code 2.0 (Scheduled Tasks)
 
-> TÃ³pico 3599 Â· 4 mensagens Ãºteis de 11 totais
+> TêÂ³pico 3599 êÂ· 4 mensagens êÂºteis de 11 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://youtu.be/X-AquUT2L14
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
-# Resumo â€“ Claude Code 2.0 (Scheduled Tasks)
+# Resumo ê¢â¬â Claude Code 2.0 (Scheduled Tasks)
 
 ## 1. Novo recurso principal: Scheduled Tasks
 
-* Claude Code agora permite **tarefas automÃ¡ticas agendadas**.
-* O agente pode rodar **automaticamente em horÃ¡rios definidos** (hora, dia, semana).
-* Funciona como um **â€œfuncionÃ¡rio de IA 24/7â€**.
+* Claude Code agora permite **tarefas automêÂ¡ticas agendadas**.
+* O agente pode rodar **automaticamente em horêÂ¡rios definidos** (hora, dia, semana).
+* Funciona como um **ê¢â¬ÅfuncionêÂ¡rio de IA 24/7ê¢â¬Â**.
 
 Exemplo:
 
-* Rodar uma tarefa todo dia Ã s **6:00 da manhÃ£**.
+* Rodar uma tarefa todo dia êÂ s **6:00 da manhêÂ£**.
 
 ---
 
@@ -30,61 +30,61 @@ Exemplo:
 
 Existem duas formas:
 
-### 1ï¸âƒ£ Pela aba Schedule
+### 1ê¯Â¸Âê¢ÆÂ£ Pela aba Schedule
 
-* Clique em **Schedule â†’ New Task**
+* Clique em **Schedule ê¢â â New Task**
 * Defina:
 
   * Nome da tarefa
-  * DescriÃ§Ã£o
+  * DescriêÂ§êÂ£o
   * Prompt
   * Modelo
-  * Modo de execuÃ§Ã£o
+  * Modo de execuêÂ§êÂ£o
   * Pasta do projeto
-  * HorÃ¡rio (cron)
+  * HorêÂ¡rio (cron)
 
-### 2ï¸âƒ£ Pelo comando
+### 2ê¯Â¸Âê¢ÆÂ£ Pelo comando
 
 ```/schedule```
 
 ---
 
-# 3. Como a automaÃ§Ã£o funciona
+# 3. Como a automaêÂ§êÂ£o funciona
 
-Quando chega o horÃ¡rio:
+Quando chega o horêÂ¡rio:
 
-1. Claude inicia uma nova sessÃ£o
-2. LÃª o prompt
+1. Claude inicia uma nova sessêÂ£o
+2. LêÂª o prompt
 3. Analisa os arquivos do projeto
 4. Executa a tarefa
 5. Finaliza automaticamente
 
 ---
 
-# 4. DiferenÃ§a importante: workflow agentic
+# 4. DiferenêÂ§a importante: workflow agentic
 
-Ao contrÃ¡rio de scripts tradicionais:
+Ao contrêÂ¡rio de scripts tradicionais:
 
 ### Scripts tradicionais
 
-* DeterminÃ­sticos
-* Passo 1 â†’ passo 2 â†’ passo 3
-* Se erro â†’ falha
+* DeterminêÂ­sticos
+* Passo 1 ê¢â â passo 2 ê¢â â passo 3
+* Se erro ê¢â â falha
 
 ### Claude Agent
 
-* **AutÃ´nomo**
+* **AutêÂ´nomo**
 * Tenta resolver erros
 * Testa alternativas
-* Pode **melhorar seu prÃ³prio processo**
+* Pode **melhorar seu prêÂ³prio processo**
 
 ---
 
-# 5. AutomaÃ§Ã£o determinÃ­stica ainda Ã© possÃ­vel
+# 5. AutomaêÂ§êÂ£o determinêÂ­stica ainda êÂ© possêÂ­vel
 
 Se quiser controle total:
 
-* FaÃ§a Claude executar apenas um **script Python ou TypeScript**
+* FaêÂ§a Claude executar apenas um **script Python ou TypeScript**
 * A tarefa agendada apenas roda esse script.
 
 ---
@@ -93,13 +93,13 @@ Se quiser controle total:
 
 Task: **Morning Coffee**
 
-Todo dia Ã s **6:00 AM**:
+Todo dia êÂ s **6:00 AM**:
 
 Claude:
 
 * Analisa compromissos
 * Analisa projetos
-* Resume atualizaÃ§Ãµes
+* Resume atualizaêÂ§êÂµes
 * Planeja o dia
 
 Antes precisava rodar manualmente.
@@ -108,20 +108,20 @@ Agora roda automaticamente.
 
 ---
 
-# 7. LimitaÃ§Ãµes atuais
+# 7. LimitaêÂ§êÂµes atuais
 
-## 1ï¸âƒ£ Computador precisa estar ligado
+## 1ê¯Â¸Âê¢ÆÂ£ Computador precisa estar ligado
 
 * Desktop app precisa estar aberto
-* Se o PC estiver desligado â†’ nÃ£o executa.
+* Se o PC estiver desligado ê¢â â nêÂ£o executa.
 
 Mas:
 
-* Quando abrir o PC, Claude verifica **tarefas perdidas nos Ãºltimos 7 dias**.
+* Quando abrir o PC, Claude verifica **tarefas perdidas nos êÂºltimos 7 dias**.
 
 ---
 
-## 2ï¸âƒ£ PermissÃµes precisam ser controladas
+## 2ê¯Â¸Âê¢ÆÂ£ PermissêÂµes precisam ser controladas
 
 Como roda sozinho:
 
@@ -130,7 +130,7 @@ Pode:
 * editar arquivos
 * rodar comandos
 
-RecomendaÃ§Ã£o:
+RecomendaêÂ§êÂ£o:
 
 * bloquear comandos perigosos
 
@@ -141,18 +141,18 @@ Exemplo:
 
 ---
 
-## 3ï¸âƒ£ Tarefas sÃ£o stateless
+## 3ê¯Â¸Âê¢ÆÂ£ Tarefas sêÂ£o stateless
 
-Cada execuÃ§Ã£o:
+Cada execuêÂ§êÂ£o:
 
-* abre **uma sessÃ£o nova**
-* nÃ£o lembra da execuÃ§Ã£o anterior
+* abre **uma sessêÂ£o nova**
+* nêÂ£o lembra da execuêÂ§êÂ£o anterior
 
 ---
 
-# 8. Como criar memÃ³ria entre execuÃ§Ãµes
+# 8. Como criar memêÂ³ria entre execuêÂ§êÂµes
 
-Um mÃ©todo:
+Um mêÂ©todo:
 
 Criar um arquivo de estado.
 
@@ -160,45 +160,45 @@ Exemplo:
 
 ```task_status.md```
 
-Cada execuÃ§Ã£o:
+Cada execuêÂ§êÂ£o:
 
-1. LÃª o arquivo
+1. LêÂª o arquivo
 2. Executa tarefa
 3. Atualiza o arquivo
 
-ConteÃºdo pode incluir:
+ConteêÂºdo pode incluir:
 
-* Ãºltima execuÃ§Ã£o
-* duraÃ§Ã£o
+* êÂºltima execuêÂ§êÂ£o
+* duraêÂ§êÂ£o
 * problemas
 * melhorias
 * status
 
-Assim a prÃ³xima execuÃ§Ã£o tem contexto.
+Assim a prêÂ³xima execuêÂ§êÂ£o tem contexto.
 
 ---
 
-# 9. EstratÃ©gia de melhoria automÃ¡tica
+# 9. EstratêÂ©gia de melhoria automêÂ¡tica
 
-TrÃªs nÃ­veis de auto melhoria:
+TrêÂªs nêÂ­veis de auto melhoria:
 
-### 1ï¸âƒ£ CÃ³digo
+### 1ê¯Â¸Âê¢ÆÂ£ CêÂ³digo
 
-Se erro â†’ editar o prÃ³prio script.
+Se erro ê¢â â editar o prêÂ³prio script.
 
-### 2ï¸âƒ£ Prompt
+### 2ê¯Â¸Âê¢ÆÂ£ Prompt
 
-Se pode melhorar â†’ reescrever prompt.
+Se pode melhorar ê¢â â reescrever prompt.
 
-### 3ï¸âƒ£ MemÃ³ria
+### 3ê¯Â¸Âê¢ÆÂ£ MemêÂ³ria
 
-Registrar histÃ³rico em arquivo.
+Registrar histêÂ³rico em arquivo.
 
 ---
 
-# 10. NotificaÃ§Ãµes quando tarefa termina
+# 10. NotificaêÂ§êÂµes quando tarefa termina
 
-OpÃ§Ãµes:
+OpêÂ§êÂµes:
 
 ### Desktop notification
 
@@ -210,7 +210,7 @@ Pode configurar:
 
 ```play sound when task finishes```
 
-### NotificaÃ§Ã£o externa
+### NotificaêÂ§êÂ£o externa
 
 Exemplo sugerido:
 
@@ -220,32 +220,32 @@ Exemplo sugerido:
 
 ---
 
-# 11. LimitaÃ§Ã£o atual do Desktop App
+# 11. LimitaêÂ§êÂ£o atual do Desktop App
 
-Scheduled Tasks sÃ³ funcionam no:
+Scheduled Tasks sêÂ³ funcionam no:
 
 * **Claude Code Desktop App**
 
-Ainda nÃ£o funciona em:
+Ainda nêÂ£o funciona em:
 
 * terminal
 * VS Code extension
 * IDE plugins
 
-Mas provavelmente serÃ¡ liberado em breve.
+Mas provavelmente serêÂ¡ liberado em breve.
 
 ---
 
 # 12. Onde ficam os arquivos das tarefas
 
-As tarefas sÃ£o salvas como **arquivos locais**.
+As tarefas sêÂ£o salvas como **arquivos locais**.
 
 Claude pode:
 
 * ler
 * editar
 
-Mas **nÃ£o pode criar novas tarefas**, pois o cron pertence ao app desktop.
+Mas **nêÂ£o pode criar novas tarefas**, pois o cron pertence ao app desktop.
 
 ---
 
@@ -253,21 +253,21 @@ Mas **nÃ£o pode criar novas tarefas**, pois o cron pertence ao app desktop.
 
 Com Claude Code:
 
-Ã‰ possÃ­vel automatizar:
+êâ° possêÂ­vel automatizar:
 
 * pesquisa
-* criaÃ§Ã£o de conteÃºdo
-* anÃ¡lise de projetos
-* operaÃ§Ãµes
-* organizaÃ§Ã£o de tarefas
-* relatÃ³rios automÃ¡ticos
+* criaêÂ§êÂ£o de conteêÂºdo
+* anêÂ¡lise de projetos
+* operaêÂ§êÂµes
+* organizaêÂ§êÂ£o de tarefas
+* relatêÂ³rios automêÂ¡ticos
 * agentes que melhoram com o tempo
 
 ---
 
-# ConclusÃ£o
+# ConclusêÂ£o
 
-Claude Code agora permite criar **agentes autÃ´nomos agendados** que:
+Claude Code agora permite criar **agentes autêÂ´nomos agendados** que:
 
 * executam tarefas automaticamente
 * acessam todo o projeto
@@ -278,12 +278,12 @@ Isso aproxima a IA de funcionar como um **assistente executivo automatizado**.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 Claude Code 2.0 (Scheduled Tasks)
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69abcb7e-c874-8327-8b2b-9d049dda0ed1

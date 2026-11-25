@@ -1,14 +1,14 @@
-# AGENTIC - Novos Talentos de AutomaÃ§Ã£o
+# AGENTIC - Novos Talentos de AutomaêÂ§êÂ£o
 
-> TÃ³pico 3654 Â· 9 mensagens Ãºteis de 27 totais
+> TêÂ³pico 3654 êÂ· 9 mensagens êÂºteis de 27 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
-## O que fazer na prÃ¡tica com Agentic Workflows
+## O que fazer na prêÂ¡tica com Agentic Workflows
 
-### 1ï¸âƒ£ Identifique um processo repetitivo
+### 1ê¯Â¸Âê¢ÆÂ£ Identifique um processo repetitivo
 
 Primeiro encontre algo que acontece sempre e segue etapas claras.
 
@@ -17,17 +17,17 @@ Exemplos:
 * criar newsletters
 * responder leads
 * pesquisar concorrentes
-* gerar relatÃ³rios
+* gerar relatêÂ³rios
 * organizar dados
-* criar posts de conteÃºdo
+* criar posts de conteêÂºdo
 
-Se Ã© algo que alguÃ©m faz manualmente toda semana â†’ **Ã© candidato a automaÃ§Ã£o agentic**.
+Se êÂ© algo que alguêÂ©m faz manualmente toda semana ê¢â â **êÂ© candidato a automaêÂ§êÂ£o agentic**.
 
 ---
 
-# 2ï¸âƒ£ Defina o objetivo do agente
+# 2ê¯Â¸Âê¢ÆÂ£ Defina o objetivo do agente
 
-Em vez de programar tudo, vocÃª define o **objetivo final**.
+Em vez de programar tudo, vocêÂª define o **objetivo final**.
 
 Exemplo:
 
@@ -35,31 +35,31 @@ Exemplo:
 
 ---
 
-# 3ï¸âƒ£ Estruture o workflow
+# 3ê¯Â¸Âê¢ÆÂ£ Estruture o workflow
 
 O processo vira um fluxo de etapas.
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
 1. pesquisar o tema
 2. coletar dados relevantes
-3. escrever o conteÃºdo
-4. gerar imagens ou grÃ¡ficos
+3. escrever o conteêÂºdo
+4. gerar imagens ou grêÂ¡ficos
 5. montar o layout
 6. enviar email
-7. salvar relatÃ³rio
+7. salvar relatêÂ³rio
 
 Isso vira um **workflow**.
 
 ---
 
-# 4ï¸âƒ£ Crie as ferramentas (tools)
+# 4ê¯Â¸Âê¢ÆÂ£ Crie as ferramentas (tools)
 
 Cada etapa usa uma ferramenta.
 
 Exemplo:
 
-| Tool            | FunÃ§Ã£o            |
+| Tool            | FunêÂ§êÂ£o            |
 | --------------- | ----------------- |
 | Research        | pesquisar dados   |
 | Writer          | gerar texto       |
@@ -72,15 +72,15 @@ O agente escolhe e usa essas tools.
 
 ---
 
-# 5ï¸âƒ£ Teste o sistema
+# 5ê¯Â¸Âê¢ÆÂ£ Teste o sistema
 
-VocÃª roda o workflow com um comando simples.
+VocêÂª roda o workflow com um comando simples.
 
 Exemplo:
 
 > Crie uma newsletter sobre Agentic AI
 
-O sistema entÃ£o:
+O sistema entêÂ£o:
 
 * pesquisa
 * escreve
@@ -92,15 +92,15 @@ Tudo automaticamente.
 
 ---
 
-# 6ï¸âƒ£ Corrija erros
+# 6ê¯Â¸Âê¢ÆÂ£ Corrija erros
 
 Durante o teste podem surgir erros como:
 
 * problema de API
-* formataÃ§Ã£o errada
-* integraÃ§Ã£o quebrada
+* formataêÂ§êÂ£o errada
+* integraêÂ§êÂ£o quebrada
 
-VocÃª apenas pede:
+VocêÂª apenas pede:
 
 > investigue o erro e corrija
 
@@ -108,25 +108,25 @@ O agente tenta resolver.
 
 ---
 
-# 7ï¸âƒ£ Melhore o workflow
+# 7ê¯Â¸Âê¢ÆÂ£ Melhore o workflow
 
-Depois do primeiro teste vocÃª ajusta:
+Depois do primeiro teste vocêÂª ajusta:
 
 * qualidade do texto
 * estilo visual
 * fontes de dados
 * regras do processo
 
-Cada versÃ£o melhora o sistema.
+Cada versêÂ£o melhora o sistema.
 
 ---
 
-# 8ï¸âƒ£ Automatize a execuÃ§Ã£o
+# 8ê¯Â¸Âê¢ÆÂ£ Automatize a execuêÂ§êÂ£o
 
 Quando estiver funcionando bem:
 
-* agenda execuÃ§Ã£o automÃ¡tica
-* exemplo: toda segunda Ã s 6h
+* agenda execuêÂ§êÂ£o automêÂ¡tica
+* exemplo: toda segunda êÂ s 6h
 
 Ferramentas comuns:
 
@@ -137,36 +137,36 @@ Ferramentas comuns:
 
 ---
 
-# 9ï¸âƒ£ Use isso para resolver problemas reais
+# 9ê¯Â¸Âê¢ÆÂ£ Use isso para resolver problemas reais
 
-NÃ£o venda tecnologia.
-Venda soluÃ§Ã£o de problema.
+NêÂ£o venda tecnologia.
+Venda soluêÂ§êÂ£o de problema.
 
 Problemas comuns nas empresas:
 
-* leads nÃ£o respondidos
+* leads nêÂ£o respondidos
 * atendimento lento
-* geraÃ§Ã£o manual de relatÃ³rios
+* geraêÂ§êÂ£o manual de relatêÂ³rios
 * entrada manual de dados
 * marketing repetitivo
 
-AutomaÃ§Ã£o resolve isso.
+AutomaêÂ§êÂ£o resolve isso.
 
 ---
 
-# ðŸ”Ÿ Cobrar pelo valor gerado
+# ê°Å¸âÅ¸ Cobrar pelo valor gerado
 
-Exemplo prÃ¡tico:
+Exemplo prêÂ¡tico:
 
-Se sua automaÃ§Ã£o economiza:
+Se sua automaêÂ§êÂ£o economiza:
 
 **20 horas por semana**
 
 ou
 
-**$10.000 por mÃªs**
+**$10.000 por mêÂªs**
 
-VocÃª pode cobrar:
+VocêÂª pode cobrar:
 
 * $3k
 * $5k
@@ -176,172 +176,172 @@ Porque o cliente recupera o valor rapidamente.
 
 ---
 
-# A ideia central prÃ¡tica
+# A ideia central prêÂ¡tica
 
-NÃ£o Ã© sobre IA.
+NêÂ£o êÂ© sobre IA.
 
-Ã‰ sobre **resolver processos de negÃ³cio com IA**.
+êâ° sobre **resolver processos de negêÂ³cio com IA**.
 
 Fluxo real:
 
 ```encontrar problema
-â†“
+ê¢â â
 desenhar workflow
-â†“
+ê¢â â
 criar tools
-â†“
+ê¢â â
 testar
-â†“
+ê¢â â
 corrigir
-â†“
+ê¢â â
 automatizar
-â†“
+ê¢â â
 entregar valor```
 
 ---
 
-## A frase mais prÃ¡tica de tudo
+## A frase mais prêÂ¡tica de tudo
 
-Agentic workflow Ã© simplesmente:
+Agentic workflow êÂ© simplesmente:
 
 > pegar um processo manual e transformar em um sistema que executa tudo sozinho.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
 Como Ser Competente em Criar Sistemas AGENTIC
 
-Para fazer isso bem, os talentos mais importantes sÃ£o uma mistura de **tÃ©cnica, raciocÃ­nio e negÃ³cio**.
+Para fazer isso bem, os talentos mais importantes sêÂ£o uma mistura de **têÂ©cnica, raciocêÂ­nio e negêÂ³cio**.
 
 ## Talentos principais
 
 ### 1. Pensamento de processos
 
-VocÃª precisa enxergar um trabalho como fluxo:
+VocêÂª precisa enxergar um trabalho como fluxo:
 
-* onde comeÃ§a;
+* onde comeêÂ§a;
 * quais etapas existem;
 * onde quebra;
 * o que pode ser automatizado;
-* o que precisa de revisÃ£o humana.
+* o que precisa de revisêÂ£o humana.
 
-Esse Ã© talvez o talento mais importante. Quem sabe mapear processo consegue criar workflow bom.
+Esse êÂ© talvez o talento mais importante. Quem sabe mapear processo consegue criar workflow bom.
 
-### 2. Clareza para dar instruÃ§Ãµes
+### 2. Clareza para dar instruêÂ§êÂµes
 
-Ferramentas agentic funcionam muito melhor quando vocÃª sabe:
+Ferramentas agentic funcionam muito melhor quando vocêÂª sabe:
 
 * explicar o objetivo;
 * definir contexto;
-* dizer restriÃ§Ãµes;
+* dizer restriêÂ§êÂµes;
 * descrever resultado esperado.
 
-NÃ£o Ã© sÃ³ â€œsaber promptarâ€, Ã© saber **pensar com precisÃ£o**.
+NêÂ£o êÂ© sêÂ³ ê¢â¬Åsaber promptarê¢â¬Â, êÂ© saber **pensar com precisêÂ£o**.
 
-### 3. NoÃ§Ã£o de automaÃ§Ã£o e integraÃ§Ãµes
+### 3. NoêÂ§êÂ£o de automaêÂ§êÂ£o e integraêÂ§êÂµes
 
 Mesmo usando ferramentas que facilitam muito, ajuda bastante entender:
 
 * APIs;
 * webhooks;
-* autenticaÃ§Ã£o;
+* autenticaêÂ§êÂ£o;
 * gatilhos;
-* entradas e saÃ­das de dados;
+* entradas e saêÂ­das de dados;
 * tratamento de erro.
 
-VocÃª nÃ£o precisa ser um grande programador, mas precisa entender a lÃ³gica.
+VocêÂª nêÂ£o precisa ser um grande programador, mas precisa entender a lêÂ³gica.
 
 ### 4. Capacidade de diagnosticar problemas reais
 
-O mercado paga mais por quem identifica o gargalo certo do que por quem sÃ³ monta uma automaÃ§Ã£o bonita.
+O mercado paga mais por quem identifica o gargalo certo do que por quem sêÂ³ monta uma automaêÂ§êÂ£o bonita.
 
-EntÃ£o um talento-chave Ã©:
+EntêÂ£o um talento-chave êÂ©:
 
-* observar operaÃ§Ã£o;
-* descobrir desperdÃ­cios;
+* observar operaêÂ§êÂ£o;
+* descobrir desperdêÂ­cios;
 * achar tarefas repetitivas;
 * identificar onde a empresa perde tempo, dinheiro ou qualidade.
 
-### 5. RaciocÃ­nio lÃ³gico
+### 5. RaciocêÂ­nio lêÂ³gico
 
 Workflows bons dependem de:
 
-* sequÃªncia correta;
-* condiÃ§Ãµes;
-* exceÃ§Ãµes;
-* validaÃ§Ã£o;
+* sequêÂªncia correta;
+* condiêÂ§êÂµes;
+* exceêÂ§êÂµes;
+* validaêÂ§êÂ£o;
 * fallback.
 
-Quem tem mente lÃ³gica consegue estruturar melhor as etapas.
+Quem tem mente lêÂ³gica consegue estruturar melhor as etapas.
 
-### 6. Curiosidade e experimentaÃ§Ã£o
+### 6. Curiosidade e experimentaêÂ§êÂ£o
 
 Esse tipo de trabalho exige testar muito:
 
-* rodar versÃ£o 1;
+* rodar versêÂ£o 1;
 * ver erro;
 * ajustar;
 * testar de novo;
-* melhorar tool, workflow e instruÃ§Ãµes.
+* melhorar tool, workflow e instruêÂ§êÂµes.
 
 Quem espera acertar de primeira sofre mais.
 
 ### 7. Senso de produto
 
-NÃ£o basta automatizar. Precisa pensar:
+NêÂ£o basta automatizar. Precisa pensar:
 
 * isso resolve um problema real?
-* a experiÃªncia final ficou boa?
-* estÃ¡ confiÃ¡vel?
-* alguÃ©m usaria isso toda semana?
+* a experiêÂªncia final ficou boa?
+* estêÂ¡ confiêÂ¡vel?
+* alguêÂ©m usaria isso toda semana?
 
-Esse olhar separa demo de soluÃ§Ã£o Ãºtil.
+Esse olhar separa demo de soluêÂ§êÂ£o êÂºtil.
 
-### 8. ComunicaÃ§Ã£o com clientes ou equipe
+### 8. ComunicaêÂ§êÂ£o com clientes ou equipe
 
-Se vocÃª quiser ganhar dinheiro com isso, precisa traduzir tecnologia em valor:
+Se vocêÂª quiser ganhar dinheiro com isso, precisa traduzir tecnologia em valor:
 
 * horas economizadas;
 * erros reduzidos;
 * receita aumentada;
 * tempo de resposta menor.
 
-Quem sabe conversar com negÃ³cio sai na frente.
+Quem sabe conversar com negêÂ³cio sai na frente.
 
-### 9. OrganizaÃ§Ã£o
+### 9. OrganizaêÂ§êÂ£o
 
-Projetos agentic ficam melhores quando vocÃª mantÃ©m:
+Projetos agentic ficam melhores quando vocêÂª mantêÂ©m:
 
 * arquivos bem estruturados;
 * workflows claros;
 * tools separadas;
 * configs organizadas;
 * credenciais protegidas;
-* padrÃµes reutilizÃ¡veis.
+* padrêÂµes reutilizêÂ¡veis.
 
-### 10. Senso crÃ­tico
+### 10. Senso crêÂ­tico
 
-Nem tudo que o agente gera estÃ¡ bom. EntÃ£o vocÃª precisa perceber:
+Nem tudo que o agente gera estêÂ¡ bom. EntêÂ£o vocêÂª precisa perceber:
 
 * quando a resposta ficou fraca;
-* quando a lÃ³gica estÃ¡ errada;
-* quando a automaÃ§Ã£o estÃ¡ frÃ¡gil;
-* quando o resultado â€œparece bomâ€, mas nÃ£o serve na prÃ¡tica.
+* quando a lêÂ³gica estêÂ¡ errada;
+* quando a automaêÂ§êÂ£o estêÂ¡ frêÂ¡gil;
+* quando o resultado ê¢â¬Åparece bomê¢â¬Â, mas nêÂ£o serve na prêÂ¡tica.
 
 ## Em resumo
 
-Os talentos centrais sÃ£o:
+Os talentos centrais sêÂ£o:
 
 * **pensar processos**
-* **dar instruÃ§Ãµes claras**
-* **entender automaÃ§Ã£o**
+* **dar instruêÂ§êÂµes claras**
+* **entender automaêÂ§êÂ£o**
 * **diagnosticar gargalos**
-* **ter lÃ³gica**
+* **ter lêÂ³gica**
 * **testar e iterar**
-* **comunicar valor de negÃ³cio**
+* **comunicar valor de negêÂ³cio**
 
-## O que pesa mais na prÃ¡tica
+## O que pesa mais na prêÂ¡tica
 
 Se eu tivesse que reduzir a 3 talentos mais decisivos, seriam:
 
@@ -349,13 +349,13 @@ Se eu tivesse que reduzir a 3 talentos mais decisivos, seriam:
 2. **Clareza para orientar o agente**
 3. **Capacidade de achar problemas valiosos para resolver**
 
-Porque a ferramenta pode ajudar no cÃ³digo, mas ela nÃ£o substitui bem quem sabe **o que construir** e **por que construir**.
+Porque a ferramenta pode ajudar no cêÂ³digo, mas ela nêÂ£o substitui bem quem sabe **o que construir** e **por que construir**.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
-rar grÃ¡ficos especÃ­ficos
+rar grêÂ¡ficos especêÂ­ficos
 * estruturar textos de determinada forma.
 
 Assim, o agente pode reutilizar esse conhecimento em diferentes projetos.
@@ -364,83 +364,83 @@ Assim, o agente pode reutilizar esse conhecimento em diferentes projetos.
 
 # 17. Acessibilidade da tecnologia
 
-Uma das maiores mudanÃ§as trazidas por esse tipo de sistema Ã© a reduÃ§Ã£o da barreira tÃ©cnica.
+Uma das maiores mudanêÂ§as trazidas por esse tipo de sistema êÂ© a reduêÂ§êÂ£o da barreira têÂ©cnica.
 
-Hoje Ã© possÃ­vel construir sistemas complexos:
+Hoje êÂ© possêÂ­vel construir sistemas complexos:
 
 * usando linguagem natural
-* sem escrever grande quantidade de cÃ³digo
-* integrando vÃ¡rias ferramentas automaticamente.
+* sem escrever grande quantidade de cêÂ³digo
+* integrando vêÂ¡rias ferramentas automaticamente.
 
-Isso abre espaÃ§o para muito mais pessoas criarem soluÃ§Ãµes com IA.
+Isso abre espaêÂ§o para muito mais pessoas criarem soluêÂ§êÂµes com IA.
 
 ---
 
 # 18. Como gerar valor real com esses sistemas
 
-Apesar da tecnologia ser poderosa, o maior valor nÃ£o estÃ¡ em construir sistemas impressionantes, mas em **resolver problemas reais de operaÃ§Ã£o**.
+Apesar da tecnologia ser poderosa, o maior valor nêÂ£o estêÂ¡ em construir sistemas impressionantes, mas em **resolver problemas reais de operaêÂ§êÂ£o**.
 
-Muitos negÃ³cios enfrentam problemas como:
+Muitos negêÂ³cios enfrentam problemas como:
 
 * perda de leads
 * processos manuais demorados
 * erros de dados
-* operaÃ§Ãµes lentas.
+* operaêÂ§êÂµes lentas.
 
-Identificar esses gargalos e automatizÃ¡-los Ã© o que realmente gera impacto.
+Identificar esses gargalos e automatizêÂ¡-los êÂ© o que realmente gera impacto.
 
 ---
 
-# 19. A lÃ³gica do gargalo
+# 19. A lêÂ³gica do gargalo
 
-Um bom exemplo Ã© pensar na operaÃ§Ã£o de uma empresa como um sistema de encanamento.
+Um bom exemplo êÂ© pensar na operaêÂ§êÂ£o de uma empresa como um sistema de encanamento.
 
-Se existe um ponto entupido, aumentar o fluxo de trabalho ou adicionar mais recursos nÃ£o resolve o problema.
+Se existe um ponto entupido, aumentar o fluxo de trabalho ou adicionar mais recursos nêÂ£o resolve o problema.
 
-Primeiro Ã© necessÃ¡rio **identificar o gargalo e removÃª-lo**.
+Primeiro êÂ© necessêÂ¡rio **identificar o gargalo e removêÂª-lo**.
 
-AutomaÃ§Ã£o inteligente serve justamente para isso.
+AutomaêÂ§êÂ£o inteligente serve justamente para isso.
 
 ---
 
 # 20. Posicionamento profissional
 
-Quem trabalha com esse tipo de tecnologia pode assumir dois papÃ©is diferentes:
+Quem trabalha com esse tipo de tecnologia pode assumir dois papêÂ©is diferentes:
 
-Um executor que apenas constrÃ³i automaÃ§Ãµes.
+Um executor que apenas constrêÂ³i automaêÂ§êÂµes.
 
 Ou um especialista que:
 
 * analisa processos
 * identifica problemas
-* projeta soluÃ§Ãµes inteligentes.
+* projeta soluêÂ§êÂµes inteligentes.
 
-O segundo papel Ã© muito mais valioso.
+O segundo papel êÂ© muito mais valioso.
 
 ---
 
-# 21. Modelos de precificaÃ§Ã£o
+# 21. Modelos de precificaêÂ§êÂ£o
 
-Uma abordagem comum Ã© cobrar baseado no valor gerado pela soluÃ§Ã£o, e nÃ£o apenas no tempo de trabalho.
+Uma abordagem comum êÂ© cobrar baseado no valor gerado pela soluêÂ§êÂ£o, e nêÂ£o apenas no tempo de trabalho.
 
-Se uma automaÃ§Ã£o economiza milhares de dÃ³lares por mÃªs para uma empresa, o valor da soluÃ§Ã£o deve refletir esse impacto.
+Se uma automaêÂ§êÂ£o economiza milhares de dêÂ³lares por mêÂªs para uma empresa, o valor da soluêÂ§êÂ£o deve refletir esse impacto.
 
-Isso cria uma relaÃ§Ã£o em que:
+Isso cria uma relaêÂ§êÂ£o em que:
 
-* o cliente ganha eficiÃªncia
+* o cliente ganha eficiêÂªncia
 * o profissional recebe de acordo com o valor entregue.
 
 ---
 
 # 22. Relacionamentos de longo prazo
 
-Depois que uma empresa vÃª resultados com um primeiro sistema, novas oportunidades surgem naturalmente.
+Depois que uma empresa vêÂª resultados com um primeiro sistema, novas oportunidades surgem naturalmente.
 
 Isso pode incluir:
 
-* otimizaÃ§Ã£o de processos existentes
-* criaÃ§Ã£o de novas automaÃ§Ãµes
-* expansÃ£o do sistema para outras Ã¡reas.
+* otimizaêÂ§êÂ£o de processos existentes
+* criaêÂ§êÂ£o de novas automaêÂ§êÂµes
+* expansêÂ£o do sistema para outras êÂ¡reas.
 
 Assim, projetos pequenos podem evoluir para parcerias duradouras.
 
@@ -448,102 +448,102 @@ Assim, projetos pequenos podem evoluir para parcerias duradouras.
 
 # 23. Caminho profissional
 
-Muitas pessoas que trabalham com automaÃ§Ã£o seguem uma evoluÃ§Ã£o natural:
+Muitas pessoas que trabalham com automaêÂ§êÂ£o seguem uma evoluêÂ§êÂ£o natural:
 
-freelancer â†’ consultor â†’ parceiro estratÃ©gico
+freelancer ê¢â â consultor ê¢â â parceiro estratêÂ©gico
 
-Nesse estÃ¡gio final, o profissional nÃ£o apenas implementa tecnologia, mas ajuda empresas a tornar suas operaÃ§Ãµes mais eficientes.
-
----
-
-# ConclusÃ£o
-
-Os workflows agentic representam uma nova forma de construir automaÃ§Ãµes inteligentes. Eles combinam agentes de IA, ferramentas e processos estruturados para executar tarefas complexas com mais eficiÃªncia.
-
-Mais do que uma tecnologia, eles representam uma mudanÃ§a na forma como sistemas sÃ£o projetados: menos programaÃ§Ã£o manual e mais colaboraÃ§Ã£o entre humanos e inteligÃªncia artificial.
-
-Quem aprende a usar esse tipo de sistema para resolver problemas reais de operaÃ§Ã£o pode transformar essa habilidade em soluÃ§Ãµes de alto valor para empresas e organizaÃ§Ãµes.
+Nesse estêÂ¡gio final, o profissional nêÂ£o apenas implementa tecnologia, mas ajuda empresas a tornar suas operaêÂ§êÂµes mais eficientes.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+# ConclusêÂ£o
+
+Os workflows agentic representam uma nova forma de construir automaêÂ§êÂµes inteligentes. Eles combinam agentes de IA, ferramentas e processos estruturados para executar tarefas complexas com mais eficiêÂªncia.
+
+Mais do que uma tecnologia, eles representam uma mudanêÂ§a na forma como sistemas sêÂ£o projetados: menos programaêÂ§êÂ£o manual e mais colaboraêÂ§êÂ£o entre humanos e inteligêÂªncia artificial.
+
+Quem aprende a usar esse tipo de sistema para resolver problemas reais de operaêÂ§êÂ£o pode transformar essa habilidade em soluêÂ§êÂµes de alto valor para empresas e organizaêÂ§êÂµes.
+
+---
+
+**ARCKHê** êÂ· 2026-03-08
 
 complexos usando linguagem natural, sem precisar programar tudo manualmente.
 
 ---
 
-# 6. A importÃ¢ncia dos fundamentos
+# 6. A importêÂ¢ncia dos fundamentos
 
-Apesar das novas ferramentas, entender automaÃ§Ã£o tradicional continua sendo extremamente importante.
+Apesar das novas ferramentas, entender automaêÂ§êÂ£o tradicional continua sendo extremamente importante.
 
 Quem conhece conceitos como:
 
 * APIs
 * webhooks
-* integraÃ§Ã£o de sistemas
-* lÃ³gica de automaÃ§Ã£o
+* integraêÂ§êÂ£o de sistemas
+* lêÂ³gica de automaêÂ§êÂ£o
 
-consegue orientar melhor o agente e avaliar se o sistema que estÃ¡ sendo criado realmente faz sentido.
+consegue orientar melhor o agente e avaliar se o sistema que estêÂ¡ sendo criado realmente faz sentido.
 
-Sem essa base, existe o risco de aceitar soluÃ§Ãµes que parecem funcionar, mas que possuem falhas estruturais.
+Sem essa base, existe o risco de aceitar soluêÂ§êÂµes que parecem funcionar, mas que possuem falhas estruturais.
 
 ---
 
-# 7. Como funciona um workflow agentic na prÃ¡tica
+# 7. Como funciona um workflow agentic na prêÂ¡tica
 
-Um exemplo comum de aplicaÃ§Ã£o seria um sistema para criar newsletters automaticamente.
+Um exemplo comum de aplicaêÂ§êÂ£o seria um sistema para criar newsletters automaticamente.
 
 Nesse tipo de workflow, o agente poderia:
 
-1. pesquisar informaÃ§Ãµes sobre um tema
-2. estruturar o conteÃºdo
-3. gerar imagens ou infogrÃ¡ficos
+1. pesquisar informaêÂ§êÂµes sobre um tema
+2. estruturar o conteêÂºdo
+3. gerar imagens ou infogrêÂ¡ficos
 4. montar o layout do email em HTML
-5. enviar o conteÃºdo para uma lista de emails
+5. enviar o conteêÂºdo para uma lista de emails
 
-Tudo isso a partir de um Ãºnico comando inicial.
+Tudo isso a partir de um êÂºnico comando inicial.
 
 ---
 
 # 8. Estrutura de um sistema agentic
 
-Uma forma comum de organizar esses sistemas Ã© atravÃ©s do modelo:
+Uma forma comum de organizar esses sistemas êÂ© atravêÂ©s do modelo:
 
-**WAT â€“ Workflows, Agent e Tools**
+**WAT ê¢â¬â Workflows, Agent e Tools**
 
 ### Agent
 
-O agente Ã© a inteligÃªncia que interpreta instruÃ§Ãµes e decide como executar as tarefas.
+O agente êÂ© a inteligêÂªncia que interpreta instruêÂ§êÂµes e decide como executar as tarefas.
 
 ### Workflows
 
-Os workflows sÃ£o os processos descritos em linguagem natural que explicam ao agente como realizar determinada tarefa.
+Os workflows sêÂ£o os processos descritos em linguagem natural que explicam ao agente como realizar determinada tarefa.
 
 Eles funcionam como um **roteiro ou receita**.
 
 ### Tools
 
-As tools sÃ£o as ferramentas que o agente pode utilizar, como:
+As tools sêÂ£o as ferramentas que o agente pode utilizar, como:
 
 * pesquisar dados
 * gerar imagens
 * enviar emails
 * salvar arquivos
 
-Sem a estrutura do workflow, as ferramentas isoladas nÃ£o sÃ£o suficientes.
+Sem a estrutura do workflow, as ferramentas isoladas nêÂ£o sêÂ£o suficientes.
 
 ---
 
-# 9. Planejamento antes da construÃ§Ã£o
+# 9. Planejamento antes da construêÂ§êÂ£o
 
-Antes de construir um sistema agentic, normalmente Ã© feito um planejamento do processo.
+Antes de construir um sistema agentic, normalmente êÂ© feito um planejamento do processo.
 
-Nesse estÃ¡gio sÃ£o definidos pontos como:
+Nesse estêÂ¡gio sêÂ£o definidos pontos como:
 
-* quais fontes de dados serÃ£o usadas
-* qual serÃ¡ o formato do resultado final
-* quais ferramentas serÃ£o necessÃ¡rias
-* como o sistema serÃ¡ entregue ao usuÃ¡rio
+* quais fontes de dados serêÂ£o usadas
+* qual serêÂ¡ o formato do resultado final
+* quais ferramentas serêÂ£o necessêÂ¡rias
+* como o sistema serêÂ¡ entregue ao usuêÂ¡rio
 
 Esse planejamento ajuda o agente a gerar uma arquitetura mais adequada.
 
@@ -551,31 +551,31 @@ Esse planejamento ajuda o agente a gerar uma arquitetura mais adequada.
 
 # 10. Uso de contexto e identidade visual
 
-Os sistemas tambÃ©m podem utilizar **contexto adicional**, como:
+Os sistemas tambêÂ©m podem utilizar **contexto adicional**, como:
 
 * logotipos
 * cores da marca
 * guias de estilo
 
-Isso permite que os conteÃºdos gerados pela IA mantenham consistÃªncia visual e identidade de marca.
+Isso permite que os conteêÂºdos gerados pela IA mantenham consistêÂªncia visual e identidade de marca.
 
 ---
 
 # 11. Componentes criados em um workflow
 
-Depois que o sistema Ã© planejado, normalmente sÃ£o criados alguns componentes principais:
+Depois que o sistema êÂ© planejado, normalmente sêÂ£o criados alguns componentes principais:
 
-### Arquivos de configuraÃ§Ã£o
+### Arquivos de configuraêÂ§êÂ£o
 
-Definem padrÃµes de estilo, estrutura ou dados do sistema.
+Definem padrêÂµes de estilo, estrutura ou dados do sistema.
 
 ### Ferramentas
 
-FunÃ§Ãµes especÃ­ficas que executam tarefas, como:
+FunêÂ§êÂµes especêÂ­ficas que executam tarefas, como:
 
 * pesquisa
-* geraÃ§Ã£o de imagens
-* montagem de conteÃºdo
+* geraêÂ§êÂ£o de imagens
+* montagem de conteêÂºdo
 * envio de mensagens
 * armazenamento de dados
 
@@ -585,51 +585,51 @@ Um arquivo que descreve passo a passo como o processo deve acontecer.
 
 ---
 
-# 12. SeguranÃ§a e uso de credenciais
+# 12. SeguranêÂ§a e uso de credenciais
 
-Sistemas agentic frequentemente utilizam APIs externas. Por isso, as chaves de acesso sÃ£o armazenadas em arquivos seguros de ambiente, em vez de ficarem expostas diretamente no cÃ³digo.
+Sistemas agentic frequentemente utilizam APIs externas. Por isso, as chaves de acesso sêÂ£o armazenadas em arquivos seguros de ambiente, em vez de ficarem expostas diretamente no cêÂ³digo.
 
 Isso protege:
 
 * credenciais
-* integraÃ§Ãµes externas
-* dados sensÃ­veis.
+* integraêÂ§êÂµes externas
+* dados sensêÂ­veis.
 
 ---
 
-# 13. Testes e iteraÃ§Ã£o
+# 13. Testes e iteraêÂ§êÂ£o
 
-Depois de construÃ­do, o sistema passa por testes.
+Depois de construêÂ­do, o sistema passa por testes.
 
 Durante essa fase podem surgir problemas como:
 
-* erros de formataÃ§Ã£o
-* problemas de integraÃ§Ã£o
+* erros de formataêÂ§êÂ£o
+* problemas de integraêÂ§êÂ£o
 * endpoints incorretos
-* falhas de acesso a serviÃ§os externos
+* falhas de acesso a serviêÂ§os externos
 
-O agente pode ajudar a investigar esses erros e sugerir correÃ§Ãµes, acelerando o processo de ajuste.
+O agente pode ajudar a investigar esses erros e sugerir correêÂ§êÂµes, acelerando o processo de ajuste.
 
 ---
 
-# 14. Melhoria contÃ­nua
+# 14. Melhoria contêÂ­nua
 
-Uma caracterÃ­stica importante desses sistemas Ã© que eles melhoram com o uso.
+Uma caracterêÂ­stica importante desses sistemas êÂ© que eles melhoram com o uso.
 
-Com mais execuÃ§Ãµes e ajustes, Ã© possÃ­vel:
+Com mais execuêÂ§êÂµes e ajustes, êÂ© possêÂ­vel:
 
 * melhorar os workflows
 * aprimorar as ferramentas
 * adicionar mais contexto
-* tornar o sistema mais confiÃ¡vel.
+* tornar o sistema mais confiêÂ¡vel.
 
 ---
 
-# 15. Deploy e automaÃ§Ã£o completa
+# 15. Deploy e automaêÂ§êÂ£o completa
 
-Depois que o sistema estÃ¡ estÃ¡vel, ele pode ser colocado em produÃ§Ã£o.
+Depois que o sistema estêÂ¡ estêÂ¡vel, ele pode ser colocado em produêÂ§êÂ£o.
 
-Nesse estÃ¡gio ele pode ser executado automaticamente, por exemplo:
+Nesse estêÂ¡gio ele pode ser executado automaticamente, por exemplo:
 
 * todos os dias
 * semanalmente
@@ -639,7 +639,7 @@ Nesse estÃ¡gio ele pode ser executado automaticamente, por exemplo:
 
 # 16. Uso de skills
 
-Outro conceito importante Ã© o de **skills**, que sÃ£o conjuntos de instruÃ§Ãµes especializadas reutilizÃ¡veis.
+Outro conceito importante êÂ© o de **skills**, que sêÂ£o conjuntos de instruêÂ§êÂµes especializadas reutilizêÂ¡veis.
 
 Uma skill pode ensinar o agente a:
 
@@ -648,44 +648,44 @@ Uma skill pode ensinar o agente a:
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
-## Workflows Agentic e a nova forma de construir automaÃ§Ãµes com IA
+## Workflows Agentic e a nova forma de construir automaêÂ§êÂµes com IA
 
-Os **workflows agentic** representam uma nova forma de usar inteligÃªncia artificial para automatizar tarefas complexas. Em vez de criar automaÃ§Ãµes rÃ­gidas e totalmente programadas passo a passo, os sistemas agentic utilizam um **agente de IA que entende objetivos e executa processos completos**, usando ferramentas e lÃ³gica para chegar ao resultado final.
+Os **workflows agentic** representam uma nova forma de usar inteligêÂªncia artificial para automatizar tarefas complexas. Em vez de criar automaêÂ§êÂµes rêÂ­gidas e totalmente programadas passo a passo, os sistemas agentic utilizam um **agente de IA que entende objetivos e executa processos completos**, usando ferramentas e lêÂ³gica para chegar ao resultado final.
 
-Essa abordagem estÃ¡ ganhando destaque porque permite construir sistemas mais flexÃ­veis, rÃ¡pidos de desenvolver e capazes de lidar melhor com situaÃ§Ãµes inesperadas.
-
----
-
-# 1. Por que workflows agentic estÃ£o se tornando importantes
-
-O uso de agentes de IA estÃ¡ crescendo rapidamente e muitas empresas jÃ¡ estÃ£o testando ou adotando esse tipo de sistema. Isso acontece porque os negÃ³cios comeÃ§aram a perceber os limites das automaÃ§Ãµes tradicionais.
-
-Nos prÃ³ximos anos, a tendÃªncia Ã© que cada vez mais processos empresariais sejam executados por sistemas de IA que:
-
-* analisam informaÃ§Ãµes
-* tomam decisÃµes
-* executam tarefas em vÃ¡rias etapas
-
-Por isso, saber **criar e estruturar workflows agentic** estÃ¡ se tornando uma habilidade muito valiosa.
+Essa abordagem estêÂ¡ ganhando destaque porque permite construir sistemas mais flexêÂ­veis, rêÂ¡pidos de desenvolver e capazes de lidar melhor com situaêÂ§êÂµes inesperadas.
 
 ---
 
-# 2. DiferenÃ§a entre automaÃ§Ã£o tradicional e workflows agentic
+# 1. Por que workflows agentic estêÂ£o se tornando importantes
 
-### AutomaÃ§Ã£o tradicional
+O uso de agentes de IA estêÂ¡ crescendo rapidamente e muitas empresas jêÂ¡ estêÂ£o testando ou adotando esse tipo de sistema. Isso acontece porque os negêÂ³cios comeêÂ§aram a perceber os limites das automaêÂ§êÂµes tradicionais.
 
-AutomaÃ§Ã£o tradicional funciona como um fluxo fixo. Cada etapa precisa ser definida manualmente.
+Nos prêÂ³ximos anos, a tendêÂªncia êÂ© que cada vez mais processos empresariais sejam executados por sistemas de IA que:
 
-CaracterÃ­sticas principais:
+* analisam informaêÂ§êÂµes
+* tomam decisêÂµes
+* executam tarefas em vêÂ¡rias etapas
 
-* todos os passos sÃ£o programados manualmente
-* o fluxo segue regras rÃ­gidas
-* qualquer erro ou exceÃ§Ã£o pode quebrar o sistema
-* manutenÃ§Ã£o costuma ser frequente
+Por isso, saber **criar e estruturar workflows agentic** estêÂ¡ se tornando uma habilidade muito valiosa.
 
-Se algo inesperado acontece, alguÃ©m precisa entrar e corrigir manualmente o problema.
+---
+
+# 2. DiferenêÂ§a entre automaêÂ§êÂ£o tradicional e workflows agentic
+
+### AutomaêÂ§êÂ£o tradicional
+
+AutomaêÂ§êÂ£o tradicional funciona como um fluxo fixo. Cada etapa precisa ser definida manualmente.
+
+CaracterêÂ­sticas principais:
+
+* todos os passos sêÂ£o programados manualmente
+* o fluxo segue regras rêÂ­gidas
+* qualquer erro ou exceêÂ§êÂ£o pode quebrar o sistema
+* manutenêÂ§êÂ£o costuma ser frequente
+
+Se algo inesperado acontece, alguêÂ©m precisa entrar e corrigir manualmente o problema.
 
 ---
 
@@ -695,105 +695,105 @@ Nos workflows agentic, um agente de IA ajuda a construir e executar o processo.
 
 Nesse modelo:
 
-* o agente ajuda a definir a lÃ³gica do sistema
+* o agente ajuda a definir a lêÂ³gica do sistema
 * ele pode adaptar o processo durante testes
-* o desenvolvimento Ã© mais rÃ¡pido
-* problemas e exceÃ§Ãµes sÃ£o detectados mais cedo
+* o desenvolvimento êÂ© mais rêÂ¡pido
+* problemas e exceêÂ§êÂµes sêÂ£o detectados mais cedo
 
-Isso reduz muito o tempo necessÃ¡rio para construir sistemas complexos.
+Isso reduz muito o tempo necessêÂ¡rio para construir sistemas complexos.
 
 ---
 
-# 3. O limite do â€œself-healingâ€
+# 3. O limite do ê¢â¬Åself-healingê¢â¬Â
 
-Um ponto importante Ã© entender que a capacidade do agente de **corrigir problemas sozinho** funciona principalmente durante o desenvolvimento.
+Um ponto importante êÂ© entender que a capacidade do agente de **corrigir problemas sozinho** funciona principalmente durante o desenvolvimento.
 
-Quando o sistema estÃ¡ sendo construÃ­do e testado, o agente consegue:
+Quando o sistema estêÂ¡ sendo construêÂ­do e testado, o agente consegue:
 
 * identificar erros
-* ajustar a lÃ³gica
+* ajustar a lêÂ³gica
 * modificar ferramentas
 * tentar novas abordagens
 
-Depois que o sistema Ã© colocado em produÃ§Ã£o, normalmente o que Ã© executado sÃ£o:
+Depois que o sistema êÂ© colocado em produêÂ§êÂ£o, normalmente o que êÂ© executado sêÂ£o:
 
 * os **workflows**
 * as **tools (ferramentas)**
 
-Ou seja, o agente nÃ£o estÃ¡ pensando continuamente da mesma forma que durante o desenvolvimento.
+Ou seja, o agente nêÂ£o estêÂ¡ pensando continuamente da mesma forma que durante o desenvolvimento.
 
-Nesse estÃ¡gio, o sistema passa a se comportar mais como uma automaÃ§Ã£o tradicional â€” o que pode ser positivo, porque sistemas previsÃ­veis sÃ£o mais estÃ¡veis para operaÃ§Ã£o.
+Nesse estêÂ¡gio, o sistema passa a se comportar mais como uma automaêÂ§êÂ£o tradicional ê¢â¬â o que pode ser positivo, porque sistemas previsêÂ­veis sêÂ£o mais estêÂ¡veis para operaêÂ§êÂ£o.
 
 ---
 
-# 4. Onde estÃ¡ a principal vantagem dos sistemas agentic
+# 4. Onde estêÂ¡ a principal vantagem dos sistemas agentic
 
-A maior vantagem nÃ£o estÃ¡ apenas na execuÃ§Ã£o do sistema, mas **na forma como ele Ã© construÃ­do**.
+A maior vantagem nêÂ£o estêÂ¡ apenas na execuêÂ§êÂ£o do sistema, mas **na forma como ele êÂ© construêÂ­do**.
 
-Podemos imaginar duas situaÃ§Ãµes:
+Podemos imaginar duas situaêÂ§êÂµes:
 
-AutomaÃ§Ã£o tradicional Ã© como **construir uma ferrovia manualmente**, colocando cada trilho, cada conexÃ£o e cada detalhe.
+AutomaêÂ§êÂ£o tradicional êÂ© como **construir uma ferrovia manualmente**, colocando cada trilho, cada conexêÂ£o e cada detalhe.
 
 Workflows agentic funcionam mais como **pedir para uma equipe construir a ferrovia**, explicando apenas o destino e as regras principais.
 
 O agente ajuda a:
 
 * estruturar o sistema
-* lidar com situaÃ§Ãµes que o desenvolvedor nÃ£o pensou
-* acelerar o processo de construÃ§Ã£o
+* lidar com situaêÂ§êÂµes que o desenvolvedor nêÂ£o pensou
+* acelerar o processo de construêÂ§êÂ£o
 * reduzir erros no design inicial
 
-Depois disso, o sistema pode ser testado vÃ¡rias vezes antes de ser colocado em produÃ§Ã£o.
+Depois disso, o sistema pode ser testado vêÂ¡rias vezes antes de ser colocado em produêÂ§êÂ£o.
 
 ---
 
-# 5. Por que isso estÃ¡ se tornando possÃ­vel agora
+# 5. Por que isso estêÂ¡ se tornando possêÂ­vel agora
 
-Essa mudanÃ§a estÃ¡ acontecendo porque a tecnologia finalmente chegou a um nÃ­vel em que esses sistemas sÃ£o viÃ¡veis.
+Essa mudanêÂ§a estêÂ¡ acontecendo porque a tecnologia finalmente chegou a um nêÂ­vel em que esses sistemas sêÂ£o viêÂ¡veis.
 
 Alguns fatores importantes:
 
-**Modelos de linguagem mais confiÃ¡veis**
-Os LLMs conseguem raciocinar melhor e executar tarefas em vÃ¡rias etapas.
+**Modelos de linguagem mais confiêÂ¡veis**
+Os LLMs conseguem raciocinar melhor e executar tarefas em vêÂ¡rias etapas.
 
-**Novos padrÃµes de arquitetura**
+**Novos padrêÂµes de arquitetura**
 Estruturas como:
 
 * skills
 * MCP
 * frameworks de agentes
 
-facilitam a organizaÃ§Ã£o desses sistemas.
+facilitam a organizaêÂ§êÂ£o desses sistemas.
 
 **Infraestrutura moderna**
-Ferramentas de deploy e execuÃ§Ã£o simplificaram muito o processo.
+Ferramentas de deploy e execuêÂ§êÂ£o simplificaram muito o processo.
 
-**Ferramentas mais acessÃ­veis**
+**Ferramentas mais acessêÂ­veis**
 Ambientes como Claude Code permitem construir sistemas
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
 https://youtu.be/JU3eOme5Ph0
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
-## O que Ã© **Agentic AI (agentic workflows)**
+## O que êÂ© **Agentic AI (agentic workflows)**
 
-Agentic AI Ã© um tipo de sistema de IA que **nÃ£o apenas responde perguntas**, mas **executa tarefas completas de forma autÃ´noma**, seguindo objetivos e tomando decisÃµes durante o processo.
+Agentic AI êÂ© um tipo de sistema de IA que **nêÂ£o apenas responde perguntas**, mas **executa tarefas completas de forma autêÂ´noma**, seguindo objetivos e tomando decisêÂµes durante o processo.
 
-Em vez de sÃ³ gerar texto, o agente pode:
+Em vez de sêÂ³ gerar texto, o agente pode:
 
-* pesquisar informaÃ§Ãµes
+* pesquisar informaêÂ§êÂµes
 * usar ferramentas (APIs, banco de dados, email, etc.)
-* executar vÃ¡rias etapas de um processo
-* corrigir erros durante a execuÃ§Ã£o
+* executar vêÂ¡rias etapas de um processo
+* corrigir erros durante a execuêÂ§êÂ£o
 * produzir um resultado final
 
-Ou seja, ele funciona mais como um **assistente que realiza um trabalho inteiro**, nÃ£o apenas como um chatbot.
+Ou seja, ele funciona mais como um **assistente que realiza um trabalho inteiro**, nêÂ£o apenas como um chatbot.
 
 ---
 
@@ -804,19 +804,19 @@ Ou seja, ele funciona mais como um **assistente que realiza um trabalho inteiro*
 **O que faz:**
 
 * responde perguntas
-* gera texto ou cÃ³digo
-* depende totalmente do usuÃ¡rio para cada passo
+* gera texto ou cêÂ³digo
+* depende totalmente do usuêÂ¡rio para cada passo
 
 **Exemplo:**
-VocÃª pergunta:
+VocêÂª pergunta:
 
 > escreva uma newsletter sobre IA
 
-Ele sÃ³ gera o texto.
+Ele sêÂ³ gera o texto.
 
 ---
 
-### 2. AutomaÃ§Ã£o tradicional
+### 2. AutomaêÂ§êÂ£o tradicional
 
 **O que faz:**
 
@@ -844,7 +844,7 @@ Se algo mudar no meio do caminho, o fluxo falha.
 * ajusta o plano se algo der errado
 
 **Exemplo:**
-VocÃª diz:
+VocêÂª diz:
 
 > crie uma newsletter sobre Agentic AI
 
@@ -852,22 +852,22 @@ O agente pode:
 
 1. pesquisar na internet
 2. analisar fontes
-3. escrever o conteÃºdo
+3. escrever o conteêÂºdo
 4. gerar imagens
 5. montar o HTML
 6. enviar o email
-7. salvar relatÃ³rio
+7. salvar relatêÂ³rio
 
-Tudo como **um Ãºnico sistema inteligente**.
+Tudo como **um êÂºnico sistema inteligente**.
 
 ---
 
-## DiferenÃ§a resumida
+## DiferenêÂ§a resumida
 
-| Tipo       | CaracterÃ­stica                     |
+| Tipo       | CaracterêÂ­stica                     |
 | ---------- | ---------------------------------- |
 | Chatbot    | responde perguntas                 |
-| AutomaÃ§Ã£o  | executa passos fixos               |
+| AutomaêÂ§êÂ£o  | executa passos fixos               |
 | Agentic AI | decide e executa tarefas completas |
 
 ---
@@ -875,22 +875,22 @@ Tudo como **um Ãºnico sistema inteligente**.
 ## Forma simples de entender
 
 * **Chatbot** = um **consultor** que responde perguntas
-* **AutomaÃ§Ã£o** = uma **mÃ¡quina programada**
+* **AutomaêÂ§êÂ£o** = uma **mêÂ¡quina programada**
 * **Agentic AI** = um **assistente que faz o trabalho**
 
 ---
 
-âœ… **Em uma frase:**
-Agentic AI Ã© um sistema de IA que **planeja, decide e executa tarefas usando ferramentas para atingir um objetivo**, enquanto modelos tradicionais apenas respondem ou seguem fluxos fixos.
+ê¢Åâ¦ **Em uma frase:**
+Agentic AI êÂ© um sistema de IA que **planeja, decide e executa tarefas usando ferramentas para atingir um objetivo**, enquanto modelos tradicionais apenas respondem ou seguem fluxos fixos.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
 https://youtu.be/dbyfAkVRsB0
 
 ---
 
-**ARCKHÉ** Â· 2026-03-08
+**ARCKHê** êÂ· 2026-03-08
 
 https://chatgpt.com/c/69adce08-5cfc-832f-8ef0-939da95979cc

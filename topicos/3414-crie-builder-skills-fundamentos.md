@@ -1,44 +1,44 @@
 # Crie Builder Skills Fundamentos
 
-> TÃ³pico 3414 Â· 8 mensagens Ãºteis de 19 totais
+> TêÂ³pico 3414 êÂ· 8 mensagens êÂºteis de 19 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-* ðŸ“˜ ReferÃªncia tÃ©cnica completa â†’ 
-* ðŸ›  Skill prÃ¡tica â€œskill-builderâ€ â†’ 
+* ê°Å¸âË ReferêÂªncia têÂ©cnica completa ê¢â â 
+* ê°Å¸âºÂ  Skill prêÂ¡tica ê¢â¬Åskill-builderê¢â¬Â ê¢â â 
 
 ---
 
-# ðŸ“˜ 1. reference.md â€” ReferÃªncia TÃ©cnica Completa
+# ê°Å¸âË 1. reference.md ê¢â¬â ReferêÂªncia TêÂ©cnica Completa
 
-Esse Ã© o **manual oficial tÃ©cnico de Skills do Claude Code**.
+Esse êÂ© o **manual oficial têÂ©cnico de Skills do Claude Code**.
 
 Ele explica em detalhe:
 
-### ðŸ”¹ O que Ã© uma Skill
+### ê°Å¸âÂ¹ O que êÂ© uma Skill
 
-Uma Skill Ã© um conjunto reutilizÃ¡vel de instruÃ§Ãµes que ensina o Claude a executar uma tarefa especÃ­fica.
+Uma Skill êÂ© um conjunto reutilizêÂ¡vel de instruêÂ§êÂµes que ensina o Claude a executar uma tarefa especêÂ­fica.
 
 ---
 
-### ðŸ”¹ DiferenÃ§a entre CLAUDE.md e Skill
+### ê°Å¸âÂ¹ DiferenêÂ§a entre CLAUDE.md e Skill
 
 | CLAUDE.md                 | Skill                        |
 | ------------------------- | ---------------------------- |
-| Sempre carregado          | SÃ³ carrega quando invocado   |
-| Regras globais do projeto | Fluxos de tarefa especÃ­ficos |
-| Ex: â€œUse TypeScriptâ€      | Ex: â€œGerar resumo de PRâ€     |
+| Sempre carregado          | SêÂ³ carrega quando invocado   |
+| Regras globais do projeto | Fluxos de tarefa especêÂ­ficos |
+| Ex: ê¢â¬ÅUse TypeScriptê¢â¬Â      | Ex: ê¢â¬ÅGerar resumo de PRê¢â¬Â     |
 
-Regra prÃ¡tica:
+Regra prêÂ¡tica:
 
 * Se o Claude deve **sempre saber**, vai no `CLAUDE.md`
-* Se Ã© algo para uma tarefa especÃ­fica, vira **Skill**
+* Se êÂ© algo para uma tarefa especêÂ­fica, vira **Skill**
 
 ---
 
-### ðŸ”¹ Todos os campos de Frontmatter
+### ê°Å¸âÂ¹ Todos os campos de Frontmatter
 
 Ele explica cada campo como:
 
@@ -52,7 +52,7 @@ Ele explica cada campo como:
 * `model`
 * `hooks`
 
-TambÃ©m mostra:
+TambêÂ©m mostra:
 
 * Como controlar quem pode invocar a skill
 * Como passar argumentos (`$ARGUMENTS`, `$0`, `$1`)
@@ -60,41 +60,41 @@ TambÃ©m mostra:
 * Como limitar ferramentas
 * Como injetar comandos com `!`
 * Como criar scripts auxiliares
-* Como usar â€œultrathinkâ€
+* Como usar ê¢â¬Åultrathinkê¢â¬Â
 * Como fazer troubleshooting
 
-ðŸ‘‰ Em resumo:
-Esse arquivo Ã© o **manual tÃ©cnico completo de como skills funcionam por dentro**.
+ê°Å¸ââ° Em resumo:
+Esse arquivo êÂ© o **manual têÂ©cnico completo de como skills funcionam por dentro**.
 
 ---
 
-# ðŸ›  2. SKILL.md â€” Skill â€œskill-builderâ€
+# ê°Å¸âºÂ  2. SKILL.md ê¢â¬â Skill ê¢â¬Åskill-builderê¢â¬Â
 
-Esse Ã© uma **Skill pronta**, nÃ£o apenas documentaÃ§Ã£o.
+Esse êÂ© uma **Skill pronta**, nêÂ£o apenas documentaêÂ§êÂ£o.
 
 Ela serve para:
 
 > Criar novas skills
 > Melhorar skills existentes
 > Auditar skills
-> Aplicar boas prÃ¡ticas oficiais
+> Aplicar boas prêÂ¡ticas oficiais
 
 ---
 
-## O que ela faz na prÃ¡tica?
+## O que ela faz na prêÂ¡tica?
 
 Ela funciona como um **consultor especializado em criar skills**.
 
-Quando vocÃª ativa essa skill:
+Quando vocêÂª ativa essa skill:
 
 Ela conduz um processo estruturado chamado **Discovery Interview**, dividido em 6 rodadas:
 
-1. ðŸŽ¯ Objetivo e Nome
-2. ðŸš€ Trigger (como serÃ¡ ativada)
-3. ðŸ“‹ Processo passo a passo
-4. ðŸ“¥ Inputs e Outputs
-5. ðŸ›¡ Guardrails e riscos
-6. âœ… ConfirmaÃ§Ã£o final
+1. ê°Å¸Å½Â¯ Objetivo e Nome
+2. ê°Å¸Å¡â¬ Trigger (como serêÂ¡ ativada)
+3. ê°Å¸ââ¹ Processo passo a passo
+4. ê°Å¸âÂ¥ Inputs e Outputs
+5. ê°Å¸âºÂ¡ Guardrails e riscos
+6. ê¢Åâ¦ ConfirmaêÂ§êÂ£o final
 
 Depois disso:
 
@@ -103,177 +103,177 @@ Depois disso:
 * Escreve a estrutura ideal
 * Sugere supporting files
 * Ensina como testar
-* Faz auditoria completa se necessÃ¡rio
+* Faz auditoria completa se necessêÂ¡rio
 
 ---
 
-## Resumindo a diferenÃ§a
+## Resumindo a diferenêÂ§a
 
 | reference.md                  | skill-builder            |
 | ----------------------------- | ------------------------ |
-| Manual tÃ©cnico                | Ferramenta prÃ¡tica       |
+| Manual têÂ©cnico                | Ferramenta prêÂ¡tica       |
 | Explica como skills funcionam | Te ajuda a construir uma |
-| Documento teÃ³rico             | Skill executÃ¡vel         |
-| ReferÃªncia de arquitetura     | Assistente de construÃ§Ã£o |
+| Documento teêÂ³rico             | Skill executêÂ¡vel         |
+| ReferêÂªncia de arquitetura     | Assistente de construêÂ§êÂ£o |
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-# ðŸ§  Insight de Arquitetura
+# ê°Å¸Â§Â  Insight de Arquitetura
 
-A melhor estratÃ©gia nÃ£o Ã© escolher um.
+A melhor estratêÂ©gia nêÂ£o êÂ© escolher um.
 
-Ã‰ combinar.
+êâ° combinar.
 
 Fluxo ideal:
 
 1. Use o Prompt 2 para Discovery e arquitetura.
-2. ApÃ³s confirmaÃ§Ã£o, use o Prompt 1 para gerar o output padronizado final.
+2. ApêÂ³s confirmaêÂ§êÂ£o, use o Prompt 1 para gerar o output padronizado final.
 3. Use o checklist do Prompt 2 para auditoria.
 
 Isso cria:
 
-Discovery â†’ Build estruturado â†’ Auditoria â†’ Deploy
+Discovery ê¢â â Build estruturado ê¢â â Auditoria ê¢â â Deploy
 
 Pipeline de engenharia real.
 
 ---
 
-# ðŸ† ConclusÃ£o
+# ê°Å¸Ââ  ConclusêÂ£o
 
-* ðŸ“„ Prompt 1 = Template industrial eficiente
-* ðŸ“„ Prompt 2 = Framework estratÃ©gico de engenharia
+* ê°Å¸ââ Prompt 1 = Template industrial eficiente
+* ê°Å¸ââ Prompt 2 = Framework estratêÂ©gico de engenharia
 
 Se eu tivesse que classificar:
 
-Prompt 1 â†’ NÃ­vel pleno
-Prompt 2 â†’ NÃ­vel sÃªnior/arquiteto
+Prompt 1 ê¢â â NêÂ­vel pleno
+Prompt 2 ê¢â â NêÂ­vel sêÂªnior/arquiteto
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
-Como um analista de cÃ³digo com foco em LLMs e arquitetura de prompts, vou comparar tecnicamente os dois prompts:
+Como um analista de cêÂ³digo com foco em LLMs e arquitetura de prompts, vou comparar tecnicamente os dois prompts:
 
-* ðŸ“„ **Prompt 1: â€œConstruir um Skill de Qualidadeâ€** 
-* ðŸ“„ **Prompt 2: â€œskill-builderâ€** 
+* ê°Å¸ââ **Prompt 1: ê¢â¬ÅConstruir um Skill de Qualidadeê¢â¬Â** 
+* ê°Å¸ââ **Prompt 2: ê¢â¬Åskill-builderê¢â¬Â** 
 
 ---
 
-# ðŸ”Ž VisÃ£o Geral
+# ê°Å¸âÅ½ VisêÂ£o Geral
 
 
 
-# ðŸ§  AnÃ¡lise Arquitetural
+# ê°Å¸Â§Â  AnêÂ¡lise Arquitetural
 
-## 1ï¸âƒ£ Filosofia de Design
+## 1ê¯Â¸Âê¢ÆÂ£ Filosofia de Design
 
-### ðŸ“„ Prompt 1 â€“ Engenharia Declarativa
+### ê°Å¸ââ Prompt 1 ê¢â¬â Engenharia Declarativa
 
 Ele assume que:
 
-* O usuÃ¡rio jÃ¡ sabe o que quer.
-* A LLM deve gerar o skill completo em uma Ãºnica resposta.
-* A qualidade vem de **restriÃ§Ãµes estruturais + boas prÃ¡ticas explÃ­citas**.
+* O usuêÂ¡rio jêÂ¡ sabe o que quer.
+* A LLM deve gerar o skill completo em uma êÂºnica resposta.
+* A qualidade vem de **restriêÂ§êÂµes estruturais + boas prêÂ¡ticas explêÂ­citas**.
 
-CaracterÃ­sticas:
+CaracterêÂ­sticas:
 
 * Arquitetura de Progressive Disclosure bem definida
 * Limite de tokens claro
-* SeparaÃ§Ã£o entre metadata, instruÃ§Ãµes e recursos
+* SeparaêÂ§êÂ£o entre metadata, instruêÂ§êÂµes e recursos
 * Foco em output padronizado
 
-Ã‰ um **template industrial**.
+êâ° um **template industrial**.
 
 ---
 
-### ðŸ“„ Prompt 2 â€“ Engenharia Conversacional Iterativa
+### ê°Å¸ââ Prompt 2 ê¢â¬â Engenharia Conversacional Iterativa
 
 Ele assume que:
 
-* O usuÃ¡rio pode nÃ£o ter clareza total.
-* Descoberta vem antes da implementaÃ§Ã£o.
+* O usuêÂ¡rio pode nêÂ£o ter clareza total.
+* Descoberta vem antes da implementaêÂ§êÂ£o.
 * Erros de escopo custam caro.
-* Qualidade vem de validaÃ§Ã£o progressiva.
+* Qualidade vem de validaêÂ§êÂ£o progressiva.
 
-CaracterÃ­sticas:
+CaracterêÂ­sticas:
 
 * Discovery Interview em 6 rounds
-* Justificativa do porquÃª de cada etapa
-* Fase de confirmaÃ§Ã£o antes de construir
+* Justificativa do porquêÂª de cada etapa
+* Fase de confirmaêÂ§êÂ£o antes de construir
 * Modo auditoria completo
-* IntegraÃ§Ã£o com CLAUDE.md
-* OtimizaÃ§Ã£o pÃ³s-build
+* IntegraêÂ§êÂ£o com CLAUDE.md
+* OtimizaêÂ§êÂ£o pêÂ³s-build
 
-Ã‰ um **framework de engenharia de produto para skills**.
+êâ° um **framework de engenharia de produto para skills**.
 
 ---
 
-# ðŸ— Estrutura TÃ©cnica
+# ê°Å¸Ââ Estrutura TêÂ©cnica
 
-## Prompt 1 â€“ Estrutura rÃ­gida de saÃ­da
+## Prompt 1 ê¢â¬â Estrutura rêÂ­gida de saêÂ­da
 
-Ele forÃ§a:
+Ele forêÂ§a:
 
-* Estrutura de diretÃ³rios
+* Estrutura de diretêÂ³rios
 * Frontmatter YAML validado
 * Regras de naming
-* SeguranÃ§a explÃ­cita
-* Scripts determinÃ­sticos
-* Local de instalaÃ§Ã£o
+* SeguranêÂ§a explêÂ­cita
+* Scripts determinêÂ­sticos
+* Local de instalaêÂ§êÂ£o
 * Testes
 
-Ã‰ extremamente bom para:
+êâ° extremamente bom para:
 
-* GeraÃ§Ã£o automatizada
-* PadronizaÃ§Ã£o
-* ProduÃ§Ã£o em lote
-* CriaÃ§Ã£o rÃ¡pida
+* GeraêÂ§êÂ£o automatizada
+* PadronizaêÂ§êÂ£o
+* ProduêÂ§êÂ£o em lote
+* CriaêÂ§êÂ£o rêÂ¡pida
 
 Mas:
 
-* NÃ£o evita escopo mal definido
-* NÃ£o valida entendimento antes de gerar
-* Depende da qualidade da descriÃ§Ã£o inicial
+* NêÂ£o evita escopo mal definido
+* NêÂ£o valida entendimento antes de gerar
+* Depende da qualidade da descriêÂ§êÂ£o inicial
 
 ---
 
-## Prompt 2 â€“ Estrutura processual
+## Prompt 2 ê¢â¬â Estrutura processual
 
 Ele adiciona:
 
 * Entrevista guiada
 * Controle de escopo
-* ValidaÃ§Ã£o de triggers
+* ValidaêÂ§êÂ£o de triggers
 * Design de argumentos
-* AnÃ¡lise de dependÃªncias
-* AnÃ¡lise de edge cases
+* AnêÂ¡lise de dependêÂªncias
+* AnêÂ¡lise de edge cases
 * Auditoria formal
-* OtimizaÃ§Ã£o avanÃ§ada
+* OtimizaêÂ§êÂ£o avanêÂ§ada
 
-Ã‰ melhor para:
+êâ° melhor para:
 
 * Skills complexos
 * Skills com custo (APIs, side effects)
 * Ambientes de equipe
-* GovernanÃ§a tÃ©cnica
-* ManutenÃ§Ã£o de longo prazo
+* GovernanêÂ§a têÂ©cnica
+* ManutenêÂ§êÂ£o de longo prazo
 
 ---
 
-# ðŸ”¬ Profundidade de Engenharia
+# ê°Å¸âÂ¬ Profundidade de Engenharia
 
 ## Prompt 1 cobre:
 
-âœ” Progressive Disclosure
-âœ” SeguranÃ§a
-âœ” Estrutura formal
-âœ” Output padrÃ£o
-âœ” Exemplos
-âœ” InstalaÃ§Ã£o e teste
+ê¢Åâ Progressive Disclosure
+ê¢Åâ SeguranêÂ§a
+ê¢Åâ Estrutura formal
+ê¢Åâ Output padrêÂ£o
+ê¢Åâ Exemplos
+ê¢Åâ InstalaêÂ§êÂ£o e teste
 
-Mas nÃ£o cobre profundamente:
+Mas nêÂ£o cobre profundamente:
 
 * Invocation control matrix
 * Model selection
@@ -286,35 +286,35 @@ Mas nÃ£o cobre profundamente:
 
 ## Prompt 2 cobre:
 
-âœ” Tudo do Prompt 1 (implicitamente)
-âœ” Invocation control
-âœ” disable-model-invocation
-âœ” allowed-tools
-âœ” context: fork
-âœ” agent delegation
-âœ” dynamic injection
-âœ” Auditoria formal
-âœ” Testes de edge cases
-âœ” GestÃ£o de orÃ§amento de contexto
+ê¢Åâ Tudo do Prompt 1 (implicitamente)
+ê¢Åâ Invocation control
+ê¢Åâ disable-model-invocation
+ê¢Åâ allowed-tools
+ê¢Åâ context: fork
+ê¢Åâ agent delegation
+ê¢Åâ dynamic injection
+ê¢Åâ Auditoria formal
+ê¢Åâ Testes de edge cases
+ê¢Åâ GestêÂ£o de orêÂ§amento de contexto
 
-Ã‰ mais prÃ³ximo de um **manual de arquitetura oficial**.
+êâ° mais prêÂ³ximo de um **manual de arquitetura oficial**.
 
 ---
 
-# ðŸ“Š ComparaÃ§Ã£o EstratÃ©gica
+# ê°Å¸âÅ  ComparaêÂ§êÂ£o EstratêÂ©gica
 
 ## Quando usar o Prompt 1
 
 Use quando:
 
-* JÃ¡ sabe exatamente o que quer
-* Quer gerar rÃ¡pido
-* EstÃ¡ criando um skill simples
-* EstÃ¡ testando ideias
-* Quer padronizaÃ§Ã£o automÃ¡tica
-* EstÃ¡ treinando iniciantes
+* JêÂ¡ sabe exatamente o que quer
+* Quer gerar rêÂ¡pido
+* EstêÂ¡ criando um skill simples
+* EstêÂ¡ testando ideias
+* Quer padronizaêÂ§êÂ£o automêÂ¡tica
+* EstêÂ¡ treinando iniciantes
 
-Ele Ã© excelente como:
+Ele êÂ© excelente como:
 
 > "Gerador de boilerplate profissional"
 
@@ -324,37 +324,37 @@ Ele Ã© excelente como:
 
 Use quando:
 
-* O skill Ã© complexo
+* O skill êÂ© complexo
 * Vai chamar APIs
 * Vai gerar arquivos
 * Vai custar dinheiro
-* Vai rodar em produÃ§Ã£o
-* Outras pessoas vÃ£o manter
-* VocÃª quer mÃ¡xima qualidade
+* Vai rodar em produêÂ§êÂ£o
+* Outras pessoas vêÂ£o manter
+* VocêÂª quer mêÂ¡xima qualidade
 
-Ele Ã© excelente como:
+Ele êÂ© excelente como:
 
-> "Framework de engenharia de skills nÃ­vel sÃªnior"
+> "Framework de engenharia de skills nêÂ­vel sêÂªnior"
 
 ---
 
-# ðŸŽ¯ AvaliaÃ§Ã£o TÃ©cnica Final
+# ê°Å¸Å½Â¯ AvaliaêÂ§êÂ£o TêÂ©cnica Final
 
-| CritÃ©rio                       | Melhor   |
+| CritêÂ©rio                       | Melhor   |
 | ------------------------------ | -------- |
 | Velocidade                     | Prompt 1 |
 | Robustez                       | Prompt 2 |
-| GovernanÃ§a                     | Prompt 2 |
+| GovernanêÂ§a                     | Prompt 2 |
 | Clareza para iniciantes        | Prompt 1 |
 | Controle fino de comportamento | Prompt 2 |
-| PadronizaÃ§Ã£o automÃ¡tica        | Prompt 1 |
+| PadronizaêÂ§êÂ£o automêÂ¡tica        | Prompt 1 |
 | Engenharia de produto          | Prompt 2 |
 
 ---
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://platform.claude.com/cookbook/skills-notebooks-01-skills-introduction
 
@@ -362,7 +362,7 @@ https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://github.com/anthropics/skills
 
@@ -370,7 +370,7 @@ https://agentskills.io/home
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 **Skill Builder**
 
@@ -396,12 +396,12 @@ reference.md
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a25e1c-4fb4-8331-bc98-1458a8ba9fc8
 
 ---
 
-**ARCKHÉ** Â· 2026-02-28
+**ARCKHê** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a1d5a6-d63c-8325-9e1e-553d8bed752f

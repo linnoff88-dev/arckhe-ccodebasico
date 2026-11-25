@@ -1,10 +1,10 @@
 # Claude Code 99% Free
 
-> TÃ³pico 4594 Â· 9 mensagens Ãºteis de 25 totais
+> TêÂ³pico 4594 êÂ· 9 mensagens êÂºteis de 25 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-04-07
+**ARCKHê** êÂ· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -13,31 +13,31 @@ claude
 
 ---
 
-**ARCKHÉ** Â· 2026-04-07
+**ARCKHê** êÂ· 2026-04-07
 
 vc pode usar o ccr ou o litellm e ter um system prompt para isso
 
 ---
 
-**King** Â· 2026-04-06
+**King** êÂ· 2026-04-06
 
-O PROPRIO CLAUDE CONSEGUE ESCOLHER A MELHOR OPÃ‡AO PARA DETERMINADA AÃ‡AO QUE IREI FAZER??
+O PROPRIO CLAUDE CONSEGUE ESCOLHER A MELHOR OPêâ¡AO PARA DETERMINADA Aêâ¡AO QUE IREI FAZER??
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKHê** êÂ· 2026-04-05
 
 https://youtu.be/MCdtVQknPO4
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKHê** êÂ· 2026-04-05
 
-VocÃª configura em **2 lugares possÃ­veis**:
+VocêÂª configura em **2 lugares possêÂ­veis**:
 
 ---
 
-# âœ… 1. Arquivo de configuraÃ§Ã£o do Claude Code (RECOMENDADO)
+# ê¢Åâ¦ 1. Arquivo de configuraêÂ§êÂ£o do Claude Code (RECOMENDADO)
 
 Caminho:
 
@@ -63,13 +63,13 @@ Exemplo (OpenRouter):
   }
 }```
 
-ðŸ‘‰ Esse Ã© o jeito mais seguro e permanente.
+ê°Å¸ââ° Esse êÂ© o jeito mais seguro e permanente.
 
 ---
 
-# âœ… 2. VariÃ¡veis de ambiente (terminal)
+# ê¢Åâ¦ 2. VariêÂ¡veis de ambiente (terminal)
 
-VocÃª pode configurar direto no terminal:
+VocêÂª pode configurar direto no terminal:
 
 ### Linux / Mac
 
@@ -82,13 +82,13 @@ export ANTHROPIC_MODEL="qwen/qwen3-coder:free"```
 ```setx ANTHROPIC_BASE_URL "https://openrouter.ai/api"
 setx ANTHROPIC_AUTH_TOKEN "sua-api-key"```
 
-ðŸ‘‰ Isso vale sÃ³ para a sessÃ£o (ou atÃ© reiniciar, dependendo do mÃ©todo)
+ê°Å¸ââ° Isso vale sêÂ³ para a sessêÂ£o (ou atêÂ© reiniciar, dependendo do mêÂ©todo)
 
 ---
 
-# ðŸ”¥ Para Ollama (local)
+# ê°Å¸âÂ¥ Para Ollama (local)
 
-VocÃª muda para:
+VocêÂª muda para:
 
 ```export ANTHROPIC_BASE_URL="http://localhost:11434"
 export ANTHROPIC_AUTH_TOKEN="ollama"```
@@ -99,32 +99,32 @@ Ou simplesmente:
 
 ---
 
-# âš ï¸ ERRO MAIS COMUM
+# ê¢Å¡Â ê¯Â¸Â ERRO MAIS COMUM
 
-Se vocÃª **nÃ£o configurar TODOS os modelos**, o Claude:
-â†’ usa modelos pagos escondidos
-â†’ e vocÃª pode ser cobrado sem perceber
-
----
-
-# ðŸ§  Resumo simples
-
-* Quer fixo â†’ usa `settings.json`
-* Quer testar rÃ¡pido â†’ usa terminal
-* Local â†’ aponta para `localhost`
-* Nuvem â†’ aponta para `openrouter`
+Se vocêÂª **nêÂ£o configurar TODOS os modelos**, o Claude:
+ê¢â â usa modelos pagos escondidos
+ê¢â â e vocêÂª pode ser cobrado sem perceber
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+# ê°Å¸Â§Â  Resumo simples
 
-Como usar o **Claude Code de graÃ§a ou muito mais barato** trocando o modelo padrÃ£o por alternativas. A ideia central Ã© que o Claude Code Ã© sÃ³ a interface (â€œcarroâ€) e vocÃª pode trocar o modelo (â€œmotorâ€).
+* Quer fixo ê¢â â usa `settings.json`
+* Quer testar rêÂ¡pido ê¢â â usa terminal
+* Local ê¢â â aponta para `localhost`
+* Nuvem ê¢â â aponta para `openrouter`
 
-Existem dois mÃ©todos principais:
+---
+
+**ARCKHê** êÂ· 2026-04-05
+
+Como usar o **Claude Code de graêÂ§a ou muito mais barato** trocando o modelo padrêÂ£o por alternativas. A ideia central êÂ© que o Claude Code êÂ© sêÂ³ a interface (ê¢â¬Åcarroê¢â¬Â) e vocêÂª pode trocar o modelo (ê¢â¬Åmotorê¢â¬Â).
+
+Existem dois mêÂ©todos principais:
 
 **1. Modelo local (Ollama)**
 
-* VocÃª roda a IA no seu prÃ³prio computador
+* VocêÂª roda a IA no seu prêÂ³prio computador
 * Custo zero por uso (sem pagar por token)
 * Total privacidade e uso offline
 * Depende do seu hardware (pode ser lento ou limitado)
@@ -133,60 +133,60 @@ Existem dois mÃ©todos principais:
 **2. Modelos na nuvem (OpenRouter)**
 
 * Usa modelos gratuitos via API
-* Mais rÃ¡pido e geralmente melhor que local
-* NÃ£o precisa de hardware potente
-* Tem limites de uso (requisiÃ§Ãµes/dia)
-* Precisa configurar variÃ¡veis corretamente para evitar cobranÃ§as
+* Mais rêÂ¡pido e geralmente melhor que local
+* NêÂ£o precisa de hardware potente
+* Tem limites de uso (requisiêÂ§êÂµes/dia)
+* Precisa configurar variêÂ¡veis corretamente para evitar cobranêÂ§as
 
 ---
 
 **Conceitos importantes:**
 
-* Modelos **open source** sÃ£o gratuitos e podem rodar localmente
-* Modelos **fechados** (como Claude oficial) sÃ£o mais poderosos, mas pagos
-* A diferenÃ§a entre eles estÃ¡ diminuindo
+* Modelos **open source** sêÂ£o gratuitos e podem rodar localmente
+* Modelos **fechados** (como Claude oficial) sêÂ£o mais poderosos, mas pagos
+* A diferenêÂ§a entre eles estêÂ¡ diminuindo
 
 ---
 
 **Trade-offs principais:**
 
-* Local â†’ mais privado e barato, porÃ©m mais lento
-* Nuvem â†’ mais rÃ¡pido e melhor, porÃ©m com limites
-* NÃ£o existe â€œtotalmente grÃ¡tisâ€ sem algum custo indireto (hardware ou limites)
+* Local ê¢â â mais privado e barato, porêÂ©m mais lento
+* Nuvem ê¢â â mais rêÂ¡pido e melhor, porêÂ©m com limites
+* NêÂ£o existe ê¢â¬Åtotalmente grêÂ¡tisê¢â¬Â sem algum custo indireto (hardware ou limites)
 
 ---
 
 **Quando usar modelos gratuitos:**
 
 * Tarefas simples ou repetitivas
-* Resumos, organizaÃ§Ã£o, buscas
-* CÃ³digo bÃ¡sico ou suporte leve
-* Quando vocÃª atingiu limites do plano pago
+* Resumos, organizaêÂ§êÂ£o, buscas
+* CêÂ³digo bêÂ¡sico ou suporte leve
+* Quando vocêÂª atingiu limites do plano pago
 
 ---
 
 **Cuidados:**
 
-* Alguns modelos nÃ£o funcionam perfeitamente com todas as ferramentas
-* Podem ter menos contexto (memÃ³ria)
-* ConfiguraÃ§Ã£o errada pode gerar cobranÃ§a sem perceber
+* Alguns modelos nêÂ£o funcionam perfeitamente com todas as ferramentas
+* Podem ter menos contexto (memêÂ³ria)
+* ConfiguraêÂ§êÂ£o errada pode gerar cobranêÂ§a sem perceber
 
 ---
 
 **Resumo final:**
-VocÃª consegue usar Claude Code praticamente de graÃ§a trocando o modelo â€” com **Ollama (local)** ou **OpenRouter (nuvem)** â€” mas sempre equilibrando custo, desempenho e praticidade.
+VocêÂª consegue usar Claude Code praticamente de graêÂ§a trocando o modelo ê¢â¬â com **Ollama (local)** ou **OpenRouter (nuvem)** ê¢â¬â mas sempre equilibrando custo, desempenho e praticidade.
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKHê** êÂ· 2026-04-05
 
-**Como usar o cÃ³digo Claude com 99% de desconto (2 mÃ©todos)
+**Como usar o cêÂ³digo Claude com 99% de desconto (2 mêÂ©todos)
 **
-Duas maneiras diferentes de executar o Claude Code totalmente de graÃ§a.
+Duas maneiras diferentes de executar o Claude Code totalmente de graêÂ§a.
 
-O primeiro mÃ©todo usa o Ollama para executar modelos de cÃ³digo aberto localmente em sua prÃ³pria mÃ¡quina, e o segundo usa o Open Router para acessar modelos gratuitos na nuvem.|
+O primeiro mêÂ©todo usa o Ollama para executar modelos de cêÂ³digo aberto localmente em sua prêÂ³pria mêÂ¡quina, e o segundo usa o Open Router para acessar modelos gratuitos na nuvem.|
 
-Abordo tudo, desde o download e a configuraÃ§Ã£o de modelos atÃ© as vantagens e desvantagens entre o uso local e na nuvem, e quando Ã© realmente preferÃ­vel usar modelos de cÃ³digo aberto em vez de algo como o Opus.
+Abordo tudo, desde o download e a configuraêÂ§êÂ£o de modelos atêÂ© as vantagens e desvantagens entre o uso local e na nuvem, e quando êÂ© realmente preferêÂ­vel usar modelos de cêÂ³digo aberto em vez de algo como o Opus.
 
 "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
 "ANTHROPIC_AUTH_TOKEN": "YOUR OPEN ROUTER API KEY",
@@ -200,12 +200,12 @@ Abordo tudo, desde o download e a configuraÃ§Ã£o de modelos atÃ© as vantag
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKHê** êÂ· 2026-04-05
 
 Falam muito de usar o Claude Code Free, mas temos q pensar no Assunto, aqui um video do Nate, e eu reflito sobre o assunto
 
 ---
 
-**ARCKHÉ** Â· 2026-04-05
+**ARCKHê** êÂ· 2026-04-05
 
 Claude Code 99% Free

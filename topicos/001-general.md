@@ -1,170 +1,170 @@
 # General
 
-> TÃ³pico 1 Â· 15 mensagens Ãºteis de 74 totais
+> TêÂ³pico 1 êÂ· 15 mensagens êÂºteis de 74 totais
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-05-23
+**ARCKHêTLGrupo** êÂ· 2026-05-23
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, Renan!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Renan!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**Agerlan** Â· 2026-05-21
+**Agerlan** êÂ· 2026-05-21
 
-/status@ARCKHÉTLGrupobot
+/status@ARCKHêTLGrupobot
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-05-08
+**ARCKHêTLGrupo** êÂ· 2026-05-08
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, Paulo!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Paulo!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉ** Â· 2026-04-27
+**ARCKHê** êÂ· 2026-04-27
 
 olha no menu de comandos do Claude vc desativa
 
 ---
 
-**Ju** Â· 2026-04-26
+**Ju** êÂ· 2026-04-26
 
-Pessoal, alguÃ©m sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integraÃ§Ã£o via API, entretanto fica me pedindo permissÃ£o para tudas as tarefas
+Pessoal, alguêÂ©m sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integraêÂ§êÂ£o via API, entretanto fica me pedindo permissêÂ£o para tudas as tarefas
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-04-20
+**ARCKHêTLGrupo** êÂ· 2026-04-20
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, MARY!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, MARY!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-04-19
+**ARCKHêTLGrupo** êÂ· 2026-04-19
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, IlÃ¢nio!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, IlêÂ¢nio!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-04-18
+**ARCKHêTLGrupo** êÂ· 2026-04-18
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, Diogo!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Diogo!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**Luis** Â· 2026-04-13
+**Luis** êÂ· 2026-04-13
 
 /status
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-04-05
+**ARCKHêTLGrupo** êÂ· 2026-04-05
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, Alex!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Alex!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
-
-Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
-
----
-
-**ARCKHÉTLGrupo** Â· 2026-04-01
-
-ðŸŽ‰ Bem-vindo(a) ao grupo, Victor Morais!
-
-âœ… VocÃª foi cadastrado automaticamente no sistema.
-
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-03-30
+**ARCKHêTLGrupo** êÂ· 2026-04-01
 
-âœ… Email cadastrado com sucesso!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Victor Morais!
 
-ðŸ‘¤ Nome: Clayton Yoshizaki
-ðŸ“§ Email: arqclayton@hotmail.com
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-Use /status para mais informaÃ§Ãµes.
-
----
-
-**ARCKHÉTLGrupo** Â· 2026-03-30
-
-ðŸŽ‰ Bem-vindo(a) ao grupo, Clayton!
-
-âœ… VocÃª foi cadastrado automaticamente no sistema.
-
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**Bruno** Â· 2026-03-21
+**ARCKHêTLGrupo** êÂ· 2026-03-30
+
+ê¢Åâ¦ Email cadastrado com sucesso!
+
+ê°Å¸âÂ¤ Nome: Clayton Yoshizaki
+ê°Å¸âÂ§ Email: arqclayton@hotmail.com
+
+Use /status para mais informaêÂ§êÂµes.
+
+---
+
+**ARCKHêTLGrupo** êÂ· 2026-03-30
+
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Clayton!
+
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+
+Use /registrar para vincular seu email
+Use /status para verificar sua situaêÂ§êÂ£o
+
+---
+
+**Bruno** êÂ· 2026-03-21
 
 /plugin
 
 ---
 
-**ARCKHÉTLGrupo** Â· 2026-03-18
+**ARCKHêTLGrupo** êÂ· 2026-03-18
 
-ðŸŽ‰ Bem-vindo(a) ao grupo, Tom!
+ê°Å¸Å½â° Bem-vindo(a) ao grupo, Tom!
 
-âœ… VocÃª foi cadastrado automaticamente no sistema.
+ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
-âš ï¸ IMPORTANTE: Para receber avisos sobre vencimento e renovaÃ§Ã£o, inicie uma conversa comigo:
-ðŸ‘‰ @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
+ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaÃ§Ã£o
+Use /status para verificar sua situaêÂ§êÂ£o

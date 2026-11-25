@@ -1,62 +1,62 @@
 # Criando Memoria no Projeto
 
-> TÃ³pico 5639 Â· 6 mensagens Ãºteis de 17 totais
+> TêÂ³pico 5639 êÂ· 6 mensagens êÂºteis de 17 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKHê** êÂ· 2026-05-06
 
 importante q se pensar em dados como produtos, preco, quantidade, estoque, agendamento etc, procure usar memoria de base de dados, relacional, para garantir dados reais
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKHê** êÂ· 2026-05-06
 
 profundo
 
-VocÃª tem dois caminhos principais:
+VocêÂª tem dois caminhos principais:
 
-## OpÃ§Ã£o A â€” Obsidian
+## OpêÂ§êÂ£o A ê¢â¬â Obsidian
 
-Use se vocÃª quer:
+Use se vocêÂª quer:
 
-* ler e editar memÃ³rias manualmente;
+* ler e editar memêÂ³rias manualmente;
 * trabalhar com arquivos Markdown;
 * criar links entre ideias;
-* visualizar grÃ¡ficos de conhecimento;
+* visualizar grêÂ¡ficos de conhecimento;
 * controlar tudo localmente.
 
-Bom para quem gosta de organizaÃ§Ã£o manual.
+Bom para quem gosta de organizaêÂ§êÂ£o manual.
 
-## OpÃ§Ã£o B â€” Pinecone
+## OpêÂ§êÂ£o B ê¢â¬â Pinecone
 
-Use se vocÃª quer:
+Use se vocêÂª quer:
 
-* busca semÃ¢ntica;
-* guardar muitos resumos, transcriÃ§Ãµes e documentos;
-* consultar grandes volumes de informaÃ§Ã£o;
+* busca semêÂ¢ntica;
+* guardar muitos resumos, transcriêÂ§êÂµes e documentos;
+* consultar grandes volumes de informaêÂ§êÂ£o;
 * deixar a IA buscar contexto automaticamente.
 
-Bom para escala e automaÃ§Ã£o.
+Bom para escala e automaêÂ§êÂ£o.
 
 Resumo:
 
-```Quer arquivos legÃ­veis e editÃ¡veis? Use Obsidian.
-Quer busca semÃ¢ntica e escala? Use Pinecone.```
+```Quer arquivos legêÂ­veis e editêÂ¡veis? Use Obsidian.
+Quer busca semêÂ¢ntica e escala? Use Pinecone.```
 
 ---
 
-## 8. Crie o hÃ¡bito de encerrar conversas com resumo
+## 8. Crie o hêÂ¡bito de encerrar conversas com resumo
 
-Depois de uma conversa importante com a IA, peÃ§a:
+Depois de uma conversa importante com a IA, peêÂ§a:
 
-```Resuma esta sessÃ£o em formato de memÃ³ria para o projeto.
+```Resuma esta sessêÂ£o em formato de memêÂ³ria para o projeto.
 Inclua:
 - contexto principal;
-- decisÃµes tomadas;
-- prÃ³ximos passos;
+- decisêÂµes tomadas;
+- prêÂ³ximos passos;
 - riscos;
-- links ou referÃªncias citadas;
+- links ou referêÂªncias citadas;
 - data;
 - tags.```
 
@@ -64,13 +64,13 @@ Depois salve o resultado em:
 
 ```memory/session-summaries.md```
 
-Ou, se for uma decisÃ£o importante, salve tambÃ©m em:
+Ou, se for uma decisêÂ£o importante, salve tambêÂ©m em:
 
 ```memory/decisions.md```
 
 ---
 
-## 9. Atualize a estratÃ©gia atual
+## 9. Atualize a estratêÂ©gia atual
 
 Sempre que mudar o foco do projeto, atualize:
 
@@ -78,23 +78,23 @@ Sempre que mudar o foco do projeto, atualize:
 
 Exemplo:
 
-```# EstratÃ©gia atual
+```# EstratêÂ©gia atual
 
 ## Foco desta semana
-Criar uma sequÃªncia de posts explicando sistema de memÃ³ria para IA.
+Criar uma sequêÂªncia de posts explicando sistema de memêÂ³ria para IA.
 
 ## Objetivo
-Transformar o conteÃºdo em material educativo simples, visual e aplicÃ¡vel.
+Transformar o conteêÂºdo em material educativo simples, visual e aplicêÂ¡vel.
 
 ## Prioridades
 1. Separar o tema em dois posts.
 2. Criar imagem minimalista sobre CLAUDE.md.
-3. Criar imagem sobre sistema de memÃ³ria em 3 nÃ­veis.
-4. Montar roteiro para vÃ­deo curto.
+3. Criar imagem sobre sistema de memêÂ³ria em 3 nêÂ­veis.
+4. Montar roteiro para vêÂ­deo curto.
 
-## NÃ£o fazer agora
-- NÃ£o entrar em detalhes tÃ©cnicos de Pinecone.
-- NÃ£o complicar com automaÃ§Ãµes avanÃ§adas.```
+## NêÂ£o fazer agora
+- NêÂ£o entrar em detalhes têÂ©cnicos de Pinecone.
+- NêÂ£o complicar com automaêÂ§êÂµes avanêÂ§adas.```
 
 ---
 
@@ -104,42 +104,42 @@ Antes de conversar com a IA, escolha o projeto correto.
 
 Exemplo:
 
-```Se vou falar sobre conteÃºdo:
+```Se vou falar sobre conteêÂºdo:
 abrir pasta conteudo-ia/
 
-Se vou falar sobre EspaÃ§o ARCKHÉ:
-abrir pasta espaco-ARCKHÉ/
+Se vou falar sobre EspaêÂ§o ARCKHê:
+abrir pasta espaco-ARCKHê/
 
 Se vou falar sobre um cliente:
 abrir pasta clientes/nome-do-cliente/```
 
-A ideia Ã© que cada projeto tenha seu prÃ³prio contexto.
+A ideia êÂ© que cada projeto tenha seu prêÂ³prio contexto.
 
 ---
 
 # Fluxo completo
 
-```1. Definir instruÃ§Ãµes globais
-   â†“
+```1. Definir instruêÂ§êÂµes globais
+   ê¢â â
 2. Separar projetos principais
-   â†“
+   ê¢â â
 3. Criar uma pasta para cada projeto
-   â†“
+   ê¢â â
 4. Criar um CLAUDE.md em cada pasta
-   â†“
+   ê¢â â
 5. Criar a pasta memory/
-   â†“
-6. Registrar estratÃ©gia, decisÃµes e prÃ³ximos passos
-   â†“
+   ê¢â â
+6. Registrar estratêÂ©gia, decisêÂµes e prêÂ³ximos passos
+   ê¢â â
 7. Encerrar conversas importantes com resumo
-   â†“
-8. Salvar os resumos no histÃ³rico
-   â†“
-9. Consultar a memÃ³ria antes de novas decisÃµes```
+   ê¢â â
+8. Salvar os resumos no histêÂ³rico
+   ê¢â â
+9. Consultar a memêÂ³ria antes de novas decisêÂµes```
 
 ---
 
-# Exemplo prÃ¡tico de estrutura final
+# Exemplo prêÂ¡tico de estrutura final
 
 ```meus-projetos/
   conteudo-ia/
@@ -152,7 +152,7 @@ A ideia Ã© que cada projeto tenha seu prÃ³prio contexto.
       session-summaries.md
       bugs-and-risks.md
 
-  espaco-ARCKHÉ/
+  espaco-ARCKHê/
     CLAUDE.md
     memory/
       project-brief.md
@@ -174,55 +174,55 @@ A ideia Ã© que cada projeto tenha seu prÃ³prio contexto.
 
 ---
 
-# VersÃ£o resumida para post
+# VersêÂ£o resumida para post
 
-**Como criar um sistema de memÃ³ria para IA:**
+**Como criar um sistema de memêÂ³ria para IA:**
 
-1. Defina quem vocÃª Ã©.
+1. Defina quem vocêÂª êÂ©.
 2. Separe seus projetos principais.
 3. Crie uma pasta para cada projeto.
 4. Coloque um `CLAUDE.md` na raiz de cada pasta.
 5. Crie uma pasta `memory/`.
-6. Registre decisÃµes, estratÃ©gias e prÃ³ximos passos.
+6. Registre decisêÂµes, estratêÂ©gias e prêÂ³ximos passos.
 7. Resuma conversas importantes.
-8. Guarde o histÃ³rico em Obsidian, Pinecone ou Markdown.
-9. Use essa memÃ³ria para dar contexto Ã  IA.
+8. Guarde o histêÂ³rico em Obsidian, Pinecone ou Markdown.
+9. Use essa memêÂ³ria para dar contexto êÂ  IA.
 10. Pare de explicar tudo de novo em cada conversa.
 
 Frase central:
 
-**Um bom sistema de memÃ³ria faz a IA parar de responder como se tivesse acabado de te conhecer.**
+**Um bom sistema de memêÂ³ria faz a IA parar de responder como se tivesse acabado de te conhecer.**
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKHê** êÂ· 2026-05-06
 
-Aqui vai um **passo a passo prÃ¡tico para criar o sistema de memÃ³ria**, juntando as duas ideias: o sistema em 3 nÃ­veis e o uso do `CLAUDE.md`.
+Aqui vai um **passo a passo prêÂ¡tico para criar o sistema de memêÂ³ria**, juntando as duas ideias: o sistema em 3 nêÂ­veis e o uso do `CLAUDE.md`.
 
-# Passo a passo para criar seu sistema de memÃ³ria
+# Passo a passo para criar seu sistema de memêÂ³ria
 
 ## 1. Entenda a estrutura geral
 
 O sistema tem 3 camadas:
 
-```L1 Â· Curto prazo  â†’ Quem vocÃª Ã©
-L2 Â· MÃ©dio prazo  â†’ O que vocÃª estÃ¡ fazendo
-L3 Â· Longo prazo  â†’ O que aconteceu antes```
+```L1 êÂ· Curto prazo  ê¢â â Quem vocêÂª êÂ©
+L2 êÂ· MêÂ©dio prazo  ê¢â â O que vocêÂª estêÂ¡ fazendo
+L3 êÂ· Longo prazo  ê¢â â O que aconteceu antes```
 
-A lÃ³gica Ã© simples: a IA precisa saber **quem vocÃª Ã©**, **em quais projetos estÃ¡ trabalhando** e **qual histÃ³rico jÃ¡ existe** para responder melhor. 
+A lêÂ³gica êÂ© simples: a IA precisa saber **quem vocêÂª êÂ©**, **em quais projetos estêÂ¡ trabalhando** e **qual histêÂ³rico jêÂ¡ existe** para responder melhor. 
 
 ---
 
-# L1 Â· MemÃ³ria curta: quem vocÃª Ã©
+# L1 êÂ· MemêÂ³ria curta: quem vocêÂª êÂ©
 
-## 2. Crie suas instruÃ§Ãµes globais
+## 2. Crie suas instruêÂ§êÂµes globais
 
-Essa camada Ã© sobre sua identidade e preferÃªncias gerais.
+Essa camada êÂ© sobre sua identidade e preferêÂªncias gerais.
 
 Inclua coisas como:
 
 ```Nome:
-FunÃ§Ã£o:
+FunêÂ§êÂ£o:
 Objetivos atuais:
 Como gosto das respostas:
 Ferramentas que uso:
@@ -232,42 +232,42 @@ Coisas que a IA sempre deve considerar:```
 
 Exemplo:
 
-```Meu nome Ã© Nei.
-Trabalho com projetos criativos, IA e organizaÃ§Ã£o de conhecimento.
-Prefiro respostas prÃ¡ticas, diretas e em portuguÃªs.
-Gosto de explicaÃ§Ãµes com estrutura clara, exemplos e passo a passo.
-Evite respostas muito genÃ©ricas.
-Quando possÃ­vel, transforme ideias em conteÃºdo, posts, imagens ou processos.```
+```Meu nome êÂ© Nei.
+Trabalho com projetos criativos, IA e organizaêÂ§êÂ£o de conhecimento.
+Prefiro respostas prêÂ¡ticas, diretas e em portuguêÂªs.
+Gosto de explicaêÂ§êÂµes com estrutura clara, exemplos e passo a passo.
+Evite respostas muito genêÂ©ricas.
+Quando possêÂ­vel, transforme ideias em conteêÂºdo, posts, imagens ou processos.```
 
 Onde colocar isso:
 
-* nas instruÃ§Ãµes personalizadas do ChatGPT;
-* nas instruÃ§Ãµes do Claude;
-* em arquivos globais do ambiente de cÃ³digo;
+* nas instruêÂ§êÂµes personalizadas do ChatGPT;
+* nas instruêÂ§êÂµes do Claude;
+* em arquivos globais do ambiente de cêÂ³digo;
 * em qualquer lugar que a IA leia antes de responder.
 
-Essa camada nÃ£o deve mudar toda semana. Ela representa seu perfil geral.
+Essa camada nêÂ£o deve mudar toda semana. Ela representa seu perfil geral.
 
 ---
 
-# L2 Â· MemÃ³ria mÃ©dia: o que vocÃª estÃ¡ fazendo
+# L2 êÂ· MemêÂ³ria mêÂ©dia: o que vocêÂª estêÂ¡ fazendo
 
 ## 3. Separe sua vida/projetos em categorias
 
-Crie de 6 a 8 Ã¡reas principais. NÃ£o crie muitas, senÃ£o vira bagunÃ§a.
+Crie de 6 a 8 êÂ¡reas principais. NêÂ£o crie muitas, senêÂ£o vira bagunêÂ§a.
 
 Exemplo:
 
-```1. EspaÃ§o ARCKHÉ
-2. ConteÃºdo e redes sociais
+```1. EspaêÂ§o ARCKHê
+2. ConteêÂºdo e redes sociais
 3. Projetos com IA
 4. Clientes
 5. Estudos e pesquisa
 6. Produtos digitais
 7. Vida pessoal
-8. FinanÃ§as ou estratÃ©gia```
+8. FinanêÂ§as ou estratêÂ©gia```
 
-Cada Ã¡rea pode virar uma pasta ou projeto separado.
+Cada êÂ¡rea pode virar uma pasta ou projeto separado.
 
 ---
 
@@ -276,16 +276,16 @@ Cada Ã¡rea pode virar uma pasta ou projeto separado.
 Exemplo:
 
 ```/projetos/
-  espaco-ARCKHÉ/
+  espaco-ARCKHê/
   conteudo-ia/
   clientes/
   produtos-digitais/```
 
-Dentro de cada pasta, vocÃª vai colocar um arquivo chamado:
+Dentro de cada pasta, vocêÂª vai colocar um arquivo chamado:
 
 ```CLAUDE.md```
 
-Esse arquivo Ã© o **manual de operaÃ§Ã£o daquele projeto**.
+Esse arquivo êÂ© o **manual de operaêÂ§êÂ£o daquele projeto**.
 
 ---
 
@@ -297,44 +297,44 @@ Dentro da pasta do projeto, crie:
 
 Modelo simples:
 
-```# Nome do Projeto â€” CLAUDE.md
+```# Nome do Projeto ê¢â¬â CLAUDE.md
 
-## A Â· O que Ã© este projeto
-Explique em um parÃ¡grafo o que Ã© este projeto, para quem ele serve e em que fase estÃ¡.
+## A êÂ· O que êÂ© este projeto
+Explique em um parêÂ¡grafo o que êÂ© este projeto, para quem ele serve e em que fase estêÂ¡.
 
-## B Â· Objetivo
+## B êÂ· Objetivo
 - Por que existe:
 - O que significa estar pronto:
 - Fora do escopo:
 
-## C Â· Stack / Ferramentas
+## C êÂ· Stack / Ferramentas
 - Linguagens:
 - Frameworks:
-- ServiÃ§os:
+- ServiêÂ§os:
 - Ferramentas usadas:
 - Arquivos importantes:
 
-## D Â· DecisÃµes jÃ¡ tomadas
-- 2026-05-06 â€” DecisÃ£o X porque motivo Y.
-- 2026-05-06 â€” DecisÃ£o Z porque motivo W.
+## D êÂ· DecisêÂµes jêÂ¡ tomadas
+- 2026-05-06 ê¢â¬â DecisêÂ£o X porque motivo Y.
+- 2026-05-06 ê¢â¬â DecisêÂ£o Z porque motivo W.
 
-## E Â· Mapa de memÃ³ria
-- memory/project-brief.md â€” briefing original
-- memory/current-strategy.md â€” estratÃ©gia atual
-- memory/decisions.md â€” decisÃµes detalhadas
-- memory/next-actions.md â€” prÃ³ximas aÃ§Ãµes
-- memory/session-summaries.md â€” resumos de sessÃµes
-- memory/bugs-and-risks.md â€” riscos e problemas
+## E êÂ· Mapa de memêÂ³ria
+- memory/project-brief.md ê¢â¬â briefing original
+- memory/current-strategy.md ê¢â¬â estratêÂ©gia atual
+- memory/decisions.md ê¢â¬â decisêÂµes detalhadas
+- memory/next-actions.md ê¢â¬â prêÂ³ximas aêÂ§êÂµes
+- memory/session-summaries.md ê¢â¬â resumos de sessêÂµes
+- memory/bugs-and-risks.md ê¢â¬â riscos e problemas
 
-## F Â· ReferÃªncias
+## F êÂ· ReferêÂªncias
 - Site:
-- RepositÃ³rio:
+- RepositêÂ³rio:
 - Notion:
 - Drive:
 - Dashboard:
 - Outros links:```
 
-O `CLAUDE.md` deve ficar curto, idealmente com menos de 200 linhas. Ele Ã© o briefing fixo para a IA entender aquele projeto. 
+O `CLAUDE.md` deve ficar curto, idealmente com menos de 200 linhas. Ele êÂ© o briefing fixo para a IA entender aquele projeto. 
 
 ---
 
@@ -360,81 +360,81 @@ Estrutura recomendada:
 O que colocar em cada arquivo:
 
 ```project-brief.md
-Briefing inicial do projeto. NÃ£o muda muito.
+Briefing inicial do projeto. NêÂ£o muda muito.
 
 current-strategy.md
-EstratÃ©gia atual. Pode ser atualizado semanalmente.
+EstratêÂ©gia atual. Pode ser atualizado semanalmente.
 
 decisions.md
-DecisÃµes importantes e o motivo de cada uma.
+DecisêÂµes importantes e o motivo de cada uma.
 
 next-actions.md
-Lista de prÃ³ximas aÃ§Ãµes.
+Lista de prêÂ³ximas aêÂ§êÂµes.
 
 session-summaries.md
-Resumo das conversas e sessÃµes importantes.
+Resumo das conversas e sessêÂµes importantes.
 
 bugs-and-risks.md
-Problemas, riscos, alertas e pendÃªncias.```
+Problemas, riscos, alertas e pendêÂªncias.```
 
-Essa Ã© a memÃ³ria viva do projeto.
-
----
-
-# L3 Â· MemÃ³ria longa: o que aconteceu antes
-
-## 7. Escolha onde guardar o histÃ³rico
+Essa êÂ© a memêÂ³ria viva do projeto.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+# L3 êÂ· MemêÂ³ria longa: o que aconteceu antes
 
-As **3 memÃ³rias** propostas foram:
+## 7. Escolha onde guardar o histêÂ³rico
 
-| NÃ­vel  | Tipo de memÃ³ria   | Pergunta que responde        | SoluÃ§Ã£o proposta                                            |
+---
+
+**ARCKHê** êÂ· 2026-05-06
+
+As **3 memêÂ³rias** propostas foram:
+
+| NêÂ­vel  | Tipo de memêÂ³ria   | Pergunta que responde        | SoluêÂ§êÂ£o proposta                                            |
 | ------ | ----------------- | ---------------------------- | ----------------------------------------------------------- |
-| **L1** | **MemÃ³ria curta** | **Quem vocÃª Ã©?**             | InstruÃ§Ãµes globais da IA                                    |
-| **L2** | **MemÃ³ria mÃ©dia** | **O que vocÃª estÃ¡ fazendo?** | `CLAUDE.md` + pasta `memory/` por projeto                   |
-| **L3** | **MemÃ³ria longa** | **O que aconteceu antes?**   | Obsidian ou Pinecone para histÃ³rico e conhecimento profundo |
+| **L1** | **MemêÂ³ria curta** | **Quem vocêÂª êÂ©?**             | InstruêÂ§êÂµes globais da IA                                    |
+| **L2** | **MemêÂ³ria mêÂ©dia** | **O que vocêÂª estêÂ¡ fazendo?** | `CLAUDE.md` + pasta `memory/` por projeto                   |
+| **L3** | **MemêÂ³ria longa** | **O que aconteceu antes?**   | Obsidian ou Pinecone para histêÂ³rico e conhecimento profundo |
 
-## 1. L1 Â· MemÃ³ria curta
+## 1. L1 êÂ· MemêÂ³ria curta
 
-Representa sua identidade e preferÃªncias gerais.
+Representa sua identidade e preferêÂªncias gerais.
 
 Inclui:
 
-* quem vocÃª Ã©;
+* quem vocêÂª êÂ©;
 * seu papel;
 * seus objetivos;
 * tom de resposta preferido;
 * ferramentas que usa;
 * regras gerais para a IA.
 
-**SoluÃ§Ã£o proposta:**
-usar as **instruÃ§Ãµes personalizadas** do ChatGPT, Claude ou outro assistente.
+**SoluêÂ§êÂ£o proposta:**
+usar as **instruêÂ§êÂµes personalizadas** do ChatGPT, Claude ou outro assistente.
 
 Exemplo:
 
-```Meu nome Ã© Nei.
-Prefiro respostas prÃ¡ticas, em portuguÃªs, com estrutura clara.
-Trabalho com IA, conteÃºdo e organizaÃ§Ã£o de conhecimento.
-Evite respostas genÃ©ricas.```
+```Meu nome êÂ© Nei.
+Prefiro respostas prêÂ¡ticas, em portuguêÂªs, com estrutura clara.
+Trabalho com IA, conteêÂºdo e organizaêÂ§êÂ£o de conhecimento.
+Evite respostas genêÂ©ricas.```
 
-## 2. L2 Â· MemÃ³ria mÃ©dia
+## 2. L2 êÂ· MemêÂ³ria mêÂ©dia
 
 Representa seus projetos ativos.
 
 Inclui:
 
-* o que Ã© cada projeto;
+* o que êÂ© cada projeto;
 * objetivo;
 * stack;
 * arquivos importantes;
-* decisÃµes tomadas;
-* prÃ³ximos passos;
-* estratÃ©gia atual.
+* decisêÂµes tomadas;
+* prêÂ³ximos passos;
+* estratêÂ©gia atual.
 
-**SoluÃ§Ã£o proposta:**
+**SoluêÂ§êÂ£o proposta:**
 criar um `CLAUDE.md` na raiz de cada projeto e uma pasta `memory/`.
 
 Estrutura:
@@ -450,191 +450,191 @@ Estrutura:
     bugs-and-risks.md
   src/```
 
-## 3. L3 Â· MemÃ³ria longa
+## 3. L3 êÂ· MemêÂ³ria longa
 
-Representa o histÃ³rico acumulado e o conhecimento profundo.
+Representa o histêÂ³rico acumulado e o conhecimento profundo.
 
 Inclui:
 
 * conversas antigas;
-* decisÃµes histÃ³ricas;
+* decisêÂµes histêÂ³ricas;
 * pesquisas;
-* transcriÃ§Ãµes;
+* transcriêÂ§êÂµes;
 * documentos;
 * bases de conhecimento;
-* resumos de sessÃµes.
+* resumos de sessêÂµes.
 
-**SoluÃ§Ãµes propostas:**
+**SoluêÂ§êÂµes propostas:**
 usar **Obsidian** ou **Pinecone**.
 
 Resumo:
 
-```Obsidian â†’ melhor para memÃ³ria legÃ­vel, manual e editÃ¡vel.
-Pinecone â†’ melhor para busca semÃ¢ntica, escala e automaÃ§Ã£o.```
+```Obsidian ê¢â â melhor para memêÂ³ria legêÂ­vel, manual e editêÂ¡vel.
+Pinecone ê¢â â melhor para busca semêÂ¢ntica, escala e automaêÂ§êÂ£o.```
 
 ## Resumo final
 
-```L1 = Quem vocÃª Ã©
-SoluÃ§Ã£o: instruÃ§Ãµes globais
+```L1 = Quem vocêÂª êÂ©
+SoluêÂ§êÂ£o: instruêÂ§êÂµes globais
 
-L2 = O que vocÃª estÃ¡ fazendo
-SoluÃ§Ã£o: CLAUDE.md + memory/
+L2 = O que vocêÂª estêÂ¡ fazendo
+SoluêÂ§êÂ£o: CLAUDE.md + memory/
 
 L3 = O que aconteceu antes
-SoluÃ§Ã£o: Obsidian ou Pinecone```
+SoluêÂ§êÂ£o: Obsidian ou Pinecone```
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKHê** êÂ· 2026-05-06
 
-se ficar grande demais a IA pode comeÃ§ar a â€œpassar os olhosâ€ e perder eficiÃªncia.
+se ficar grande demais a IA pode comeêÂ§ar a ê¢â¬Åpassar os olhosê¢â¬Â e perder eficiêÂªncia.
 
 ## Pasta `memory/`
 
-Ao lado do `CLAUDE.md`, a proposta Ã© criar uma pasta `memory/`, contendo arquivos como:
+Ao lado do `CLAUDE.md`, a proposta êÂ© criar uma pasta `memory/`, contendo arquivos como:
 
-* `project-brief.md` â€” briefing original;
-* `current-strategy.md` â€” estratÃ©gia atual;
-* `decisions.md` â€” decisÃµes e justificativas;
-* `next-actions.md` â€” prÃ³ximas aÃ§Ãµes;
-* `session-summaries.md` â€” resumos de sessÃµes;
-* `bugs-and-risks.md` â€” riscos e problemas.
+* `project-brief.md` ê¢â¬â briefing original;
+* `current-strategy.md` ê¢â¬â estratêÂ©gia atual;
+* `decisions.md` ê¢â¬â decisêÂµes e justificativas;
+* `next-actions.md` ê¢â¬â prêÂ³ximas aêÂ§êÂµes;
+* `session-summaries.md` ê¢â¬â resumos de sessêÂµes;
+* `bugs-and-risks.md` ê¢â¬â riscos e problemas.
 
-Essa pasta vira a memÃ³ria viva do projeto.
+Essa pasta vira a memêÂ³ria viva do projeto.
 
 ## Processo recomendado
 
-O fluxo sugerido Ã©:
+O fluxo sugerido êÂ©:
 
-1. Definir sua identidade e preferÃªncias globais.
-2. Separar seus projetos ou Ã¡reas da vida em 6 a 8 categorias.
+1. Definir sua identidade e preferêÂªncias globais.
+2. Separar seus projetos ou êÂ¡reas da vida em 6 a 8 categorias.
 3. Criar uma pasta para cada projeto.
 4. Colocar um `CLAUDE.md` em cada pasta.
-5. Criar uma pasta `memory/` para registrar estratÃ©gia, decisÃµes e histÃ³rico.
+5. Criar uma pasta `memory/` para registrar estratêÂ©gia, decisêÂµes e histêÂ³rico.
 6. Ao final de conversas importantes, gerar um resumo.
 7. Salvar esse resumo em Obsidian, Pinecone ou outro sistema.
-8. Usar esse histÃ³rico para melhorar futuras conversas com IA.
+8. Usar esse histêÂ³rico para melhorar futuras conversas com IA.
 
-## Conceito importante: memÃ³ria nÃ£o Ã© cofre
+## Conceito importante: memêÂ³ria nêÂ£o êÂ© cofre
 
-Uma ideia forte do conteÃºdo Ã© que memÃ³ria nÃ£o deve ser apenas um lugar onde coisas ficam guardadas.
+Uma ideia forte do conteêÂºdo êÂ© que memêÂ³ria nêÂ£o deve ser apenas um lugar onde coisas ficam guardadas.
 
 Ela deve funcionar como uma **entrada ativa no prompt**.
 
-Ou seja: quando vocÃª faz uma pergunta, a IA deveria puxar silenciosamente informaÃ§Ãµes como:
+Ou seja: quando vocêÂª faz uma pergunta, a IA deveria puxar silenciosamente informaêÂ§êÂµes como:
 
-* quem vocÃª Ã©;
-* o que estÃ¡ construindo;
-* o que decidiu no mÃªs passado;
-* qual estratÃ©gia estÃ¡ seguindo;
-* quais restriÃ§Ãµes existem;
-* qual conhecimento relevante jÃ¡ foi acumulado.
+* quem vocêÂª êÂ©;
+* o que estêÂ¡ construindo;
+* o que decidiu no mêÂªs passado;
+* qual estratêÂ©gia estêÂ¡ seguindo;
+* quais restriêÂ§êÂµes existem;
+* qual conhecimento relevante jêÂ¡ foi acumulado.
 
 Assim, a resposta fica muito mais precisa do que em um chat novo e sem contexto.
 
 ## Uso de NotebookLM e Firecrawl
 
-O sistema tambÃ©m propÃµe usar ferramentas externas para enriquecer a memÃ³ria.
+O sistema tambêÂ©m propêÂµe usar ferramentas externas para enriquecer a memêÂ³ria.
 
-**NotebookLM** pode ser usado para construir notebooks profundos sobre temas especÃ­ficos, reunindo materiais e pesquisas.
+**NotebookLM** pode ser usado para construir notebooks profundos sobre temas especêÂ­ficos, reunindo materiais e pesquisas.
 
-**Firecrawl** pode ser usado para fazer pesquisa profunda na web e coletar informaÃ§Ãµes relevantes de forma mais eficiente.
+**Firecrawl** pode ser usado para fazer pesquisa profunda na web e coletar informaêÂ§êÂµes relevantes de forma mais eficiente.
 
-Esses conteÃºdos depois podem ser salvos na memÃ³ria longa, seja em Obsidian ou Pinecone.
+Esses conteêÂºdos depois podem ser salvos na memêÂ³ria longa, seja em Obsidian ou Pinecone.
 
-## BenefÃ­cio principal
+## BenefêÂ­cio principal
 
-O benefÃ­cio prometido Ã© aumentar muito a produtividade porque a IA passa a trabalhar com contexto acumulado.
+O benefêÂ­cio prometido êÂ© aumentar muito a produtividade porque a IA passa a trabalhar com contexto acumulado.
 
-Em vez de vocÃª repetir tudo a cada conversa, a IA jÃ¡ entende:
+Em vez de vocêÂª repetir tudo a cada conversa, a IA jêÂ¡ entende:
 
-* quem vocÃª Ã©;
-* no que estÃ¡ trabalhando;
-* quais decisÃµes jÃ¡ tomou;
-* qual histÃ³rico importa;
+* quem vocêÂª êÂ©;
+* no que estêÂ¡ trabalhando;
+* quais decisêÂµes jêÂ¡ tomou;
+* qual histêÂ³rico importa;
 * quais bases consultar.
 
 ## Resumo final
 
-O assunto trata de montar um **sistema operacional de memÃ³ria para IA**, com trÃªs nÃ­veis:
+O assunto trata de montar um **sistema operacional de memêÂ³ria para IA**, com trêÂªs nêÂ­veis:
 
-**L1 â€” quem vocÃª Ã©**
-MemÃ³ria curta, identidade, preferÃªncias e instruÃ§Ãµes globais.
+**L1 ê¢â¬â quem vocêÂª êÂ©**
+MemêÂ³ria curta, identidade, preferêÂªncias e instruêÂ§êÂµes globais.
 
-**L2 â€” o que vocÃª estÃ¡ fazendo**
-MemÃ³ria mÃ©dia, projetos ativos, estratÃ©gia atual e arquivos `CLAUDE.md`.
+**L2 ê¢â¬â o que vocêÂª estêÂ¡ fazendo**
+MemêÂ³ria mêÂ©dia, projetos ativos, estratêÂ©gia atual e arquivos `CLAUDE.md`.
 
-**L3 â€” o que aconteceu antes**
-MemÃ³ria longa, histÃ³rico, decisÃµes, pesquisas, bases de conhecimento e arquivos consultÃ¡veis.
+**L3 ê¢â¬â o que aconteceu antes**
+MemêÂ³ria longa, histêÂ³rico, decisêÂµes, pesquisas, bases de conhecimento e arquivos consultêÂ¡veis.
 
-A proposta Ã© transformar Claude Code e outras IAs em ferramentas com contexto contÃ­nuo, reduzindo repetiÃ§Ã£o, melhorando decisÃµes e criando uma base de conhecimento reutilizÃ¡vel.
+A proposta êÂ© transformar Claude Code e outras IAs em ferramentas com contexto contêÂ­nuo, reduzindo repetiêÂ§êÂ£o, melhorando decisêÂµes e criando uma base de conhecimento reutilizêÂ¡vel.
 
 ---
 
-**ARCKHÉ** Â· 2026-05-06
+**ARCKHê** êÂ· 2026-05-06
 
 ## Ideia central
 
-O sistema propÃµe criar uma espÃ©cie de **â€œsegundo cÃ©rebro de IAâ€**, ou seja, uma estrutura de memÃ³ria que permite que ferramentas como Claude, ChatGPT, NotebookLM, Obsidian, Pinecone e Firecrawl trabalhem com contexto acumulado, em vez de comeÃ§arem â€œdo zeroâ€ a cada conversa.
+O sistema propêÂµe criar uma espêÂ©cie de **ê¢â¬Åsegundo cêÂ©rebro de IAê¢â¬Â**, ou seja, uma estrutura de memêÂ³ria que permite que ferramentas como Claude, ChatGPT, NotebookLM, Obsidian, Pinecone e Firecrawl trabalhem com contexto acumulado, em vez de comeêÂ§arem ê¢â¬Ådo zeroê¢â¬Â a cada conversa.
 
-O objetivo Ã© evitar que a IA esqueÃ§a decisÃµes, estratÃ©gias, histÃ³rico, preferÃªncias e conhecimento importante.
+O objetivo êÂ© evitar que a IA esqueêÂ§a decisêÂµes, estratêÂ©gias, histêÂ³rico, preferêÂªncias e conhecimento importante.
 
 ## Problema que ele resolve
 
-O problema principal Ã© a **amnÃ©sia das IAs**.
+O problema principal êÂ© a **amnêÂ©sia das IAs**.
 
-Normalmente, cada plataforma guarda informaÃ§Ãµes de forma separada:
+Normalmente, cada plataforma guarda informaêÂ§êÂµes de forma separada:
 
-ChatGPT tem um histÃ³rico, Claude tem outro, arquivos ficam em pastas, anotaÃ§Ãµes ficam em Obsidian, pesquisas ficam em outro lugar. Isso cria **silos de informaÃ§Ã£o**.
+ChatGPT tem um histêÂ³rico, Claude tem outro, arquivos ficam em pastas, anotaêÂ§êÂµes ficam em Obsidian, pesquisas ficam em outro lugar. Isso cria **silos de informaêÂ§êÂ£o**.
 
-O sistema tenta resolver isso com uma memÃ³ria central, ou uma â€œfonte Ãºnica da verdadeâ€, que alimenta as respostas da IA com contexto melhor.
+O sistema tenta resolver isso com uma memêÂ³ria central, ou uma ê¢â¬Åfonte êÂºnica da verdadeê¢â¬Â, que alimenta as respostas da IA com contexto melhor.
 
-## O que um bom sistema de memÃ³ria precisa fazer
+## O que um bom sistema de memêÂ³ria precisa fazer
 
 Um bom sistema deve:
 
 1. **Lembrar conversas importantes**
-   NÃ£o apenas as Ãºltimas mensagens, mas os pontos relevantes de interaÃ§Ãµes anteriores.
+   NêÂ£o apenas as êÂºltimas mensagens, mas os pontos relevantes de interaêÂ§êÂµes anteriores.
 
-2. **Permitir mudanÃ§as rÃ¡pidas**
-   Se sua estratÃ©gia, objetivo, stack, renda, cargo ou prioridade mudar, a memÃ³ria precisa ser atualizada.
+2. **Permitir mudanêÂ§as rêÂ¡pidas**
+   Se sua estratêÂ©gia, objetivo, stack, renda, cargo ou prioridade mudar, a memêÂ³ria precisa ser atualizada.
 
-3. **Funcionar em vÃ¡rias plataformas**
-   A ideia nÃ£o Ã© depender sÃ³ de Claude ou sÃ³ de ChatGPT, mas conectar diferentes ferramentas.
+3. **Funcionar em vêÂ¡rias plataformas**
+   A ideia nêÂ£o êÂ© depender sêÂ³ de Claude ou sêÂ³ de ChatGPT, mas conectar diferentes ferramentas.
 
 4. **Melhorar cada resposta com contexto**
-   A memÃ³ria nÃ£o serve apenas como arquivo morto. Ela deve ser usada ativamente para gerar respostas melhores.
+   A memêÂ³ria nêÂ£o serve apenas como arquivo morto. Ela deve ser usada ativamente para gerar respostas melhores.
 
-## Estrutura em 3 nÃ­veis
+## Estrutura em 3 nêÂ­veis
 
-O sistema Ã© dividido em trÃªs camadas:
+O sistema êÂ© dividido em trêÂªs camadas:
 
-## L1 â€” MemÃ³ria curta
+## L1 ê¢â¬â MemêÂ³ria curta
 
-Responde Ã  pergunta:
+Responde êÂ  pergunta:
 
-**â€œQuem sou eu?â€**
+**ê¢â¬ÅQuem sou eu?ê¢â¬Â**
 
-Inclui informaÃ§Ãµes relativamente estÃ¡veis, como:
+Inclui informaêÂ§êÂµes relativamente estêÂ¡veis, como:
 
 * nome;
-* funÃ§Ã£o;
+* funêÂ§êÂ£o;
 * objetivos atuais;
 * estilo de resposta preferido;
 * ferramentas usadas;
 * tom de voz;
-* preferÃªncias;
-* coisas que a IA nÃ£o deve ignorar.
+* preferêÂªncias;
+* coisas que a IA nêÂ£o deve ignorar.
 
-Essa camada pode ficar nas instruÃ§Ãµes globais da IA, como as instruÃ§Ãµes personalizadas do Claude, ChatGPT ou ambiente de desenvolvimento.
+Essa camada pode ficar nas instruêÂ§êÂµes globais da IA, como as instruêÂ§êÂµes personalizadas do Claude, ChatGPT ou ambiente de desenvolvimento.
 
-Ã‰ a memÃ³ria de identidade e comportamento.
+êâ° a memêÂ³ria de identidade e comportamento.
 
-## L2 â€” MemÃ³ria mÃ©dia
+## L2 ê¢â¬â MemêÂ³ria mêÂ©dia
 
-Responde Ã  pergunta:
+Responde êÂ  pergunta:
 
-**â€œO que estou fazendo agora?â€**
+**ê¢â¬ÅO que estou fazendo agora?ê¢â¬Â**
 
 Essa camada representa seus projetos ativos.
 
@@ -642,43 +642,43 @@ Exemplos:
 
 * startup;
 * clientes;
-* criaÃ§Ã£o de conteÃºdo;
-* saÃºde;
-* finanÃ§as;
+* criaêÂ§êÂ£o de conteêÂºdo;
+* saêÂºde;
+* finanêÂ§as;
 * estudos;
-* produto especÃ­fico;
+* produto especêÂ­fico;
 * projeto de software.
 
-A recomendaÃ§Ã£o Ã© dividir sua vida ou trabalho em cerca de **6 a 8 categorias principais**, para nÃ£o ficar complexo demais.
+A recomendaêÂ§êÂ£o êÂ© dividir sua vida ou trabalho em cerca de **6 a 8 categorias principais**, para nêÂ£o ficar complexo demais.
 
-Cada projeto teria sua prÃ³pria pasta com um arquivo tipo `CLAUDE.md`, explicando:
+Cada projeto teria sua prêÂ³pria pasta com um arquivo tipo `CLAUDE.md`, explicando:
 
-* o que Ã© aquele projeto;
+* o que êÂ© aquele projeto;
 * qual o objetivo;
 * qual stack usa;
-* quais decisÃµes jÃ¡ foram tomadas;
-* onde ficam os arquivos de memÃ³ria;
-* referÃªncias importantes.
+* quais decisêÂµes jêÂ¡ foram tomadas;
+* onde ficam os arquivos de memêÂ³ria;
+* referêÂªncias importantes.
 
-Essa Ã© a camada que muda com mais frequÃªncia.
+Essa êÂ© a camada que muda com mais frequêÂªncia.
 
-## L3 â€” MemÃ³ria longa
+## L3 ê¢â¬â MemêÂ³ria longa
 
-Responde Ã  pergunta:
+Responde êÂ  pergunta:
 
-**â€œO que aconteceu antes?â€**
+**ê¢â¬ÅO que aconteceu antes?ê¢â¬Â**
 
-Ã‰ o arquivo histÃ³rico e a base de conhecimento profunda.
+êâ° o arquivo histêÂ³rico e a base de conhecimento profunda.
 
 Ela pode incluir:
 
 * resumos de conversas antigas;
-* decisÃµes tomadas;
-* prÃ³ximos passos;
-* registros de sessÃµes;
+* decisêÂµes tomadas;
+* prêÂ³ximos passos;
+* registros de sessêÂµes;
 * pesquisas;
 * documentos;
-* transcriÃ§Ãµes;
+* transcriêÂ§êÂµes;
 * conhecimento especializado;
 * materiais de estudo.
 
@@ -686,28 +686,28 @@ Essa camada pode ser feita com ferramentas como **Obsidian** ou **Pinecone**.
 
 ## Obsidian vs Pinecone
 
-O conteÃºdo diferencia bem os dois caminhos:
+O conteêÂºdo diferencia bem os dois caminhos:
 
-**Obsidian** Ã© melhor quando vocÃª quer ler, editar e navegar manualmente pelas memÃ³rias. Ã‰ Ãºtil para quem gosta de arquivos Markdown, backlinks, grÃ¡ficos visuais e organizaÃ§Ã£o manual.
+**Obsidian** êÂ© melhor quando vocêÂª quer ler, editar e navegar manualmente pelas memêÂ³rias. êâ° êÂºtil para quem gosta de arquivos Markdown, backlinks, grêÂ¡ficos visuais e organizaêÂ§êÂ£o manual.
 
-**Pinecone** Ã© melhor quando vocÃª quer busca semÃ¢ntica em grande escala. Ele funciona melhor para muitos registros, transcriÃ§Ãµes, livros, resumos e bases grandes que a IA pode consultar automaticamente.
+**Pinecone** êÂ© melhor quando vocêÂª quer busca semêÂ¢ntica em grande escala. Ele funciona melhor para muitos registros, transcriêÂ§êÂµes, livros, resumos e bases grandes que a IA pode consultar automaticamente.
 
-Resumo prÃ¡tico:
+Resumo prêÂ¡tico:
 
-**Se vocÃª quer arquivos legÃ­veis e editÃ¡veis, use Obsidian.
-Se vocÃª quer busca escalÃ¡vel e automÃ¡tica, use Pinecone.**
+**Se vocêÂª quer arquivos legêÂ­veis e editêÂ¡veis, use Obsidian.
+Se vocêÂª quer busca escalêÂ¡vel e automêÂ¡tica, use Pinecone.**
 
 ## Papel do `CLAUDE.md`
 
 O `CLAUDE.md` funciona como o **manual operacional de cada projeto**.
 
-Ele deve ficar na raiz da pasta do projeto e dizer Ã  IA:
+Ele deve ficar na raiz da pasta do projeto e dizer êÂ  IA:
 
-* que projeto Ã© aquele;
+* que projeto êÂ© aquele;
 * qual o objetivo;
 * qual o estado atual;
-* quais decisÃµes jÃ¡ foram tomadas;
-* onde estÃ£o os arquivos importantes;
+* quais decisêÂµes jêÂ¡ foram tomadas;
+* onde estêÂ£o os arquivos importantes;
 * quais regras seguir.
 
-A recomendaÃ§Ã£o Ã© manter esse arquivo com menos de **200 linhas**, porque
+A recomendaêÂ§êÂ£o êÂ© manter esse arquivo com menos de **200 linhas**, porque

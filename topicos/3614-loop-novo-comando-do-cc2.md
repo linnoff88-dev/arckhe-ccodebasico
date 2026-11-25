@@ -1,32 +1,32 @@
 # /loop - Novo Comando do CC2
 
-> TÃ³pico 3614 Â· 3 mensagens Ãºteis de 12 totais
+> TêÂ³pico 3614 êÂ· 3 mensagens êÂºteis de 12 totais
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://youtu.be/u6zzEFYJvFU
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
-# Resumo â€“ Nova feature do Claude Code (Loop + Scheduled Tasks)
+# Resumo ê¢â¬â Nova feature do Claude Code (Loop + Scheduled Tasks)
 
 ## 1. Nova capacidade do Claude Code
 
 O Claude Code agora pode:
 
-* **Criar lembretes automÃ¡ticos**
+* **Criar lembretes automêÂ¡ticos**
 * **Verificar tarefas ou projetos periodicamente**
-* **Executar aÃ§Ãµes automaticamente por atÃ© 3 dias**
-* Trabalhar **sem intervenÃ§Ã£o do usuÃ¡rio**
+* **Executar aêÂ§êÂµes automaticamente por atêÂ© 3 dias**
+* Trabalhar **sem intervenêÂ§êÂ£o do usuêÂ¡rio**
 
 Exemplo:
 
-* â€œMe lembre Ã s 10:23 de verificar meu projetoâ€
-* â€œA cada 10 minutos verifique meu ClickUpâ€
+* ê¢â¬ÅMe lembre êÂ s 10:23 de verificar meu projetoê¢â¬Â
+* ê¢â¬ÅA cada 10 minutos verifique meu ClickUpê¢â¬Â
 
 ---
 
@@ -37,7 +37,7 @@ O **Loop** permite criar tarefas repetitivas automaticamente.
 ### O que ele faz
 
 * Executa comandos em intervalos definidos
-* Pode rodar por atÃ© **3 dias**
+* Pode rodar por atêÂ© **3 dias**
 * Usa **cron jobs** internamente
 
 Exemplos:
@@ -46,45 +46,45 @@ Exemplos:
 * Rodar uma skill a cada 20 minutos
 * Checar logs ou progresso de projeto
 
-### Intervalos possÃ­veis
+### Intervalos possêÂ­veis
 
 * A cada 5 minutos
 * A cada 10 minutos
 * A cada hora
-* Qualquer intervalo definido pelo usuÃ¡rio
+* Qualquer intervalo definido pelo usuêÂ¡rio
 
 ---
 
-# 3. Lembretes Ãºnicos
+# 3. Lembretes êÂºnicos
 
-TambÃ©m Ã© possÃ­vel criar **lembretes de uma vez sÃ³**.
+TambêÂ©m êÂ© possêÂ­vel criar **lembretes de uma vez sêÂ³**.
 
 Exemplo:
 
-* â€œÃ€s 15h me lembre de sairâ€
-* â€œEm 45 minutos me lembre de revisar algoâ€
+* ê¢â¬Åêâ¬s 15h me lembre de sairê¢â¬Â
+* ê¢â¬ÅEm 45 minutos me lembre de revisar algoê¢â¬Â
 
 Quando executado:
 
-* O cron Ã© criado
+* O cron êÂ© criado
 * O lembrete dispara
-* Depois **Ã© automaticamente removido**
+* Depois **êÂ© automaticamente removido**
 
 ---
 
 # 4. Como funciona tecnicamente
 
-O sistema usa trÃªs ferramentas principais:
+O sistema usa trêÂªs ferramentas principais:
 
-### 1ï¸âƒ£ `cron create`
+### 1ê¯Â¸Âê¢ÆÂ£ `cron create`
 
 Cria o agendamento.
 
-### 2ï¸âƒ£ `cron list`
+### 2ê¯Â¸Âê¢ÆÂ£ `cron list`
 
 Lista tarefas agendadas.
 
-### 3ï¸âƒ£ `cron delete`
+### 3ê¯Â¸Âê¢ÆÂ£ `cron delete`
 
 Cancela tarefas.
 
@@ -92,23 +92,23 @@ Tudo pode ser feito com **linguagem natural**.
 
 ---
 
-# 5. ExecuÃ§Ã£o por sessÃ£o
+# 5. ExecuêÂ§êÂ£o por sessêÂ£o
 
-Os loops sÃ£o **vinculados Ã  sessÃ£o atual**.
+Os loops sêÂ£o **vinculados êÂ  sessêÂ£o atual**.
 
 Isso significa:
 
-* Cada aba ou terminal tem suas tarefas prÃ³prias
-* Uma sessÃ£o **nÃ£o vÃª tarefas de outra**
-* Se a sessÃ£o fechar â†’ **as tarefas sÃ£o canceladas**
+* Cada aba ou terminal tem suas tarefas prêÂ³prias
+* Uma sessêÂ£o **nêÂ£o vêÂª tarefas de outra**
+* Se a sessêÂ£o fechar ê¢â â **as tarefas sêÂ£o canceladas**
 
 ---
 
-# 6. LimitaÃ§Ãµes do Loop
+# 6. LimitaêÂ§êÂµes do Loop
 
-### â³ ExpiraÃ§Ã£o automÃ¡tica
+### ê¢ÂÂ³ ExpiraêÂ§êÂ£o automêÂ¡tica
 
-Loops duram **mÃ¡ximo de 3 dias**.
+Loops duram **mêÂ¡ximo de 3 dias**.
 
 Motivo:
 
@@ -116,7 +116,7 @@ Motivo:
 
 ---
 
-### âŒ Sem persistÃªncia
+### ê¢ÂÅ Sem persistêÂªncia
 
 Se quiser continuar depois de 3 dias:
 
@@ -124,36 +124,36 @@ Se quiser continuar depois de 3 dias:
 
 ---
 
-### âŒ Sem catch-up
+### ê¢ÂÅ Sem catch-up
 
 Se a tarefa deveria rodar enquanto o app estava fechado:
 
-* ela **nÃ£o executa depois**.
+* ela **nêÂ£o executa depois**.
 
 ---
 
-### âŒ Terminal fechado = tarefas canceladas
+### ê¢ÂÅ Terminal fechado = tarefas canceladas
 
-Se fechar a sessÃ£o:
+Se fechar a sessêÂ£o:
 
-* todos os cron jobs sÃ£o removidos.
+* todos os cron jobs sêÂ£o removidos.
 
 ---
 
-# 7. DiferenÃ§a: Loop vs Scheduled Tasks
+# 7. DiferenêÂ§a: Loop vs Scheduled Tasks
 
 | Loop                     | Scheduled Tasks             |
 | ------------------------ | --------------------------- |
-| AtÃ© 3 dias               | Pode durar indefinidamente  |
-| SessÃ£o atual             | Persistente                 |
+| AtêÂ© 3 dias               | Pode durar indefinidamente  |
+| SessêÂ£o atual             | Persistente                 |
 | Sem catch-up             | Tem catch-up                |
-| Para tarefas temporÃ¡rias | Para automaÃ§Ãµes permanentes |
+| Para tarefas temporêÂ¡rias | Para automaêÂ§êÂµes permanentes |
 
 ---
 
 ### Quando usar **Loop**
 
-Para tarefas temporÃ¡rias:
+Para tarefas temporêÂ¡rias:
 
 * monitorar deploy
 * acompanhar progresso de projeto
@@ -165,41 +165,41 @@ Para tarefas temporÃ¡rias:
 
 ### Quando usar **Scheduled Tasks**
 
-Para automaÃ§Ãµes contÃ­nuas:
+Para automaêÂ§êÂµes contêÂ­nuas:
 
-* tarefas diÃ¡rias
+* tarefas diêÂ¡rias
 * tarefas semanais
-* relatÃ³rios automÃ¡ticos
+* relatêÂ³rios automêÂ¡ticos
 * rotinas permanentes
 
 ---
 
-# 8. Exemplos prÃ¡ticos de uso
+# 8. Exemplos prêÂ¡ticos de uso
 
-Possibilidades citadas no vÃ­deo:
+Possibilidades citadas no vêÂ­deo:
 
 * Checar e-mails importantes a cada 5 minutos
 * Monitorar deploy
 * Verificar progresso da equipe
 * Monitorar logs
-* Acompanhar mudanÃ§as em arquivos
-* Automatizar revisÃµes de PR
+* Acompanhar mudanêÂ§as em arquivos
+* Automatizar revisêÂµes de PR
 * Criar um **assistente executivo automatizado**
 
 ---
 
-# ConclusÃ£o
+# ConclusêÂ£o
 
-A nova funÃ§Ã£o **Loop** transforma o Claude Code em algo mais prÃ³ximo de um **agente autÃ´nomo**, capaz de:
+A nova funêÂ§êÂ£o **Loop** transforma o Claude Code em algo mais prêÂ³ximo de um **agente autêÂ´nomo**, capaz de:
 
 * executar tarefas automaticamente
 * monitorar projetos
 * agir proativamente
 
-Enquanto **Scheduled Tasks** serve para automaÃ§Ãµes permanentes, o **Loop** Ã© ideal para **trabalho intensivo de curto prazo (atÃ© 3 dias)**.
+Enquanto **Scheduled Tasks** serve para automaêÂ§êÂµes permanentes, o **Loop** êÂ© ideal para **trabalho intensivo de curto prazo (atêÂ© 3 dias)**.
 
 ---
 
-**ARCKHÉ** Â· 2026-03-07
+**ARCKHê** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69aca868-5ad0-8330-bc97-1c9251b3b151

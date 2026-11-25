@@ -1,28 +1,28 @@
 # Basico de usar o Claude Code
 
-> TÃ³pico 2934 Â· 8 mensagens Ãºteis de 17 totais
+> TêÂ³pico 2934 êÂ· 8 mensagens êÂºteis de 17 totais
 
 ---
 
-**Luiz Carlos** Â· 2026-02-10
+**Luiz Carlos** êÂ· 2026-02-10
 
-Para facilitar o gerenciamento do Claude, use `/statusline` para personalizar sua barra de status e exibir sempre o uso do contexto e a branch atual do Git. Muitos de nÃ³s tambÃ©m usamos cores e nomes para as abas do terminal, Ã s vezes com o tmux â€” uma aba por tarefa/Ã¡rvore de trabalho.
+Para facilitar o gerenciamento do Claude, use `/statusline` para personalizar sua barra de status e exibir sempre o uso do contexto e a branch atual do Git. Muitos de nêÂ³s tambêÂ©m usamos cores e nomes para as abas do terminal, êÂ s vezes com o tmux ê¢â¬â uma aba por tarefa/êÂ¡rvore de trabalho.
 
-Use a digitaÃ§Ã£o por voz. VocÃª fala 3 vezes mais rÃ¡pido do que digita e, como resultado, suas instruÃ§Ãµes ficam muito mais detalhadas. (pressione fn duas vezes no macOS)
+Use a digitaêÂ§êÂ£o por voz. VocêÂª fala 3 vezes mais rêÂ¡pido do que digita e, como resultado, suas instruêÂ§êÂµes ficam muito mais detalhadas. (pressione fn duas vezes no macOS)
 
 
 #8. Use subagentes
 
-a. Adicione "use subagents" a qualquer solicitaÃ§Ã£o em que vocÃª queira que Claude aloque mais poder computacional para resolver o problema.
+a. Adicione "use subagents" a qualquer solicitaêÂ§êÂ£o em que vocêÂª queira que Claude aloque mais poder computacional para resolver o problema.
 
 b. Delegue tarefas individuais a subagentes para manter a janela de contexto do seu agente principal limpa e focada.
 
-c. Direcione as solicitaÃ§Ãµes de permissÃ£o para o Opus 4.5 por meio de um gancho â€” deixe-o verificar ataques e aprovar automaticamente os seguros (consulte https://code.claude.com/docs/en/hooks#permissionrequest )
+c. Direcione as solicitaêÂ§êÂµes de permissêÂ£o para o Opus 4.5 por meio de um gancho ê¢â¬â deixe-o verificar ataques e aprovar automaticamente os seguros (consulte https://code.claude.com/docs/en/hooks#permissionrequest )
 
 
-#9. Use o Claude para dados e anÃ¡lises.
+#9. Use o Claude para dados e anêÂ¡lises.
 
-PeÃ§a ao Claude Code para usar a CLI "bq" para coletar e analisar mÃ©tricas em tempo real. Temos uma skill do BigQuery integrada ao cÃ³digo-fonte, e todos na equipe a utilizam para consultas analÃ­ticas diretamente no Claude Code. Pessoalmente, nÃ£o escrevi uma linha de SQL nos Ãºltimos 6 meses.
+PeêÂ§a ao Claude Code para usar a CLI "bq" para coletar e analisar mêÂ©tricas em tempo real. Temos uma skill do BigQuery integrada ao cêÂ³digo-fonte, e todos na equipe a utilizam para consultas analêÂ­ticas diretamente no Claude Code. Pessoalmente, nêÂ£o escrevi uma linha de SQL nos êÂºltimos 6 meses.
 
 Isso funciona para qualquer banco de dados que possua uma CLI, MCP ou API.
 
@@ -31,93 +31,93 @@ Isso funciona para qualquer banco de dados que possua uma CLI, MCP ou API.
 
 Algumas dicas da equipe para usar o Claude Code para aprendizado:
 
-a. Habilite o estilo de saÃ­da "Explicativo" ou "Aprendizado" em /config para que Claude explique o *motivo* por trÃ¡s das alteraÃ§Ãµes.
+a. Habilite o estilo de saêÂ­da "Explicativo" ou "Aprendizado" em /config para que Claude explique o *motivo* por trêÂ¡s das alteraêÂ§êÂµes.
 
-b. PeÃ§a ao Claude para criar uma apresentaÃ§Ã£o visual em HTML explicando cÃ³digos desconhecidos. Os slides ficam surpreendentemente bons!
+b. PeêÂ§a ao Claude para criar uma apresentaêÂ§êÂ£o visual em HTML explicando cêÂ³digos desconhecidos. Os slides ficam surpreendentemente bons!
 
-c. PeÃ§a a Claude para desenhar diagramas ASCII de novos protocolos e bases de cÃ³digo para ajudÃ¡-lo a entendÃª-los.
+c. PeêÂ§a a Claude para desenhar diagramas ASCII de novos protocolos e bases de cêÂ³digo para ajudêÂ¡-lo a entendêÂª-los.
 
-d. Desenvolva uma habilidade de aprendizagem por repetiÃ§Ã£o espaÃ§ada: vocÃª explica seu entendimento, Claude faz perguntas adicionais para preencher as lacunas e armazena o resultado.
+d. Desenvolva uma habilidade de aprendizagem por repetiêÂ§êÂ£o espaêÂ§ada: vocêÂª explica seu entendimento, Claude faz perguntas adicionais para preencher as lacunas e armazena o resultado.
 
 ---
 
-**Luiz Carlos** Â· 2026-02-10
+**Luiz Carlos** êÂ· 2026-02-10
 
-Meu nome Ã© Boris e sou o criador do Claude Code. 
+Meu nome êÂ© Boris e sou o criador do Claude Code. 
 Gostaria de compartilhar rapidamente algumas dicas de uso do Claude Code, diretamente da equipe do Claude Code. 
-A forma como a equipe usa o Claude Ã© diferente da minha. Lembre-se: nÃ£o existe uma Ãºnica maneira correta de usar o Claude Code -- a configuraÃ§Ã£o de cada pessoa Ã© diferente. Experimente para ver o que funciona melhor para vocÃª!
+A forma como a equipe usa o Claude êÂ© diferente da minha. Lembre-se: nêÂ£o existe uma êÂºnica maneira correta de usar o Claude Code -- a configuraêÂ§êÂ£o de cada pessoa êÂ© diferente. Experimente para ver o que funciona melhor para vocêÂª!
 
 https://x.com/bcherny/status/2017742741636321619?s=20
 
-#1. FaÃ§a mais em paralelo
+#1. FaêÂ§a mais em paralelo
 
-Crie de 3 a 5 worktrees do Git simultaneamente, cada uma executando sua prÃ³pria sessÃ£o do Claude em paralelo. Ã‰ o maior ganho de produtividade e a principal dica da equipe. Pessoalmente, eu uso vÃ¡rios checkouts do Git, mas a maioria da equipe do Claude Code prefere worktrees -- e Ã© por isso 
+Crie de 3 a 5 worktrees do Git simultaneamente, cada uma executando sua prêÂ³pria sessêÂ£o do Claude em paralelo. êâ° o maior ganho de produtividade e a principal dica da equipe. Pessoalmente, eu uso vêÂ¡rios checkouts do Git, mas a maioria da equipe do Claude Code prefere worktrees -- e êÂ© por isso 
 @amorriscode
- que incluÃ­mos suporte nativo para elas no aplicativo Claude Desktop!
+ que incluêÂ­mos suporte nativo para elas no aplicativo Claude Desktop!
 
-Algumas pessoas tambÃ©m nomeiam suas Ã¡rvores de trabalho e configuram aliases de shell (za, zb, zc) para poderem alternar entre elas com uma Ãºnica tecla. Outras tÃªm uma Ã¡rvore de trabalho dedicada Ã  "anÃ¡lise", usada apenas para ler logs e executar o BigQuery.
-
-
-#2. Comece cada tarefa complexa no modo de planejamento. Dedique sua energia ao planejamento para que Claude possa executÃ¡-la de primeira.
-
-Uma pessoa contrata um Claude para escrever o plano e, em seguida, aciona um segundo Claude para revisÃ¡-lo como engenheiro da equipe.
-
-Outro diz que, no momento em que algo dÃ¡ errado, eles voltam ao modo de planejamento e replanejam. NÃ£o insistam. Eles tambÃ©m instruem explicitamente Claude a entrar no modo de planejamento para as etapas de verificaÃ§Ã£o, nÃ£o apenas para a construÃ§Ã£o.
+Algumas pessoas tambêÂ©m nomeiam suas êÂ¡rvores de trabalho e configuram aliases de shell (za, zb, zc) para poderem alternar entre elas com uma êÂºnica tecla. Outras têÂªm uma êÂ¡rvore de trabalho dedicada êÂ  "anêÂ¡lise", usada apenas para ler logs e executar o BigQuery.
 
 
-#3. Invista no seu http://CLAUDE.md . ApÃ³s cada correÃ§Ã£o, termine com: "Atualize seu http://CLAUDE.md para nÃ£o cometer esse erro novamente." Claude Ã© assustadoramente bom em criar regras para si mesmo.
+#2. Comece cada tarefa complexa no modo de planejamento. Dedique sua energia ao planejamento para que Claude possa executêÂ¡-la de primeira.
 
-Edite impiedosamente seu http://CLAUDE.md ao longo do tempo. Continue iterando atÃ© que a taxa de erros de Claude diminua consideravelmente.
+Uma pessoa contrata um Claude para escrever o plano e, em seguida, aciona um segundo Claude para revisêÂ¡-lo como engenheiro da equipe.
 
-Um engenheiro diz a Claude para manter um diretÃ³rio de notas para cada tarefa/projeto, atualizado apÃ³s cada PR. Eles entÃ£o apontam http://CLAUDE.md para ele.
+Outro diz que, no momento em que algo dêÂ¡ errado, eles voltam ao modo de planejamento e replanejam. NêÂ£o insistam. Eles tambêÂ©m instruem explicitamente Claude a entrar no modo de planejamento para as etapas de verificaêÂ§êÂ£o, nêÂ£o apenas para a construêÂ§êÂ£o.
 
 
-#4. Crie suas prÃ³prias habilidades e as adicione ao Git. Reutilize-as em todos os seus projetos.
+#3. Invista no seu http://CLAUDE.md . ApêÂ³s cada correêÂ§êÂ£o, termine com: "Atualize seu http://CLAUDE.md para nêÂ£o cometer esse erro novamente." Claude êÂ© assustadoramente bom em criar regras para si mesmo.
+
+Edite impiedosamente seu http://CLAUDE.md ao longo do tempo. Continue iterando atêÂ© que a taxa de erros de Claude diminua consideravelmente.
+
+Um engenheiro diz a Claude para manter um diretêÂ³rio de notas para cada tarefa/projeto, atualizado apêÂ³s cada PR. Eles entêÂ£o apontam http://CLAUDE.md para ele.
+
+
+#4. Crie suas prêÂ³prias habilidades e as adicione ao Git. Reutilize-as em todos os seus projetos.
 
 Dicas da equipe:
-- Se vocÃª fizer algo mais de uma vez por dia, transforme isso em uma habilidade ou comando.
-- Crie um comando de barra /techdebt e execute-o ao final de cada sessÃ£o para encontrar e eliminar cÃ³digo duplicado.
-- Configure um comando de barra que sincronize 7 dias de Slack, Google Drive, Asana e GitHub em um Ãºnico despejo de contexto.
-- Criar agentes no estilo de engenheiros de anÃ¡lise que escrevam modelos dbt, revisem cÃ³digo e testem alteraÃ§Ãµes em desenvolvimento.
+- Se vocêÂª fizer algo mais de uma vez por dia, transforme isso em uma habilidade ou comando.
+- Crie um comando de barra /techdebt e execute-o ao final de cada sessêÂ£o para encontrar e eliminar cêÂ³digo duplicado.
+- Configure um comando de barra que sincronize 7 dias de Slack, Google Drive, Asana e GitHub em um êÂºnico despejo de contexto.
+- Criar agentes no estilo de engenheiros de anêÂ¡lise que escrevam modelos dbt, revisem cêÂ³digo e testem alteraêÂ§êÂµes em desenvolvimento.
 
 
 #5. Claude corrige a maioria dos erros sozinho. Veja como fazemos isso:
 
-Habilite o Slack MCP, cole uma conversa sobre um bug do Slack no Claude e simplesmente diga "corrigir". NÃ£o Ã© necessÃ¡rio alternar entre contextos.
+Habilite o Slack MCP, cole uma conversa sobre um bug do Slack no Claude e simplesmente diga "corrigir". NêÂ£o êÂ© necessêÂ¡rio alternar entre contextos.
 
-Ou simplesmente diga: "VÃ¡ corrigir os testes de CI que estÃ£o falhando." NÃ£o fique controlando cada detalhe do processo.
+Ou simplesmente diga: "VêÂ¡ corrigir os testes de CI que estêÂ£o falhando." NêÂ£o fique controlando cada detalhe do processo.
 
-Mostre a Claude os logs do Docker para solucionar problemas em sistemas distribuÃ­dos -- ele Ã© surpreendentemente capaz nisso.
-
-
-#6. Aprimore suas sugestÃµes
-
-a. Desafie o Claude. Diga: "Me questione sobre essas mudanÃ§as e nÃ£o faÃ§a um PR atÃ© que eu passe no seu teste." FaÃ§a do Claude seu revisor. Ou diga: "Prove que isso funciona" e peÃ§a ao Claude para comparar o comportamento entre a branch principal e a sua branch de recurso.
-
-b. ApÃ³s uma correÃ§Ã£o medÃ­ocre, diga: "Sabendo tudo o que vocÃª sabe agora, descarte isso e implemente a soluÃ§Ã£o elegante."
-
-c. Elabore especificaÃ§Ãµes detalhadas e reduza a ambiguidade antes de entregar o trabalho. Quanto mais especÃ­fico vocÃª for, melhor serÃ¡ o resultado.
+Mostre a Claude os logs do Docker para solucionar problemas em sistemas distribuêÂ­dos -- ele êÂ© surpreendentemente capaz nisso.
 
 
-#7. ConfiguraÃ§Ã£o do Terminal e do Ambiente
+#6. Aprimore suas sugestêÂµes
 
-A equipe adora o Ghostty! VÃ¡rias pessoas gostam da renderizaÃ§Ã£o sincronizada, das cores de 24 bits e do suporte adequado a Unicode.
+a. Desafie o Claude. Diga: "Me questione sobre essas mudanêÂ§as e nêÂ£o faêÂ§a um PR atêÂ© que eu passe no seu teste." FaêÂ§a do Claude seu revisor. Ou diga: "Prove que isso funciona" e peêÂ§a ao Claude para comparar o comportamento entre a branch principal e a sua branch de recurso.
+
+b. ApêÂ³s uma correêÂ§êÂ£o medêÂ­ocre, diga: "Sabendo tudo o que vocêÂª sabe agora, descarte isso e implemente a soluêÂ§êÂ£o elegante."
+
+c. Elabore especificaêÂ§êÂµes detalhadas e reduza a ambiguidade antes de entregar o trabalho. Quanto mais especêÂ­fico vocêÂª for, melhor serêÂ¡ o resultado.
+
+
+#7. ConfiguraêÂ§êÂ£o do Terminal e do Ambiente
+
+A equipe adora o Ghostty! VêÂ¡rias pessoas gostam da renderizaêÂ§êÂ£o sincronizada, das cores de 24 bits e do suporte adequado a Unicode.
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
-## âœ… PASSO A PASSO DIRETO â€“ WORKFLOW AGÃŠNTICO COM CLAUDE CODE
+## ê¢Åâ¦ PASSO A PASSO DIRETO ê¢â¬â WORKFLOW AGêÅ NTICO COM CLAUDE CODE
 
-### 1ï¸âƒ£ Instalar o ambiente
+### 1ê¯Â¸Âê¢ÆÂ£ Instalar o ambiente
 
 * Baixe **Visual Studio Code**
-* Instale a extensÃ£o **Claude Code**
+* Instale a extensêÂ£o **Claude Code**
 * Tenha um **plano pago do Claude** (Opus)
 
 ---
 
-### 2ï¸âƒ£ Criar um projeto
+### 2ê¯Â¸Âê¢ÆÂ£ Criar um projeto
 
 * Crie uma pasta no computador (ex: `agentic-workflows`)
 * Abra essa pasta no VS Code
@@ -125,23 +125,23 @@ A equipe adora o Ghostty! VÃ¡rias pessoas gostam da renderizaÃ§Ã£o sincron
 
 ---
 
-### 3ï¸âƒ£ Adicionar o arquivo `CLAUDE.md`
+### 3ê¯Â¸Âê¢ÆÂ£ Adicionar o arquivo `CLAUDE.md`
 
 * Crie um arquivo chamado **`CLAUDE.md`** na raiz do projeto
-* Cole nele as instruÃ§Ãµes do framework WAT
-* Esse arquivo diz Ã  IA:
+* Cole nele as instruêÂ§êÂµes do framework WAT
+* Esse arquivo diz êÂ  IA:
 
-  > â€œÃ‰ assim que vocÃª deve trabalharâ€
+  > ê¢â¬Åêâ° assim que vocêÂª deve trabalharê¢â¬Â
 
-ðŸ“Œ Sem esse arquivo, o projeto fica caÃ³tico.
+ê°Å¸âÅ Sem esse arquivo, o projeto fica caêÂ³tico.
 
 ---
 
-### 4ï¸âƒ£ Deixar o Claude organizar o projeto
+### 4ê¯Â¸Âê¢ÆÂ£ Deixar o Claude organizar o projeto
 
 No chat do Claude Code, diga algo como:
 
-> â€œLeia o `CLAUDE.md` e prepare a estrutura do projeto.â€
+> ê¢â¬ÅLeia o `CLAUDE.md` e prepare a estrutura do projeto.ê¢â¬Â
 
 Ele vai criar:
 
@@ -152,24 +152,24 @@ Ele vai criar:
 
 ---
 
-### 5ï¸âƒ£ Escolher o modo correto
+### 5ê¯Â¸Âê¢ÆÂ£ Escolher o modo correto
 
 * Comece sempre em **Plan Mode**
-* Isso evita execuÃ§Ã£o errada
+* Isso evita execuêÂ§êÂ£o errada
 
 ---
 
-### 6ï¸âƒ£ Descrever o objetivo (em linguagem natural)
+### 6ê¯Â¸Âê¢ÆÂ£ Descrever o objetivo (em linguagem natural)
 
-Explique **o que vocÃª quer**, nÃ£o como fazer.
+Explique **o que vocêÂª quer**, nêÂ£o como fazer.
 
 Exemplo:
 
-> â€œQuero coletar 200 vagas de emprego deste site e salvar em Excel.â€
+> ê¢â¬ÅQuero coletar 200 vagas de emprego deste site e salvar em Excel.ê¢â¬Â
 
 ---
 
-### 7ï¸âƒ£ Responder perguntas do agente
+### 7ê¯Â¸Âê¢ÆÂ£ Responder perguntas do agente
 
 O agente vai perguntar coisas como:
 
@@ -177,17 +177,17 @@ O agente vai perguntar coisas como:
 * Quantos resultados?
 * Quais campos extrair?
 
-ðŸ‘‰ Responda de forma clara.
+ê°Å¸ââ° Responda de forma clara.
 
 ---
 
-### 8ï¸âƒ£ Revisar e aprovar o plano
+### 8ê¯Â¸Âê¢ÆÂ£ Revisar e aprovar o plano
 
 O agente vai apresentar:
 
 * Um **workflow**
 * Uma ou mais **tools**
-* Etapas de execuÃ§Ã£o
+* Etapas de execuêÂ§êÂ£o
 
 Se estiver ok:
 
@@ -196,7 +196,7 @@ Se estiver ok:
 
 ---
 
-### 9ï¸âƒ£ Deixar o agente executar
+### 9ê¯Â¸Âê¢ÆÂ£ Deixar o agente executar
 
 O agente vai:
 
@@ -206,51 +206,51 @@ O agente vai:
 * Corrigir erros sozinho
 * Atualizar o sistema se algo falhar
 
-VocÃª sÃ³ observa.
+VocêÂª sêÂ³ observa.
 
 ---
 
-### ðŸ” 10ï¸âƒ£ Reutilizar e melhorar
+### ê°Å¸âÂ 10ê¯Â¸Âê¢ÆÂ£ Reutilizar e melhorar
 
-Da prÃ³xima vez que pedir algo parecido:
+Da prêÂ³xima vez que pedir algo parecido:
 
 * Ele reutiliza workflows
 * Ele melhora a qualidade
-* Ele fica mais rÃ¡pido
+* Ele fica mais rêÂ¡pido
 
 ---
 
-## ðŸ§  Regra de ouro (do vÃ­deo)
+## ê°Å¸Â§Â  Regra de ouro (do vêÂ­deo)
 
 Sempre defina:
 
 * **Objetivo claro**
-* **CritÃ©rio de conclusÃ£o claro**
+* **CritêÂ©rio de conclusêÂ£o claro**
 
 Exemplo ruim:
 
-> â€œQuero leads.â€
+> ê¢â¬ÅQuero leads.ê¢â¬Â
 
 Exemplo certo:
 
-> â€œQuero 100 leads de dentistas no Brasil, em Excel, com nome, telefone e site.â€
+> ê¢â¬ÅQuero 100 leads de dentistas no Brasil, em Excel, com nome, telefone e site.ê¢â¬Â
 
 ---
 
-## ðŸ§­ Fluxo resumido em uma linha
+## ê°Å¸Â§Â­ Fluxo resumido em uma linha
 
-**Objetivo â†’ Perguntas â†’ Plano â†’ AprovaÃ§Ã£o â†’ ExecuÃ§Ã£o â†’ Auto-correÃ§Ã£o â†’ Resultado**
+**Objetivo ê¢â â Perguntas ê¢â â Plano ê¢â â AprovaêÂ§êÂ£o ê¢â â ExecuêÂ§êÂ£o ê¢â â Auto-correêÂ§êÂ£o ê¢â â Resultado**
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
-## ðŸ§  Resumo â€“ Workflows AgÃªnticos com Claude Code
+## ê°Å¸Â§Â  Resumo ê¢â¬â Workflows AgêÂªnticos com Claude Code
 
 ### Ideia central
 
-Os  **workflows agÃªnticos mudam completamente a automaÃ§Ã£o com IA**.
-Em vez de construir fluxos rÃ­gidos passo a passo, vocÃª **define o objetivo**, e o agente:
+Os  **workflows agêÂªnticos mudam completamente a automaêÂ§êÂ£o com IA**.
+Em vez de construir fluxos rêÂ­gidos passo a passo, vocêÂª **define o objetivo**, e o agente:
 
 * decide os passos,
 * executa,
@@ -261,84 +261,84 @@ Tudo isso **sem precisar programar**.
 
 ---
 
-## ðŸ¤– O que sÃ£o Workflows AgÃªnticos
+## ê°Å¸Â¤â O que sêÂ£o Workflows AgêÂªnticos
 
-* **AutomaÃ§Ã£o tradicional**:
-  VocÃª define cada etapa manualmente (gatilhos, APIs, lÃ³gica, condiÃ§Ãµes).
-* **Workflows agÃªnticos**:
-  VocÃª diz *o que quer*, e o agente descobre *como fazer*.
+* **AutomaêÂ§êÂ£o tradicional**:
+  VocêÂª define cada etapa manualmente (gatilhos, APIs, lêÂ³gica, condiêÂ§êÂµes).
+* **Workflows agêÂªnticos**:
+  VocêÂª diz *o que quer*, e o agente descobre *como fazer*.
 
-ðŸ‘‰ Analogia principal:
+ê°Å¸ââ° Analogia principal:
 
-* AutomaÃ§Ã£o tradicional = cozinhar seguindo receita
-* Workflow agÃªntico = pedir um prato no restaurante
+* AutomaêÂ§êÂ£o tradicional = cozinhar seguindo receita
+* Workflow agêÂªntico = pedir um prato no restaurante
 
 O agente pode fazer **perguntas de esclarecimento**, mas depois cuida de tudo.
 
 ---
 
-## ðŸ§± Framework WAT
+## ê°Å¸Â§Â± Framework WAT
 
-O vÃ­deo gira em torno do framework **WAT**, composto por:
+O vêÂ­deo gira em torno do framework **WAT**, composto por:
 
 1. **Workflows**
-   InstruÃ§Ãµes em linguagem natural (Markdown)
+   InstruêÂ§êÂµes em linguagem natural (Markdown)
 2. **Agent**
    A IA que pensa, planeja, decide e coordena
 3. **Tools**
-   Scripts (Python) que executam aÃ§Ãµes reais
+   Scripts (Python) que executam aêÂ§êÂµes reais
 
-Separar **decisÃ£o** de **execuÃ§Ã£o** torna o sistema mais confiÃ¡vel.
+Separar **decisêÂ£o** de **execuêÂ§êÂ£o** torna o sistema mais confiêÂ¡vel.
 
 ---
 
-## ðŸ› ï¸ Ambiente (Claude Code)
+## ê°Å¸âºÂ ê¯Â¸Â Ambiente (Claude Code)
 
 O autor mostra que qualquer pessoa consegue usar:
 
 * Visual Studio Code (gratuito)
-* ExtensÃ£o Claude Code
+* ExtensêÂ£o Claude Code
 * Interface em formato de chat
 * IA criando arquivos, ferramentas e workflows sozinha
 
-VocÃª **nÃ£o precisa saber programar**.
+VocêÂª **nêÂ£o precisa saber programar**.
 
 ---
 
-## ðŸ“„ Arquivo CLAUDE.md
+## ê°Å¸ââ Arquivo CLAUDE.md
 
-Um ponto-chave do vÃ­deo.
+Um ponto-chave do vêÂ­deo.
 
 O `CLAUDE.md`:
 
-* Ã© a **descriÃ§Ã£o de cargo da IA**
+* êÂ© a **descriêÂ§êÂ£o de cargo da IA**
 * ensina o agente a trabalhar dentro do WAT
 * define regras, estrutura de arquivos e loop de melhoria
 
-Sem ele, o projeto vira bagunÃ§a.
+Sem ele, o projeto vira bagunêÂ§a.
 
 ---
 
-## ðŸ”„ Modos de autonomia
+## ê°Å¸ââ Modos de autonomia
 
-O Claude Code pode operar em diferentes nÃ­veis:
+O Claude Code pode operar em diferentes nêÂ­veis:
 
-* **Plan Mode** (sÃ³ planeja)
+* **Plan Mode** (sêÂ³ planeja)
 * **Ask Before Edit**
 * **Auto Edit**
 * **Bypass Permissions** (autonomia total)
 
-Boa prÃ¡tica: **sempre comeÃ§ar em Plan Mode**.
+Boa prêÂ¡tica: **sempre comeêÂ§ar em Plan Mode**.
 
 ---
 
-## ðŸŒ MCP (Model Context Protocol)
+## ê°Å¸ÅÂ MCP (Model Context Protocol)
 
-O MCP permite dar acesso a **serviÃ§os inteiros** (ex: Firecrawl), e o agente:
+O MCP permite dar acesso a **serviêÂ§os inteiros** (ex: Firecrawl), e o agente:
 
 * escolhe quais ferramentas usar
-* decide parÃ¢metros
-* combina aÃ§Ãµes sozinho
+* decide parêÂ¢metros
+* combina aêÂ§êÂµes sozinho
 
 Analogia:
 
@@ -347,9 +347,9 @@ Analogia:
 
 ---
 
-## ðŸ“Š DemonstraÃ§Ãµes prÃ¡ticas
+## ê°Å¸âÅ  DemonstraêÂ§êÂµes prêÂ¡ticas
 
-O vÃ­deo mostra o agente:
+O vêÂ­deo mostra o agente:
 
 1. **Scraping de vagas de emprego**
 
@@ -359,58 +359,58 @@ O vÃ­deo mostra o agente:
 
 2. **Busca filtrada de vagas**
 
-   * Detecta limitaÃ§Ã£o de dados
-   * PropÃµe alternativas
+   * Detecta limitaêÂ§êÂ£o de dados
+   * PropêÂµe alternativas
    * Ajusta o plano sozinho
 
-3. **GeraÃ§Ã£o de leads (dentistas)**
+3. **GeraêÂ§êÂ£o de leads (dentistas)**
 
    * Pesquisa fontes
-   * Muda de estratÃ©gia quando falha
+   * Muda de estratêÂ©gia quando falha
    * Corrige bugs
    * Atualiza ferramentas
    * Entrega Excel final completo
 
-Tudo isso com **mÃ­nima orientaÃ§Ã£o humana**.
+Tudo isso com **mêÂ­nima orientaêÂ§êÂ£o humana**.
 
 ---
 
-## âš ï¸ Erros comuns
+## ê¢Å¡Â ê¯Â¸Â Erros comuns
 
 O autor destaca dois erros principais:
 
 1. **Objetivo vago**
 
-   * â€œQuero um scraper de leadsâ€ Ã© ruim
-   * O certo Ã© pedir ajuda para criar um PRD claro
+   * ê¢â¬ÅQuero um scraper de leadsê¢â¬Â êÂ© ruim
+   * O certo êÂ© pedir ajuda para criar um PRD claro
 
-2. **NÃ£o definir o que Ã© â€œfeitoâ€**
+2. **NêÂ£o definir o que êÂ© ê¢â¬Åfeitoê¢â¬Â**
 
    * O agente precisa saber quando parar
-   * Entradas e saÃ­das claras = resultados consistentes
+   * Entradas e saêÂ­das claras = resultados consistentes
 
 ---
 
-## ðŸš€ Por que workflows agÃªnticos sÃ£o melhores
+## ê°Å¸Å¡â¬ Por que workflows agêÂªnticos sêÂ£o melhores
 
-Segundo o vÃ­deo:
+Segundo o vêÂ­deo:
 
-* SÃ£o **auto-corretivos**
-* NÃ£o exigem conhecimento tÃ©cnico
+* SêÂ£o **auto-corretivos**
+* NêÂ£o exigem conhecimento têÂ©cnico
 * Aprendem com o tempo
 * Eliminam loops de debug
 * Funcionam via linguagem natural
 
 ---
 
-## âš ï¸ ObservaÃ§Ã£o importante
+## ê¢Å¡Â ê¯Â¸Â ObservaêÂ§êÂ£o importante
 
-* AutomaÃ§Ãµes **disparadas por humanos** tÃªm agente presente â†’ auto-correÃ§Ã£o em tempo real
-* AutomaÃ§Ãµes **agendadas ou deployadas** usam sÃ³ workflows e tools â†’ sem auto-healing ao vivo
+* AutomaêÂ§êÂµes **disparadas por humanos** têÂªm agente presente ê¢â â auto-correêÂ§êÂ£o em tempo real
+* AutomaêÂ§êÂµes **agendadas ou deployadas** usam sêÂ³ workflows e tools ê¢â â sem auto-healing ao vivo
 
 ---
 
-## ðŸŽ¯ Mensagem final
+## ê°Å¸Å½Â¯ Mensagem final
 
 Estamos saindo do papel de **executores** e virando **arquitetos de sistemas**.
 
@@ -420,285 +420,285 @@ Quem aprender a:
 * estruturar workflows,
 * usar agentes corretamente,
 
-vai sair na frente na nova era da automaÃ§Ã£o.
+vai sair na frente na nova era da automaêÂ§êÂ£o.
 
 ---
 
 ### Em uma frase
 
-> Como transformar IA em um agente autÃ´nomo, confiÃ¡vel e auto-evolutivo, usando linguagem natural em vez de cÃ³digo.
+> Como transformar IA em um agente autêÂ´nomo, confiêÂ¡vel e auto-evolutivo, usando linguagem natural em vez de cêÂ³digo.
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
-## ðŸ§© O que Ã© o arquivo (CLAUDE.md / CLAUDE_traduzido_ptbr.md)**
+## ê°Å¸Â§Â© O que êÂ© o arquivo (CLAUDE.md / CLAUDE_traduzido_ptbr.md)**
 
-Esse arquivo **nÃ£o Ã© um tutorial** e **nÃ£o Ã© conteÃºdo educativo**.
-Ele Ã© um **documento de comando**.
+Esse arquivo **nêÂ£o êÂ© um tutorial** e **nêÂ£o êÂ© conteêÂºdo educativo**.
+Ele êÂ© um **documento de comando**.
 
-ðŸ‘‰ Em termos simples:
+ê°Å¸ââ° Em termos simples:
 **ele define como a IA deve se comportar dentro do projeto.**
 
-Se o PDF Ã© a *aula* e o resumo Ã© o *material de estudo*,
-o **CLAUDE.md**** Ã© o manual de trabalho da IA**.
+Se o PDF êÂ© a *aula* e o resumo êÂ© o *material de estudo*,
+o **CLAUDE.md**** êÂ© o manual de trabalho da IA**.
 
 ---
 
-## ðŸ§  Papel real desse arquivo
+## ê°Å¸Â§Â  Papel real desse arquivo
 
 O `CLAUDE.md` funciona como:
 
-* descriÃ§Ã£o de cargo do agente
-* manual interno de operaÃ§Ã£o
-* regras de decisÃ£o
+* descriêÂ§êÂ£o de cargo do agente
+* manual interno de operaêÂ§êÂ£o
+* regras de decisêÂ£o
 * contrato de comportamento
 
 Quando esse arquivo existe em um projeto, a IA entende:
 
-> â€œÃ‰ assim que eu devo pensar, decidir, agir, errar e melhorar.â€
+> ê¢â¬Åêâ° assim que eu devo pensar, decidir, agir, errar e melhorar.ê¢â¬Â
 
 ---
 
-## ðŸ—ï¸ O que ele define, na prÃ¡tica
+## ê°Å¸Ââê¯Â¸Â O que ele define, na prêÂ¡tica
 
-### 1ï¸âƒ£ A arquitetura WAT
+### 1ê¯Â¸Âê¢ÆÂ£ A arquitetura WAT
 
-Ele deixa explÃ­cito que o projeto segue o modelo:
+Ele deixa explêÂ­cito que o projeto segue o modelo:
 
-* **Workflows** â†’ dizem *o que* deve ser feito
-* **Agent** â†’ decide *como* fazer
-* **Tools** â†’ executam *de forma determinÃ­stica*
+* **Workflows** ê¢â â dizem *o que* deve ser feito
+* **Agent** ê¢â â decide *como* fazer
+* **Tools** ê¢â â executam *de forma determinêÂ­stica*
 
 Isso impede a IA de:
 
-* improvisar execuÃ§Ã£o
-* misturar decisÃ£o com cÃ³digo
-* tentar â€œfazer tudo sozinhaâ€
+* improvisar execuêÂ§êÂ£o
+* misturar decisêÂ£o com cêÂ³digo
+* tentar ê¢â¬Åfazer tudo sozinhaê¢â¬Â
 
 ---
 
-### 2ï¸âƒ£ Qual Ã© o papel do agente (da IA)
+### 2ê¯Â¸Âê¢ÆÂ£ Qual êÂ© o papel do agente (da IA)
 
 O arquivo diz claramente que a IA:
 
-* **nÃ£o Ã© executora direta**
-* Ã© uma **orquestradora inteligente**
+* **nêÂ£o êÂ© executora direta**
+* êÂ© uma **orquestradora inteligente**
 * deve:
 
-  * ler instruÃ§Ãµes
+  * ler instruêÂ§êÂµes
   * escolher ferramentas
   * lidar com falhas
-  * perguntar quando faltar informaÃ§Ã£o
+  * perguntar quando faltar informaêÂ§êÂ£o
 
 Ou seja:
-ðŸ‘‰ ela pensa como um **gestor tÃ©cnico**, nÃ£o como um script.
+ê°Å¸ââ° ela pensa como um **gestor têÂ©cnico**, nêÂ£o como um script.
 
 ---
 
-### 3ï¸âƒ£ Como lidar com erros
+### 3ê¯Â¸Âê¢ÆÂ£ Como lidar com erros
 
-Esse Ã© um ponto-chave.
+Esse êÂ© um ponto-chave.
 
 O arquivo obriga a IA a seguir um ciclo quando algo falha:
 
 1. entender o erro
 2. corrigir a ferramenta
-3. testar a correÃ§Ã£o
+3. testar a correêÂ§êÂ£o
 4. atualizar o workflow
 5. seguir adiante melhor do que antes
 
-Isso cria **sistemas que aprendem**, nÃ£o fluxos descartÃ¡veis.
+Isso cria **sistemas que aprendem**, nêÂ£o fluxos descartêÂ¡veis.
 
 ---
 
-### 4ï¸âƒ£ O que a IA **nÃ£o pode fazer**
+### 4ê¯Â¸Âê¢ÆÂ£ O que a IA **nêÂ£o pode fazer**
 
-O documento tambÃ©m impÃµe limites claros:
+O documento tambêÂ©m impêÂµe limites claros:
 
-* nÃ£o sobrescrever workflows sem permissÃ£o
-* nÃ£o criar bagunÃ§a na estrutura de arquivos
-* nÃ£o salvar segredos fora do `.env`
-* nÃ£o tratar arquivos locais como entregÃ¡veis finais
+* nêÂ£o sobrescrever workflows sem permissêÂ£o
+* nêÂ£o criar bagunêÂ§a na estrutura de arquivos
+* nêÂ£o salvar segredos fora do `.env`
+* nêÂ£o tratar arquivos locais como entregêÂ¡veis finais
 
-Essas regras evitam projetos frÃ¡geis e caÃ³ticos.
+Essas regras evitam projetos frêÂ¡geis e caêÂ³ticos.
 
 ---
 
-### 5ï¸âƒ£ OrganizaÃ§Ã£o do projeto
+### 5ê¯Â¸Âê¢ÆÂ£ OrganizaêÂ§êÂ£o do projeto
 
-Ele define um padrÃ£o fixo de pastas:
+Ele define um padrêÂ£o fixo de pastas:
 
-* `workflows/` â†’ instruÃ§Ãµes
-* `tools/` â†’ cÃ³digo
-* `.tmp/` â†’ lixo regenerÃ¡vel
-* `.env` â†’ segredos
+* `workflows/` ê¢â â instruêÂ§êÂµes
+* `tools/` ê¢â â cêÂ³digo
+* `.tmp/` ê¢â â lixo regenerêÂ¡vel
+* `.env` ê¢â â segredos
 
 Isso faz com que qualquer projeto:
 
-* seja previsÃ­vel
-* seja escalÃ¡vel
+* seja previsêÂ­vel
+* seja escalêÂ¡vel
 * possa ser mantido por outra pessoa
 
 ---
 
-## ðŸ§­ Por que esse arquivo Ã© tÃ£o importante
+## ê°Å¸Â§Â­ Por que esse arquivo êÂ© têÂ£o importante
 
 Sem esse arquivo:
 
 * a IA improvisa
-* a qualidade cai rÃ¡pido
+* a qualidade cai rêÂ¡pido
 * erros se repetem
-* cada tarefa vira algo descartÃ¡vel
+* cada tarefa vira algo descartêÂ¡vel
 
 Com esse arquivo:
 
-* a IA trabalha com mÃ©todo
-* projetos ficam reutilizÃ¡veis
+* a IA trabalha com mêÂ©todo
+* projetos ficam reutilizêÂ¡veis
 * erros viram aprendizado
 * o sistema melhora com o tempo
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
-## ðŸ§  Resumo  â€“ Workflows AgÃªnticos com Claude Code
+## ê°Å¸Â§Â  Resumo  ê¢â¬â Workflows AgêÂªnticos com Claude Code
 
 ### Ideia central
 
-O documento ensina **o que sÃ£o workflows agÃªnticos** e por que eles sÃ£o superiores Ã  automaÃ§Ã£o tradicional.
-Em vez de programar cada passo, vocÃª **diz o objetivo** e o agente decide **como chegar lÃ¡**.
+O documento ensina **o que sêÂ£o workflows agêÂªnticos** e por que eles sêÂ£o superiores êÂ  automaêÂ§êÂ£o tradicional.
+Em vez de programar cada passo, vocêÂª **diz o objetivo** e o agente decide **como chegar lêÂ¡**.
 
 ---
 
-### ðŸ¤– O que sÃ£o Workflows AgÃªnticos
+### ê°Å¸Â¤â O que sêÂ£o Workflows AgêÂªnticos
 
-* Na automaÃ§Ã£o tradicional, vocÃª define **todas as etapas manualmente**
-* Nos workflows agÃªnticos:
+* Na automaêÂ§êÂ£o tradicional, vocêÂª define **todas as etapas manualmente**
+* Nos workflows agêÂªnticos:
 
-  * VocÃª define o **objetivo**
+  * VocêÂª define o **objetivo**
   * O agente planeja, executa, corrige erros e melhora o processo sozinho
-  * Ele sÃ³ faz perguntas quando precisa de esclarecimento
+  * Ele sêÂ³ faz perguntas quando precisa de esclarecimento
 
-ðŸ‘‰ Analogia principal:
+ê°Å¸ââ° Analogia principal:
 
-* AutomaÃ§Ã£o tradicional = cozinhar seguindo receita
-* Workflow agÃªntico = pedir um prato no restaurante
+* AutomaêÂ§êÂ£o tradicional = cozinhar seguindo receita
+* Workflow agêÂªntico = pedir um prato no restaurante
 
 ---
 
-### ðŸ§± Framework WAT
+### ê°Å¸Â§Â± Framework WAT
 
 O documento apresenta o **framework WAT**, composto por:
 
 1. **Workflows**
-   InstruÃ§Ãµes em linguagem natural (Markdown) dizendo *o que fazer*
+   InstruêÂ§êÂµes em linguagem natural (Markdown) dizendo *o que fazer*
 2. **Agent**
    A IA que pensa, decide, coordena e aprende
 3. **Tools**
-   Scripts (Python) que executam aÃ§Ãµes concretas
+   Scripts (Python) que executam aêÂ§êÂµes concretas
 
-Separar pensamento de execuÃ§Ã£o aumenta muito a confiabilidade.
+Separar pensamento de execuêÂ§êÂ£o aumenta muito a confiabilidade.
 
 ---
 
-### ðŸ› ï¸ Ambiente de Trabalho
+### ê°Å¸âºÂ ê¯Â¸Â Ambiente de Trabalho
 
 O guia mostra como configurar:
 
 * Visual Studio Code
-* ExtensÃ£o Claude Code
-* Estrutura bÃ¡sica de projeto
+* ExtensêÂ£o Claude Code
+* Estrutura bêÂ¡sica de projeto
 
-Tudo Ã© pensado para **quem nÃ£o sabe programar**.
+Tudo êÂ© pensado para **quem nêÂ£o sabe programar**.
 
 ---
 
-### ðŸ“„ Arquivo CLAUDE.md
+### ê°Å¸ââ Arquivo CLAUDE.md
 
-Um ponto-chave do texto Ã© o `CLAUDE.md`, que:
+Um ponto-chave do texto êÂ© o `CLAUDE.md`, que:
 
 * Define como o agente deve operar
-* Funciona como descriÃ§Ã£o de cargo da IA
-* Permite reaproveitar o mesmo padrÃ£o em vÃ¡rios projetos
+* Funciona como descriêÂ§êÂ£o de cargo da IA
+* Permite reaproveitar o mesmo padrêÂ£o em vêÂ¡rios projetos
 
 ---
 
-### ðŸ”„ Modos de operaÃ§Ã£o do Claude Code
+### ê°Å¸ââ Modos de operaêÂ§êÂ£o do Claude Code
 
-O agente pode operar com diferentes nÃ­veis de autonomia:
+O agente pode operar com diferentes nêÂ­veis de autonomia:
 
 * Planejamento apenas
-* Pedir permissÃ£o antes de editar
+* Pedir permissêÂ£o antes de editar
 * Editar automaticamente
 * Autonomia total (com cautela)
 
-Boa prÃ¡tica: **sempre comeÃ§ar em modo de planejamento**.
+Boa prêÂ¡tica: **sempre comeêÂ§ar em modo de planejamento**.
 
 ---
 
-### ðŸŒ MCP (Model Context Protocol)
+### ê°Å¸ÅÂ MCP (Model Context Protocol)
 
-O MCP permite dar acesso a **serviÃ§os inteiros** (como Firecrawl), sem precisar explicar APIs.
+O MCP permite dar acesso a **serviêÂ§os inteiros** (como Firecrawl), sem precisar explicar APIs.
 O agente escolhe:
 
 * Qual ferramenta usar
 * Quando usar
-* Como preencher parÃ¢metros
+* Como preencher parêÂ¢metros
 
 ---
 
-### ðŸ“Š Exemplos prÃ¡ticos
+### ê°Å¸âÅ  Exemplos prêÂ¡ticos
 
-O documento mostra vÃ¡rios casos reais:
+O documento mostra vêÂ¡rios casos reais:
 
 * Scraping de vagas de emprego
 * Filtros inteligentes de dados
-* GeraÃ§Ã£o de leads (dentistas)
-* CorreÃ§Ã£o automÃ¡tica de erros durante a execuÃ§Ã£o
+* GeraêÂ§êÂ£o de leads (dentistas)
+* CorreêÂ§êÂ£o automêÂ¡tica de erros durante a execuêÂ§êÂ£o
 
 Esses exemplos mostram o agente:
 
 * Reutilizando ferramentas
-* Mudando de estratÃ©gia quando algo falha
+* Mudando de estratêÂ©gia quando algo falha
 * Aprendendo com erros
 
 ---
 
-### âš ï¸ Boas prÃ¡ticas e erros comuns
+### ê¢Å¡Â ê¯Â¸Â Boas prêÂ¡ticas e erros comuns
 
 Destaques importantes:
 
 * Sempre definir **objetivo claro**
 * Sempre definir **quando o trabalho termina**
 * Evitar prompts vagos
-* Tratar a IA como um especialista, nÃ£o como executor burro
+* Tratar a IA como um especialista, nêÂ£o como executor burro
 
 ---
 
-### ðŸš€ Por que workflows agÃªnticos sÃ£o melhores
+### ê°Å¸Å¡â¬ Por que workflows agêÂªnticos sêÂ£o melhores
 
 Segundo o documento:
 
-* SÃ£o auto-corretivos
-* NÃ£o exigem conhecimento tÃ©cnico
+* SêÂ£o auto-corretivos
+* NêÂ£o exigem conhecimento têÂ©cnico
 * Ficam mais inteligentes com o tempo
-* Reduzem manutenÃ§Ã£o e retrabalho
+* Reduzem manutenêÂ§êÂ£o e retrabalho
 
 ---
 
-## ðŸŽ¯ Em uma frase
+## ê°Å¸Å½Â¯ Em uma frase
 
-> O arquivo ensina como sair da automaÃ§Ã£o rÃ­gida e entrar num modelo onde a IA pensa, decide, executa e melhora processos sozinha â€” com vocÃª apenas definindo objetivos claros.
+> O arquivo ensina como sair da automaêÂ§êÂ£o rêÂ­gida e entrar num modelo onde a IA pensa, decide, executa e melhora processos sozinha ê¢â¬â com vocêÂª apenas definindo objetivos claros.
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
 Basico de usar o Claude Code
 
 ---
 
-**ARCKHÉ** Â· 2026-02-08
+**ARCKHê** êÂ· 2026-02-08
 
 https://chatgpt.com/c/698718ac-ee90-8331-996c-5259db4db6a1
