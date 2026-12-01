@@ -88,7 +88,7 @@ A mensagem central é que usar vários modelos juntos pode entregar um fluxo pod
 
 **INEMA** · 2026-05-03
 
-https://inematds.github.io/deepclaudex/
+https://linnoff88-dev.github.io/arckhe-deepclaudex/
 
 ---
 

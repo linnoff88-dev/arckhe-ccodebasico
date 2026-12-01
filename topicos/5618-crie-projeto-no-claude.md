@@ -26,7 +26,7 @@ Next.js 15, app router, TypeScript
 - bugs-and-risks.md — oscilação de autenticação no iOS 18.2, atenção ao limite de taxa do Supabase
 
 ## F · Referências
-- Repositório: github.com/inematds/imkt4
+- Repositório: github.com/linnoff88-dev/imkt4
 - Notion: Playbook da Semana de Lançamento do IMKT4
 - Slack: #imkt4-build
 - Produção: imkt4.app

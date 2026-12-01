@@ -46,4 +46,4 @@ python3 cli.py dashboard`
 
 **INEMA** · 2026-05-22
 
-https://github.com/inematds/token-dashboard
+https://github.com/linnoff88-dev/arckhe-token-dashboard

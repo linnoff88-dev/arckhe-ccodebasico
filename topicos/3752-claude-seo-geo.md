@@ -6,7 +6,7 @@
 
 **INEMA** · 2026-03-13
 
-Dentro desse repositório **`inematds/claude-seo`**, a empresa que aparece relacionada a **dados reais / quase em tempo real** é:
+Dentro desse repositório **`linnoff88-dev/claude-seo`**, a empresa que aparece relacionada a **dados reais / quase em tempo real** é:
 
 ### 🟢 DataForSEO
 
@@ -65,13 +65,13 @@ Em estrutura, o projeto é modular: o README cita uma skill principal, várias s
 **Resumo em 1 frase:**
 é uma skill feita para transformar o Claude Code em uma ferramenta de **auditoria, planejamento e otimização de SEO**, incluindo SEO tradicional e SEO para mecanismos de busca com IA. 
 
-Tem um detalhe curioso: embora o repositório seja `inematds/claude-seo`, o README exibido no GitHub .
+Tem um detalhe curioso: embora o repositório seja `linnoff88-dev/claude-seo`, o README exibido no GitHub .
 
 ---
 
 **INEMA** · 2026-03-12
 
-https://github.com/inematds/claude-seo
+https://github.com/linnoff88-dev/arckhe-claude-seo
 
 ---
 

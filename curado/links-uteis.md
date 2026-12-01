@@ -557,7 +557,7 @@
 - [MENU de LINKS](https://t.me/c/3012468959/8)
   > Tópico: MENU de LINKS · 2025-08-21
 
-- [Discussão](https://github.com/inematds/udpc)
+- [Discussão](https://github.com/linnoff88-dev/arckhe-udpc)
   > Tópico: Discussão · 2026-01-06
 
 - [Discussão](https://www.youtube.com/live/mhfrWIhmqps?si=rqipKBe4mqrE41k9)
@@ -722,7 +722,7 @@
 - [Dia 13 - Substitua Superapps por Claude Code](https://chatgpt.com/c/68ca3883-3af8-832f-8600-521302784fa1)
   > Tópico: Dia 13 - Substitua Superapps por Claude Code · 2025-09-17
 
-- [Está com erro](https://github.com/inematds/notebookLMx)
+- [Está com erro](https://github.com/linnoff88-dev/arckhe-notebookLMx)
   > Tópico: O NotebookLM Reimaginado (com API!) · 2026-01-16
 
 - [O NotebookLM Reimaginado (com API!)](https://www.youtube.com/watch?v=3bGdg9hTvws)
@@ -947,7 +947,7 @@
 - [Claude COWORK](https://chatgpt.com/c/69b09957-eb40-8331-ade3-755600db0841)
   > Tópico: Claude COWORK · 2026-03-10
 
-- [Claude - SEO - GEO](https://github.com/inematds/claude-seo)
+- [Claude - SEO - GEO](https://github.com/linnoff88-dev/arckhe-claude-seo)
   > Tópico: Claude - SEO - GEO · 2026-03-12
 
 - [Claude - SEO - GEO](https://chatgpt.com/c/69b1792a-1588-832e-aa75-524ff81efce8)
@@ -1007,7 +1007,7 @@
 - [Segundo Cérebro com Obsidian + Claude Code](https://www.youtube.com/watch?v=2kbINqpluM0)
   > Tópico: Segundo Cérebro com Obsidian + Claude Code · 2026-03-16
 
-- [Segundo Cérebro com Obsidian + Claude Code](https://github.com/inematds/second-brain)
+- [Segundo Cérebro com Obsidian + Claude Code](https://github.com/linnoff88-dev/arckhe-second-brain)
   > Tópico: Segundo Cérebro com Obsidian + Claude Code · 2026-03-16
 
 - [Segundo Cérebro com Obsidian + Claude Code](https://chatgpt.com/c/69b9a7fc-1b7c-832b-abc6-9599647333f5)
@@ -1088,16 +1088,16 @@
 - [Times de Agentes](https://chatgpt.com/c/69c35600-82d0-8325-b55d-4b3af3f1e35c)
   > Tópico: Times de Agentes · 2026-03-25
 
-- [Vazamento Claude Code](https://github.com/inematds/claw-code)
+- [Vazamento Claude Code](https://github.com/linnoff88-dev/arckhe-claw-code)
   > Tópico: Vazamento Claude Code · 2026-03-31
 
 - [→ O auto-dream mantém seu arquivo memory.md ](](http://memory.md/)
   > Tópico: Vazamento Claude Code · 2026-03-31
 
-- [Vazamento Claude Code](https://github.com/inematds/claude-code-kuber)
+- [Vazamento Claude Code](https://github.com/linnoff88-dev/arckhe-claude-code-kuber)
   > Tópico: Vazamento Claude Code · 2026-03-31
 
-- [Vazamento Claude Code](https://github.com/inematds/claude-code)
+- [Vazamento Claude Code](https://github.com/linnoff88-dev/arckhe-claude-code)
   > Tópico: Vazamento Claude Code · 2026-03-31
 
 - [Vazamento Claude Code](https://chatgpt.com/c/69cc1504-78bc-832a-8916-4f01ab66a9cb)
@@ -1127,7 +1127,7 @@
 - [*O vazamento também revela o **" **KAIROS ](](https://en.wikipedia.org/wiki/Kairos)
   > Tópico: Vazamento CLI 2026 - Fontes · 2026-03-31
 
-- [CLAUDE-CODE Manual](https://inematds.github.io/claudecode-manual/)
+- [CLAUDE-CODE Manual](https://linnoff88-dev.github.io/arckhe-claudecode-manual/)
   > Tópico: CLAUDE-CODE Manual · 2026-04-02
 
 - [Otimize seu CCODE com 2 Comandos](https://youtu.be/5Tuyg6NMw20)
@@ -1286,7 +1286,7 @@
 - [Trade com o Claude Code](https://www.youtube.com/watch?v=6MC1XqZSltw)
   > Tópico: Trade com o Claude Code · 2026-04-17
 
-- [Claude Design](https://github.com/inematds/cchyperframes)
+- [Claude Design](https://github.com/linnoff88-dev/arckhe-cchyperframes)
   > Tópico: Claude Design · 2026-04-19
 
 - [Claude Design](https://youtu.be/ZABi6f0OgaA)
@@ -1358,13 +1358,13 @@
 - [32 Hacks CCode](https://chatgpt.com/c/69ef93a2-5914-832f-ae17-4b1dbf0858bd)
   > Tópico: 32 Hacks CCode · 2026-04-28
 
-- [iccmonit - Monitor do CC](https://github.com/inematds/iccmonit)
+- [iccmonit - Monitor do CC](https://github.com/linnoff88-dev/arckhe-iccmonit)
   > Tópico: iccmonit - Monitor do CC · 2026-04-30
 
 - [MultiAgentes](https://chatgpt.com/c/69f6c421-9854-832c-b6ad-24afdf6cde38)
   > Tópico: MultiAgentes · 2026-05-03
 
-- [DeepClaudex](https://inematds.github.io/deepclaudex/)
+- [DeepClaudex](https://linnoff88-dev.github.io/arckhe-deepclaudex/)
   > Tópico: DeepClaudex · 2026-05-03
 
 - [DeepClaudex](https://chatgpt.com/c/69f4cde9-0544-8327-bb59-07a9a0515216)
@@ -1397,13 +1397,13 @@
 - [Filmes com ADOBE e CC](https://chatgpt.com/c/6a07e440-5eb0-832c-9c5e-4c9803942437)
   > Tópico: Filmes com ADOBE e CC · 2026-05-16
 
-- [Ensinando Cowork](https://inematds.github.io/cccoworkexec/)
+- [Ensinando Cowork](https://linnoff88-dev.github.io/arckhe-cccoworkexec/)
   > Tópico: Ensinando Cowork · 2026-05-19
 
 - [Ensinando Cowork](https://chatgpt.com/c/6a0b987e-2b24-832e-8421-13885a831fc9)
   > Tópico: Ensinando Cowork · 2026-05-19
 
-- [Cowork Marketing](https://inematds.github.io/cccowork/)
+- [Cowork Marketing](https://linnoff88-dev.github.io/arckhe-cccowork/)
   > Tópico: Cowork Marketing · 2026-05-19
 
 - [Cowork Marketing](https://chatgpt.com/c/6a0b8fd4-ebbc-8331-b276-ef15b9372602)
@@ -1424,7 +1424,7 @@
 - [`git clone](https://github.com/nateherkai/token-dashboard.git)
   > Tópico: Token-Dashboard · 2026-05-22
 
-- [Token-Dashboard](https://github.com/inematds/token-dashboard)
+- [Token-Dashboard](https://github.com/linnoff88-dev/arckhe-token-dashboard)
   > Tópico: Token-Dashboard · 2026-05-22
 
 - [Claude + Higgsfield = UGC machine](https://www.youtube.com/watch?v=wc4VOgT7S58)

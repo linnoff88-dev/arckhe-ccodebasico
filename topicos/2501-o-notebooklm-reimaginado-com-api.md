@@ -6,7 +6,7 @@
 
 **Monica** · 2026-01-16
 
-Está com erro https://github.com/inematds/notebookLMx
+Está com erro https://github.com/linnoff88-dev/arckhe-notebookLMx
 
 ---
 
@@ -707,7 +707,7 @@ Finaliza pedindo apoio ao vídeo, pois o projeto levou **40–50 horas** entre p
 
 **INEMA** · 2026-01-16
 
-https://github.com/inematds/notebookLMx
+https://github.com/linnoff88-dev/arckhe-notebookLMx
 
 ---
 

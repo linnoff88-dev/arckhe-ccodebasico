@@ -12,7 +12,7 @@
 
 **INEMA** · 2026-04-02
 
-https://inematds.github.io/claudecode-manual/
+https://linnoff88-dev.github.io/arckhe-claudecode-manual/
 
 ---
 

@@ -6,7 +6,7 @@
 
 **INEMA** · 2026-05-19
 
-https://inematds.github.io/cccoworkexec/
+https://linnoff88-dev.github.io/arckhe-cccoworkexec/
 
 ---
 

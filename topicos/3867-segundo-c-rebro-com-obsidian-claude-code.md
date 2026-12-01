@@ -84,7 +84,7 @@ Com `variants/`, você mantém:
 
 ### No teu projeto
 
-No `inematds/second-brain`, isso poderia virar algo como:
+No `linnoff88-dev/second-brain`, isso poderia virar algo como:
 
 * `variants/educador/`
 * `variants/aluno/`
@@ -371,7 +371,7 @@ ganha em poder prático, mas cobra esse preço em complexidade: há dependência
 
 ### O que eu aproveitaria de um no outro
 
-Se o objetivo é evoluir o `inematds/second-brain`, eu incorporaria do Luispitik três ideias:
+Se o objetivo é evoluir o `linnoff88-dev/second-brain`, eu incorporaria do Luispitik três ideias:
 
 1. **`decisions/log.md` como peça central formal**
    Hoje isso é um dos melhores conceitos do outro repo para manter consistência longitudinal. ([GitHub][1])
@@ -392,12 +392,12 @@ Minha leitura é:
 
 **Luispitik vence em leveza, clareza conceitual e elegância da arquitetura de memória.** ([GitHub][1])
 
-**`inematds/second-brain` vence em utilidade prática, automação, onboarding operacional e capacidade de transformar arquivos existentes em conhecimento útil.** ([GitHub][2])
+**`linnoff88-dev/second-brain` vence em utilidade prática, automação, onboarding operacional e capacidade de transformar arquivos existentes em conhecimento útil.** ([GitHub][2])
 
 Então, se a pergunta for “qual está mais interessante como base para uso real?”, eu diria que **o teu está mais forte**. Se a pergunta for “qual tem a formulação conceitual mais limpa e replicável?”, **o do Luispitik é mais elegante**. ([GitHub][1])
 
 A melhor síntese seria:
-**manter a espinha técnica do `inematds/second-brain` e absorver do Luispitik o `decisions/log.md`, a lógica de `variants/` e a simplicidade narrativa do onboarding.** ([GitHub][1])
+**manter a espinha técnica do `linnoff88-dev/second-brain` e absorver do Luispitik o `decisions/log.md`, a lógica de `variants/` e a simplicidade narrativa do onboarding.** ([GitHub][1])
 
 ---
 
@@ -405,7 +405,7 @@ A melhor síntese seria:
 
 Comparei os dois repositórios e a diferença principal é esta:
 
-**o do Luispitik é um framework de contexto leve para Claude Code; o `inematds/second-brain` é um sistema mais operacional, com setup, comandos prontos e ingestão de arquivos.** ([GitHub][1])
+**o do Luispitik é um framework de contexto leve para Claude Code; o `linnoff88-dev/second-brain` é um sistema mais operacional, com setup, comandos prontos e ingestão de arquivos.** ([GitHub][1])
 
 ### Tese central
 
@@ -421,7 +421,7 @@ Outro ponto relevante: ele se posiciona como compatível com Claude Code, OpenCo
 
 ### Onde o teu repositório é mais forte
 
-O `inematds/second-brain` é **mais completo como sistema utilizável no dia a dia**. Ele não para na estrutura de memória: entrega setup para macOS, Linux e Windows, scripts de instalação, vault template, `requirements.txt`, `.env.example`, e slash commands prontos para uso. O README deixa claro que o script cuida de instalar Obsidian, Claude Code, dependências Python, criar o vault e até importar arquivos existentes opcionalmente. ([GitHub][2])
+O `linnoff88-dev/second-brain` é **mais completo como sistema utilizável no dia a dia**. Ele não para na estrutura de memória: entrega setup para macOS, Linux e Windows, scripts de instalação, vault template, `requirements.txt`, `.env.example`, e slash commands prontos para uso. O README deixa claro que o script cuida de instalar Obsidian, Claude Code, dependências Python, criar o vault e até importar arquivos existentes opcionalmente. ([GitHub][2])
 
 O diferencial técnico mais forte é a **ingestão de arquivos existentes**. O repo inclui scripts Python para processar documentos com Gemini, inclusive PDFs, docs e slides, gerando resumos prontos para Obsidian. Isso aparece tanto na proposta do README quanto na árvore do projeto, com `process_docs_to_obsidian.py` e `process_files_with_gemini.py`. ([GitHub][2])
 
@@ -433,14 +433,14 @@ Também há quatro slash commands já definidos:
 * `/file-intel`
   Esses comandos cobrem onboarding, rotina diária, resumo de sessão e processamento de pastas inteiras via Gemini, o que coloca o teu projeto num nível mais “produto de workflow” do que o do Luispitik. ([GitHub][2])
 
-Em maturidade aparente, o teu também parece mais iterado: a página mostra **27 commits** no `inematds/second-brain` contra **3 commits** no repositório do Luispitik. Isso não prova qualidade sozinho, mas sugere mais ciclos de refinamento. ([GitHub][2])
+Em maturidade aparente, o teu também parece mais iterado: a página mostra **27 commits** no `linnoff88-dev/second-brain` contra **3 commits** no repositório do Luispitik. Isso não prova qualidade sozinho, mas sugere mais ciclos de refinamento. ([GitHub][2])
 
 ### Diferença de filosofia
 
 A comparação mais justa é esta:
 
 * **Luispitik**: “Claude Code como assistente com memória persistente”, com foco em estrutura mental, onboarding por entrevista e manutenção manual disciplinada. ([GitHub][1])
-* **inematds/second-brain**: “vault operacional assistido por IA”, com foco em automação, setup assistido, rotina de uso e transformação de arquivos legados em conhecimento navegável. ([GitHub][2])
+* **linnoff88-dev/second-brain**: “vault operacional assistido por IA”, com foco em automação, setup assistido, rotina de uso e transformação de arquivos legados em conhecimento navegável. ([GitHub][2])
 
 Ou seja: um é mais **framework de memória**, o outro é mais **sistema de conhecimento operacional**. ([GitHub][1])
 
@@ -1251,7 +1251,7 @@ Ele simplesmente escreve tudo que está na cabeça:
 
 **INEMA** · 2026-03-16
 
-## 🧠 Resumo — Second Brain (inematds)
+## 🧠 Resumo — Second Brain (linnoff88-dev)
 
 O **Second Brain** é um sistema para criar um **“segundo cérebro digital”**, ou seja, um ambiente onde você guarda, organiza e consulta todo seu conhecimento (notas, ideias, arquivos e projetos) usando **IA e automação**.
 
@@ -1334,7 +1334,7 @@ O repositório propõe um **sistema automatizado de gestão de conhecimento pess
 
 **INEMA** · 2026-03-16
 
-https://github.com/inematds/second-brain
+https://github.com/linnoff88-dev/arckhe-second-brain
 
 ---
 
