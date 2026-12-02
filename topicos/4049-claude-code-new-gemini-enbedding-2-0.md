@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 produêÂ§êÂ£o.
 
@@ -78,7 +78,7 @@ E isso pode ser usado tanto para:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 ## Resumo geral
 
@@ -253,13 +253,13 @@ Na etapa final, ele publica o app em
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 https://www.youtube.com/watch?v=uD7prXJCRY0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 **j159) ê°Å¸Â¤â Claude Code + Gemini 2.0 = Apps de IA de US$ 10 mil**
 
@@ -281,7 +281,7 @@ Neste vêÂ­deo, vou mostrar como integrêÂ¡-los aos seus aplicativos.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 Claude Code + NOVO Gemini Ebedding 2.0
 
@@ -307,12 +307,12 @@ MêÂ©todo de 5 etapas para criar aplicativos que vendem:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 Claude Code + NEW Gemini  Enbedding 2.0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-20
+**ARCKHÉ** êÂ· 2026-03-20
 
 https://chatgpt.com/c/69bcdf13-96c0-8331-9013-69cde2463cea

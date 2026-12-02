@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 Para Entender Diferenca no Agente e Skill
 
@@ -42,7 +42,7 @@ Ou ainda mais simples:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 um **dashboard HTML** com:
 
@@ -102,7 +102,7 @@ E um arquivo como `CLAUDE.md` para servir como constituiêÂ§êÂ£o do pro
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 ### 1. O que êÂ© um agente de IA
 
@@ -228,7 +228,7 @@ O resultado ideal nêÂ£o êÂ© apenas texto. O agente pode criar uma entr
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 A ideia central êÂ© que o Claude atue como **System Pilot**, seguindo o mêÂ©todo **B.L.A.S.T.**:
 
@@ -250,7 +250,7 @@ O princêÂ­pio mais importante êÂ©: **nêÂ£o escrever cêÂ³digo
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 ## O que vocêÂª recebe de volta
 
@@ -258,7 +258,7 @@ Uma ConstituiêÂ§êÂ£o de Projeto `CLAUDE.md` com a identidade do System
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 # Protocolo Universal [CLAUDE.md](http://claude.md/)
 
@@ -266,12 +266,12 @@ Uma ConstituiêÂ§êÂ£o de Projeto `CLAUDE.md` com a identidade do System
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 Universal Prompt Claude md
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 https://chatgpt.com/c/6a052832-37b8-8331-8ce8-3e5be4d26cb2

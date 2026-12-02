@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-07
+**ARCKHÉ** êÂ· 2026-02-07
 
 /status
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 **hacks** em um formato bem organizado, com seêÂ§êÂµes, têÂ³picos claros e leitura rêÂ¡pida.
 
@@ -100,7 +100,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 resumo.
     pergunta: êÂ© sêÂ³ cosmêÂ©tico? resposta: nêÂ£o ê¢â¬â facilita priorizaêÂ§êÂ£o em reuniêÂµes e dashboards.
@@ -151,7 +151,7 @@ Perguntas frequentes (respostas diretas)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 Os principais hacks prêÂ¡ticos (tirados do vêÂ­deo e do mega-prompt) para gerar pacotes de consultoria em automaêÂ§êÂ£o com Claude Code (ou ferramenta similar). Primeiro um resumo completo e em seguida a lista de hacks com exemplos e perguntas+respostas.
 
@@ -205,7 +205,7 @@ Lista de hacks prêÂ¡ticos (cada hack com exemplo e Q\&A)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 **passo a passo prêÂ¡tico**, adaptando o que o vêÂ­deo mostra para que vocêÂª consiga aplicar no seu nicho (ONG de pets, êÂ³tica, cursos ou outro que quiser).
 
@@ -279,7 +279,7 @@ Isso jêÂ¡ se torna um **produto de alto valor**, pois o cliente enxerga:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 Esse prompt êÂ© um **roteiro completo** que instrui a IA (Claude Code, por exemplo) a nêÂ£o apenas gerar um texto, mas sim **construir um pacote de consultoria em automaêÂ§êÂ£o** organizado em vêÂ¡rias ê¢â¬Åpastas virtuaisê¢â¬Â. Ele forêÂ§a a IA a produzir **entregêÂ¡veis prêÂ¡ticos**, que podem ser usados para apresentar a um cliente. Vou destrinchar em partes:
 
@@ -349,7 +349,7 @@ Esse prompt serve para transformar o Claude Code em uma **mêÂ¡quina de cria
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 ProjeêÂ§êÂµes de ROI
 Prompt completo fornecido abaixo - copie, personalize para o seu setor, entregue pacotes de consultoria profissional em menos de uma hora.
@@ -358,7 +358,7 @@ Prompt completo fornecido abaixo - copie, personalize para o seu setor, entregue
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 Claude Code Dia 13: Substitua Superapps por Claude Code ê¢ËÂ¢ê¯Â¸Â
 
@@ -401,7 +401,7 @@ Estimativas de custo por automaêÂ§êÂ£o
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 ### O que estêÂ¡ sendo proposto
 
@@ -437,12 +437,12 @@ A ideia êÂ© usar o **Claude Code** como substituto de superapps de automaê
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 Dia 13 - Substitua Superapps por Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2025-09-17
+**ARCKHÉ** êÂ· 2025-09-17
 
 https://chatgpt.com/c/68ca3883-3af8-832f-8600-521302784fa1

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 **AnêÂ¡lise do Opus 4.7 - O que êÂ© real versus o que êÂ© hype
 **
@@ -62,7 +62,7 @@ Resumindo, se alguêÂ©m no YouTube disser que isso multiplicou por 55 o Cê�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 O **Claude Opus 4.7** foi lanêÂ§ado como uma versêÂ£o mais avanêÂ§ada do 4.6, com melhorias reais em cêÂ³digo, visêÂ£o e precisêÂ£o ê¢â¬â mas **nêÂ£o êÂ© o modelo mais poderoso da Anthropic**.
 
@@ -124,7 +124,7 @@ O Opus 4.7:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 Aqui vai um **resumo direto e prêÂ¡tico** do artigo:
 
@@ -235,13 +235,13 @@ O Opus 4.7 com Claude Code funciona melhor quando vocêÂª trata ele como:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 https://claude.com/blog/best-practices-for-using-claude-opus-4-7-with-claude-code
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 O **Claude Opus 4.7** foi lanêÂ§ado como uma evoluêÂ§êÂ£o do 4.6, com foco em melhorar qualidade, precisêÂ£o e consistêÂªncia. Ele promete:
 
@@ -296,7 +296,7 @@ Mas o desempenho na prêÂ¡tica ainda depende de testes reais ê¢â¬â�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 # AtualizaêÂ§êÂµes da versêÂ£o 2.1.111
 
@@ -449,14 +449,14 @@ Agora **nêÂ£o disparam prompt de permissêÂ£o**.
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 transient error messages that could appear in the TUI during normal operation
      êÂ· Reverted the v2.1.110 cap on non-streaming fallback retries ê¢â¬â it traded long waits for more outright failures during API overload
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 ê¢ÂÂ¯ /model                                                                                                                                                                                      
   ê¢Å½Â¿  Kept model as Opus 4.7 (1M context) (default)
@@ -490,6 +490,6 @@ transient error messages that could appear in the TUI during normal operation
 
 ---
 
-**ARCKHê** êÂ· 2026-04-16
+**ARCKHÉ** êÂ· 2026-04-16
 
 Claude OPUS 4.7

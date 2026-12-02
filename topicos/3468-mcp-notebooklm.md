@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 https://youtu.be/yueY-kS1YtA
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 **1ê¯Â¸Âê¢ÆÂ£ O modelo passa a enxergar o NotebookLM como ferramenta
 
@@ -23,13 +23,13 @@ add_source
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 https://github.com/PleasePrompto/notebooklm-skill
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 **Alternative: Claude Code Skill**
 **Prefer Claude Code Skills over MCP?** This server is now also available as a native Claude Code Skill with a simpler setup:
@@ -44,7 +44,7 @@ Both use the same browser automation technology and provide zero-hallucination a
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 Se vocêÂª estêÂ¡ perguntando **quais comandos foram usados para configurar o MCP do NotebookLM**, sêÂ£o basicamente estes:
 
@@ -113,13 +113,13 @@ Esses nêÂ£o sêÂ£o digitados manualmente ê¢â¬â o modelo cham
 
 ---
 
-**ARCKHê** êÂ· 2026-03-01
+**ARCKHÉ** êÂ· 2026-03-01
 
 https://docs.cloud.google.com/mcp
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 A forma mais ê¢â¬Ådiretaê¢â¬Â êÂ©: **vocêÂª roda o servidor MCP do NotebookLM (via `npx`) e cadastra esse servidor no cliente (AntiGravity / Claude / Codex)**. Aqui vai o passo a passo para cada um:
 
@@ -173,7 +173,7 @@ A forma mais ê¢â¬Ådiretaê¢â¬Â êÂ©: **vocêÂª roda o s
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 # ê°Å¸Â§Â  Conceito Central
 
@@ -206,7 +206,7 @@ Juntos, formam um sistema de:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 ## ê°Å¸âÂ¥ VisêÂ£o Geral
 
@@ -411,7 +411,7 @@ Agora êÂ© possêÂ­vel:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 ## ê°Å¸Â§Â  **Resumo rêÂ¡pido**
 
@@ -424,7 +424,7 @@ Agora êÂ© possêÂ­vel:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 Como **integrar o Notebook LM com Anti-Gravity ou com outros modelos/agentes como Claude ou Codex**:
 
@@ -515,7 +515,7 @@ codex mcp add notebooklm -- npx notebooklm-mcp@latest```
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 O **MCP do NotebookLM** (Model Context Protocol) êÂ© basicamente um **servidor intermediêÂ¡rio** que permite que outras IAs (como Claude, Codex ou ferramentas como Anti-Gravity) acessem seus notebooks de forma estruturada e automêÂ¡tica.
 
@@ -596,24 +596,24 @@ Claude/Codex = cêÂ©rebro que usa o banco
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://github.com/PleasePrompto/notebooklm-mcp
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://github.com/khengyun/notebooklm-mcp/blob/main/docs/quick-setup-guide.md
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 MCP NotebookLM
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a3762c-7e10-8331-b6d6-56cc2b18d45f

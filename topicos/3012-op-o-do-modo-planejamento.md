@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 Claude has written up a plan and is ready to execute. Would you like to 
   proceed? 

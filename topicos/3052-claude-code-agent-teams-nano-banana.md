@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 Vou te dar **o passo a passo direto, prêÂ¡tico** para:
 
@@ -223,7 +223,7 @@ Usar:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 # ê°Å¸Å½Â¯ Na prêÂ¡tica, o que esse projeto faz?
 
@@ -334,7 +334,7 @@ Ele melhora:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 Vou organizar do mais conceitual ê¢â â mais têÂ©cnico ê¢â â mais operacional.
 
@@ -526,7 +526,7 @@ banana-squad.skill
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 Planejamento estruturado
 * ê°Å¸Å½Â¨ PadronizaêÂ§êÂ£o estêÂ©tica
@@ -540,7 +540,7 @@ Resultado:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 # ê°Å¸ÂÅ 1. PaperBanana (O Paper CientêÂ­fico)
 
@@ -776,7 +776,7 @@ O sistema combina:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 estruturado de crêÂ­tica
 
@@ -784,7 +784,7 @@ estruturado de crêÂ­tica
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 ## ê°Å¸Å½Â¯ Ideia Principal
 
@@ -1004,12 +1004,12 @@ Combinando:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 **Claude Code Agent Teams** +**Nano Banana**
 
 ---
 
-**ARCKHê** êÂ· 2026-02-15
+**ARCKHÉ** êÂ· 2026-02-15
 
 https://chatgpt.com/c/698e349c-19e0-832c-b895-e44deeae9f3f

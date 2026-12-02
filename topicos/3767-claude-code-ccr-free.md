@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 https://github.com/musistudio/claude-code-router
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 Se vocêÂª quiser usar **API Key do Claude (Anthropic)** em vez de login OAuth, o **Claude Code nêÂ£o guarda a chave em arquivo prêÂ³prio**.
 Ele espera que a chave esteja em **variêÂ¡vel de ambiente**.
@@ -121,7 +121,7 @@ como **variêÂ¡vel de ambiente do sistema**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 SeguranêÂ§a das **API keys** êÂ© muito importante quando vocêÂª usa ferramentas como **Claude Code**. Vou explicar de forma simples e prêÂ¡tica. ê°Å¸âÂ
 
@@ -277,7 +277,7 @@ produêÂ§êÂ£o ê¢â â secret manager```
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 USAR O CLAUDE CODE - BASICO
 
@@ -386,7 +386,7 @@ Exemplos:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 VocêÂª pode **continuar usando sua assinatura do Claude normalmente** e tambêÂ©m **usar modelos do OpenRouter**, trocando com o comando `/model`.
 
@@ -526,7 +526,7 @@ VocêÂª economiza **70ê¢â¬â90%**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 ---
 
@@ -654,7 +654,7 @@ Todos fazem o Claude Code usar outros modelos, mas o **CCR (Bossolani)** êÂ�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 # ê°Å¸Â§Â  Como o Claude Code funciona normalmente
 
@@ -814,12 +814,12 @@ Claude Code **sempre fala com uma API**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 CLAUDE CODE - CCR  - FREE
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 https://chatgpt.com/c/69b25908-0dbc-832f-8dd2-aa5e067f02ac

@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-11
+**ARCKHÉ** êÂ· 2026-03-11
 
 https://youtu.be/SidTS76YJtc
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 Aqui vai uma **explicaêÂ§êÂ£o prêÂ¡tica de cada um dos 11 capêÂ­tulos**, focando **no que vocêÂª realmente faz na prêÂ¡tica**, nêÂ£o na teoria. ê°Å¸Å¡â¬
 
@@ -317,7 +317,7 @@ Seu trabalho vira:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 Baseado na ApresentaêÂ§êÂ£o:
 
@@ -335,7 +335,7 @@ Baseado na ApresentaêÂ§êÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 1. IntroduêÂ§êÂ£o ao Claude Cowork
 2. Quando usar Claude Chat vs Cowork vs Code vs Anti-Gravity
@@ -378,7 +378,7 @@ Baseado na ApresentaêÂ§êÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 digital**.
 
@@ -422,7 +422,7 @@ A recomendaêÂ§êÂ£o final do vêÂ­deo:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 # Resumo ê¢â¬â Claude Cowork FULL COURSE (Automate Everything)
 
@@ -656,7 +656,7 @@ A ideia principal do vêÂ­deo:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 Aqui estêÂ¡ um **resumo de todos os têÂ³picos**:
 
@@ -671,13 +671,13 @@ Aqui estêÂ¡ um **resumo de todos os têÂ³picos**:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 Agora um anos depois eles tambem vem para o Claude
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 **Claude Cowork CURSO COMPLETO (Construa FuncionêÂ¡rios de IA)**
 
@@ -695,12 +695,12 @@ TambêÂ©m explico **quando usar Chat vs Cowork vs Code**, **como minimizar c
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 Claude COWORK
 
 ---
 
-**ARCKHê** êÂ· 2026-03-10
+**ARCKHÉ** êÂ· 2026-03-10
 
 https://chatgpt.com/c/69b09957-eb40-8331-ade3-755600db0841

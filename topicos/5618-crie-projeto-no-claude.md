@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Next.js 15, app router, TypeScript
 - Supabase, autenticaêÂ§êÂ£o + banco de dados
@@ -56,7 +56,7 @@ Next.js 15, app router, TypeScript
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Exemplo:
 
@@ -173,7 +173,7 @@ AplicaêÂ§êÂ£o web da IMKT4. Next.js + Supabase. Atualmente em modo de 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 **Manual de operaêÂ§êÂ£o do projeto** em formato `CLAUDE.md`.
 
@@ -215,6 +215,6 @@ Resumindo: êÂ© um **briefing fixo para IA trabalhar melhor dentro de um pro
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Crie Projeto no Claude

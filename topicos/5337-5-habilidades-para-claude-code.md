@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 ## Top 5 Claude Code Skills
 
@@ -51,13 +51,13 @@ Essas cinco ferramentas ajudam a criar um fluxo de trabalho mais eficiente com I
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 https://chromewebstore.google.com/detail/youtube-to-notebooklm/kobncfkmjelbefaoohoblamnbackjggk
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 j167
 
@@ -90,7 +90,7 @@ j167
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 Top 5 habilidades para Claude Code... mais de 100.000 estrelas no GitHub
 
@@ -104,6 +104,6 @@ Top 5 habilidades para Claude Code... mais de 100.000 estrelas no GitHub
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 5 habilidades para Claude Code

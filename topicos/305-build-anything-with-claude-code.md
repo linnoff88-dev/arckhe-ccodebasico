@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 https://www.youtube.com/watch?v=hq8J-nj_Sr0
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Melhores Mensagens 
 
@@ -64,7 +64,7 @@ Resumindo: as **melhores mensagens** giram em torno de trêÂªs eixos ê¢â�
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 **todos os prompts exatos** (ou estruturas de prompt) que o David citou ou demonstrou durante o vêÂ­deo. Aqui estêÂ¡ a lista organizada por contexto/pilar:
 
@@ -168,7 +168,7 @@ Ou seja, ele nêÂ£o sêÂ³ mostrou prompts exatos, mas tambêÂ©m padr
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Hacks de Setup e ConfiguraêÂ§êÂ£o
 
@@ -233,7 +233,7 @@ Resumindo: os hacks sêÂ£o uma mistura de **atalhos têÂ©cnicos (hooks, 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 **todos os prompts citados no vêÂ­deo** e em qual **pilar** eles se encaixam, porque no conteêÂºdo o David vai jogando vêÂ¡rios comandos e atalhos prêÂ¡ticos.
 
@@ -312,7 +312,7 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Pilar 4 ê¢â¬â Prompting e Context Engineering
 
@@ -415,7 +415,7 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Pilar 3 ê¢â¬â Habilidade TêÂ©cnica
 
@@ -502,7 +502,7 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Pilar 2 ê¢â¬â Clareza da Ideia
 
@@ -581,7 +581,7 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 ## Pilar 1 ê¢â¬â Setup do Claude Code
 
@@ -664,7 +664,7 @@ Em resumo: **quanto mais otimizado seu setup, mais produtivo e confiêÂ¡vel 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 **passo a passo prêÂ¡tico** que vocêÂª pode seguir para aplicar o mêÂ©todo  no seu uso do **Claude Code**.
 
@@ -768,7 +768,7 @@ Em resumo: **quanto mais otimizado seu setup, mais produtivo e confiêÂ¡vel 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 Aqui estêÂ¡ o resumo estruturado  **Build Anything with Claude Code, Hereê¢â¬â¢s How**:
 
@@ -841,12 +841,12 @@ Combinado a ferramentas externas como **Perplexity** e boas prêÂ¡ticas de d
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 **Build Anything with Claude Code**
 
 ---
 
-**ARCKHê** êÂ· 2025-08-23
+**ARCKHÉ** êÂ· 2025-08-23
 
 https://chatgpt.com/c/68a935fd-56d8-8320-8ff1-e21b9103f0a8

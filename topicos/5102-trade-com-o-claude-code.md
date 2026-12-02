@@ -22,13 +22,13 @@ AlguêÂ©m conseguiu rodar esse claude trade verifique que corretora nêÂ�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 https://youtu.be/_yepzOkn5A4
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ogs,
 * ajustar estratêÂ©gia,
@@ -68,7 +68,7 @@ Sim, dêÂ¡ para montar um passo a passo bem sêÂ³lido porque:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 Aqui estêÂ¡ em formato prêÂ¡tico:
 
@@ -257,7 +257,7 @@ O que
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ### ê°Å¸âÂ¹ Ideia principal
 
@@ -409,13 +409,13 @@ Ou seja, o sucesso do sistema depende nêÂ£o sêÂ³ da IA, mas da forma c
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 https://www.youtube.com/watch?v=6MC1XqZSltw
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 **Transformei o Claude Opus 4.7 em um trader 24 horas por dia, 7 dias por semana
 **
@@ -425,6 +425,6 @@ Cinco rotinas na nuvem gerenciam todo o dia de negociaêÂ§êÂ£o: pesquis
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 Trade com o Claude Code

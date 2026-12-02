@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-27
+**ARCKHÉ** êÂ· 2026-02-27
 
 https://youtu.be/AujrjZwrsQ4
 
 ---
 
-**ARCKHê** êÂ· 2026-02-27
+**ARCKHÉ** êÂ· 2026-02-27
 
 **AnêÂ¡lise Detalhada de ClaudeClaw V2 - Guia Completo, MemêÂ³ria, Habilidades ê°Å¸âÅ½ ê°Å¸Â¦Å¾
 **
@@ -50,7 +50,7 @@ O controle remoto MCP da Anthropic complementa o ClaudeClaw, nêÂ£o o substi
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 Aqui vai um **resumo direto do guia visual do ClaudeClaw** :
 
@@ -94,7 +94,7 @@ Hoje Claude Code. AmanhêÂ£ qualquer CLI de IA.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 êâ° um **mega-prompt para reconstruir o ClaudeClaw do zero**.
 
@@ -124,7 +124,7 @@ Em resumo:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 ### ê°Å¸âÂ¹ O que êÂ© o ClaudeClaw V1
 
@@ -212,7 +212,7 @@ Tudo roda localmente, aproveitando suas prêÂ³prias skills e ferramentas jê
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 Apresentando a V1 do ClaudeClaw ê¢â¬â Seu Assistente de CLI via Telegram
 
@@ -262,6 +262,6 @@ O repositêÂ³rio tem um fluxo completo de onboarding (passos 1ê¢â¬â
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 https://chatgpt.com/c/699f6721-8f8c-8333-bd44-808651b1cca8

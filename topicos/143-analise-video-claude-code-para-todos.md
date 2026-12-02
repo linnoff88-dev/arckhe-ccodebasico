@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 ## 9. InstruêÂ§êÂµes de Boas PrêÂ¡ticas
 
@@ -29,7 +29,7 @@ Resumindo:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 **instruêÂ§êÂµes prêÂ¡ticas** que o vêÂ­deo fornece e organizei em **categorias**, para vocêÂª enxergar claramente quais sêÂ£o os tipos de comandos, passos e prêÂ¡ticas.
 
@@ -126,7 +126,7 @@ Resumindo:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 ## Outros assuntos 
 
@@ -185,7 +185,7 @@ Resumindo:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 ## O Claude / Claude Code
 
@@ -255,18 +255,18 @@ Resumindo:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://www.youtube.com/watch?v=A0SV-DExypQ
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 Analise Video Claude Code para Todos
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://chatgpt.com/c/68a70042-31f0-832d-a1de-a66109d00fe7

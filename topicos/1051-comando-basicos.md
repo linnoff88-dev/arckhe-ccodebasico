@@ -4,25 +4,25 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-25
+**ARCKHÉ** êÂ· 2026-04-25
 
 /model opusplan
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 https://github.com/Luispitik/cognito
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 usar os comandos acima ao usar o claude code
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -31,21 +31,21 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 Claude Code 99% Free
 https://t.me/c/3012468959/4594
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Claude Code - PermissêÂµes
 https://t.me/c/3012468959/4678
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 @"claude-code-guide (agent)" qual diferenca entre agentes e subagentes 
 
@@ -53,13 +53,13 @@ use o  @claude-code-guide
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 **/insights** gera um relatêÂ³rio dos êÂºltimos 30 dias de uso, em forma de pêÂ¡gina HTML, mostrando pontos fortes, gargalos, padrêÂµes de trabalho e oportunidades de melhoria. Esse relatêÂ³rio analisa sessêÂµes, tipos de tarefa, ferramentas mais usadas, linguagens, erros recorrentes e recursos que valeria testar. TambêÂ©m sugere aêÂ§êÂµes prêÂ¡ticas, como hooks, regras e automaêÂ§êÂµes adaptadas ao jeito da pessoa usar o Claude Code.
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 O /powerup funciona como um guia rêÂ¡pido de aprendizado, ensinando os fundamentos mais importantes, como conversar com a base de cêÂ³digo, usar modos diferentes, automatizar fluxos e entender skills e agentes. A ideia êÂ© levar a pessoa de iniciante atêÂ© um nêÂ­vel bem sêÂ³lido de uso.
 
@@ -71,25 +71,25 @@ O /powerup funciona como um guia rêÂ¡pido de aprendizado, ensinando os fund
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 permite rodar no claude mais de 1 llms
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 https://github.com/musistudio/claude-code-router
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 https://github.com/anthropics/claude-plugins-official
 
 ---
 
-**ARCKHê** êÂ· 2026-03-23
+**ARCKHÉ** êÂ· 2026-03-23
 
 Recursos novos ou recentemente fortalecidos no Claude Code:
 
@@ -107,7 +107,7 @@ EntêÂ£o, alêÂ©m de **1M de contexto**, **agent teams**, **git worktree
 
 ---
 
-**ARCKHê** êÂ· 2026-03-21
+**ARCKHÉ** êÂ· 2026-03-21
 
 1. **`**[**/by**](tg://bot_command?command=by)**-the-way`**
 2. **`**[**/fork**](tg://bot_command?command=fork)**`**
@@ -115,35 +115,35 @@ EntêÂ£o, alêÂ©m de **1M de contexto**, **agent teams**, **git worktree
 
 ---
 
-**ARCKHê** êÂ· 2026-03-19
+**ARCKHÉ** êÂ· 2026-03-19
 
 Dispacht - Novo Recuros do Cowork
 https://t.me/c/3012468959/3996
 
 ---
 
-**ARCKHê** êÂ· 2026-03-11
+**ARCKHÉ** êÂ· 2026-03-11
 
 ê°Å¸âÅ½Claude Hack:
 Use /btw para fazer uma pergunta rêÂ¡pida sem interromper o trabalho que Claude estêÂ¡ fazendo.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 /loop - Novo Comando do CC2
 https://t.me/c/3012468959/3614
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 WAT Framework
 https://t.me/c/3012468959/3442
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 ê¢Å½Â¿  Tip: Working with HTML/CSS? Add the frontend-design plugin:
      /plugin marketplace add anthropics/claude-code                                                                                                                                
@@ -157,39 +157,39 @@ https://t.me/c/3012468959/3442
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 Basico de usar o Claude Code
 https://t.me/c/3012468959/2934
 
 ---
 
-**ARCKHê** êÂ· 2026-02-07
+**ARCKHÉ** êÂ· 2026-02-07
 
 **claude --model "opus[1m]"**
 
 ---
 
-**ARCKHê** êÂ· 2026-01-22
+**ARCKHÉ** êÂ· 2026-01-22
 
 ap91 - Domine **95% do Claude Code 30min
 ****https://t.me/c/3012468959/2729**
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 https://mcpmarket.com/tools/skills
 
 ---
 
-**ARCKHê** êÂ· 2026-01-18
+**ARCKHÉ** êÂ· 2026-01-18
 
 https://mcpmarket.com/server
 
 ---
 
-**ARCKHê** êÂ· 2026-01-16
+**ARCKHÉ** êÂ· 2026-01-16
 
 **1. Usando o comando ****/context**** (principal)**Digite no Cloud Code:
 `
@@ -209,7 +209,7 @@ Se a maioria dos MCP servers aparecer **acinzentada**, o lazy loading estêÂ�
 
 ---
 
-**ARCKHê** êÂ· 2026-01-16
+**ARCKHÉ** êÂ· 2026-01-16
 
 Se o lazy loading nêÂ£o ativar automaticamente:
 
@@ -217,14 +217,14 @@ Defina a variêÂ¡vel **enable tool search = true** ao iniciar o Cloud Code p
 
 ---
 
-**ARCKHê** êÂ· 2026-01-16
+**ARCKHÉ** êÂ· 2026-01-16
 
 Crie QQ App com CCode N8N
 https://t.me/c/3012468959/2477
 
 ---
 
-**ARCKHê** êÂ· 2026-01-08
+**ARCKHÉ** êÂ· 2026-01-08
 
 **CêÂ³digo Oculto Claude Comando Dourado que vocêÂª talvez ainda nêÂ£o saiba (ainda)
 
@@ -247,7 +247,7 @@ Adicione isso ao seu arsenal quando quiser que Claude pense antes de agir
 
 ---
 
-**ARCKHê** êÂ· 2026-01-06
+**ARCKHÉ** êÂ· 2026-01-06
 
 UDPC - Prompt Avancado de Depuracao Claude
 https://t.me/c/3012468959/2404
@@ -311,7 +311,7 @@ Linux:
 
 ---
 
-**ARCKHê** êÂ· 2025-12-28
+**ARCKHÉ** êÂ· 2025-12-28
 
 Linux
 
@@ -320,7 +320,7 @@ claude --dangerously-skip-permissions
 
 ---
 
-**ARCKHê** êÂ· 2025-12-28
+**ARCKHÉ** êÂ· 2025-12-28
 
 Windows (PS)
 
@@ -338,7 +338,7 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2025-12-28
+**ARCKHÉ** êÂ· 2025-12-28
 
 Linux
 
@@ -347,7 +347,7 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 Aqui estêÂ¡ a lista dos arquivos , organizados por funêÂ§êÂ£o:
 
@@ -390,7 +390,7 @@ Aqui estêÂ¡ a lista dos arquivos , organizados por funêÂ§êÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 Aqui estêÂ¡ a explicaêÂ§êÂ£o simples de cada comando :
 
@@ -448,7 +448,7 @@ Aqui estêÂ¡ a explicaêÂ§êÂ£o simples de cada comando :
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 ê¢âÂ Para obter ajuda com o Claude Code, vocêÂª pode usar os seguintes recursos:
 
@@ -522,7 +522,7 @@ Aqui estêÂ¡ a explicaêÂ§êÂ£o simples de cada comando :
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 **comandos exatos de instalaêÂ§êÂ£o e configuraêÂ§êÂ£o** sêÂ£o:
 
@@ -559,7 +559,7 @@ Aqui estêÂ¡ a explicaêÂ§êÂ£o simples de cada comando :
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 Aqui estêÂ¡ a lista simples,  com cada comando seguido da explicaêÂ§êÂ£o:
 
@@ -686,6 +686,6 @@ Fonte de contexto curado para pesquisas mais precisas dentro do Claude.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-16
+**ARCKHÉ** êÂ· 2025-09-16
 
 https://chatgpt.com/c/68c9c2d6-8168-8333-be34-928eb22b07cd

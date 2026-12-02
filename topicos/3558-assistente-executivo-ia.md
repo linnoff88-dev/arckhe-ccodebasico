@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-06
+**ARCKHÉ** êÂ· 2026-03-06
 
 Esse sistema **se atualiza de trêÂªs formas principais**: contexto, decisêÂµes e memêÂ³ria. Vou explicar de forma simples.
 
@@ -144,7 +144,7 @@ MemêÂ³ria automêÂ¡tica + contexto + decisêÂµes =
 
 ---
 
-**ARCKHê** êÂ· 2026-03-06
+**ARCKHÉ** êÂ· 2026-03-06
 
 # O que esse prompt faz
 
@@ -319,6 +319,6 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-06
+**ARCKHÉ** êÂ· 2026-03-06
 
 https://chatgpt.com/c/69aa3a51-92cc-8327-8ad3-0fc486d30e89

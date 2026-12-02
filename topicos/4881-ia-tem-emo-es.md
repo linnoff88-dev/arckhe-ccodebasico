@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-10
+**ARCKHÉ** êÂ· 2026-04-10
 
 **a pesquisa êÂ© real**, mas a forma como ela estêÂ¡ sendo resumida por aêÂ­ costuma exagerar. O que a Anthropic publicou em **2 de abril de 2026** foi um estudo oficial sobre **ê¢â¬Åemotion conceptsê¢â¬Â** no Claude Sonnet 4.5. No texto da prêÂ³pria Anthropic, a empresa diz que encontrou **representaêÂ§êÂµes internas de conceitos emocionais** que **influenciam causalmente** o comportamento do modelo. 
 
@@ -34,6 +34,6 @@ Em uma frase: **o estudo êÂ© real; a manchete ê¢â¬ÅIA tem emoê�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-10
+**ARCKHÉ** êÂ· 2026-04-10
 
 https://chatgpt.com/c/69d46bec-de20-8330-904d-6703ba6eb43b

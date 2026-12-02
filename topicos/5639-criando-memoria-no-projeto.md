@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 importante q se pensar em dados como produtos, preco, quantidade, estoque, agendamento etc, procure usar memoria de base de dados, relacional, para garantir dados reais
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 profundo
 
@@ -107,8 +107,8 @@ Exemplo:
 ```Se vou falar sobre conteêÂºdo:
 abrir pasta conteudo-ia/
 
-Se vou falar sobre EspaêÂ§o ARCKHê:
-abrir pasta espaco-ARCKHê/
+Se vou falar sobre EspaêÂ§o ARCKHÉ:
+abrir pasta espaco-ARCKHÉ/
 
 Se vou falar sobre um cliente:
 abrir pasta clientes/nome-do-cliente/```
@@ -152,7 +152,7 @@ A ideia êÂ© que cada projeto tenha seu prêÂ³prio contexto.
       session-summaries.md
       bugs-and-risks.md
 
-  espaco-ARCKHê/
+  espaco-ARCKHÉ/
     CLAUDE.md
     memory/
       project-brief.md
@@ -195,7 +195,7 @@ Frase central:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Aqui vai um **passo a passo prêÂ¡tico para criar o sistema de memêÂ³ria**, juntando as duas ideias: o sistema em 3 nêÂ­veis e o uso do `CLAUDE.md`.
 
@@ -258,7 +258,7 @@ Crie de 6 a 8 êÂ¡reas principais. NêÂ£o crie muitas, senêÂ£o vira
 
 Exemplo:
 
-```1. EspaêÂ§o ARCKHê
+```1. EspaêÂ§o ARCKHÉ
 2. ConteêÂºdo e redes sociais
 3. Projetos com IA
 4. Clientes
@@ -276,7 +276,7 @@ Cada êÂ¡rea pode virar uma pasta ou projeto separado.
 Exemplo:
 
 ```/projetos/
-  espaco-ARCKHê/
+  espaco-ARCKHÉ/
   conteudo-ia/
   clientes/
   produtos-digitais/```
@@ -387,7 +387,7 @@ Essa êÂ© a memêÂ³ria viva do projeto.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 As **3 memêÂ³rias** propostas foram:
 
@@ -485,7 +485,7 @@ SoluêÂ§êÂ£o: Obsidian ou Pinecone```
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 se ficar grande demais a IA pode comeêÂ§ar a ê¢â¬Åpassar os olhosê¢â¬Â e perder eficiêÂªncia.
 
@@ -571,7 +571,7 @@ A proposta êÂ© transformar Claude Code e outras IAs em ferramentas com cont
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 ## Ideia central
 

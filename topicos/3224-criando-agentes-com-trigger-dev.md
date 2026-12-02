@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-20
+**ARCKHÉ** êÂ· 2026-02-20
 
 No vêÂ­deo **ele nêÂ£o mostra rodando `npx` ou `npm` manualmente**, mas sim ê¢â¬â **por baixo dos panos isso existe**.
 
@@ -68,7 +68,7 @@ Mas sim ê¢â¬â o projeto depende de Node.js e esses comandos estêÂ
 
 ---
 
-**ARCKHê** êÂ· 2026-02-20
+**ARCKHÉ** êÂ· 2026-02-20
 
 * **Claude Code** ê¢â â para transformar instruêÂ§êÂµes em inglêÂªs simples em cêÂ³digo TypeScript.
 * **Trigger.dev** ê¢â â para rodar esse cêÂ³digo automaticamente na nuvem (com agendamento, retries e monitoramento).
@@ -178,6 +178,6 @@ O ê¢â¬Åskillê¢â¬Â agora êÂ© saber orientar a IA corretame
 
 ---
 
-**ARCKHê** êÂ· 2026-02-20
+**ARCKHÉ** êÂ· 2026-02-20
 
 https://www.youtube.com/watch?v=SlNqHexxFl4

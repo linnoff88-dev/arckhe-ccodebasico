@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 Aqui estêÂ¡ o **passo a passo** do que o vêÂ­deo ensina: 
 
@@ -49,13 +49,13 @@ Aqui estêÂ¡ o **passo a passo** do que o vêÂ­deo ensina:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 https://www.youtube.com/watch?v=6t32nPxeJb8
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 Como combinar o Claude com o Google NotebookLM para criar uma espêÂ©cie de ê¢â¬ÅmemêÂ³ria infinitaê¢â¬Â de baixo custo. A ideia central êÂ© usar o NotebookLM como camada de memêÂ³ria e pesquisa persistente, resolvendo o problema de o Claude ê¢â¬Åesquecerê¢â¬Â contexto entre sessêÂµes e consumir muitos tokens ao reler arquivos.O 
 
@@ -67,18 +67,18 @@ Em essêÂªncia, a mensagem êÂ© que essa integraêÂ§êÂ£o melhor
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 https://github.com/teng-lin/notebooklm-py
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 NotebookLM  com o Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 https://chatgpt.com/c/69cf5d8f-0514-8327-b837-dc4ff0731cee

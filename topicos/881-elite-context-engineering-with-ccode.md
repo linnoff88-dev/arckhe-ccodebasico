@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 **hacks prêÂ¡ticos** que o vêÂ­deo mostrou sobre Context Engineering com Claude Code, organizados para vocêÂª aplicar:
 
@@ -87,7 +87,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 **Elite Context Engineering with Claude Code**:
 
@@ -123,7 +123,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 **Elite Context Engineering with Claude Code**:
 
@@ -183,24 +183,24 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 Assista o video, tem alguns Comando q a trascricao fez diferente
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 https://www.youtube.com/watch?v=Kf5-HWJPTIE
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 Elite Context Engineering with CCode - Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2025-09-12
+**ARCKHÉ** êÂ· 2025-09-12
 
 https://chatgpt.com/c/68c394a3-0164-832f-baf2-774a70ade8e9

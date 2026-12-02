@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 ReforêÂ§ando algumas **explicaêÂ§êÂµes e aprendizados** que servem como orientaêÂ§êÂ£o para nêÂ£o se perder. Aqui estêÂ¡ o que ele fala e explica ao longo da prêÂ¡tica:
 
@@ -71,7 +71,7 @@ ReforêÂ§ando algumas **explicaêÂ§êÂµes e aprendizados** que serve
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Aqui estêÂ£o os hacks mais êÂºteis e prêÂ¡ticos e a prêÂ¡tica com Claude Code + Aura.build + 21st.dev revelam:
 
@@ -142,7 +142,7 @@ Aqui estêÂ£o os hacks mais êÂºteis e prêÂ¡ticos e a prêÂ¡tic
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 (rêÂ¡pido e seguro)
 
@@ -188,7 +188,7 @@ Aqui estêÂ£o os hacks mais êÂºteis e prêÂ¡ticos e a prêÂ¡tic
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Passo a passo completo para deixar seu app/site do Claude Code bonito rêÂ¡pido, usando Aura.build, 21st.dev e 21st.dev Magic MCP
 
@@ -290,19 +290,19 @@ Boas prêÂ¡ticas neste mêÂ©todo
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 [**21st.dev**](https://21st.dev/)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 https://aura.build/
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Resumo
 
@@ -357,7 +357,7 @@ Em cerca de 20 minutos êÂ© possêÂ­vel passar de um site bêÂ¡sico 
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Claude Code Dia 8: Deixando Seus Apps Bonitos com Aura & 21st.dev
 Seu cêÂ³digo secreto para parar de construir aplicativos feios.
@@ -423,12 +423,12 @@ Resultado: De um site de consultoria bêÂ¡sico para uma beleza com glass-mor
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Dia 8 -Claude Code com Aura & 21st.dev
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 https://chatgpt.com/c/68be62c4-b934-8321-8584-8d3da4b99caa

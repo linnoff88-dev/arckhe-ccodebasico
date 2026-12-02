@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 https://www.youtube.com/watch?v=vZBe1TqK-lA
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 ## Principal mensagem
 
@@ -24,7 +24,7 @@ Em vez de pensar:
 
 O usuêÂ¡rio pode pensar:
 
-> ê¢â¬ÅQuero uma foto com visual de filme cARCKHêtogrêÂ¡ficoê¢â¬Â
+> ê¢â¬ÅQuero uma foto com visual de filme cARCKHÉtogrêÂ¡ficoê¢â¬Â
 > ê¢â¬ÅQuero um anêÂºncio vertical com imagem hero, headline forte e botêÂ£o de CTAê¢â¬Â
 
 E o Claude executa o processo usando Adobe + HTML + exportaêÂ§êÂ£o.
@@ -35,7 +35,7 @@ Isso mostra que **Claude + Adobe permite criar fluxos criativos completos por li
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 ## Caso de uso 2: criaêÂ§êÂ£o de anêÂºncio estêÂ¡tico
 
@@ -64,13 +64,13 @@ O layout inclui:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
-## Caso de uso 1: ediêÂ§êÂ£o de foto com visual cARCKHêtogrêÂ¡fico
+## Caso de uso 1: ediêÂ§êÂ£o de foto com visual cARCKHÉtogrêÂ¡fico
 
 O primeiro exemplo mostra uma ediêÂ§êÂ£o de foto feita com Lightroom e Photoshop.
 
-O objetivo êÂ© transformar uma imagem digital limpa em algo com aparêÂªncia de **filme 35mm**, mais cARCKHêtogrêÂ¡fico e analêÂ³gico.
+O objetivo êÂ© transformar uma imagem digital limpa em algo com aparêÂªncia de **filme 35mm**, mais cARCKHÉtogrêÂ¡fico e analêÂ³gico.
 
 No Lightroom, o Claude aplica ajustes como:
 
@@ -85,7 +85,7 @@ No Lightroom, o Claude aplica ajustes como:
 * adiêÂ§êÂ£o de grêÂ£o orgêÂ¢nico;
 * calibraêÂ§êÂ£o dos canais de cor.
 
-Depois, no Photoshop, ele adiciona acabamento cARCKHêtogrêÂ¡fico:
+Depois, no Photoshop, ele adiciona acabamento cARCKHÉtogrêÂ¡fico:
 
 * brilho sutil usando camada duplicada e desfoque;
 * halation em êÂ¡reas claras;
@@ -96,7 +96,7 @@ O resultado êÂ© uma imagem com tons mais quentes, pretos menos digitais, hi
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 Claude + Ferramentas da Adobe: Como Criar Fluxos de Trabalho Mais Inteligentes
 
@@ -108,7 +108,7 @@ A ideia central êÂ© simples: em vez de abrir vêÂ¡rios aplicativos da A
 
 Antes, para editar uma imagem ou criar uma peêÂ§a visual, era preciso abrir Photoshop, Lightroom, Illustrator ou outras ferramentas manualmente. Com a integraêÂ§êÂ£o, o usuêÂ¡rio pode escrever algo como:
 
-> ê¢â¬ÅAbra o seletor de arquivos da Adobe. Quero editar uma foto com visual cARCKHêtogrêÂ¡fico.ê¢â¬Â
+> ê¢â¬ÅAbra o seletor de arquivos da Adobe. Quero editar uma foto com visual cARCKHÉtogrêÂ¡fico.ê¢â¬Â
 
 Depois disso, o Claude abre o seletor de arquivos, recebe a imagem e aplica os ajustes usando as ferramentas Adobe conectadas.
 
@@ -116,13 +116,13 @@ Por hora , nêÂ£o êÂ© necessêÂ¡rio ter uma conta Adobe para comeê
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 com chatgpt x claude precisa do adobe ou outra ia de imagem  e video
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 ## Em portuguêÂªs simples
 
@@ -130,7 +130,7 @@ Esse documento nêÂ£o êÂ© um tutorial comum. Ele êÂ© mais como um 
 
 VocêÂª entregaria isso para uma IA com acesso a Adobe e ela deveria:
 
-1. Editar uma foto com aparêÂªncia cARCKHêtogrêÂ¡fica.
+1. Editar uma foto com aparêÂªncia cARCKHÉtogrêÂ¡fica.
 2. Criar um anêÂºncio visual a partir de uma imagem de hambêÂºrguer.
 3. Usar comandos de Lightroom, Photoshop e HTML.
 4. Exportar o resultado final como imagem.
@@ -139,13 +139,13 @@ A parte mais importante êÂ© que ele mostra como usar IA nêÂ£o sêÂ�
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 Esse Markdown êÂ© basicamente um **roteiro de prompts** para usar ferramentas da Adobe dentro de um chat com IA, como o Claude. Ele tem **dois exemplos prêÂ¡ticos**.
 
-## Caso de Uso #1 ê¢â¬â Criar visual cARCKHêtogrêÂ¡fico de filme em uma foto
+## Caso de Uso #1 ê¢â¬â Criar visual cARCKHÉtogrêÂ¡fico de filme em uma foto
 
-A ideia êÂ© pegar uma foto comum e transformar em algo com aparêÂªncia de **filme analêÂ³gico / cARCKHê / 35mm**.
+A ideia êÂ© pegar uma foto comum e transformar em algo com aparêÂªncia de **filme analêÂ³gico / cARCKHÉ / 35mm**.
 
 Ele divide o processo em duas partes:
 
@@ -165,7 +165,7 @@ O objetivo êÂ© tirar aquele aspecto digital muito duro. Por isso ele reduz 
 Essa êÂ© uma parte importante. Ele pede uma curva em S suave com os pretos levantados. Isso cria aquele efeito fosco, têÂ­pico de filme.
 
 **GradaêÂ§êÂ£o de cor**
-As sombras ficam levemente verde/teal, os meios-tons ficam quentes e os realces puxam para amarelo. Isso dêÂ¡ uma estêÂ©tica cARCKHêtogrêÂ¡fica.
+As sombras ficam levemente verde/teal, os meios-tons ficam quentes e os realces puxam para amarelo. Isso dêÂ¡ uma estêÂ©tica cARCKHÉtogrêÂ¡fica.
 
 **HSL**
 Controla cores especêÂ­ficas, principalmente verdes, amarelos e azuis, para que a imagem fique menos saturada e mais elegante.
@@ -198,10 +198,10 @@ Escurece levemente as bordas para direcionar o olhar para o centro.
 Pode adicionar um pequeno desfoque para parecer menos digital e perfeito.
 
 **BalanêÂ§o de cor final**
-Ajusta sombras e realces para reforêÂ§ar o clima cARCKHêtogrêÂ¡fico.
+Ajusta sombras e realces para reforêÂ§ar o clima cARCKHÉtogrêÂ¡fico.
 
 Em resumo:
-**o Caso 1 êÂ© um prompt para transformar uma foto em uma imagem com estêÂ©tica de filme cARCKHêtogrêÂ¡fico.**
+**o Caso 1 êÂ© um prompt para transformar uma foto em uma imagem com estêÂ©tica de filme cARCKHÉtogrêÂ¡fico.**
 
 ---
 
@@ -264,7 +264,7 @@ Em resumo:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 Claude acaba de ganhar acesso êÂ  Adobe.
 
@@ -272,7 +272,7 @@ Mais de 50 ferramentas no Photoshop, Lightroom, Illustrator, Firefly, Premiere, 
 
 Aqui 2 casos de uso prêÂ¡ticos dentro do chat do Claude:
 
-1. EdiêÂ§êÂ£o de foto com visual cARCKHêtogrêÂ¡fico de filme ê¢â¬â Lightroom + camadas no Photoshop
+1. EdiêÂ§êÂ£o de foto com visual cARCKHÉtogrêÂ¡fico de filme ê¢â¬â Lightroom + camadas no Photoshop
 
 2. Um anêÂºncio estêÂ¡tico completo, criado de ponta a ponta ê¢â¬â ediêÂ§êÂµes da Adobe na imagem principal + layout em HTML + exportaêÂ§êÂ£o em PNG
 
@@ -280,12 +280,12 @@ Tudo isso sem abrir um êÂºnico app da Adobe.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 Filmes comADOBE e CC
 
 ---
 
-**ARCKHê** êÂ· 2026-05-16
+**ARCKHÉ** êÂ· 2026-05-16
 
 https://chatgpt.com/c/6a07e440-5eb0-832c-9c5e-4c9803942437

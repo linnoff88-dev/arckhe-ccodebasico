@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 O `/goal` êÂ© o comando que **aciona uma meta curta**.
 
@@ -59,7 +59,7 @@ EntêÂ£o, para acionar mesmo, vocêÂª usa `/goal` nas tarefas pequenas. 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 A finalidade do **Long-Term Goal** êÂ© transformar uma meta grande, de atêÂ© **4 semanas**, em uma missêÂ£o organizada com vêÂ¡rias mini-metas no **Mission Control**.
 
@@ -123,7 +123,7 @@ A grande vantagem êÂ© evitar que o agente se perca em um prompt gigante. Em
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 A funêÂ§êÂ£o desse prompt êÂ© **transformar uma ideia vaga em uma meta executêÂ¡vel para um agente de IA**, usando o comando `/goal`.
 
@@ -165,7 +165,7 @@ Em resumo: **esse prompt cria metas curtas, objetivas e verificêÂ¡veis para
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 O Claude Code ficou 10 vezes melhor (Agentic OS)
 
@@ -184,7 +184,7 @@ TambêÂ©m abordo como criar metas que nêÂ£o falham.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 Resumindo, temos **dois tipos de prompts/metas**:
 
@@ -252,12 +252,12 @@ O **Mission Control acompanha tudo**.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 10x Melhor Claude AIOS 2.1
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 https://chatgpt.com/c/6a121cd5-ce94-8325-a86c-9087dd850c7a

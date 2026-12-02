@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 gemma4:e2b   # leve (ê¢â°Ë4GB RAM)
 gemma4:e4b   # padrêÂ£o (ê¢â°Ë8GB RAM)
@@ -13,21 +13,21 @@ gemma4:31b   # topo (ê¢â°Ë19GB RAM) ê¢Â­Â recomendado
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 export ANTHROPIC_MODEL=gemma4:31b
 ollama launch claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 ollama pull gemma4:31b
 ollama launch claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 # ê°Å¸Â§Â  O que êÂ© `ollama serve`?
 
@@ -143,7 +143,7 @@ Se vocêÂª quer:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -152,7 +152,7 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -161,13 +161,13 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 este êÂ© o comando para vc rodar cada vez q entrar no claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 VocêÂª pode usar o Ollama com o Claude Code de duas formas: pela integraêÂ§êÂ£o pronta do prêÂ³prio Ollama, ou apontando manualmente o Claude Code para a API compatêÂ­vel com Anthropic do Ollama. A documentaêÂ§êÂ£o oficial do Ollama hoje recomenda a integraêÂ§êÂ£o `ollama launch claude`, que configura e inicia o Claude Code sem precisar editar arquivos de configuraêÂ§êÂ£o nem definir variêÂ¡veis manualmente. 
 
@@ -213,12 +213,12 @@ Se quiser, eu posso te passar agora um passo a passo exato para o seu sistema: m
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 Ollama no Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 https://chatgpt.com/c/69d556b5-8f20-8328-85aa-e4bd2e44191b

@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=UxVcvyfLYs0&t=419s
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 `variants/` êÂ© uma pasta para **versêÂµes do mesmo sistema base**, adaptadas para perfis ou contextos diferentes.
 
@@ -110,11 +110,11 @@ Um jeito bem simples de pensar:
 * `decisions/` guarda **o que foi decidido**
 * `variants/` guarda **para quem o sistema foi moldado**
 
-Posso montar um exemplo de estrutura `variants/` para o teu projeto com 3 personas do ARCKHê.
+Posso montar um exemplo de estrutura `variants/` para o teu projeto com 3 personas do ARCKHÉ.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 Aqui vai um **prompt direto**, pensado para colar no Claude Code / Cursor / ChatGPT e aplicar isso em **um projeto jêÂ¡ existente e em funcionamento**:
 
@@ -227,7 +227,7 @@ A melhor para o teu caso êÂ© a **primeira**, porque ela dêÂ¡ direê�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 `decision` aqui êÂ©, basicamente, uma **decisêÂ£o registrada do projeto**.
 
@@ -365,7 +365,7 @@ No teu caso, esse tipo de arquivo seria êÂ³timo para registrar coisas como:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 ganha em poder prêÂ¡tico, mas cobra esse preêÂ§o em complexidade: hêÂ¡ dependêÂªncias Python, chave de API Google para processamento opcional via Gemini, scripts multiplataforma e um fluxo mais cheio de componentes. O README inclusive explicita que a êÂºnica chamada de rede opcional êÂ© o processamento com Gemini. ([GitHub][2])
 
@@ -401,7 +401,7 @@ A melhor sêÂ­ntese seria:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 Comparei os dois repositêÂ³rios e a diferenêÂ§a principal êÂ© esta:
 
@@ -452,19 +452,19 @@ O teu
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 acima um outro modelo mais simples, vale a pena comparar, tem a restricao de uso comercial
 
 ---
 
-**ARCKHê** êÂ· 2026-03-18
+**ARCKHÉ** êÂ· 2026-03-18
 
 https://github.com/Luispitik/claude-code-second-brain
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 ConclusêÂ£o
 
@@ -482,7 +482,7 @@ Resultado:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 # ê°Å¸Â§Â  Resumo dos têÂ³picos
 
@@ -763,13 +763,13 @@ Criando um **segundo cêÂ©rebro poderoso e automatizado**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 https://www.youtube.com/watch?v=2kbINqpluM0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 tarefas
 * ideias
@@ -972,7 +972,7 @@ Resultado:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 ---
 
@@ -1249,7 +1249,7 @@ Ele simplesmente escreve tudo que estêÂ¡ na cabeêÂ§a:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 ## ê°Å¸Â§Â  Resumo ê¢â¬â Second Brain (linnoff88-dev)
 
@@ -1332,13 +1332,13 @@ O repositêÂ³rio propêÂµe um **sistema automatizado de gestêÂ£o de
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 https://github.com/linnoff88-dev/second-brain
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 **Construa Seu Segundo CêÂ©rebro com Obsidian + Claude Code (masterclass)**
 
@@ -1386,18 +1386,18 @@ Passe pelo assistente de configuraêÂ§êÂ£o e construa isso **para a ver
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 Segundo CêÂ©rebro com Obsidian + Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 https://chatgpt.com/c/69b9a7fc-1b7c-832b-abc6-9599647333f5
 
 ---
 
-**ARCKHê** êÂ· 2026-03-16
+**ARCKHÉ** êÂ· 2026-03-16
 
 https://chatgpt.com/c/69b88cdf-0d08-832a-8ea4-d64e3d71c969

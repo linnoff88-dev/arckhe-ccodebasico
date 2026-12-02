@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 No **Agent View**, vocêÂª tem dois grupos de comandos: os **comandos de shell** para gerenciar sessêÂµes e os **atalhos dentro da tela**.
 
@@ -103,7 +103,7 @@ ou uma URL de PR para encontrar a sessêÂ£o trabalhando naquele pull request
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 Para ativar o **Agent View** no Claude Code, faêÂ§a assim:
 
@@ -158,6 +158,6 @@ ObservaêÂ§êÂ£o importante: se o Agent View nêÂ£o abrir, pode ser 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 https://chatgpt.com/c/6a0288db-bdd0-832a-b94e-9b61fb262296

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-04
+**ARCKHÉ** êÂ· 2026-05-04
 
 paralelizêÂ¡vel.
 
@@ -22,7 +22,7 @@ Boris faz a maior parte da programaêÂ§êÂ£o falando com o Claude, nê
 
 ---
 
-**ARCKHê** êÂ· 2026-05-04
+**ARCKHÉ** êÂ· 2026-05-04
 
 **15 recursos ocultos e pouco utilizados do Claude Code**
 
@@ -70,12 +70,12 @@ O `/batch` entrevista vocêÂª e depois distribui o trabalho para quantos age
 
 ---
 
-**ARCKHê** êÂ· 2026-05-04
+**ARCKHÉ** êÂ· 2026-05-04
 
 15 Dicas do Criador do CC
 
 ---
 
-**ARCKHê** êÂ· 2026-05-04
+**ARCKHÉ** êÂ· 2026-05-04
 
 https://chatgpt.com/c/69f90c55-c130-8328-a371-d1b379472346

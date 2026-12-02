@@ -1,4 +1,4 @@
-# Links êÅ¡nicos ê¢â¬â Claude Code (ARCKHê)
+# Links êÅ¡nicos ê¢â¬â Claude Code (ARCKHÉ)
 
 > 480 links êÂºnicos extraêÂ­dos
 

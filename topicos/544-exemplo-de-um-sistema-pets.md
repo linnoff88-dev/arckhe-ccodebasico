@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 :\Users\neima\ong_pets
 
@@ -65,7 +65,7 @@ se disser ê¢â¬Åsim, porta 5433, nome ONG Petsê¢â¬Â, eu jêÂ
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 ê¢â¬ÅONG de Petsê¢â¬Â com web + WhatsApp + e-mail + Telegram + RAG. Vou partir do kit que vocêÂª jêÂ¡ tem (schema.sql, Claude.md, mcp.config.json) e propor a versêÂ£o ê¢â¬Åpetsê¢â¬Â mantendo o mesmo estilo de automaêÂ§êÂ£o e validaêÂ§êÂ£o que vocêÂª usou no projeto anterior   .
 
@@ -81,7 +81,7 @@ se disser ê¢â¬Åsim, porta 5433, nome ONG Petsê¢â¬Â, eu jêÂ
 
 | êÂ¡rea             | nomes sugeridos                                                                                                            |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| produto          | ONG Pets, ARCKHê Pets Hub, PetSinal, PataFêÂ¡cil                                                                              |
+| produto          | ONG Pets, ARCKHÉ Pets Hub, PetSinal, PataFêÂ¡cil                                                                              |
 | backend/api      | PetsCore API, PetBridge, PataAPI                                                                                           |
 | web app          | Painel PataDesk, Console ONG Pets                                                                                          |
 | whatsapp         | ChatPets WA (instêÂ¢ncia Evolution), Fluxo Resgate RêÂ¡pido                                                                    |
@@ -160,7 +160,7 @@ CREATE TABLE IF
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 vacinaêÂ§êÂ£o, doaêÂ§êÂµes e comunicaêÂ§êÂ£o multicanal, transformando-as em SQL auditêÂ¡vel e texto claro.
 
@@ -235,7 +235,7 @@ base
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 ) ===" -ForegroundColor Cyan
 
@@ -332,7 +332,7 @@ Responder perguntas sobre cadastro, perdidos/achados,
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 e.Running}}" $ContainerName
   if ($running -ne "true") {
@@ -458,7 +458,7 @@ Write-Host "=== Verificando DB e exportando amostras (pets
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 # Create project files for ONG Pets
 import os, textwrap, json, pathlib
@@ -615,7 +615,7 @@ if ($exists -eq $ContainerName) {
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Gerei um kit completo com schema, scripts e guia prontos para rodar.
 
@@ -672,7 +672,7 @@ resumo
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 **projeto ONG Pets** com os arquivos e scripts que montamos:
 
@@ -720,7 +720,7 @@ Em resumo ê¢â â vocêÂª terêÂ¡ uma **plataforma de gestê�
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 **sistema de gestêÂ£o da sua ONG de Pets**.
 
@@ -756,6 +756,6 @@ Em outras palavras, ele êÂ© um **pacote completo** (banco de dados + script
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 https://chatgpt.com/c/68b35fbb-5e44-8328-9beb-908bd7a44590

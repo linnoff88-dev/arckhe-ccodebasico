@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 ## Hacks do Magic MCP
 
@@ -63,7 +63,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 vier fora do meu padrêÂ£o?
 
@@ -71,7 +71,7 @@ vier fora do meu padrêÂ£o?
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Segue um passo a passo direto para usar o 21st.dev Magic MCP com Claude Code e refazer sua UI em minutos.
 
@@ -169,7 +169,7 @@ E se a variante
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 ### Resumo
 
@@ -215,7 +215,7 @@ O vêÂ­deo mostra como usar o **21st.dev**** Magic MCP** para transformar ra
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Claude Code Dia 9: 21st.dev Magic MCP - UI em Minutos ê°Å¸Âªâ
 
@@ -267,6 +267,6 @@ Basta descrever o que vocêÂª quer, visualizar opêÂ§êÂµes e aplica
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Dia 9 - Claude Code 21st.dev MCP

@@ -41,7 +41,7 @@ o que ficaria mais barato, usar o claude atraves da OpenRouter atraves de credit
 
 Ola,  alguêÂ©m tem alguma dica site site ou repositêÂ³rio que temos skills do claude.
 Quero montar uma equipe de marketing,  a ideia êÂ©  ter uma skill para cada um dos integrantes 
-@linnoff88-dev @apoioARCKHê ,  podem ajudar?
+@linnoff88-dev @apoioARCKHÉ ,  podem ajudar?
 
 ---
 
@@ -57,7 +57,7 @@ como estudo claude code, estou perdido aqui, nao sei como organizar as pastas
 
 ---
 
-**ARCKHê** êÂ· 2026-03-19
+**ARCKHÉ** êÂ· 2026-03-19
 
 nao, voce pode usar a api tem um post  claude code ccr - free olha ali
 
@@ -81,7 +81,7 @@ Boa noite, no vêÂ­deo de agora a pouco sobre converter web em app, nêÂ�
 
 ---
 
-**ARCKHê** êÂ· 2026-01-15
+**ARCKHÉ** êÂ· 2026-01-15
 
 isso q vc faz êÂ© bom, mas o CCode esta muito melhor, tem atulizar ele e usar o opus 4.5
 
@@ -94,7 +94,7 @@ Vc sabe de algum caminho que agilize isso? Ouvi sobre um agente que desbuga auto
 
 ---
 
-**ARCKHê** êÂ· 2026-01-06
+**ARCKHÉ** êÂ· 2026-01-06
 
 ## ê°Å¸Â§Â  O QUE êâ° O PROMPT AVANêâ¡ADO DE DEPURAêâ¡êÆO PARA CLAUDE
 
@@ -222,7 +222,7 @@ Porque:
 
 ---
 
-**ARCKHê** êÂ· 2026-01-06
+**ARCKHÉ** êÂ· 2026-01-06
 
 https://github.com/linnoff88-dev/udpc
 
@@ -234,19 +234,19 @@ NêÂ³s para usar o Claude no Windows   Temos que ter uma chave de api certo 
 
 ---
 
-**ARCKHê** êÂ· 2025-09-18
+**ARCKHÉ** êÂ· 2025-09-18
 
 [https://www.youtube.com/live/mhfrWIhmqps?si=rqipKBe4mqrE41k9](https://www.youtube.com/live/mhfrWIhmqps?si=rqipKBe4mqrE41k9)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-18
+**ARCKHÉ** êÂ· 2025-09-18
 
 [https://www.youtube.com/live/oR7vkdgnPus?si=-ESWdw2lrNHW4BqC](https://www.youtube.com/live/oR7vkdgnPus?si=-ESWdw2lrNHW4BqC)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-18
+**ARCKHÉ** êÂ· 2025-09-18
 
 https://www.youtube.com/live/2jvitDHRy48?si=eqhiYlHgH3W-g0Fb
 
@@ -254,7 +254,7 @@ https://www.youtube.com/live/2jvitDHRy48?si=eqhiYlHgH3W-g0Fb
 
 **Carlos** êÂ· 2025-09-17
 
-As lives estêÂ£o todas abertas no YouTube. SêÂ³ vocêÂª ir lêÂ¡ e procurar por ARCKHê.TDS
+As lives estêÂ£o todas abertas no YouTube. SêÂ³ vocêÂª ir lêÂ¡ e procurar por ARCKHÉ.TDS
 
 ---
 

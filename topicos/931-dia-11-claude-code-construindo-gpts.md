@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 **hacks prêÂ¡ticos** para vocêÂª usar nesse fluxo de criaêÂ§êÂ£o de GPTs personalizados no Claude Code (com base em Markdown + MyMemories + Knowledge Base).
 
@@ -95,7 +95,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 principal.
    * Ao gerar slides, consulte memories/MyMemories.md e toda a pasta knowledge\_base/.
@@ -181,7 +181,7 @@ Como reaproveitar para outros temas?
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 # Passo a passo para criar um ê¢â¬Åcustom GPTê¢â¬Â no Claude Code usando Markdown
 
@@ -321,7 +321,7 @@ Como u```sar
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 ### VisêÂ£o Geral
 
@@ -382,7 +382,7 @@ O vêÂ­deo mostra como criar um ê¢â¬Åpseudo custom GPTê¢â¬Â�
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 Claude Code Dia 11: 
 
@@ -449,12 +449,12 @@ Sistema de memêÂ³ria que realmente funciona:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 Dia 11:Claude Code - Construindo GPTs
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 https://chatgpt.com/c/68c6f223-3d94-8327-8667-f262064a7c9c

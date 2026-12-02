@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 ## **O que êÂ© o *Agent Teams***
 
@@ -86,7 +86,7 @@ Essa estrutura **suporta comunicaêÂ§êÂ£o bidirecional entre agentes**,
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 tabela de usuêÂ¡rios
 * Volta para API
@@ -168,7 +168,7 @@ O vêÂ­deo ensina que:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 Aqui estêÂ¡ um **resumo completo, estruturado e fiel aos detalhes** do vêÂ­deo **ê¢â¬ÅHow to Use Claude Code Agent Teams Like a Proê¢â¬Â**, em portuguêÂªs:
 
@@ -332,13 +332,13 @@ Tudo isso êÂ© visêÂ­vel no dashboard.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 https://www.youtube.com/watch?v=1jlKUxqRQAw
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 O autor passou os êÂºltimos dias explorando profundamente um dos recursos novos favoritos do **Opus 4.6**, chamado **agent team feature** (times de agentes). A partir disso, ele desenvolveu uma **skill** que cria automaticamente um **dashboard de monitoramento em tempo real**, apresentado em um vêÂ­deo no YouTube lanêÂ§ado no mesmo dia. Quem acompanha o conteêÂºdo recebe acesso a essa skill.
 
@@ -368,7 +368,7 @@ O autor enfatiza que o projeto foi um verdadeiro **ê¢â¬Ålabor of loveê
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 **Painel de Monitoramento de Agentes para Times do Opus 4.6 (skill incluêÂ­da)**
 
@@ -393,6 +393,6 @@ Foi um projeto feito com muito carinho do Mark, por isso nêÂ£o êÂ© gra
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 https://chatgpt.com/c/698893b3-fd30-8329-9d54-bbb3d14aa85e

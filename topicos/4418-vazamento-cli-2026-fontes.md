@@ -10,19 +10,19 @@ Pessoal me desculpem mas fiquei um pouco perdido e eu acabei perdendo de coletar
 
 ---
 
-**ARCKHê** êÂ· 2026-04-01
+**ARCKHÉ** êÂ· 2026-04-01
 
 https://youtu.be/MS7Hj4tNBzY
 
 ---
 
-**ARCKHê** êÂ· 2026-04-01
+**ARCKHÉ** êÂ· 2026-04-01
 
 https://youtu.be/LsfAJcRwKR8
 
 ---
 
-**ARCKHê** êÂ· 2026-04-01
+**ARCKHÉ** êÂ· 2026-04-01
 
 O conteêÂºdo explica que o Claude Code nêÂ£o deve ser visto apenas como um chatbot no terminal, mas sim como um sistema completo de agentes. A ideia central êÂ© que seu valor nêÂ£o estêÂ¡ sêÂ³ nos prompts, mas principalmente na forma como ele organiza comandos, memêÂ³ria, permissêÂµes, contexto e integraêÂ§êÂµes.
 
@@ -40,7 +40,7 @@ Por fim, a conclusêÂ£o êÂ© que usuêÂ¡rios avanêÂ§ados nê�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 **aneiras de burlar as medidas de seguranêÂ§a e os pedidos de permissêÂ£o.
 
@@ -60,7 +60,7 @@ Como medida de defesa em profundidade, alterne suas chav__es** de API da Anthrop
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 **O cêÂ³digo-fonte de Claude Code parece ter vazado: aqui estêÂ¡ o que sabemos.**
 31 de marêÂ§o de 2026

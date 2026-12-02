@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 https://youtu.be/5Tuyg6NMw20
 
 ---
 
-**ARCKHê** êÂ· 2026-04-03
+**ARCKHÉ** êÂ· 2026-04-03
 
 Dois comandos do Claude Code que ajudam a evoluir o uso da ferramenta: **`****/powerup****`** e **`****/insights****`**. O `/powerup` funciona como um guia rêÂ¡pido de aprendizado, ensinando os fundamentos mais importantes, como conversar com a base de cêÂ³digo, usar modos diferentes, automatizar fluxos e entender skills e agentes. A ideia êÂ© levar a pessoa de iniciante atêÂ© um nêÂ­vel bem sêÂ³lido de uso. 
 

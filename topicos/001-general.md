@@ -4,14 +4,14 @@
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-05-23
+**ARCKHÉTLGrupo** êÂ· 2026-05-23
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Renan!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
@@ -20,25 +20,25 @@ Use /status para verificar sua situaêÂ§êÂ£o
 
 **Agerlan** êÂ· 2026-05-21
 
-/status@ARCKHêTLGrupobot
+/status@ARCKHÉTLGrupobot
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-05-08
+**ARCKHÉTLGrupo** êÂ· 2026-05-08
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Paulo!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHê** êÂ· 2026-04-27
+**ARCKHÉ** êÂ· 2026-04-27
 
 olha no menu de comandos do Claude vc desativa
 
@@ -50,42 +50,42 @@ Pessoal, alguêÂ©m sabe se tem como integrar o claude para realizar minhas c
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-04-20
+**ARCKHÉTLGrupo** êÂ· 2026-04-20
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, MARY!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-04-19
+**ARCKHÉTLGrupo** êÂ· 2026-04-19
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, IlêÂ¢nio!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-04-18
+**ARCKHÉTLGrupo** êÂ· 2026-04-18
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Diogo!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
@@ -98,35 +98,35 @@ Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-04-05
+**ARCKHÉTLGrupo** êÂ· 2026-04-05
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Alex!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-04-01
+**ARCKHÉTLGrupo** êÂ· 2026-04-01
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Victor Morais!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-03-30
+**ARCKHÉTLGrupo** êÂ· 2026-03-30
 
 ê¢Åâ¦ Email cadastrado com sucesso!
 
@@ -137,14 +137,14 @@ Use /status para mais informaêÂ§êÂµes.
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-03-30
+**ARCKHÉTLGrupo** êÂ· 2026-03-30
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Clayton!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o
@@ -157,14 +157,14 @@ Use /status para verificar sua situaêÂ§êÂ£o
 
 ---
 
-**ARCKHêTLGrupo** êÂ· 2026-03-18
+**ARCKHÉTLGrupo** êÂ· 2026-03-18
 
 ê°Å¸Å½â° Bem-vindo(a) ao grupo, Tom!
 
 ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
 
 ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHêTLGrupobot (clique e aperte INICIAR)
+ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
 Use /status para verificar sua situaêÂ§êÂ£o

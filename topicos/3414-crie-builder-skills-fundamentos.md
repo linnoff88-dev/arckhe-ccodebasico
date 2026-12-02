@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 * ê°Å¸âË ReferêÂªncia têÂ©cnica completa ê¢â â 
 * ê°Å¸âºÂ  Skill prêÂ¡tica ê¢â¬Åskill-builderê¢â¬Â ê¢â â 
@@ -118,7 +118,7 @@ Depois disso:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 # ê°Å¸Â§Â  Insight de Arquitetura
 
@@ -152,7 +152,7 @@ Prompt 2 ê¢â â NêÂ­vel sêÂªnior/arquiteto
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 Como um analista de cêÂ³digo com foco em LLMs e arquitetura de prompts, vou comparar tecnicamente os dois prompts:
 
@@ -354,7 +354,7 @@ Ele êÂ© excelente como:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://platform.claude.com/cookbook/skills-notebooks-01-skills-introduction
 
@@ -362,7 +362,7 @@ https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://github.com/anthropics/skills
 
@@ -370,7 +370,7 @@ https://agentskills.io/home
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 **Skill Builder**
 
@@ -396,12 +396,12 @@ reference.md
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a25e1c-4fb4-8331-bc98-1458a8ba9fc8
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a1d5a6-d63c-8325-9e1e-553d8bed752f

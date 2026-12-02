@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 rio principal para escolher uma ferramenta seria equilibrar:
 
@@ -42,7 +42,7 @@ Claude Code com Playwright CLI pode automatizar testes, coleta de dados, intera�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 ativa nêÂ£o foi perfeita. O Google bloqueou parte da automaêÂ§êÂ£o, entêÂ£o o script mudou a estratêÂ©gia e passou a usar DuckDuckGo.
 
@@ -158,7 +158,7 @@ O critêÂ©
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 Como combinar **Claude Code** com **Playwright CLI** para automatizar aêÂ§êÂµes em um navegador, criando scripts capazes de testar sites, coletar dados, interagir com pêÂ¡ginas logadas e transformar esses fluxos em processos repetêÂ­veis usando skills.
 
@@ -282,6 +282,6 @@ A primeira
 
 ---
 
-**ARCKHê** êÂ· 2026-04-26
+**ARCKHÉ** êÂ· 2026-04-26
 
 https://chatgpt.com/c/69ee9497-4a50-8327-bed6-7453fbc35602

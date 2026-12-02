@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 primeiros caracteres do body e stack do erro.
 
@@ -28,7 +28,7 @@ Em .env local e variêÂ¡veis no painel do Vercel; nunca commitar.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 # Passo a passo do que ele fez no vêÂ­deo (didêÂ¡tico e claro)
 
@@ -118,7 +118,7 @@ Endpoint, status, tempo,
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 offscreen/try-catch e sêÂ³ mostrar se ok.
     Pergunta comum: e se o LLM insistir errado?
@@ -167,7 +167,7 @@ Doc mêÂ­nima
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Aqui vêÂ£o hacks detalhados, cada um com exemplo aplicado e perguntas/respostas rêÂ¡pidas.
 
@@ -237,7 +237,7 @@ Aqui vêÂ£o hacks detalhados, cada um com exemplo aplicado e perguntas/respo
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Aqui estêÂ£o os principais hacks que ele usou no processo:
 
@@ -254,7 +254,7 @@ Aqui estêÂ£o os principais hacks que ele usou no processo:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 1. BotêÂµes/espacêÂ§o
 2. Auto-correêÂ§êÂ£o Mermaid
@@ -269,7 +269,7 @@ Aqui estêÂ£o os principais hacks que ele usou no processo:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Lista simples do que ele fez:
 
@@ -286,7 +286,7 @@ Lista simples do que ele fez:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 frequentes.
 
@@ -302,7 +302,7 @@ Resposta: usar Claude para saêÂ­das estruturadas (JSON/diagramas) e manter 
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Transformou o protêÂ³tipo do Dia 4 em uma ferramenta mais usêÂ¡vel para planejar e comeêÂ§ar a ê¢â¬Åconstruirê¢â¬Â workflows, adicionando voz, diagrama Mermaid com auto-correêÂ§êÂ£o, geraêÂ§êÂ£o e download de JSON para importar no n8n, e um fluxo de depuraêÂ§êÂ£o/logs bem mais robusto. TambêÂ©m preparou o ambiente com GitHub, Vercel e Supabase, organizou o repositêÂ³rio e resolveu bloqueios de CORS via backend.
 
@@ -383,7 +383,7 @@ Resposta: logar tudo, testar em aba anêÂ´nima e versionar com commits peque
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 estrutura; se invêÂ¡lido, reenviar com o erro atêÂ© gerar JSON parseêÂ¡vel.
 
@@ -429,7 +429,7 @@ Boas prêÂ¡ticas consolidadas do vêÂ­deo
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Resumo completo e direto do conteêÂºdo
 
@@ -499,7 +499,7 @@ Resposta: limpar trechos nêÂ£o-JSON, validar
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Claude Code Dia 5: Construindo no Planejador de Workflows (Grandes AtualizaêÂ§êÂµes)
 
@@ -564,12 +564,12 @@ Estrutura do repositêÂ³rio (organizada):
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 Dia 5: Construindo no Planejador de Workflows (Grandes AtualizaêÂ§êÂµes)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-03
+**ARCKHÉ** êÂ· 2025-09-03
 
 https://chatgpt.com/c/68b65e7f-00c8-832a-aa00-fc79705471f4

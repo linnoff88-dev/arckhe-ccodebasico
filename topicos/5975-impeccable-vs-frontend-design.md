@@ -4,19 +4,19 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-20
+**ARCKHÉ** êÂ· 2026-05-20
 
 https://github.com/pbakaus/impeccable
 
 ---
 
-**ARCKHê** êÂ· 2026-05-20
+**ARCKHÉ** êÂ· 2026-05-20
 
 https://github.com/nexu-io/open-design
 
 ---
 
-**ARCKHê** êÂ· 2026-05-20
+**ARCKHÉ** êÂ· 2026-05-20
 
 ê¢âÂ Impeccable vs frontend-design
 
@@ -51,6 +51,6 @@ https://github.com/nexu-io/open-design
 
 ---
 
-**ARCKHê** êÂ· 2026-05-20
+**ARCKHÉ** êÂ· 2026-05-20
 
 https://chatgpt.com/c/6a0d4ffd-a53c-832d-a811-275086ece8e4

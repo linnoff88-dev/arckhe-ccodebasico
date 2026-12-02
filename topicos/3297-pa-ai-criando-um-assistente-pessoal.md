@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-23
+**ARCKHÉ** êÂ· 2026-02-23
 
 Construa seu prêÂ³prio assistente de IA ê¢â¬ÅClawê¢â¬Â + teaser do Claude Code CLI ê°Å¸Â¦â
 
@@ -31,24 +31,24 @@ Dica profissional: clonei mais de 17 repositêÂ³rios open source (OpenClaw, 
 
 ---
 
-**ARCKHê** êÂ· 2026-02-23
+**ARCKHÉ** êÂ· 2026-02-23
 
 assim cria um produto com SoluêÂ§êÂ£o de Devenvolvimento Derivado, que vem de outros
 
 ---
 
-**ARCKHê** êÂ· 2026-02-23
+**ARCKHÉ** êÂ· 2026-02-23
 
 https://youtu.be/4-FFcW2IjTk
 
 ---
 
-**ARCKHê** êÂ· 2026-02-23
+**ARCKHÉ** êÂ· 2026-02-23
 
 Isso êÂ© um furo , consegui um video do Mark sobre um projeto novo dele. APCC ou como ele chama PA AI
 
 ---
 
-**ARCKHê** êÂ· 2026-02-23
+**ARCKHÉ** êÂ· 2026-02-23
 
 https://chatgpt.com/c/699b850c-556c-832c-86c4-647a785feda2

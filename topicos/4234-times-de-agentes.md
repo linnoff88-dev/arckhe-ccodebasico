@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-25
+**ARCKHÉ** êÂ· 2026-03-25
 
 Direto ao ponto.
 
@@ -117,7 +117,7 @@ Posso te passar agora um **template de prompt pronto** para usar em projeto Reac
 
 ---
 
-**ARCKHê** êÂ· 2026-03-25
+**ARCKHÉ** êÂ· 2026-03-25
 
 **Agent Teams no Claude Code** para obter resultados melhores do que com um êÂºnico agente ou com subagentes simples.
 
@@ -184,6 +184,6 @@ Agent Teams sêÂ£o muito poderosos para trabalhos complexos e colaborativos,
 
 ---
 
-**ARCKHê** êÂ· 2026-03-25
+**ARCKHÉ** êÂ· 2026-03-25
 
 https://chatgpt.com/c/69c35600-82d0-8325-b55d-4b3af3f1e35c

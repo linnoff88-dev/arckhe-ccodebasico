@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 3
 
@@ -13,7 +13,7 @@ a forêÂ§a do projeto estêÂ¡ em **definir perguntas claras, organizar d
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 **capêÂ­tulo 3** em detalhes, com o passo a passo prêÂ¡tico completo.
 
@@ -206,7 +206,7 @@ quando o bêÂ¡sico funcionar:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 **capêÂ­tulo 2** com mais clareza e exemplos prêÂ¡ticos.
 
@@ -309,7 +309,7 @@ com esses 5 pontos definidos, o prêÂ³ximo passo êÂ© abrir o claude cod
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 **capêÂ­tulo 1** para deixêÂ¡-lo mais educativo e com mais exemplos prêÂ¡ticos.
 
@@ -420,7 +420,7 @@ com essa base, qualquer pessoa pode criar um projeto êÂºtil sem programar.
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 refinar
 
@@ -450,7 +450,7 @@ no exemplo do leilêÂ£o de cavalos, perguntas complexas sobre pedigree e des
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 # manual de uso do claude code com mcp postgres
 
@@ -605,6 +605,6 @@ ele vai gerar sql, rodar no banco e devolver a resposta.
 
 ---
 
-**ARCKHê** êÂ· 2025-08-29
+**ARCKHÉ** êÂ· 2025-08-29
 
 https://chatgpt.com/c/68b0d327-bde4-8328-a5ce-2857a9ac40d4

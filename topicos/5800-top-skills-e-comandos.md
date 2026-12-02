@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 1. Skill Creator
    Cria outras skills a partir de instruêÂ§êÂµes em linguagem natural.
@@ -52,6 +52,6 @@ npx get-shit-done-cc --claude --global
 
 ---
 
-**ARCKHê** êÂ· 2026-05-14
+**ARCKHÉ** êÂ· 2026-05-14
 
 https://chatgpt.com/c/69fc62cb-5490-8333-9591-adb2539e61de

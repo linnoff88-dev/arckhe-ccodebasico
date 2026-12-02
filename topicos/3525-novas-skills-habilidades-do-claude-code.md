@@ -4,31 +4,31 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://youtu.be/BSjXJAYWXPw
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://github.com/anthropics/skills/tree/main/skills/skill-creator
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://github.com/anthropics/skills/tree/main/skills
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://github.com/anthropics/skills
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 A Anthropic descreve exatamente isso: escrever evals, rodar benchmarks e guardar resultados localmente/CI.
 
@@ -93,7 +93,7 @@ O benchmark mede:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 ## O que a Anthropic melhorou no **skill-creator**
 
@@ -190,7 +190,7 @@ No futuro, **uma descriêÂ§êÂ£o em linguagem natural** pode ser suficie
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 A **notêÂ­cia oficial** no blog da Anthropic/Claude, publicada em **3 de marêÂ§o de 2026**. 
 
@@ -218,13 +218,13 @@ A **notêÂ­cia oficial** no blog da Anthropic/Claude, publicada em **3 de ma
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 **As habilidades do Claude Code ficaram ainda melhores**
 
@@ -236,12 +236,12 @@ Se vocêÂª estêÂ¡ **comeêÂ§ando agora no Claude Code** ou **jê�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 Novas Skills - Habilidades do Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-03-05
+**ARCKHÉ** êÂ· 2026-03-05
 
 https://chatgpt.com/c/69a9e40d-eb9c-832f-91a3-b34876c364c4

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Vou te passar o **passo a passo direto** para instalar o **Node.js no Windows** partindo do zero.
 
@@ -56,7 +56,7 @@ Pronto! O Node.js e o npm jêÂ¡ estêÂ£o instalados e prontos para usar.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Guia bem direto e passo a passo para instalar o **Node.js** no Windows.
 
@@ -128,7 +128,7 @@ Se essas duas versêÂµes aparecerem, estêÂ¡ tudo pronto!
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Para usar o **npm**, vocêÂª precisa instalar primeiro o **Node.js**, porque o npm jêÂ¡ vem junto. Aqui vai um passo a passo simples para instalar no Windows (funciona parecido no Linux e Mac, mas muda o instalador):
 
@@ -184,7 +184,7 @@ sudo apt install nodejs npm -y```
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 NPM êÂ© a sigla para **Node Package Manager**.
 
@@ -226,6 +226,6 @@ Executando `node index.js`, vocêÂª jêÂ¡ tem um servidor rodando na por
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 https://chatgpt.com/c/68c899f1-261c-8332-91a0-558ebd36e040

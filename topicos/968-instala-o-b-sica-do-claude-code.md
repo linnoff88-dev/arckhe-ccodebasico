@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-15
+**ARCKHÉ** êÂ· 2026-05-15
 
 https://claude-agent-2.vercel.app/
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 # ê°Å¸Â§Â© ORDEM CERTA pra instalar Claude Code no Windows
 
@@ -103,7 +103,7 @@ https://www.youtube.com/live/oR7vkdgnPus?si=rIoWhKCTMOVmI43n
 
 ---
 
-**ARCKHê** êÂ· 2026-02-07
+**ARCKHÉ** êÂ· 2026-02-07
 
 linux
 
@@ -111,31 +111,31 @@ sudo npm install -g @anthropic-ai/claude-code@latest
 
 ---
 
-**ARCKHê** êÂ· 2026-02-07
+**ARCKHÉ** êÂ· 2026-02-07
 
 npm install -g @anthropic-ai/claude-code@latest
 
 ---
 
-**ARCKHê** êÂ· 2026-02-07
+**ARCKHÉ** êÂ· 2026-02-07
 
 **claude --model "opus[1m]"**
 
 ---
 
-**ARCKHê** êÂ· 2026-01-31
+**ARCKHÉ** êÂ· 2026-01-31
 
 Guia para o Claude Code fazer manutencao no N8N Docker inclusive
 
 ---
 
-**ARCKHê** êÂ· 2025-11-17
+**ARCKHÉ** êÂ· 2025-11-17
 
 https://claudecode.io/install
 
 ---
 
-**ARCKHê** êÂ· 2025-11-17
+**ARCKHÉ** êÂ· 2025-11-17
 
 no Linux
 
@@ -149,7 +149,7 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Quando vocêÂª roda `claude-code init`, ele cria uma **pasta oculta `.claude-code`** dentro do diretêÂ³rio onde vocêÂª estêÂ¡.
 
@@ -189,7 +189,7 @@ A estrutura bêÂ¡sica costuma ser algo assim (pode variar conforme a versê�
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 No momento em que vocêÂª inicializa o Claude Code dentro de uma pasta com o comando:
 
@@ -228,7 +228,7 @@ No momento em que vocêÂª inicializa o Claude Code dentro de uma pasta com o
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 O **WSL** significa **Windows Subsystem for Linux**.
 
@@ -280,7 +280,7 @@ ws```l --install
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Vou resumir de forma direta e simples como instalar o **Claude Code** em diferentes sistemas operacionais.
 
@@ -348,13 +348,13 @@ Resumindo:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 se o claude-code init nao funcionar teste so claude init
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 No Claude Code, vocêÂª pode ter quantos **workspaces** quiser na mesma mêÂ¡quina, porque cada um fica associado a uma **pasta diferente**.
 
@@ -416,7 +416,7 @@ Se vocêÂª quiser abrir** dois workspaces ao mesmo tempo, pod**e:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 O **workspace** no Claude Code êÂ© como uma ê¢â¬Åpasta de trabalhoê¢â¬Â onde ele vai atuar.
 
@@ -465,7 +465,7 @@ Um wor**kspace êÂ©:**
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 Instalar o **Claude Code** no Windows agora que jêÂ¡ tem o Node.js.
 
@@ -536,12 +536,12 @@ Iss`o permite o Claude Code acessar seus arquivos e ajudar direto no seu cêÂ
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 InstalaêÂ§êÂ£o BêÂ¡sica do Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2025-09-15
+**ARCKHÉ** êÂ· 2025-09-15
 
 https://chatgpt.com/c/68c89c68-b998-8323-a133-af15b73025f4

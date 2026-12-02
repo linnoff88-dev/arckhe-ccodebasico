@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Nesta masterclass, vocêÂª vai aprender:
 
@@ -38,7 +38,7 @@ Recursos:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Claude Cowork = Equipe de Marketing de US$ 10.000/mêÂªs
 
@@ -60,18 +60,18 @@ TambêÂ©m mostro como transformar isso em habilidades reutilizêÂ¡veis e
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 https://linnoff88-dev.github.io/
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Claude Cowork Marketing
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 https://chatgpt.com/c/6a0b8fd4-ebbc-8331-b276-ef15b9372602

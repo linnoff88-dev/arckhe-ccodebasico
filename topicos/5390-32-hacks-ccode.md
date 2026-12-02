@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 context`               | Ver exatamente o que estêÂ¡ consumindo seu orêÂ§amento de tokens.                          |
 | `/compact`               | Comprimir o histêÂ³rico da conversa. Permite adicionar instruêÂ§êÂµes sobre o que preservar. |
@@ -29,7 +29,7 @@ Algumas mentalidades aparecem em quase todos os hacks. Internalize estas e o res
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 pre ativas
 
@@ -90,7 +90,7 @@ pre ativas
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 as vezes, o Claude produz uma saêÂ­da muito melhor na segunda tentativa quando o nêÂ­vel de exigêÂªncia êÂ© maior e ele sabe o que evitar.
 * Passo essencial: quando uma versêÂ£o melhor surgir, diga ao Claude para atualizar a si mesmo, seja em uma skill ou no `claude.md`, para que o mesmo erro nêÂ£o se repita.
@@ -161,7 +161,7 @@ Para usuêÂ¡rios que querem levar o Claude Code ao limite.
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 a ferramenta de fazer perguntas ao usuêÂ¡rio.
 * Diga ao Claude:
@@ -235,7 +235,7 @@ Para usuêÂ¡rios que jêÂ¡ se sentem confortêÂ¡veis com o Claude Co
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 # 32 Hacks do Claude Code: do Iniciante ao UsuêÂ¡rio AvanêÂ§ado
 
@@ -302,6 +302,6 @@ Estes sêÂ£o os movimentos fundamentais que todo usuêÂ¡rio do Claude Co
 
 ---
 
-**ARCKHê** êÂ· 2026-04-28
+**ARCKHÉ** êÂ· 2026-04-28
 
 https://chatgpt.com/c/69ef93a2-5914-832f-ae17-4b1dbf0858bd

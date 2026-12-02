@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 ue reescreve suas memêÂ³rias sozinho**
 
@@ -103,7 +103,7 @@ Porque:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 ## ê°Å¸Â§Â  1. Como a conversa realmente funciona (o loop interno)
 
@@ -330,7 +330,7 @@ Fluxo:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 Explicando cada recurso:
 
@@ -517,7 +517,7 @@ Tudo isso junto forma um sistema onde:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 O **cêÂ³digo do Claude Code CLI vazou acidentalmente** por causa de um arquivo `.map`, e que isso revelou bastante sobre como a ferramenta funciona internamente. Segundo ele, o material mostra a arquitetura do sistema, como conversas rodam, como agentes sêÂ£o criados, como contexto e memêÂ³ria sêÂ£o gerenciados e quais recursos escondidos ainda nêÂ£o lanêÂ§ados existem. 
 
@@ -544,6 +544,6 @@ A conclusêÂ£o êÂ©: **o vazamento expêÂµe a engenharia e a arquite
 
 ---
 
-**ARCKHê** êÂ· 2026-03-31
+**ARCKHÉ** êÂ· 2026-03-31
 
 https://chatgpt.com/c/69cc1504-78bc-832a-8916-4f01ab66a9cb

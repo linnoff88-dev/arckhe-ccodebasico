@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 export ANTHROPIC_BASE_URL=http://localhost:11434
 export ANTHROPIC_AUTH_TOKEN=ollama
@@ -13,7 +13,7 @@ claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-07
+**ARCKHÉ** êÂ· 2026-04-07
 
 vc pode usar o ccr ou o litellm e ter um system prompt para isso
 
@@ -25,13 +25,13 @@ O PROPRIO CLAUDE CONSEGUE ESCOLHER A MELHOR OPêâ¡AO PARA DETERMINADA Aê�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 https://youtu.be/MCdtVQknPO4
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 VocêÂª configura em **2 lugares possêÂ­veis**:
 
@@ -116,7 +116,7 @@ Se vocêÂª **nêÂ£o configurar TODOS os modelos**, o Claude:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Como usar o **Claude Code de graêÂ§a ou muito mais barato** trocando o modelo padrêÂ£o por alternativas. A ideia central êÂ© que o Claude Code êÂ© sêÂ³ a interface (ê¢â¬Åcarroê¢â¬Â) e vocêÂª pode trocar o modelo (ê¢â¬Åmotorê¢â¬Â).
 
@@ -178,7 +178,7 @@ VocêÂª consegue usar Claude Code praticamente de graêÂ§a trocando o mo
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 **Como usar o cêÂ³digo Claude com 99% de desconto (2 mêÂ©todos)
 **
@@ -200,12 +200,12 @@ Abordo tudo, desde o download e a configuraêÂ§êÂ£o de modelos atêÂ
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Falam muito de usar o Claude Code Free, mas temos q pensar no Assunto, aqui um video do Nate, e eu reflito sobre o assunto
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Claude Code 99% Free

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-15
+**ARCKHÉ** êÂ· 2026-04-15
 
 Detalhes prêÂ¡ticos e ê¢â¬Åpegadinhasê¢â¬Â de uso:
 
@@ -90,7 +90,7 @@ E no fim  dêÂºvidas comuns:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-15
+**ARCKHÉ** êÂ· 2026-04-15
 
 A nova funcionalidade de **routines (rotinas) no Claude Code**, que permite criar automaêÂ§êÂµes que rodam na nuvem, sem precisar deixar o computador ligado.
 
@@ -129,6 +129,6 @@ Em resumo, essa atualizaêÂ§êÂ£o torna muito mais fêÂ¡cil criar **
 
 ---
 
-**ARCKHê** êÂ· 2026-04-15
+**ARCKHÉ** êÂ· 2026-04-15
 
 https://chatgpt.com/c/69ded490-635c-8330-91ea-f96867529219

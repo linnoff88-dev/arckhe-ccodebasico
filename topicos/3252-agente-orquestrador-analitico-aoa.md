@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 Aqui estêÂ£o os documentos individuais de cada plano:
 
@@ -27,25 +27,25 @@ Aqui estêÂ£o os documentos individuais de cada plano:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 o Guia Pode ser transformado em um agente ou incluido como regras no claude. md
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 o Arquivo shared_reasoning md ou o nome q quiser dar, pode ser colocado no projeto local para evitar q mais de uma sessao grave sobre ele
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 Esses sao copiados para o .claude\agents\
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 Arquiteturas
 
@@ -182,7 +182,7 @@ ContêÂ©`m:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 Arquitetura de Agentes. Com varias opêÂ§êÂµes:
 
@@ -195,6 +195,6 @@ Arquitetura de Agentes. Com varias opêÂ§êÂµes:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-21
+**ARCKHÉ** êÂ· 2026-02-21
 
 https://chatgpt.com/c/6974445f-bf04-832c-8355-a9a7263babf8

@@ -1,4 +1,4 @@
-# Comandos ExtraêÂ­dos ê¢â¬â Claude Code (ARCKHê)
+# Comandos ExtraêÂ­dos ê¢â¬â Claude Code (ARCKHÉ)
 
 > 75 comandos êÂºnicos
 

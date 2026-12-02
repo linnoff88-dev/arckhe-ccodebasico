@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Transforme ele em claude.md ou readme.md
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Modelos de Claude.md
 
@@ -69,7 +69,7 @@ Com esse `claude.md`, o Claude Code vai ler as instruêÂ§êÂµes e jê�
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Essa êÂ© uma dêÂºvida essencial.
 
@@ -108,7 +108,7 @@ O **Claude Code nêÂ£o lêÂª qualquer arquivo** ê¢â¬â ele seg
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Isso êÂ© um ponto chave do Claude Code.
 
@@ -160,7 +160,7 @@ Se vocêÂª deixar sêÂ³ isso no diretêÂ³rio e rodar `npx create-cla
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 **create-claude\****@latest** gera automaticamente no **Windows** (apêÂ³s rodar `npx create-claude@latest nome-do-projeto`).
 
@@ -198,13 +198,13 @@ Dentro dela, os arquivos e diretêÂ³rios obrigatêÂ³rios sêÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Rode o claude no **PowerShell**.
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Para instalar e rodar o **Claude Code** no Windows, siga este passo a passo direto:
 
@@ -240,12 +240,12 @@ No terminal, vêÂ¡ atêÂ© a pasta onde quer criar o projeto (exemplo: Do
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 Instalar o Claude Code no Windows
 
 ---
 
-**ARCKHê** êÂ· 2025-08-30
+**ARCKHÉ** êÂ· 2025-08-30
 
 https://chatgpt.com/c/68b3754e-90f0-8326-be6b-0abb375fee5f

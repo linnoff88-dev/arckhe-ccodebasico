@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-09
+**ARCKHÉ** êÂ· 2026-04-09
 
 ê°Å¸Â§Â  Dando memêÂ³ria permanente ao Claude Code
 
@@ -101,6 +101,6 @@ Projetos como o Claude-Mem sêÂ£o um passo importante para transformar agent
 
 ---
 
-**ARCKHê** êÂ· 2026-04-09
+**ARCKHÉ** êÂ· 2026-04-09
 
 https://github.com/thedotmack/claude-mem

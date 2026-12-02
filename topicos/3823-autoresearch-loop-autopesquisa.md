@@ -4,19 +4,19 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 https://youtu.be/4Cb_l2LJAW8?si=4GddKE1XkeCmeTVn
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 git clone https://github.com/karpathy/auto-research.git
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 Vou te mostrar **como instalar e usar o Auto Research (IA que se auto-aperfeiêÂ§oa)** de forma simples. ê°Å¸âÂ»ê°Å¸Â¤â
 
@@ -189,7 +189,7 @@ a IA fica **testando melhorias sozinha 24h por dia**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 laboratêÂ³rios de IA **jêÂ¡ usam esse tipo de sistema**.
 * Agora qualquer pessoa pode aplicar isso:
@@ -207,7 +207,7 @@ O vêÂ­deo mostra como usar um sistema de IA que **executa experimentos auto
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 # 1. Ideia central: IA que se autoaperfeiêÂ§oa
 
@@ -484,6 +484,6 @@ Segundo o autor:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-15
+**ARCKHÉ** êÂ· 2026-03-15
 
 https://chatgpt.com/c/69b60e57-7018-8327-b52d-5231e39850fe

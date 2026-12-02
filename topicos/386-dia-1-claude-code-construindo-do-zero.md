@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 sugestêÂµes.
 
@@ -53,7 +53,7 @@ perguntas rêÂ¡pidas com respostas e exemplos
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Aqui vai um pacote de hacks prêÂ¡ticos para acelerar e evitar dor de cabeêÂ§a no fluxo com Claude Code, Cursor e MCPs. Curto, direto e acionêÂ¡vel.
 
@@ -165,7 +165,7 @@ hacks de produtividade
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Playwright para abrir o localhost e tirar um screenshot ao final. FaêÂ§a commit com a mensagem ê¢â¬ËFase 1 concluêÂ­daê¢â¬â¢.ê¢â¬Â
 
@@ -218,7 +218,7 @@ Deploy Vercel
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Aqui vai um checklist passo a passo, prêÂ¡tico e direto, para repetir o que o  fez (com dicas para evitar as mesmas dores).
 
@@ -336,7 +336,7 @@ Prompt (Agent mode) para construir
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 ## Resumo ê¢â¬â Claude Code: Construindo um site do zero
 
@@ -405,12 +405,12 @@ Prompt (Agent mode) para construir
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Dia 1: Claude Code Construindo do Zero
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 https://chatgpt.com/c/68abe3ba-5e7c-8331-8f81-038616acf9df

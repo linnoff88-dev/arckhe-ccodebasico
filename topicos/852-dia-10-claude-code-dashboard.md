@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 ### Hacks de Performance
 
@@ -62,7 +62,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 decimal antes do upload.
    ê¢â¬Â¢ Polars no Windows: se falhar ao instalar, atualize pip e instale pyarrow.
@@ -111,7 +111,7 @@ checklist final
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 <div className="h-72 p-4 rounded-2xl bg-white/10 backdrop-blur border border-white/20">
       <ResponsiveContainer width="100%" height="100%">
@@ -223,7 +223,7 @@ dica
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 arts, tailwind
    4.1 criar app
@@ -347,7 +347,7 @@ export default function Chart({ data }:{ data:any[] }){
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 Segue um passo a passo direto para vocêÂª replicar o dashboard com CSV em tempo real usando Flask + Polars no backend e React + TypeScript + Recharts + Tailwind no frontend. Nada de valores fixos; sêÂ³ dados do CSV.
 
@@ -487,7 +487,7 @@ date, units\_sold, price\_per\_unit, revenue, region, sales\_channel
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 ConstruêÂ§êÂ£o de Dashboards com Claude Code ê¢â¬â Resumo
 
@@ -537,7 +537,7 @@ ConstruêÂ§êÂ£o de Dashboards com Claude Code ê¢â¬â Resumo
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 Claude Code Dia 10: Construindo Dashboards de Analytics Modernos em Minutos
 
@@ -617,18 +617,18 @@ Arquivos fornecidos:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 https://github.com/promptadvisers/claude-code-analytics
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 Dia 10 - Claude Code Dashboard
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 https://chatgpt.com/c/68c2475b-5320-832f-820d-b40d8c03544e

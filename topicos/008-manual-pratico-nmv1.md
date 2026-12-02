@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 **ê°Å¸ââ PDF de 289 PêÂ¡ginas Totalmente Incorporado**
 ConteêÂºdo têÂ©cnico completo integrado
@@ -81,6 +81,6 @@ IntegraêÂ§êÂ£o com ferramentas DevOps
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4/c/68a6e4c3-b4a0-8331-a7f1-be53866cd11a?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

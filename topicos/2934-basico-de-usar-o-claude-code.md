@@ -105,7 +105,7 @@ A equipe adora o Ghostty! VêÂ¡rias pessoas gostam da renderizaêÂ§ê�
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 ## ê¢Åâ¦ PASSO A PASSO DIRETO ê¢â¬â WORKFLOW AGêÅ NTICO COM CLAUDE CODE
 
@@ -243,7 +243,7 @@ Exemplo certo:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 ## ê°Å¸Â§Â  Resumo ê¢â¬â Workflows AgêÂªnticos com Claude Code
 
@@ -430,7 +430,7 @@ vai sair na frente na nova era da automaêÂ§êÂ£o.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 ## ê°Å¸Â§Â© O que êÂ© o arquivo (CLAUDE.md / CLAUDE_traduzido_ptbr.md)**
 
@@ -560,7 +560,7 @@ Com esse arquivo:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 ## ê°Å¸Â§Â  Resumo  ê¢â¬â Workflows AgêÂªnticos com Claude Code
 
@@ -693,12 +693,12 @@ Segundo o documento:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 Basico de usar o Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-02-08
+**ARCKHÉ** êÂ· 2026-02-08
 
 https://chatgpt.com/c/698718ac-ee90-8331-996c-5259db4db6a1

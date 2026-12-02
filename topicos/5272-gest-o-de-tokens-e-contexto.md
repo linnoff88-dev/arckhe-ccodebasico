@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 https://x.com/DeRonin_/status/2045420155434320270?s=20
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 # ê¢Åâ¦ PASSO A PASSO IDEAL (USO REAL)
 
@@ -140,7 +140,7 @@ Continuar`
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 **Pergunta:**
 EntêÂ£o nêÂ£o preciso comprimir; basta limpar, e vocêÂª carrega a memêÂ³ria salva depois. êâ° isso?
@@ -166,7 +166,7 @@ Se a informaêÂ§êÂ£o importante jêÂ¡ foi salva corretamente, **usa
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 # ê°Å¸Â§Â  Mêâ°TODO CERTO (SEM PERDER CONTEXTO)
 
@@ -285,7 +285,7 @@ Repete isso sempre.
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 ## ê°Å¸Â§Â  Regra principal
 
@@ -446,7 +446,7 @@ FaêÂ§a isso sempre:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 **Resumo executivo**
 
@@ -464,7 +464,7 @@ Em termos prêÂ¡ticos, a mensagem final êÂ© que eficiêÂªncia no Cl
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 O assunto central êÂ© **como usar o Claude de forma mais econêÂ´mica e eficiente**, evitando estourar o limite de sessêÂ£o e desperdiêÂ§ar tokens.
 
@@ -486,6 +486,6 @@ A filosofia geral êÂ© simples: **ser intencional com o contexto, reiniciar 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-21
+**ARCKHÉ** êÂ· 2026-04-21
 
 https://chatgpt.com/c/69e7c01c-aa44-832f-bf5f-23be67bb6692

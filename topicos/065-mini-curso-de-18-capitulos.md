@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 **ê°Å¸ââ COMO USAR:
 **
@@ -16,7 +16,7 @@ Este minicurso transforma qualquer pessoa em um especialista em Claude Code, des
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 **ê°Å¸âÅ  ESTATêÂSTICAS IMPRESSIONANTES:
 **
@@ -73,7 +73,7 @@ PreparaêÂ§êÂ£o para o futuro da IA
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 # Minicurso: Claude Code
 
@@ -225,12 +225,12 @@ Guia Estruturado para Iniciantes
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://manus.im/app/7GW6SGpgzjcx76wjQTyTVG
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4/c/68a67a48-b9d8-8333-85b0-0e0a63bacb57?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

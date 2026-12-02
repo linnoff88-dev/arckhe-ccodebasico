@@ -10,13 +10,13 @@ como estudo claude code, estou perdido aqui, nao sei como organizar as pastas
 
 ---
 
-**ARCKHê** êÂ· 2026-03-26
+**ARCKHÉ** êÂ· 2026-03-26
 
 https://youtu.be/P6vrWfFGs8I
 
 ---
 
-**ARCKHê** êÂ· 2026-03-23
+**ARCKHÉ** êÂ· 2026-03-23
 
 A **Claude Certified Architect ê¢â¬â Foundations** êÂ© uma certificaêÂ§êÂ£o da Anthropic voltada para quem quer aprender a projetar e implementar soluêÂ§êÂµes com Claude de forma mais profissional. Ela nêÂ£o foca apenas em ê¢â¬Åusar IAê¢â¬Â, mas em entender como construir sistemas bem estruturados, confiêÂ¡veis e aplicêÂ¡veis em produêÂ§êÂ£o.
 
@@ -64,18 +64,18 @@ E os ê¢â¬Åcursosê¢â¬Â ou materiais de apoio servem para te pre
 
 ---
 
-**ARCKHê** êÂ· 2026-03-23
+**ARCKHÉ** êÂ· 2026-03-23
 
 https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
 
 ---
 
-**ARCKHê** êÂ· 2026-03-23
+**ARCKHÉ** êÂ· 2026-03-23
 
 https://anthropic.skilljar.com/
 
 ---
 
-**ARCKHê** êÂ· 2026-03-23
+**ARCKHÉ** êÂ· 2026-03-23
 
 CCA - Claude Certificado Arquiteto

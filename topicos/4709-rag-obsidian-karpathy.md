@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 **ExtensêÂ£o (Obsidian Web Clipper)** por um motivo bem prêÂ¡tico:
 
@@ -67,7 +67,7 @@ Usa a extensêÂ£o para:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 [Texto colado #1 +62 linhas]
 
@@ -75,7 +75,7 @@ Agora vocêÂª êÂ© meu agente de Wiki com LLM. Implemente exatamente est
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 [Pasted text #1 +62 lines]
 
@@ -83,7 +83,7 @@ You are now my LLM Wiki agent. Implement this exact idea file as my complete sec
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 ### ê°Å¸ââ Ferramentas
 
@@ -118,7 +118,7 @@ You are now my LLM Wiki agent. Implement this exact idea file as my complete sec
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬Â/segundo cêÂ©rebro: 
 
@@ -165,7 +165,7 @@ Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 **Por que isso êÂ© importante?
 **
@@ -184,7 +184,7 @@ Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 **LLM Wiki File Tree ê¢â â Estrutura de arquivos do LLM Wiki**
 
@@ -198,7 +198,7 @@ Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 * Extremamente simples em escala pessoal.
 * NêÂ£o precisa de banco vetorial, embeddings ou infraestrutura RAG complexa.
@@ -207,7 +207,7 @@ Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 **Por que isso êÂ© importante?
 **
@@ -217,30 +217,30 @@ Aqui vai um resumo dos passos para montar esse ê¢â¬ÅLLM wikiê¢â¬�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 https://obsidian.md/download
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 https://ai-2027.com/
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 **Obsidian + Karpathy = 95% mais barato "RAG" no cêÂ³digo Claude**
 
 ---
 
-**ARCKHê** êÂ· 2026-04-06
+**ARCKHÉ** êÂ· 2026-04-06
 
 https://chatgpt.com/c/69d34041-e9c8-8333-8db9-bf68bfcfffc0

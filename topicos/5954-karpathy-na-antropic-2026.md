@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 **Karpathy entrando na Anthropic nêÂ£o êÂ© apenas uma contrataêÂ§êÂ£o de peso ê¢â¬â êÂ© um sinal de como serêÂ¡ a prêÂ³xima era da IA.**
 
@@ -22,7 +22,7 @@ SerêÂ£o as que conseguirem transformar modelos em agentes que entendem seu 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 ### 3. A Anthropic pode investir em uma camada educacional
 
@@ -40,7 +40,7 @@ A ida de Andrej Karpathy para a Anthropic êÂ© importante porque mostra uma 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 A entrada de Andrej Karpathy na Anthropic nêÂ£o deve ser vista apenas como ê¢â¬Åum grande nome da IA mudando de empresaê¢â¬Â. O ponto mais importante êÂ© o encaixe entre o que Karpathy vinha defendendo publicamente e o que a Anthropic estêÂ¡ construindo com Claude e Claude Code.
 
@@ -153,12 +153,12 @@ Isso aproxima a IA de um agente de trabalho, nêÂ£o apenas de um assistente 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Karpathy na Anthropic 2026
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 https://chatgpt.com/c/6a0ce83a-3aa8-832c-bb83-8d2d62dafb84

@@ -10,7 +10,7 @@ Estou montando a minha equipe multiagentica com a composiêÂ§êÂ£o de Ru
 
 ---
 
-**ARCKHê** êÂ· 2026-05-03
+**ARCKHÉ** êÂ· 2026-05-03
 
 **3 prompts/modelos de prompt** no vêÂ­deo:
 
@@ -121,7 +121,7 @@ O ponto principal êÂ©: nêÂ£o usar prompts vagos. Ele define **objetivo
 
 ---
 
-**ARCKHê** êÂ· 2026-05-03
+**ARCKHÉ** êÂ· 2026-05-03
 
 Como usar **equipes de agentes no Claude Code** para criar resultados melhores em tarefas complexas.
 
@@ -149,6 +149,6 @@ A conclusêÂ£o êÂ© que equipes de agentes sêÂ£o muito poderosas, m
 
 ---
 
-**ARCKHê** êÂ· 2026-05-03
+**ARCKHÉ** êÂ· 2026-05-03
 
 https://chatgpt.com/c/69f6c421-9854-832c-b6ad-24afdf6cde38

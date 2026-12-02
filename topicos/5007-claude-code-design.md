@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-14
+**ARCKHÉ** êÂ· 2026-04-14
 
 Aqui vai um **resumo direto dos 5 passos para um projeto**:
 ---
@@ -77,7 +77,7 @@ VocêÂª **define ê¢â â ensina ê¢â â gera ê¢â â�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-14
+**ARCKHÉ** êÂ· 2026-04-14
 
 ## ê°Å¸Å½Â¨ Claude Code Design acabou de se tornar IMPARêÂVEL
 
@@ -137,7 +137,7 @@ e diretrizes de design
 
 ---
 
-**ARCKHê** êÂ· 2026-04-14
+**ARCKHÉ** êÂ· 2026-04-14
 
 ---
 
@@ -182,6 +182,6 @@ e diretrizes de design
 
 ---
 
-**ARCKHê** êÂ· 2026-04-14
+**ARCKHÉ** êÂ· 2026-04-14
 
 Claude Code Design

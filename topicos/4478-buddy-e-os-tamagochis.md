@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-02
+**ARCKHÉ** êÂ· 2026-04-02
 
 ## ê°Å¸Å¡â¬ Como tirar proveito do `/buddy`
 
@@ -130,7 +130,7 @@ Exemplo:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-02
+**ARCKHÉ** êÂ· 2026-04-02
 
 O `/buddy` no **Claude Code (cc)** da Anthropic êÂ© basicamente um **modo de colaboraêÂ§êÂ£o assistida** ê¢â¬â como se vocêÂª tivesse um ê¢â¬Åpar-programadorê¢â¬Â ativo dentro do terminal.
 

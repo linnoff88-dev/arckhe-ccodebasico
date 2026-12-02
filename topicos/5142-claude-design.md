@@ -4,23 +4,23 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-19
+**ARCKHÉ** êÂ· 2026-04-19
 
 https://github.com/linnoff88-dev/cchyperframes
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 https://youtu.be/ZABi6f0OgaA
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ## ê°Å¸Å½Â¬ Prompt ideal (ultra realista + alta resoluêÂ§êÂ£o)
 
-```Create an ultra-realistic cARCKHêtic animation in 4K resolution.
+```Create an ultra-realistic cARCKHÉtic animation in 4K resolution.
 
 Start with a view of planet Earth from space, with highly detailed textures, realistic lighting, clouds, and atmosphere.
 
@@ -32,7 +32,7 @@ End the animation focusing on FlorianêÂ³polis, showing a realistic aerial v
 
 Style:
 - Hyper-realistic
-- CARCKHêtic lighting
+- CARCKHÉtic lighting
 - Smooth camera movement
 - High detail and realism (satellite-level detail)
 
@@ -49,7 +49,7 @@ Quality:
 
 ## ê°Å¸âÂ¥ VersêÂ£o mais ê¢â¬ÅHollywoodê¢â¬Â (ainda mais impactante)
 
-```Create a cARCKHêtic, ultra-realistic space-to-earth zoom animation in 4K.
+```Create a cARCKHÉtic, ultra-realistic space-to-earth zoom animation in 4K.
 
 Begin in deep space with a dramatic view of Earth, glowing atmosphere, dynamic clouds, and realistic sunlight.
 
@@ -63,7 +63,7 @@ Make it feel like a scene from a high-end documentary or movie.
 
 Style:
 - Photorealistic
-- Epic cARCKHêtic tone
+- Epic cARCKHÉtic tone
 - High contrast lighting
 - Atmospheric depth
 
@@ -85,7 +85,7 @@ Se quiser ainda mais qualidade, adicione:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 # ê°Å¸Å¡â¬ PROMPTS PODEROSOS
 
@@ -294,7 +294,7 @@ NêÂ£o êÂ© sobre acertar de primeira ê¢â¬â
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ## ê°Å¸âÂ¥ Hacks / Dicas importantes
 
@@ -444,7 +444,7 @@ O maior hack nêÂ£o êÂ© têÂ©cnico ê¢â¬â êÂ© mental
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ## Como funciona o Claude Design
 
@@ -509,13 +509,13 @@ vocêÂª **nêÂ£o desenha ê¢â¬â vocêÂª conversa**, e a id
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 Pro, Max, Team e Enterprise ê¢â¬â incluso nos limites do plano, uso extra pago. Enterprise habilita via Organization settings. Rollout gradual hoje.
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 ê¢âÂ Claude Design ê¢â¬â Anthropic Labs (17/04/2026)                                                                                                                                                 
                                                       
@@ -547,12 +547,12 @@ Pro, Max, Team e Enterprise ê¢â¬â incluso nos limites do plano, uso e
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 https://www.anthropic.com/news/claude-design-anthropic-labs
 
 ---
 
-**ARCKHê** êÂ· 2026-04-17
+**ARCKHÉ** êÂ· 2026-04-17
 
 Claude Design

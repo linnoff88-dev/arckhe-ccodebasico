@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-26
+**ARCKHÉ** êÂ· 2026-03-26
 
 https://youtu.be/wy9buu5wDhg
 
 ---
 
-**ARCKHê** êÂ· 2026-03-25
+**ARCKHÉ** êÂ· 2026-03-25
 
 Pelo que foi descoberto no cêÂ³digo, o dream roda por projeto ê¢â¬â ele consolida apenas os arquivos de memêÂ³ria do diretêÂ³rio .claude/projects/<projeto>/memory/ da sessêÂ£o 
   onde foi disparado.                          
@@ -22,7 +22,7 @@ Pelo que foi descoberto no cêÂ³digo, o dream roda por projeto ê¢â¬â�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-25
+**ARCKHÉ** êÂ· 2026-03-25
 
 Isso êÂ© consistente com o que a comunidade reportou ê¢â¬â o feature flag parece estar sendo liberado gradualmente. Se vocêÂª conseguiu ativar no /memory, provavelmente o  
   flag foi habilitado para sua conta por um tempo e depois revertido (rollout parcial/A-B testing).
@@ -38,7 +38,7 @@ Isso êÂ© consistente com o que a comunidade reportou ê¢â¬â o fea
 
 ---
 
-**ARCKHê** êÂ· 2026-03-24
+**ARCKHÉ** êÂ· 2026-03-24
 
 Foi lanêÂ§ado o **Memory 2.0 com AutoDream** no Claude Code.**
 
@@ -71,7 +71,7 @@ isso melhora a continuidade entre sessêÂµes, reduz repetiêÂ§êÂ£o 
 
 ---
 
-**ARCKHê** êÂ· 2026-03-24
+**ARCKHÉ** êÂ· 2026-03-24
 
 atingir determinada quantidade de sessêÂµes.
 
@@ -129,7 +129,7 @@ A tese central êÂ© que o **AutoDream pode tornar o Claude Code mais consist
 
 ---
 
-**ARCKHê** êÂ· 2026-03-24
+**ARCKHÉ** êÂ· 2026-03-24
 
 **Memory 2.0 / AutoDream no Claude Code**:
 
@@ -256,6 +256,6 @@ Algumas hipêÂ³teses, mas sem confirmaêÂ§êÂ£o oficial:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-24
+**ARCKHÉ** êÂ· 2026-03-24
 
 https://chatgpt.com/c/69c2f7ed-18bc-8332-888a-bae7910066a2

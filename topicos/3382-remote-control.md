@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 Para **desativar o Remote Control depois de conectado**, vocêÂª tem algumas opêÂ§êÂµes simples:
 
@@ -78,7 +78,7 @@ Pronto.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 ### ê°Å¸âÅ O que êÂ© o *Remote Control*
 
@@ -115,24 +115,24 @@ Se vocêÂª quiser, posso tambêÂ©m te dar os **comandos exatos para come
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 claude remote-control
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 https://venturebeat.com/orchestration/anthropic-just-released-a-mobile-version-of-claude-code-called-remote
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 https://code.claude.com/docs/en/remote-control
 
 ---
 
-**ARCKHê** êÂ· 2026-02-25
+**ARCKHÉ** êÂ· 2026-02-25
 
 Remote Control CC

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 s
 
@@ -87,7 +87,7 @@ O objetivo êÂ© construir um sistema confiêÂ¡vel, com regras, limites, 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 odar, confirme:
 
@@ -281,7 +281,7 @@ FaêÂ§a rodar automaticamente, mas sem enviar para terceiros.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 to: avalia estrutura geral
 2. SeguranêÂ§a: procura vulnerabilidades
@@ -496,7 +496,7 @@ Antes de colocar uma rotina autêÂ´noma para rodar,
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 a do terminal ou do app principal.
 
@@ -693,7 +693,7 @@ PapêÂ©is:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## NêÂ­vel 5 ê¢â¬â Arquiteto
 
@@ -862,7 +862,7 @@ Exemplo:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 altere a lêÂ³gica principal sem justificar.
 ```
@@ -1028,7 +1028,7 @@ Quando vocêÂª percebe que estêÂ¡ repetindo sempre os mesmos ciclos tê
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 rquivos principais alterados
 4. Como testar
@@ -1235,7 +1235,7 @@ NêÂ£o
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## NêÂ­vel 4 ê¢â¬â AvanêÂ§ado
 
@@ -1429,7 +1429,7 @@ Para regras de negêÂ³cio detalhadas,
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 esumo executivo
 2. Atividades realizadas
@@ -1629,7 +1629,7 @@ Quando vocêÂª comeêÂ§a a precisar de engenharia real, mêÂºltiplas
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## NêÂ­vel 3 ê¢â¬â IntermediêÂ¡rio
 
@@ -1803,7 +1803,7 @@ Exemplos:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 um novo projeto:
 
@@ -1938,7 +1938,7 @@ vocêÂª estêÂ¡ pronto para o **NêÂ­vel 3 ê¢â¬â Intermed
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 m exemplos prêÂ¡ticos e sem enrolaêÂ§êÂ£o.ê¢â¬Â
 
@@ -2166,7 +2166,7 @@ Use este prompt dentro de
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## NêÂ­vel 2 ê¢â¬â Iniciante
 
@@ -2353,7 +2353,7 @@ Uso prêÂ¡tico:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 retorno ainda hoje. NêÂ£o quero parecer defensivo.ê¢â¬Â
 
@@ -2468,7 +2468,7 @@ Essas tarefas repetidas viram candidatas para o prêÂ³ximo nêÂ­vel.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ## NêÂ­vel 1 ê¢â¬â Entusiasta
 
@@ -2658,7 +2658,7 @@ Exemplo:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 de estourar o limite.
 
@@ -2700,7 +2700,7 @@ O conselho final êÂ© avanêÂ§ar gradualmente, comeêÂ§ando com tare
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 /compact`: resume histêÂ³rico antigo;
 * `/context`: mostra onde os tokens estêÂ£o sendo usados.
@@ -2847,7 +2847,7 @@ Permite definir um orêÂ§amento de tokens para uma execuêÂ§êÂ£o in
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 ##   ê¢â¬ÅTodos os nêÂ­veis de Claude explicadosê¢â¬Â
 
@@ -2960,7 +2960,7 @@ Ele nêÂ£o toca
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 **Ideia central  **
 
@@ -2980,6 +2980,6 @@ O conselho final êÂ© avanêÂ§ar gradualmente, comeêÂ§ando com tare
 
 ---
 
-**ARCKHê** êÂ· 2026-05-12
+**ARCKHÉ** êÂ· 2026-05-12
 
 https://chatgpt.com/c/6a038fb8-a594-8329-a387-b5e9ead15c0f

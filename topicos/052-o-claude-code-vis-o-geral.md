@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 ### 1. O que êÂ© o Claude Code?
 
@@ -106,7 +106,7 @@ Criar uma sessêÂ£o sêÂ³ para design do site, outra para banco de dados
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 ## Sentimento atual em relaêÂ§êÂ£o ao Claude Code
 
@@ -152,7 +152,7 @@ O sentimento em torno do Claude Code mistura entusiasmo e cautela. Ele se consol
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 Claude Code estêÂ¡ virando o queridinho da vez porque estêÂ¡ mudando a forma como programadores trabalham. Ele pega tarefas que levariam semanas e resolve em dias. Comunidades falam em ê¢â¬Åvibe codingê¢â¬Â, onde o dev praticamente sêÂ³ acompanha enquanto a IA faz o pesado. O hype vem porque ele entende bases de cêÂ³digo inteiras, corrige bugs, refatora projetos e ainda supera concorrentes como o GPT-4.1 em benchmarks de engenharia de software. Empresas grandes jêÂ¡ adotaram e relatos reais mostram ganhos de produtividade absurdos. Mas junto com a empolgaêÂ§êÂ£o vem o alerta: revisar o que ele gera e manter backup êÂ© essencial.
 
@@ -160,12 +160,12 @@ Quer surfar nessa revoluêÂ§êÂ£o? Descubra por que o Claude Code pode s
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 O Claude Code - VisêÂ£o Geral
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4-claude-code/c/68a6c6fc-253c-8332-af8f-1bf3fe4d9581?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

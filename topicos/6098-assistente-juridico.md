@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 VocêÂª coloca o documento **no seu prêÂ³prio computador/projeto**, e passa o **caminho do arquivo** no comando.
 
@@ -42,7 +42,7 @@ Mas isso jêÂ¡ seria uma automaêÂ§êÂ£o extra; o projeto, pelo que 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 Esse projeto êÂ© um **assistente jurêÂ­dico para Claude Code**. Ele instala um conjunto de ê¢â¬Åskillsê¢â¬Â e agentes para analisar contratos, gerar documentos legais simples e criar relatêÂ³rios em PDF. O README descreve o objetivo como: revisar contratos, apontar riscos, gerar NDAs, checar compliance, sugerir estratêÂ©gias de negociaêÂ§êÂ£o e produzir relatêÂ³rios prontos para cliente.  
 
@@ -66,18 +66,18 @@ Importante: ele **nêÂ£o êÂ© um advogado** nem substitui assessoria jur
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 https://github.com/zubair-trabzada/ai-legal-claude
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 **Assistente jurêÂ­dico para Claude Code**
 
 ---
 
-**ARCKHê** êÂ· 2026-05-23
+**ARCKHÉ** êÂ· 2026-05-23
 
 https://chatgpt.com/c/6a122ec4-7b40-8327-8915-ea285f085168

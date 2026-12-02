@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 Aqui estêÂ£o os **principais prompts usados no processo**, organizados por etapa (reescritos de forma clara e direta):
 
@@ -134,7 +134,7 @@ No processo inteiro, ele usa basicamente 5 tipos:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 Os produtos e serviêÂ§os citados no conteêÂºdo foram estes:
 
@@ -208,7 +208,7 @@ Os produtos e serviêÂ§os citados no conteêÂºdo foram estes:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 em uma seêÂ§êÂ£o especêÂ­fica da pêÂ¡gina.
 
@@ -252,7 +252,7 @@ O conteêÂºdo ensina um fluxo completo para criar, refinar e publicar um sit
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 Resumo mais **estruturado por têÂ³picos**:
 
@@ -417,7 +417,7 @@ Por exemplo:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 O conteêÂºdo mostra como criar sites com aparêÂªncia premium, moderna e altamente visual usando IA para gerar os elementos visuais e uma ferramenta de cêÂ³digo para transformar isso em um site funcional. A ideia central êÂ© substituir produêÂ§êÂµes caras e demoradas por um fluxo muito mais rêÂ¡pido, usando imagens, vêÂ­deos e prompts.
 
@@ -446,18 +446,18 @@ criaêÂ§êÂ£o de sites premium com IA, geraêÂ§êÂ£o de imagens 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 Simples, mas deixo aqui o q o Nate  Compartilhou, pois êÂ© bem basico para iniciantes
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 https://www.youtube.com/watch?v=NvxiSG34mPU
 
 ---
 
-**ARCKHê** êÂ· 2026-04-12
+**ARCKHÉ** êÂ· 2026-04-12
 
 https://chatgpt.com/c/69db2bd4-a8f8-832e-91fd-05de887d499d

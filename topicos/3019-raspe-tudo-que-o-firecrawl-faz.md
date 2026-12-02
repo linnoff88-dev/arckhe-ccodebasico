@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 No final, o objetivo de tudo isso êÂ© **transformar qualquer site da internet** 
 
@@ -85,7 +85,7 @@ QUALIFICAR NICHO
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 Aqui estêÂ£o os **principais hacks estratêÂ©gicos** usados (e implêÂ­citos) no processo para extrair o mêÂ¡ximo do Claude Code + Firecrawl:
 
@@ -238,7 +238,7 @@ Deixe o MCP decidir o resto.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 **Principais prompts usados ao longo do processo**, organizados por etapa:
 
@@ -324,13 +324,13 @@ Eles seguem esse padrêÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 https://www.firecrawl.dev/
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 branding.ê¢â¬Â
 
@@ -368,7 +368,7 @@ VocêÂª pode abrir dois ê¢â¬Åagentesê¢â¬Â no Claude Code:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 Passo a Passo
 
@@ -521,7 +521,7 @@ PeêÂ§a:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 ## 3ê¯Â¸Âê¢ÆÂ£ Instalar o MCP no Claude Code
 
@@ -613,13 +613,13 @@ Define:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 https://www.youtube.com/watch?v=4efAzBiTeVo
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 # ê°Å¸Å½Â¯ Tema Central
 
@@ -830,6 +830,6 @@ Firecrawl + Claude Code permitem:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-13
+**ARCKHÉ** êÂ· 2026-02-13
 
 https://chatgpt.com/c/698d518c-93fc-8325-93ad-d70568823f94

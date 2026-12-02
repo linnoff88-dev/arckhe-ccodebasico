@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://youtu.be/X-AquUT2L14
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 # Resumo ê¢â¬â Claude Code 2.0 (Scheduled Tasks)
 
@@ -278,12 +278,12 @@ Isso aproxima a IA de funcionar como um **assistente executivo automatizado**.
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 Claude Code 2.0 (Scheduled Tasks)
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69abcb7e-c874-8327-8b2b-9d049dda0ed1

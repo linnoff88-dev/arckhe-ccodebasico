@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-13
+**ARCKHÉ** êÂ· 2026-03-13
 
 Dentro desse repositêÂ³rio **`linnoff88-dev/claude-seo`**, a empresa que aparece relacionada a **dados reais / quase em tempo real** êÂ©:
 
@@ -43,7 +43,7 @@ Dentro desse Git:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 A **Claude SEO** êÂ© uma skill para **Claude Code** focada em fazer **auditorias completas de SEO**. Ela analisa SEO têÂ©cnico, pêÂ¡ginas individuais, qualidade de conteêÂºdo com critêÂ©rios **E-E-A-T**, dados estruturados, imagens, sitemap, hreflang e tambêÂ©m otimizaêÂ§êÂ£o para **buscas por IA/GEO**, como Google AI Overviews, ChatGPT web search e Perplexity. 
 
@@ -69,18 +69,18 @@ Tem um detalhe curioso: embora o repositêÂ³rio seja `linnoff88-dev/claude-s
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 https://github.com/linnoff88-dev/claude-seo
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 Claude - SEO - GEO
 
 ---
 
-**ARCKHê** êÂ· 2026-03-12
+**ARCKHÉ** êÂ· 2026-03-12
 
 https://chatgpt.com/c/69b1792a-1588-832e-aa75-524ff81efce8

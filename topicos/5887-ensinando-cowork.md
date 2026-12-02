@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 https://linnoff88-dev.github.io/
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 entrada, saêÂ­da desejada e contexto.
 3. Teste, ajuste e salve como modelo para reutilizar.ê¢â¬Â
@@ -35,7 +35,7 @@ Crie modelos reutilizêÂ¡veis para a equipe e documente os melhores prompts.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Aqui estêÂ£o exemplos prêÂ¡ticos para transformar o resumo em um treinamento real de Claude Cowork.
 
@@ -125,7 +125,7 @@ Exemplo de contexto bom:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Como estruturar um treinamento de **Claude Cowork** para empresas, workshops ou turmas grandes, misturando pessoas têÂ©cnicas e nêÂ£o têÂ©cnicas. A ideia central êÂ© ensinar primeiro o **modelo mental**, nêÂ£o apenas os botêÂµes da ferramenta. 
 
@@ -190,7 +190,7 @@ O treinamento deve deixar claro que aprender IA êÂ© um **jogo infinito**, n
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 Como Ensinar Claude Cowork para Qualquer Pessoa (Playbook Completo) 
 
@@ -233,6 +233,6 @@ Finalize toda sessêÂ£o com um 1-2-3 de prêÂ³ximos passos e lembre o p�
 
 ---
 
-**ARCKHê** êÂ· 2026-05-19
+**ARCKHÉ** êÂ· 2026-05-19
 
 https://chatgpt.com/c/6a0b987e-2b24-832e-8421-13885a831fc9

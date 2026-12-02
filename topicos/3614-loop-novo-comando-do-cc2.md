@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://youtu.be/u6zzEFYJvFU
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 # Resumo ê¢â¬â Nova feature do Claude Code (Loop + Scheduled Tasks)
 
@@ -200,6 +200,6 @@ Enquanto **Scheduled Tasks** serve para automaêÂ§êÂµes permanentes, o 
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69aca868-5ad0-8330-bc97-1c9251b3b151

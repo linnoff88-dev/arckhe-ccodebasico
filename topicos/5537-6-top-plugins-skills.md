@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 ## 2. Claude Mem
 
@@ -36,7 +36,7 @@ Eu instalaria os dois se vocêÂª usa Claude Code em projetos longos: **Conte
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 ## 1. Context Mode
 
@@ -61,7 +61,7 @@ Em resumo: **Context Mode mantêÂ©m a sessêÂ£o atual limpa e recuperê�
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 `get-shit-done-cc` êÂ© o **instalador via `npx` do GSD**, um plugin/ferramenta para Claude Code.
 
@@ -88,7 +88,7 @@ dentro do Claude Code para ver os comandos disponêÂ­veis.
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 O **Superpowers** êÂ© uma skill/plugin que tenta fazer o Claude Code trabalhar com mais disciplina, como um desenvolvedor sêÂªnior.
 
@@ -117,13 +117,13 @@ Comando de instalaêÂ§êÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 skill-criator ajuda voce criar as Skills melhorando o conteudo e ja gravando na pastas .claude\skills
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 1. **Skill Creator**
    Cria outras skills a partir de instruêÂ§êÂµes em linguagem natural.
@@ -171,7 +171,7 @@ npx get-shit-done-cc --claude --global
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 **6 habilidades/plugins principais para Claude Code** ê¢â¬â focadas em resolver problemas reais de negêÂ³cios: economizar tempo, reduzir custos e evitar erros humanos.
 
@@ -214,25 +214,25 @@ Comece com uma skill sêÂ³, aprenda bem, crie alguns fluxos prêÂ¡ticos 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 /plugin install frontend-design@claude-plugins-official
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 /plugin install claude-mem
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 /plugin marketplace add thedotmack/claude-mem
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 /plugin marketplace add mksglu/context-mode
 
@@ -240,31 +240,31 @@ Comece com uma skill sêÂ³, aprenda bem, crie alguns fluxos prêÂ¡ticos 
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Podemos ter um plugin q contola as informacoes salvem em um banco e recupera quando precisamos
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 use o  /statusline ou o projeto iccmonit para monitorar
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 use o PLAN no Superpoderes, o GSD na ExecuêÂ§êÂ£o e o /ultrareview em revisao
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Entao tem o /review ou o /ultrareview q roda no nuvem
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 npx get-shit-done-cc --claude --global
 
@@ -272,24 +272,24 @@ npx get-shit-done-cc --claude --global
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Com isso Voce tem Ficar Gerenciando isso ou pode usar Skills  para gerenciar pro voce
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 Alternativa êÂ© fazer q se rode em subagentes pois nao polui sua janela de Contexto 1
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 O problema de quando a janela de Contexto aumenta mais de 40%
 
 ---
 
-**ARCKHê** êÂ· 2026-05-06
+**ARCKHÉ** êÂ· 2026-05-06
 
 /plugin install superpowers@claude-plugins-official

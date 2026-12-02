@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Aqui estêÂ£o alguns **hacks prêÂ¡ticos** para facilitar e acelerar a implementaêÂ§êÂ£o do Supabase com MCP, evitando armadilhas comuns:
 
@@ -80,7 +80,7 @@ Assim vocêÂª evita expor o token no cêÂ³digo e pode trocêÂ¡-lo r�
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 limit 3;
 select * from conversations order by created_at desc limit 5;
@@ -106,7 +106,7 @@ select action, metadata, created_at from user_actions order by created_at desc l
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Aqui vai um passo a passo claro, direto e prêÂ¡tico.
 
@@ -250,13 +250,13 @@ select * from voice_inputs order by created_at desc
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 incluem adicionar **histêÂ³rico carregado por sessêÂ£o** no frontend e implementar **autenticaêÂ§êÂ£o**, que serêÂ¡ feita em vêÂ­deos futuros com o **Clerk**. O Supabase tambêÂ©m permite autenticaêÂ§êÂ£o, mas sua configuraêÂ§êÂ£o (como OAuth com Google) pode ser mais complexa.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 ConteêÂºdo completo estruturado nos 5 capêÂ­tulos :
 
@@ -328,7 +328,7 @@ Os prêÂ³ximos passos
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Esta sessêÂ£o tem como propêÂ³sito **explicar, de forma clara e prêÂ¡tica, como integrar o Supabase a um projeto utilizando o servidor MCP (Model Context Protocol)**.
 
@@ -369,7 +369,7 @@ A sessêÂ£o explica que o **MCP com Supabase torna a integraêÂ§êÂ£
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 O propêÂ³sito desta sessêÂ£o foi **mostrar como integrar o Supabase a um projeto usando o servidor MCP de forma prêÂ¡tica e segura**, eliminando a necessidade de escrever ou colar comandos SQL manualmente.
 
@@ -387,12 +387,12 @@ Em essêÂªncia, a sessêÂ£o serviu para mostrar que o **Supabase MCP fun
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 Dia 6 - Claude Code Com Supabase MCP
 
 ---
 
-**ARCKHê** êÂ· 2025-09-08
+**ARCKHÉ** êÂ· 2025-09-08
 
 https://chatgpt.com/c/68bc0cf2-e264-8331-9d35-dc73a10fc399

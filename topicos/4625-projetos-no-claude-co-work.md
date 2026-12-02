@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Aqui estêÂ£o **5 exemplos prêÂ¡ticos de uso**
 
@@ -35,7 +35,7 @@ Aqui estêÂ£o **5 exemplos prêÂ¡ticos de uso**
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 **1. O que êÂ© Claude Co-work**
 
@@ -119,7 +119,7 @@ O texto sugere pensar em:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 5 **casos de uso INSANOS do Claude como coworker**
 
@@ -138,7 +138,7 @@ TambêÂ©m mostro o sistema de prioridades para conexêÂµes e como criar 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 # ê°Å¸Â§Â  1. InstruêÂ§êÂµes (o ê¢â¬ÅcêÂ©rebro conscienteê¢â¬Â)
 
@@ -301,7 +301,7 @@ VocêÂª cria um **assistente inteligente que evolui sozinho**
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Aqui vai um **resumo claro e direto dos principais têÂ³picos**:
 
@@ -406,7 +406,7 @@ Perguntas-chave:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 ### ê°Å¸âÂ¹ 1. O que êÂ© Claude Co-work
 
@@ -507,6 +507,6 @@ Perguntas-chave:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Projetos no Claude Co-work

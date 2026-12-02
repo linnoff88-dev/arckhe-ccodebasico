@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 Hacks de Escolha de Ferramenta
 
@@ -66,7 +66,7 @@ Hacks de Produtividade
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 Panorama do Vibe Coding
 
@@ -171,6 +171,6 @@ Cursor, Claude Code, Windsurf
 
 ---
 
-**ARCKHê** êÂ· 2025-09-14
+**ARCKHÉ** êÂ· 2025-09-14
 
 https://chatgpt.com/c/68c6d845-7e88-8321-a29a-baf41950efb2

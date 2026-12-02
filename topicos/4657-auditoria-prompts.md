@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Aqui estêÂ£o os **8 prompts traduzidos para o portuguêÂªs**, mantendo o sentido original:
 
@@ -50,7 +50,7 @@ Aqui estêÂ£o os **8 prompts traduzidos para o portuguêÂªs**, mantendo 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 **1. The $100M Business Diagnostic**
 "Act like Alex Hormozi auditing my business for the first time. You have 60 minutes and zero patience for excuses. Review my offer, leads, sales process, delivery, and financials: [paste]. Identify the single biggest revenue leak killing my growth right now. Be brutally honest. Give me one prioritised action, not a list."
@@ -92,7 +92,7 @@ Aqui estêÂ£o os **8 prompts traduzidos para o portuguêÂªs**, mantendo 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Esses prompts servem para fazer o Claude agir como um **consultor de diagnêÂ³stico de negêÂ³cio**.
 

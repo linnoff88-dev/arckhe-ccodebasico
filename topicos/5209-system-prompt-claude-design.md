@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 mais importante êÂ© entender e usar o skill
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 O texto Acima
 
@@ -32,7 +32,7 @@ Os pontos principais que o texto quer comunicar sêÂ£o:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 bruto de desenho, nêÂ£o êÂ© êÂºtil diretamente.
 
@@ -65,7 +65,7 @@ Analise a URL em owner/repo/ref/path ê¢â¬â `http://github.com/OWNER/R
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 o caminho do arquivo HTML. Isso abre o arquivo na barra de abas do usuêÂ¡rio e retorna quaisquer erros de console. Se houver erros, corrija e chame `done` novamente ê¢â¬â o usuêÂ¡rio deve sempre terminar em uma visualizaêÂ§êÂ£o que nêÂ£o quebre.
 
@@ -126,7 +126,7 @@ Quando um arquivo `.napkin` for anexado, leia sua miniatura em `scraps/.{filenam
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 aminho relativo codificado em URL. Links antigos podem usar `#file=` em vez de `?file=` ê¢â¬â trate os dois da mesma forma.
 
@@ -181,7 +181,7 @@ Quando terminar, chame `done` com o
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 me do componente, como `const terminalStyles = { ... }`; OU usar estilos inline. **NUNCA** escreva `const styles = { ... }`.
 
@@ -241,7 +241,7 @@ Bons designs hi-fi nêÂ£o comeêÂ§am do zero ê¢â¬â eles se ba
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 mpo) seja persistente; armazene-a em `localStorage` sempre que mudar, e releia de `localStorage` ao carregar. Isso facilita para os usuêÂ¡rios recarregarem a pêÂ¡gina sem perder o ponto em que estavam, o que êÂ© comum durante design iterativo.
 * Ao adicionar algo a uma UI existente, tente entender primeiro o vocabulêÂ¡rio visual dela e siga-o. Combine estilo de texto, paleta de cores, tom, estados de hover/click, estilos de animaêÂ§êÂ£o, padrêÂµes de sombra + card + layout, densidade etc. Pode ajudar ê¢â¬Åpensar em voz altaê¢â¬Â sobre o que vocêÂª observa.
@@ -279,7 +279,7 @@ Depois, importe quaisquer scripts auxiliares ou de componentes escritos por voc�
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 ê°Å¸ÅÅ  **VAZAMENTO DO SYS PROMPT** ê°Å¸ÅÅ 
 
@@ -336,7 +336,7 @@ VocêÂª tambêÂ©m pode ler PDFs ê¢â¬â aprenda como invocando 
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 **Vazamento do System Prompt do Claude Design + Dicas**
 
@@ -382,12 +382,12 @@ Aqui estêÂ¡ o que descobri ê¢â¬â e por que seus designs continua
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 System Prompt - Claude Design
 
 ---
 
-**ARCKHê** êÂ· 2026-04-18
+**ARCKHÉ** êÂ· 2026-04-18
 
 https://chatgpt.com/c/69e3a69b-6320-832f-8b24-60e2cecd572d

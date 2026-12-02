@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 Passo a passo:
 
@@ -19,7 +19,7 @@ Passo a passo:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 # ê°Å¸ÂÂ ConclusêÂ£o ê¢â¬â Os 5 Hacks
 
@@ -46,7 +46,7 @@ Tudo isso mesmo sendo iniciante.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 # ê°Å¸Å½Â¯ Objetivo 
 
@@ -289,7 +289,7 @@ Uso recomendado:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 **Guia para iniciantes na criaêÂ§êÂ£o de sites incrêÂ­veis com Claude Code
 **
@@ -299,12 +299,12 @@ Vou te mostrar cada truque passo a passo para que vocêÂª veja exatamente co
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 Crie Sites Incriveis com Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 https://chatgpt.com/c/69978456-9604-8327-9ff8-54ee51a0104f

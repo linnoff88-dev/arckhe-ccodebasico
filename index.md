@@ -1,4 +1,4 @@
-# Claude Code (ARCKHê) ê¢â¬â Base de Conhecimento
+# Claude Code (ARCKHÉ) ê¢â¬â Base de Conhecimento
 
 > Canal: https://t.me/c/3012468959
 > ExtraêÂ§êÂ£o: 2026-05-26

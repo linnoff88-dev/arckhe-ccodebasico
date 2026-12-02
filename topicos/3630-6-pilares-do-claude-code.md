@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 ---
 
@@ -224,7 +224,7 @@ Ou seja:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 ê°Å¸Â¦Â¸ **6 Pilares do Claude Code (RECURSO)**
 
@@ -247,12 +247,12 @@ Eles vêÂ£o ajudar vocêÂª a **detonar nos resultados**. ê°Å¸Å¡â�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 6 Pilares do Claude Code
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 https://chatgpt.com/c/69acbb84-c528-8330-874a-32969b1b3f54

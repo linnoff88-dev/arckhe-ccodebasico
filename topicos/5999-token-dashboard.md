@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 use os recurso de skill para salvar e limpar a sessao  o /session-handoff
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 **Para que isto serve**
 Ver quais dos seus prompts sêÂ£o caros (surpresa: geralmente envolvem resultados grandes de ferramentas).
@@ -21,7 +21,7 @@ Se vocêÂª estêÂ¡ no Pro ou Max, confirmar que estêÂ¡ tendo retorn
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 **Token Dashboard**
 Um dashboard local que lêÂª as transcriêÂ§êÂµes JSONL que o Claude Code grava em `~/.claude/projects/` e as transforma em anêÂ¡lise de custo por prompt, mapas de calor de ferramentas/arquivos, atribuiêÂ§êÂ£o de subagentes, anêÂ¡lise de cache, comparaêÂ§êÂ£o entre projetos e um motor de dicas baseado em regras.**
@@ -30,13 +30,13 @@ Tudo roda localment**e. Nenhum dado sai da sua mêÂ¡quina ê¢â¬â s
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 ajuste os limites de acesso para seguranca, deixei todo aberto para facilitar os testes
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 `git clone https://github.com/nateherkai/token-dashboard.git
 cd token-dashboard
@@ -44,6 +44,6 @@ python3 cli.py dashboard`
 
 ---
 
-**ARCKHê** êÂ· 2026-05-22
+**ARCKHÉ** êÂ· 2026-05-22
 
 https://github.com/linnoff88-dev/token-dashboard

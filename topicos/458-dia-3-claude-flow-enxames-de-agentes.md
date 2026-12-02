@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 Essa sessêÂ£o foi um treinamento avanêÂ§ado sobre **Claude Flow**, um framework para criar **enxames de agentes de IA (agent swarms)** que trabalham em paralelo.
 
@@ -24,7 +24,7 @@ Em resumo: a sessêÂ£o mostrou como sair de experimentos simples em IA e pas
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 Aqui estêÂ£o hacks prêÂ¡ticos para trabalhar com Claude Flow e swarms de agentes, no estilo ê¢â¬Åatalhosê¢â¬Â que ajudam a ganhar tempo e evitar dor de cabeêÂ§a:
 
@@ -68,7 +68,7 @@ Aqui estêÂ£o hacks prêÂ¡ticos para trabalhar com Claude Flow e swarms 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 rules, transcript with Whisper, retries/circuit breaker, error logging, rate limits, security); output to ./docs/validation.md."
 ```
@@ -119,7 +119,7 @@ Perguntas rêÂ¡pidas e respostas
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 Segue um passo a passo direto, com comandos e exemplos, para vocêÂª reproduzir o que foi mostrado sobre Claude Flow e swarms de agentes.
 
@@ -232,7 +232,7 @@ claude-flow swarm "Create an end-to-end validation checklist for the voice-recor
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 ### Contexto inicial
 
@@ -285,7 +285,7 @@ claude-flow swarm "Create an end-to-end validation checklist for the voice-recor
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 **Claude Flow** e a construêÂ§êÂ£o de **enxames de agentes (agent swarms)**.
 Aqui estêÂ¡ um resumo em forma de explicaêÂ§êÂ£o:
@@ -314,18 +314,18 @@ Em resumo: Claude Flow permite transformar o trabalho com agentes de IA em algo 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 http://github.com/ruvnet/claude-flow
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 Dia 3 - Claude Code - Construindo Enxames de Agentes com Claude Flow
 
 ---
 
-**ARCKHê** êÂ· 2025-08-27
+**ARCKHÉ** êÂ· 2025-08-27
 
 https://chatgpt.com/c/68ae8be2-293c-8320-9d5a-e0906387fa26

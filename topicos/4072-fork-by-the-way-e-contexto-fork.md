@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-21
+**ARCKHÉ** êÂ· 2026-03-21
 
 terminais ao mesmo tempo,
 * tarefas paralelas,
@@ -52,7 +52,7 @@ O resultado êÂ©:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-21
+**ARCKHÉ** êÂ· 2026-03-21
 
 Em sessêÂµes longas no **Claude Code**, a qualidade percebida tende a cair nêÂ£o porque o modelo ê¢â¬Åfica piorê¢â¬Â, mas porque o **contexto vai ficando poluêÂ­do**. Leituras de arquivos, buscas, perguntas paralelas e tentativas sem sucesso ocupam espaêÂ§o na janela de contexto e reduzem a clareza do modelo.
 
@@ -212,6 +212,6 @@ Isso fica ainda mais poderoso quando vocêÂª usa:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-21
+**ARCKHÉ** êÂ· 2026-03-21
 
 https://chatgpt.com/c/69bddf83-97a4-8326-8e36-1835b450ad36

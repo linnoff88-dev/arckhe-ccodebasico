@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://www.youtube.com/watch?v=A0SV-DExypQ
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 O PDF **ê¢â¬ÅClaude Code Complete Guideê¢â¬Â** estêÂ¡ estruturado em 12 capêÂ­tulos principais. Aqui estêÂ¡ o resumo com os têÂ³picos abordados em cada um:
 
@@ -87,12 +87,12 @@ O PDF **ê¢â¬ÅClaude Code Complete Guideê¢â¬Â** estêÂ¡ est
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 Claude Code Complete Guide
 
 ---
 
-**ARCKHê** êÂ· 2025-08-21
+**ARCKHÉ** êÂ· 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4/c/68a67a48-b9d8-8333-85b0-0e0a63bacb57?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

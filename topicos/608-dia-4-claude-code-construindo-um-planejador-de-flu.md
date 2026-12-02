@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ## Hacks prêÂ¡ticos do vêÂ­deo
 
@@ -54,7 +54,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ## Passo a passo prêÂ¡tico
 
@@ -148,7 +148,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 claros.
 * Explicar decisêÂµes têÂ©cnicas em linguagem simples.
@@ -167,7 +167,7 @@ claros.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 **8 capêÂ­tulos**, cada um com **explicaêÂ§êÂ£o prêÂ¡tica + aplicaêÂ§êÂ£o objetiva**, no mesmo estilo organizado.
 
@@ -292,7 +292,7 @@ O app jêÂ¡ estêÂ¡ funcional e entrega um valor real. Em poucos prompts
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 __**8 grandes Topicos**:
 
@@ -322,7 +322,7 @@ __**8 grandes Topicos**:
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 **__**4 capêÂ­tulos**, em formato prêÂ¡tico e objetivo, como se fosse um guia resumido para aplicar na prêÂ¡tica:
 
@@ -417,7 +417,7 @@ Antes de sair construindo automaêÂ§êÂµes, êÂ© preciso planejar. O
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ### Em 4 Capitulos
 
@@ -441,7 +441,7 @@ Antes de sair construindo automaêÂ§êÂµes, êÂ© preciso planejar. O
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 SaêÂ­das esperadas e onde salvar?
    Ex.: planilha Leads, eventos no Google Calendar, PDFs de orêÂ§amento no Drive.
@@ -468,7 +468,7 @@ Checklist relêÂ¢mpago para usar o app
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 Resumo direto e completo , seguido de listas com exemplos e perguntas-respostas para vocêÂª usar na prêÂ¡tica.
 
@@ -539,7 +539,7 @@ Perguntas que o planner deve fazer (com respostas de exemplo)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ### 3. Claude Code Output Style.md
 
@@ -555,7 +555,7 @@ Perguntas que o planner deve fazer (com respostas de exemplo)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ### 2. How to Call GPT-5 Nano.md
 
@@ -616,7 +616,7 @@ Perguntas que o planner deve fazer (com respostas de exemplo)
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 Validar caminhos de erro.
 * Dados de teste realistas.
@@ -669,7 +669,7 @@ Validar caminhos de erro.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 ### 1. Building Workflow Tips.md
 
@@ -847,7 +847,7 @@ Validar caminhos de erro.
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 Claude Code Dia 4: Construindo um Planejador de Fluxos de Trabalho com IA feat Estilos de SaêÂ­da
 
@@ -898,12 +898,12 @@ Dica prêÂ¡tica: faêÂ§a sua liêÂ§êÂ£o de casa antes. Carregar
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 Dia 4 - Claude Code - Construindo um Planejador de Fluxos de Trabalho
 
 ---
 
-**ARCKHê** êÂ· 2025-09-01
+**ARCKHÉ** êÂ· 2025-09-01
 
 https://chatgpt.com/c/68b49738-a998-8328-ab42-160f0dceab52

@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://www.youtube.com/watch?v=Wxf9oqxODU0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 Esse arquivo **`youtube_scraper_skill_pt.md`** êÂ© um **guia têÂ©cnico completo para criar um sistema que coleta dados do YouTube automaticamente** (um *YouTube Scraper Pipeline*). Ele explica passo a passo como construir um pipeline para extrair informaêÂ§êÂµes de vêÂ­deos de um canal.
 
@@ -240,7 +240,7 @@ Esse arquivo êÂ© **um manual para criar um sistema profissional de coleta d
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 **j144) ê°Å¸Â¦Â¸ê¢â¬Âê¢â¢âê¯Â¸Â Claude Code êÂ© IMPARêÂVEL (Skills 2.0)**
 
@@ -292,12 +292,12 @@ https://www.pinecone.io
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 Skills 2.0 Claude - 5 Skils by Jack
 
 ---
 
-**ARCKHê** êÂ· 2026-03-07
+**ARCKHÉ** êÂ· 2026-03-07
 
 https://chatgpt.com/c/69ab96a3-33fc-8329-a7bd-7a835d486d07

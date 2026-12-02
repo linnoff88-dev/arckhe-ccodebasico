@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 Claude Code - Controle o orêÂ§amento de raciocêÂ­nio com palavras/frases de gatilho
 
@@ -39,6 +39,6 @@ Diga MEGATHINK para refatoraêÂ§êÂµes detalhadas ou decomposiêÂ§ê
 
 ---
 
-**ARCKHê** êÂ· 2025-09-11
+**ARCKHÉ** êÂ· 2025-09-11
 
 https://chatgpt.com/c/68c2307d-025c-832f-a985-86fe47b29666

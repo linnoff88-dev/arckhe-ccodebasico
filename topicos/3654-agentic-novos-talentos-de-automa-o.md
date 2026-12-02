@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 ## O que fazer na prêÂ¡tica com Agentic Workflows
 
@@ -208,7 +208,7 @@ Agentic workflow êÂ© simplesmente:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 Como Ser Competente em Criar Sistemas AGENTIC
 
@@ -353,7 +353,7 @@ Porque a ferramenta pode ajudar no cêÂ³digo, mas ela nêÂ£o substitui b
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 rar grêÂ¡ficos especêÂ­ficos
 * estruturar textos de determinada forma.
@@ -466,7 +466,7 @@ Quem aprende a usar esse tipo de sistema para resolver problemas reais de opera�
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 complexos usando linguagem natural, sem precisar programar tudo manualmente.
 
@@ -648,7 +648,7 @@ Uma skill pode ensinar o agente a:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 ## Workflows Agentic e a nova forma de construir automaêÂ§êÂµes com IA
 
@@ -773,13 +773,13 @@ Ambientes como Claude Code permitem construir sistemas
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 https://youtu.be/JU3eOme5Ph0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 ## O que êÂ© **Agentic AI (agentic workflows)**
 
@@ -885,12 +885,12 @@ Agentic AI êÂ© um sistema de IA que **planeja, decide e executa tarefas usa
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 https://youtu.be/dbyfAkVRsB0
 
 ---
 
-**ARCKHê** êÂ· 2026-03-08
+**ARCKHÉ** êÂ· 2026-03-08
 
 https://chatgpt.com/c/69adce08-5cfc-832f-8ef0-939da95979cc

@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 ## ê°Å¸Å¡â¬ LanêÂ§amento do Claude Sonnet 4.6
 
@@ -136,7 +136,7 @@ BenefêÂ­cio:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-19
+**ARCKHÉ** êÂ· 2026-02-19
 
 ## ê°Å¸Å¡â¬ Sonnet 4.6 tem Computer Use
 

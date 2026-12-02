@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 O ideal êÂ© usar um **comando padrêÂ£o e claro**, que ative o modo WAT de forma objetiva.
 
@@ -79,7 +79,7 @@ E complementa com:
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 Vamos usar a lêÂ³gica do **WAT Framework** para criar algo inovador, funcional, barato e com impacto social.
 
@@ -234,7 +234,7 @@ NêÂ£o êÂ© ê¢â¬Åcurso de espanholê¢â¬Â.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 chama ele na instrucao  
 
@@ -242,7 +242,7 @@ Quero criar um curso de espanhol .... use o wat.md para estruturar o projeto ou 
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 O **WAT (Workflows, Agents, Tools)** êÂ© uma arquitetura criada para tornar sistemas com IA **mais confiêÂ¡veis, organizados e escalêÂ¡veis**.
 
@@ -325,7 +325,7 @@ O sistema aprende estruturalmente, nêÂ£o apenas na conversa.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 O **WAT Framework** êÂ© um modelo para organizar como a IA trabalha com cêÂ³digo.
 
@@ -367,6 +367,6 @@ O WAT resolve isso separando responsabilidades.
 
 ---
 
-**ARCKHê** êÂ· 2026-02-28
+**ARCKHÉ** êÂ· 2026-02-28
 
 https://chatgpt.com/c/69a36edd-65bc-832a-9818-d28a021f29d0

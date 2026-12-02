@@ -4,13 +4,13 @@
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 https://github.com/promptadvisers/scale-beast
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Aqui estêÂ¡ a lista organizada dos **prompts e instruêÂ§êÂµes** que foram utilizados , separados por finalidade, para vocêÂª poder copiar/colar e aplicar direto:
 
@@ -113,7 +113,7 @@ Crie documentaêÂ§êÂ£o mêÂ­nima em README explicando estrutura do 
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 agora; apenas descreva o que mudar e o resultado esperado.
 
@@ -168,7 +168,7 @@ Antes de chamar o webhook, recupere as êÂºltimas 10 mensagens do Supabase e
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Passo a passo: Lovable ê¢â â Claude Code (EstratêÂ©gia da Ponte)
 
@@ -272,7 +272,7 @@ Analise esta UI de chatbot. Liste atêÂ© 15 problemas de UX/estilo/rolagem e
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 ## Objetivo
 
@@ -330,7 +330,7 @@ Como comeêÂ§ar um projeto no **Lovable** (ferramenta de vibe coding) para p
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Dia 2 do Claude Code: Da Lovable ao Claude Code (A EstratêÂ©gia da Ponte)
 
@@ -379,7 +379,7 @@ https://github.com/promptadvisers/scale-beast
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 De Lovable para Claude Code (A EstratêÂ©gia da Ponte)
 
@@ -399,12 +399,12 @@ Resultado: Chatbot totalmente funcional com persistêÂªncia de conversas, re
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 Dia 2 - Ponte - De Lovable para Claude Code (A EstratêÂ©gia da Ponte)
 
 ---
 
-**ARCKHê** êÂ· 2025-08-25
+**ARCKHÉ** êÂ· 2025-08-25
 
 .https://chatgpt.com/c/68abe7dd-91b4-832c-88c1-dc723428360d

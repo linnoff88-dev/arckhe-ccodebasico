@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 Claude Code Channels Docs: [https://code.claude.com/docs/en/channels](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1JHTk1NMFJaYTA1Uko4bmFuWHBJaUFzWXFFQXxBQ3Jtc0trSW5ZNmF5X05jOGpMdXloWHd3T3ZLcWZGQ3lUcTRmWENBQ2Jma2pUUjNGc2x6VVQ0VXd1VlUtaTl6bE5xQTl5dXJsclJTcDNoNi1aS0wxREpCRmY4MHhfOEd0ZzNnNmI5VGM2cXVCZXFMaUw3dXJRbw&q=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fchannels&v=RUyqEAXt2YQ)
 
@@ -14,13 +14,13 @@ Telegram Plugin Setup: [https://github.com/anthropics/claude-plugins-official/bl
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 https://www.youtube.com/watch?v=RUyqEAXt2YQ
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 Slack
 
@@ -93,7 +93,7 @@ VocêÂª pega o prompt, adapta ao seu projeto, cria uma execuêÂ§êÂ£
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 VocêÂª configura isso em **duas camadas**:
 
@@ -254,7 +254,7 @@ Ele deve ter acesso a:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 Esses conteêÂºdos sêÂ£o **modelos de automaêÂ§êÂ£o para Claude Code na nuvem**. Em outras palavras, sêÂ£o **prompts prontos** para configurar o Claude como um ê¢â¬Åvigia automêÂ¡ticoê¢â¬Â do seu projeto, rodando sozinho em horêÂ¡rios definidos e enviando alertas ou resumos no Slack.
 
@@ -345,7 +345,7 @@ Se quiser, eu posso transformar isso em:
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 # ê¢ËÂê¯Â¸Â Cloud Task Prompt: Overnight Security Scan
 
@@ -390,7 +390,7 @@ Security scans need to run every single day without gaps. Not "whenever you open
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 # ê¢ËÂê¯Â¸Â Cloud Task Prompt: SLA & Uptime Monitor
 
@@ -433,7 +433,7 @@ The difference between a 20-minute outage and a 6-hour one. Your laptop being cl
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 # ê¢ËÂê¯Â¸Â Cloud Task Prompt: Post-Deploy Watchdog
 
@@ -478,7 +478,7 @@ You deploy at 5pm and close your laptop. Local tasks can't fire. Cloud runs at 6
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 # Claude Code x Telegram
 
@@ -530,7 +530,7 @@ claude --channels plugin:telegram@claude-plugins-official```
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 **Novidades principais **
 
@@ -550,7 +550,7 @@ O ponto principal êÂ© que o Claude estêÂ¡ ficando mais prêÂ³ximo 
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 As novidades:
 
@@ -578,12 +578,12 @@ Em uma linha: **a grande novidade êÂ© Claude automatizando tarefas na nuvem
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 Claude + Channels - Adeus OpenClaw
 
 ---
 
-**ARCKHê** êÂ· 2026-03-22
+**ARCKHÉ** êÂ· 2026-03-22
 
 https://chatgpt.com/c/69bf6ea7-ac64-8325-b8ce-794cad191538

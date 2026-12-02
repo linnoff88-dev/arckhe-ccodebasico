@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 # ê°Å¸Â§Â  ê°Å¸âÂ¥ Modo 3 ê¢â¬â Hooks (controle total)
 
@@ -163,7 +163,7 @@ Modo 3 = vocêÂª vira o ê¢â¬Åfirewallê¢â¬Â do Claude
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 **Modo 2: Modo de permissêÂ£o (defaultMode)** ê°Å¸ââ¡
 
@@ -302,7 +302,7 @@ Modo 2 (`dontAsk`):
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 **Modo 1 (Regras de permissêÂ£o)** com um exemplo real e claro ê°Å¸ââ¡
 
@@ -425,7 +425,7 @@ VocêÂª define:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Arquivo de config no Claude Code em 2026** e êÂ© exatamente isso que vocêÂª estava procurando.
 
@@ -532,6 +532,6 @@ Dentro do Claude Code:
 
 ---
 
-**ARCKHê** êÂ· 2026-04-05
+**ARCKHÉ** êÂ· 2026-04-05
 
 Claude Code - PermissêÂµes
