@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Processa conteêÂºdo do grupo Claude Code (ARCKHê) ê¢â â ccodebasico/
+ * Processa conteêÂºdo do grupo Claude Code (ARCKHê) ê¢â â arckhe-ccodebasico/
  * Fonte: telegramtopicosindex/out2/3012468959/
  * Adaptado de codexbasico/processar.js (domêÂ­nio Claude Code).
  */
