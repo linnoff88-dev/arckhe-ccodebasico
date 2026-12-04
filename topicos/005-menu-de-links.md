@@ -161,7 +161,7 @@ https://t.me/c/3012468959/5704
 
 **ARCKH�** · 2026-05-12
 
-AGENT VIEW - Gestêo de Terminais
+AGENT VIEW - Gestão de Terminais
 https://t.me/c/3012468959/5683
 
 ---
@@ -231,7 +231,7 @@ https://t.me/c/3012468959/5376
 
 **ARCKH�** · 2026-04-26
 
-Playwright CLI - Navegaçêo Automatica
+Playwright CLI - Navegação Automatica
 https://t.me/c/3012468959/5358
 
 ---
@@ -245,7 +245,7 @@ https://t.me/c/3012468959/5337
 
 **ARCKH�** · 2026-04-21
 
-Gestêo de Tokens e Contexto
+Gestão de Tokens e Contexto
 https://t.me/c/3012468959/5272
 
 ---
@@ -554,7 +554,7 @@ https://chatgpt.com/c/69ace971-06a4-832d-a0c7-35454d760e8a
 
 **ARCKH�** · 2026-03-08
 
-AGENTIC - Novos Talentos de Automaçêo
+AGENTIC - Novos Talentos de Automação
 https://t.me/c/3012468959/3654
 
 ---
@@ -827,7 +827,7 @@ https://t.me/c/3012468959/2404
 
 **ARCKH�** · 2025-12-23
 
-Claude no Chrome - Automaçêo do Navegador
+Claude no Chrome - Automação do Navegador
 https://t.me/c/3012468959/2343
 
 ---
@@ -1155,7 +1155,7 @@ Dia 16: n8n - Python Script Converte
 Dia 17: Servidor MCP Nativo do Chrome
 https://t.me/c/3012468959/1566
 
-Dia 18: Gestêo e Padrões de Design de Agentes
+Dia 18: Gestão e Padrões de Design de Agentes
 [https://t.me/c/3012468959/1549](https://t.me/c/3012468959/1549)
 
 ---
@@ -1209,7 +1209,7 @@ https://t.me/c/3012468959/65
 
 **ARCKH�** · 2025-08-21
 
-O Claude Code - Visêo Geral
+O Claude Code - Visão Geral
 https://t.me/c/3012468959/52
 
 ---

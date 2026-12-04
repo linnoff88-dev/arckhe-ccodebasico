@@ -38,7 +38,7 @@ Olhe:
 ✅ Como executar várias gerações de anúncios automaticamente
 ✅ Como construir um fluxo criativo capaz de produzir 20 anúncios UGC por dia
 
-O verdadeiro diferencial não é apenas o acesso a modelos como Veo, Kling, Seedance, Soul, CARCKHÉ Studio e outros.
+O verdadeiro diferencial não é apenas o acesso a modelos como Veo, Kling, Seedance, Soul, Cinema Studio e outros.
 
 O diferencial é a camada de automação.
 

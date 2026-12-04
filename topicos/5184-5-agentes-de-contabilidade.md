@@ -15,27 +15,27 @@ https://youtu.be/5XZB39J1H3g
 **Passo a passo**
 
 1. **Organizar a base do projeto**
-   Define a estrutura de pastas, arquivos de contexto e regras que vêo orientar todo o sistema.
+   Define a estrutura de pastas, arquivos de contexto e regras que vão orientar todo o sistema.
 
 2. **Preparar os dados de entrada**
    Reúne os dados financeiros brutos, como extratos, recibos e registros internos.
 
-3. **Criar o agente de preparaçêo de dados**
+3. **Criar o agente de preparação de dados**
    Esse agente limpa, padroniza e organiza as transações em um formato único.
 
-4. **Testar o agente de preparaçêo**
+4. **Testar o agente de preparação**
    Verifica se os dados saem corretos, consistentes e sem duplicidades óbvias.
 
-5. **Criar o agente de categorizaçêo**
-   Esse agente classifica cada transaçêo em categorias financeiras.
+5. **Criar o agente de categorização**
+   Esse agente classifica cada transação em categorias financeiras.
 
-6. **Testar o agente de categorizaçêo**
+6. **Testar o agente de categorização**
    Confirma se as classificações seguem as regras definidas.
 
-7. **Criar o agente de conciliaçêo**
+7. **Criar o agente de conciliação**
    Compara os dados entre fontes diferentes para encontrar erros, faltas ou divergências.
 
-8. **Testar o agente de conciliaçêo**
+8. **Testar o agente de conciliação**
    Avalia se ele identifica inconsistências corretamente, sem alterar os dados por conta própria.
 
 9. **Criar o agente de relatórios**
@@ -45,10 +45,10 @@ https://youtu.be/5XZB39J1H3g
     Confirma se os totais batem com os dados processados.
 
 11. **Criar o agente de insights**
-    Analisa os relatórios e destaca tendências, riscos e pontos que exigem atençêo.
+    Analisa os relatórios e destaca tendências, riscos e pontos que exigem atenção.
 
 12. **Testar o agente de insights**
-    Verifica se os insights sêo relevantes e realmente baseados nos números.
+    Verifica se os insights são relevantes e realmente baseados nos números.
 
 13. **Conectar os 5 agentes em sequência**
     Faz com que a saída de um agente vire a entrada do próximo.
@@ -68,7 +68,7 @@ https://youtu.be/5XZB39J1H3g
 De forma objetiva:
 
 * como **estruturar o projeto** antes de começar;
-* como **criar cada agente** com uma funçêo específica;
+* como **criar cada agente** com uma função específica;
 * como **testar cada agente separadamente**;
 * como fazer os agentes **passarem os dados de uma etapa para outra**;
 * como transformar **dados financeiros brutos** em:
@@ -77,9 +77,9 @@ De forma objetiva:
   * transações categorizadas,
   * conciliações,
   * relatórios financeiros,
-  * insights para decisêo.
+  * insights para decisão.
 
- **O passo a passo de construçêo do fluxo**, desde a organizaçêo dos arquivos até o resultado final funcionando.
+ **O passo a passo de construção do fluxo**, desde a organização dos arquivos até o resultado final funcionando.
 
 ---
 
@@ -92,16 +92,16 @@ Como construir uma equipe de contabilidade com IA usando o Claude Code.
 Um sistema de 5 agentes que recebe dados financeiros brutos e os transforma em demonstrações financeiras limpas, categorizadas, conciliadas e totalmente relatadas, com insights adicionais.
 
 O fluxo de trabalho é construído como um pipeline sequencial:
-Agente de Preparaçêo de Dados
-Agente de Categorizaçêo
-Agente de Conciliaçêo
+Agente de Preparação de Dados
+Agente de Categorização
+Agente de Conciliação
 Agente de Relatórios
 Agente de Insights
 
-O que torna essa configuraçêo poderosa é que cada agente tem uma funçêo claramente definida e cada um é testado individualmente antes de ser conectado ao sistema completo.
+O que torna essa configuração poderosa é que cada agente tem uma função claramente definida e cada um é testado individualmente antes de ser conectado ao sistema completo.
 
 
-Como o projeto é estruturado antes de qualquer construçêo.
+Como o projeto é estruturado antes de qualquer construção.
 
 Como cada agente Claude é criado usando definições de habilidades.
 
