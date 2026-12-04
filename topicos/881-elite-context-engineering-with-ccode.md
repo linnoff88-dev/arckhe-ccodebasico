@@ -1,26 +1,26 @@
 # Elite Context Engineering with CCode
 
-> TêÂ³pico 881 êÂ· 7 mensagens êÂºteis de 18 totais
+> Tópico 881 · 7 mensagens úteis de 18 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
-**hacks prêÂ¡ticos** que o vêÂ­deo mostrou sobre Context Engineering com Claude Code, organizados para vocêÂª aplicar:
+**hacks práticos** que o vídeo mostrou sobre Context Engineering com Claude Code, organizados para você aplicar:
 
 ---
 
-### Hacks de ReduêÂ§êÂ£o (Reduce)
+### Hacks de Redução (Reduce)
 
 1. **Nunca use **`default mcp.json`**
 
-**   * Hack: delete esse arquivo para liberar atêÂ© 20k tokens.
+**   * Hack: delete esse arquivo para liberar até 20k tokens.
    * Se precisar, carregue MCP manualmente com `claude --mcp-config`.
 
-2. **Contexto enxuto em memêÂ³ria (`claw.md`)**
+2. **Contexto enxuto em memória (`claw.md`)**
 
-   * Hack: reduza ao mêÂ­nimo indispensêÂ¡vel.
-   * Use **context priming** (`/prime`) em vez de carregar sempre 20k+ tokens de memêÂ³ria.
+   * Hack: reduza ao mínimo indispensável.
+   * Use **context priming** (`/prime`) em vez de carregar sempre 20k+ tokens de memória.
 
 3. **Contexto sempre verificado**
 
@@ -29,26 +29,26 @@
 
 ---
 
-### Hacks de DelegaêÂ§êÂ£o (Delegate)
+### Hacks de Delegação (Delegate)
 
 4. **Sub-agents para trabalhos pesados**
 
-   * Hack: tarefas como web scraping ou leitura de docs devem ser feitas por sub-agents (`/load AI docs`), nêÂ£o pelo agente principal.
-   * Assim, cada sub-agent consome sua prêÂ³pria janela de contexto sem poluir a principal.
+   * Hack: tarefas como web scraping ou leitura de docs devem ser feitas por sub-agents (`/load AI docs`), não pelo agente principal.
+   * Assim, cada sub-agent consome sua própria janela de contexto sem poluir a principal.
 
 5. **Background agents para sair do loop**
 
    * Hack: use `/background` para rodar planos ou tarefas longas em paralelo.
-   * Exemplo: gerar um plano completo enquanto vocêÂª continua no fluxo.
+   * Exemplo: gerar um plano completo enquanto você continua no fluxo.
 
-6. **Delegar sempre que possêÂ­vel**
+6. **Delegar sempre que possível**
 
    * Hack: se a tarefa pode ser isolada, crie um agente especializado.
-   * Lembre-se: ê¢â¬Åum agente focado êÂ© um agente performêÂ¡ticoê¢â¬Â.
+   * Lembre-se: “um agente focado é um agente performático”.
 
 ---
 
-### Hacks AvanêÂ§ados
+### Hacks Avançados
 
 7. **Context Bundles para continuidade**
 
@@ -58,28 +58,28 @@
 8. **Prime focado por tarefa**
 
    * Hack: crie `/prime bug`, `/prime feature`, `/prime chore` etc., para cada tipo de trabalho.
-   * Isso dêÂ¡ precisêÂ£o e evita poluiêÂ§êÂ£o no contexto.
+   * Isso dá precisão e evita poluição no contexto.
 
 9. **Logs e trilhas inteligentes**
 
-   * Hack: habilite bundles e report files para ter histêÂ³rico leve (70% do contexto essencial).
-   * êÅ¡til para debug, retomada e anêÂ¡lise de fluxo.
+   * Hack: habilite bundles e report files para ter histórico leve (70% do contexto essencial).
+   * Útil para debug, retomada e análise de fluxo.
 
 ---
 
-### Hacks EstratêÂ©gicos
+### Hacks Estratégicos
 
 10. **Sempre medir antes de escalar**
 
     * Hack: domine **um agente bem focado** antes de tentar multi-agents.
-    * SenêÂ£o, vocêÂª sêÂ³ multiplica o desperdêÂ­cio.
+    * Senão, você só multiplica o desperdício.
 
-11. **DelegaêÂ§êÂ£o progressiva**
+11. **Delegação progressiva**
 
     * Hack: comece com sub-agents, depois avance para multi-agents com CLI/SDK.
     * Cada passo aumenta controle e escalabilidade.
 
-12. **Context Engineering êÂ© aposta segura**
+12. **Context Engineering é aposta segura**
 
     * Hack: investir tempo em reduzir e delegar contexto **sempre paga** em performance, custo e tempo.
 
@@ -87,120 +87,120 @@
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
 **Elite Context Engineering with Claude Code**:
 
 ### Comandos Relacionados a MCP
 
-* `claude now context` ê¢â â verificar o consumo do contexto.
-* `clade --mcp-config` ê¢â â carregar manualmente uma configuraêÂ§êÂ£o MCP especêÂ­fica.
-* `strict-mcp-config` ê¢â â sobrescrever globais ao iniciar MCP.
-* `flashcontext` ê¢â â checar contexto reduzido apêÂ³s carregar apenas um MCP.
+* `claude now context` → verificar o consumo do contexto.
+* `clade --mcp-config` → carregar manualmente uma configuração MCP específica.
+* `strict-mcp-config` → sobrescrever globais ao iniciar MCP.
+* `flashcontext` → checar contexto reduzido após carregar apenas um MCP.
 
-### Comandos de MemêÂ³ria e Contexto
+### Comandos de Memória e Contexto
 
-* `/context` ê¢â â mostrar o estado atual do contexto.
-* `/prime` ê¢â â comando de **context priming** (inicializa contexto com um prompt dedicado).
-* `clld` ê¢â â alias usado para resetar/reinicializar o agente.
+* `/context` → mostrar o estado atual do contexto.
+* `/prime` → comando de **context priming** (inicializa contexto com um prompt dedicado).
+* `clld` → alias usado para resetar/reinicializar o agente.
 * `slashcontext` (equivalente a `/context`, usado no exemplo).
 
-### Comandos de Sub-Agents e DelegaêÂ§êÂ£o
+### Comandos de Sub-Agents e Delegação
 
-* `/prime bug`, `/prime chore`, `/prime feature`, `/prime cc` ê¢â â exemplos de context priming focado em diferentes tarefas.
-* `/load AI docs` ê¢â â carregar documentaêÂ§êÂ£o com sub-agents.
+* `/prime bug`, `/prime chore`, `/prime feature`, `/prime cc` → exemplos de context priming focado em diferentes tarefas.
+* `/load AI docs` → carregar documentação com sub-agents.
 * `Doc scraper` (executado via sub-agent para web scraping).
 
 ### Comandos de Context Bundles
 
-* `/prime` ê¢â â gera um bundle durante a execuêÂ§êÂ£o.
-* `/loadbundle` ê¢â â carregar um **context bundle** para reprime/reinicializar agente com histêÂ³rico.
+* `/prime` → gera um bundle durante a execução.
+* `/loadbundle` → carregar um **context bundle** para reprime/reinicializar agente com histórico.
 
-### Comandos de DelegaêÂ§êÂ£o AvanêÂ§ada
+### Comandos de Delegação Avançada
 
-* `/background` ê¢â â cria um **background agent** que roda fora do loop principal.
-* `YOLO mode` (ex.: `claude opus YOLO mode`) ê¢â â modo de execuêÂ§êÂ£o mais solto para testes.
+* `/background` → cria um **background agent** que roda fora do loop principal.
+* `YOLO mode` (ex.: `claude opus YOLO mode`) → modo de execução mais solto para testes.
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
 **Elite Context Engineering with Claude Code**:
 
-### ImportêÂ¢ncia da Context Engineering
+### Importância da Context Engineering
 
-* O contexto êÂ© o recurso mais valioso dos agentes (Claude Code, por exemplo).
-* A performance de um agente depende de quêÂ£o bem o contexto êÂ© gerenciado.
+* O contexto é o recurso mais valioso dos agentes (Claude Code, por exemplo).
+* A performance de um agente depende de quão bem o contexto é gerenciado.
 * Dois pilares para isso: **R\&D = Reduce (reduzir) e Delegate (delegar)**.
 
-### NêÂ­veis de Context Engineering
+### Níveis de Context Engineering
 
 1. **Iniciante (Reduce)**
 
-   * Erro comum: carregar MCP servers desnecessêÂ¡rios que consomem milhares de tokens.
-   * SoluêÂ§êÂ£o: nêÂ£o usar `default mcp.json`, carregar MCPs somente quando realmente precisar.
-   * Outro problema: `claw.md` muito grande (memêÂ³ria sempre carregada).
-   * SoluêÂ§êÂ£o: **context priming** (usar prompts especêÂ­ficos e leves para inicializar contexto em vez de arquivos enormes e estêÂ¡ticos).
+   * Erro comum: carregar MCP servers desnecessários que consomem milhares de tokens.
+   * Solução: não usar `default mcp.json`, carregar MCPs somente quando realmente precisar.
+   * Outro problema: `claw.md` muito grande (memória sempre carregada).
+   * Solução: **context priming** (usar prompts específicos e leves para inicializar contexto em vez de arquivos enormes e estáticos).
 
-2. **IntermediêÂ¡rio (Delegate com Sub Agents)**
+2. **Intermediário (Delegate com Sub Agents)**
 
-   * Sub-agents funcionam com **system prompts**, nêÂ£o pesam no contexto principal.
+   * Sub-agents funcionam com **system prompts**, não pesam no contexto principal.
    * Permitem delegar tarefas pesadas (ex: web scraping, leitura de docs).
-   * MantêÂªm o contexto do agente principal limpo e reduzem desperdêÂ­cio de tokens.
-   * Risco: gestêÂ£o complexa de mêÂºltiplos agentes ê¢â â êÂ© preciso isolar bem cada sub-agent e sua funêÂ§êÂ£o.
+   * Mantêm o contexto do agente principal limpo e reduzem desperdício de tokens.
+   * Risco: gestão complexa de múltiplos agentes → é preciso isolar bem cada sub-agent e sua função.
 
-3. **AvanêÂ§ado (Context Bundles)**
+3. **Avançado (Context Bundles)**
 
    * Uso de **context bundles** (logs do que o agente fez).
-   * Permite reprime ou reiniciar agentes com o histêÂ³rico condensado, sem carregar todo o contexto de novo.
-   * DêÂ¡ continuidade ao trabalho quando o contexto ê¢â¬Åexplodeê¢â¬Â (fica muito grande).
-   * Garante eficiêÂªncia e consistêÂªncia entre execuêÂ§êÂµes.
+   * Permite reprime ou reiniciar agentes com o histórico condensado, sem carregar todo o contexto de novo.
+   * Dá continuidade ao trabalho quando o contexto “explode” (fica muito grande).
+   * Garante eficiência e consistência entre execuções.
 
-4. **AgêÂªntico (Multi-Agent Delegation)**
+4. **Agêntico (Multi-Agent Delegation)**
 
-   * CriaêÂ§êÂ£o de agentes primêÂ¡rios que gerenciam outros agentes (multi-agent systems).
-   * PossêÂ­vel rodar **background agents** que executam tarefas fora do loop principal.
-   * Isso tira o usuêÂ¡rio da necessidade de ficar ê¢â¬Åbabysittingê¢â¬Â cada instêÂ¢ncia.
-   * PadrêÂ£o: criar agentes especializados, cada um focado em uma funêÂ§êÂ£o clara, e orquestrêÂ¡-los.
-   * TendêÂªncia: cada vez mais ê¢â¬Åcompute orquestrando compute, agentes orquestrando agentesê¢â¬Â.
+   * Criação de agentes primários que gerenciam outros agentes (multi-agent systems).
+   * Possível rodar **background agents** que executam tarefas fora do loop principal.
+   * Isso tira o usuário da necessidade de ficar “babysitting” cada instância.
+   * Padrão: criar agentes especializados, cada um focado em uma função clara, e orquestrá-los.
+   * Tendência: cada vez mais “compute orquestrando compute, agentes orquestrando agentes”.
 
-### TêÂ©cnicas-Chave
+### Técnicas-Chave
 
-* **Reduzir desperdêÂ­cio**: nêÂ£o carregar contextos enormes ou irrelevantes.
+* **Reduzir desperdício**: não carregar contextos enormes ou irrelevantes.
 * **Delegar trabalho**: usar sub-agents e multi-agents para dividir tarefas.
-* **Context Priming**: prompts focados para inicializar apenas o necessêÂ¡rio.
-* **Bundles**: reaproveitar contexto de sessêÂµes anteriores sem poluir o atual.
-* **Background Agents**: rodar agentes autêÂ´nomos em paralelo, liberando o principal.
+* **Context Priming**: prompts focados para inicializar apenas o necessário.
+* **Bundles**: reaproveitar contexto de sessões anteriores sem poluir o atual.
+* **Background Agents**: rodar agentes autônomos em paralelo, liberando o principal.
 
-### ConclusêÂ£o
+### Conclusão
 
-* O foco deve ser **agentes especializados e bem definidos**: ê¢â¬ÅUm agente focado êÂ© um agente performêÂ¡ticoê¢â¬Â.
-* Mais importante do que economizar tokens êÂ© **usêÂ¡-los bem**, evitando erros e retrabalho.
-* O futuro êÂ© orquestrar mêÂºltiplos agentes, cada um fazendo uma tarefa especêÂ­fica de forma eficiente.
-* Apostar em **context engineering** êÂ© um caminho seguro para escalar e melhorar automaêÂ§êÂµes com agentes.
-
----
+* O foco deve ser **agentes especializados e bem definidos**: “Um agente focado é um agente performático”.
+* Mais importante do que economizar tokens é **usá-los bem**, evitando erros e retrabalho.
+* O futuro é orquestrar múltiplos agentes, cada um fazendo uma tarefa específica de forma eficiente.
+* Apostar em **context engineering** é um caminho seguro para escalar e melhorar automações com agentes.
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+---
+
+**ARCKHÉ AI** · 2025-09-12
 
 Assista o video, tem alguns Comando q a trascricao fez diferente
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
 https://www.youtube.com/watch?v=Kf5-HWJPTIE
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
 Elite Context Engineering with CCode - Claude Code
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-12
+**ARCKHÉ AI** · 2025-09-12
 
 https://chatgpt.com/c/68c394a3-0164-832f-baf2-774a70ade8e9

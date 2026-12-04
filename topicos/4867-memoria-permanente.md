@@ -1,106 +1,106 @@
 # Memoria Permanente
 
-> TêÂ³pico 4867 êÂ· 2 mensagens êÂºteis de 9 totais
+> Tópico 4867 · 2 mensagens úteis de 9 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-09
+**ARCKHÉ AI** · 2026-04-09
 
-ê°Å¸Â§Â  Dando memêÂ³ria permanente ao Claude Code
+🧠 Dando memória permanente ao Claude Code
 
-Um dos maiores problemas dos agentes de IA no desenvolvimento êÂ© simples:
-eles esquecem tudo entre as sessêÂµes.
+Um dos maiores problemas dos agentes de IA no desenvolvimento é simples:
+eles esquecem tudo entre as sessões.
 
-VocêÂª fecha o Claude Code, volta no dia seguinteê¢â¬Â¦
-e precisa explicar novamente arquitetura, decisêÂµes e contexto do projeto.
+Você fecha o Claude Code, volta no dia seguinte…
+e precisa explicar novamente arquitetura, decisões e contexto do projeto.
 
 O projeto Claude-Mem resolve exatamente isso.
 
-Ele êÂ© um plugin open-source que adiciona memêÂ³ria persistente de longo prazo ao Claude Code (com suporte tambêÂ©m ao Gemini CLI e gateways como OpenClaw).
+Ele é um plugin open-source que adiciona memória persistente de longo prazo ao Claude Code (com suporte também ao Gemini CLI e gateways como OpenClaw).
 
 
-ê°Å¸Å¡â¬ O que o Claude-Mem faz
+🚀 O que o Claude-Mem faz
 
-O plugin captura automaticamente o que acontece durante as sessêÂµes:
+O plugin captura automaticamente o que acontece durante as sessões:
 
-ê¢â¬Â¢ prompts do usuêÂ¡rio
-ê¢â¬Â¢ comandos executados
-ê¢â¬Â¢ alteraêÂ§êÂµes de arquivos
-ê¢â¬Â¢ uso de ferramentas
-ê¢â¬Â¢ decisêÂµes arquiteturais
+• prompts do usuário
+• comandos executados
+• alterações de arquivos
+• uso de ferramentas
+• decisões arquiteturais
 
-Essas informaêÂ§êÂµes sêÂ£o entêÂ£o comprimidas semanticamente usando IA e armazenadas para uso futuro.
+Essas informações são então comprimidas semanticamente usando IA e armazenadas para uso futuro.
 
-Na prêÂ³xima sessêÂ£o, o sistema injeta apenas o contexto relevante de volta no agente.
+Na próxima sessão, o sistema injeta apenas o contexto relevante de volta no agente.
 
 Resultado: o Claude continua exatamente de onde parou.
 
 
-ê¢Å¡â¢ê¯Â¸Â Como a arquitetura funciona
+⚙️ Como a arquitetura funciona
 
 O sistema possui alguns componentes interessantes:
 
-ê°Å¸ââ Hooks automêÂ¡ticos
+🔄 Hooks automáticos
 
-Observam eventos importantes da sessêÂ£o:
+Observam eventos importantes da sessão:
 
-ê¢â¬Â¢ inêÂ­cio
-ê¢â¬Â¢ envio de prompts
-ê¢â¬Â¢ uso de ferramentas
-ê¢â¬Â¢ parada
-ê¢â¬Â¢ encerramento
+• início
+• envio de prompts
+• uso de ferramentas
+• parada
+• encerramento
 
-ê°Å¸Â§Â  CompressêÂ£o com IA
+🧠 Compressão com IA
 
-As interaêÂ§êÂµes sêÂ£o resumidas usando o Claude Agent SDK, reduzindo drasticamente o consumo de tokens.
+As interações são resumidas usando o Claude Agent SDK, reduzindo drasticamente o consumo de tokens.
 
-ê°Å¸ââê¯Â¸Â Armazenamento hêÂ­brido
+🗄️ Armazenamento híbrido
 
-ê¢â¬Â¢ SQLite (FTS5) ê¢â â busca textual rêÂ¡pida
-ê¢â¬Â¢ Chroma Vector DB ê¢â â busca semêÂ¢ntica
+• SQLite (FTS5) → busca textual rápida
+• Chroma Vector DB → busca semântica
 
-ê°Å¸âÅ  RecuperaêÂ§êÂ£o progressiva de contexto
+📊 Recuperação progressiva de contexto
 
-O sistema busca memêÂ³ria em trêÂªs nêÂ­veis:
+O sistema busca memória em três níveis:
 
-1ê¯Â¸Âê¢ÆÂ£ resumo leve
-2ê¯Â¸Âê¢ÆÂ£ contexto cronolêÂ³gico
-3ê¯Â¸Âê¢ÆÂ£ detalhes completos apenas quando necessêÂ¡rio
+1️⃣ resumo leve
+2️⃣ contexto cronológico
+3️⃣ detalhes completos apenas quando necessário
 
-Isso pode reduzir o consumo de tokens em atêÂ© 10x.
-
-
-ê°Å¸ÅÂ Interface e ferramentas
-
-O Claude-Mem tambêÂ©m cria um servidor local com:
-
-ê¢â¬Â¢ painel web em tempo real
-ê¢â¬Â¢ histêÂ³rico de observaêÂ§êÂµes
-ê¢â¬Â¢ API local para consultas de memêÂ³ria
-ê¢â¬Â¢ suporte a citaêÂ§êÂµes por ID
+Isso pode reduzir o consumo de tokens em até 10x.
 
 
-ê°Å¸âÅ  AdoêÂ§êÂ£o do projeto
+🌐 Interface e ferramentas
 
-O projeto jêÂ¡ ultrapassou:
+O Claude-Mem também cria um servidor local com:
 
-ê¢Â­Â 45k estrelas no GitHub
-ê°Å¸ÂÂ´ 3k+ forks
+• painel web em tempo real
+• histórico de observações
+• API local para consultas de memória
+• suporte a citações por ID
 
-E continua recebendo atualizaêÂ§êÂµes frequentes.
+
+📊 Adoção do projeto
+
+O projeto já ultrapassou:
+
+⭐ 45k estrelas no GitHub
+🍴 3k+ forks
+
+E continua recebendo atualizações frequentes.
 
 
-ê°Å¸âÂ¡ Minha leitura
+💡 Minha leitura
 
 Estamos entrando em uma nova fase no uso de agentes de IA.
 
-NêÂ£o basta apenas ter modelos poderosos ê¢â¬â
-êÂ© preciso dar a eles memêÂ³ria e continuidade de contexto.
+Não basta apenas ter modelos poderosos —
+é preciso dar a eles memória e continuidade de contexto.
 
-Projetos como o Claude-Mem sêÂ£o um passo importante para transformar agentes em verdadeiros colaboradores de longo prazo no desenvolvimento.
+Projetos como o Claude-Mem são um passo importante para transformar agentes em verdadeiros colaboradores de longo prazo no desenvolvimento.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-09
+**ARCKHÉ AI** · 2026-04-09
 
 https://github.com/thedotmack/claude-mem

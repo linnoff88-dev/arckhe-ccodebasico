@@ -1,170 +1,170 @@
 # General
 
-> TêÂ³pico 1 êÂ· 15 mensagens êÂºteis de 74 totais
+> Tópico 1 · 15 mensagens úteis de 74 totais
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-05-23
+**ARCKHÉ AITLGrupo** · 2026-05-23
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Renan!
+🎉 Bem-vindo(a) ao grupo, Renan!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**Agerlan** êÂ· 2026-05-21
+**Agerlan** · 2026-05-21
 
-/status@ARCKHÉTLGrupobot
+/status@ARCKHÉ AITLGrupobot
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-05-08
+**ARCKHÉ AITLGrupo** · 2026-05-08
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Paulo!
+🎉 Bem-vindo(a) ao grupo, Paulo!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-27
+**ARCKHÉ AI** · 2026-04-27
 
 olha no menu de comandos do Claude vc desativa
 
 ---
 
-**Ju** êÂ· 2026-04-26
+**Ju** · 2026-04-26
 
-Pessoal, alguêÂ©m sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integraêÂ§êÂ£o via API, entretanto fica me pedindo permissêÂ£o para tudas as tarefas
+Pessoal, alguém sabe se tem como integrar o claude para realizar minhas campanhas no meta? Eu consegui fazer a integração via API, entretanto fica me pedindo permissão para tudas as tarefas
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-04-20
+**ARCKHÉ AITLGrupo** · 2026-04-20
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, MARY!
+🎉 Bem-vindo(a) ao grupo, MARY!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-04-19
+**ARCKHÉ AITLGrupo** · 2026-04-19
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, IlêÂ¢nio!
+🎉 Bem-vindo(a) ao grupo, Ilânio!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-04-18
+**ARCKHÉ AITLGrupo** · 2026-04-18
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Diogo!
+🎉 Bem-vindo(a) ao grupo, Diogo!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**Luis** êÂ· 2026-04-13
+**Luis** · 2026-04-13
 
 /status
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-04-05
+**ARCKHÉ AITLGrupo** · 2026-04-05
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Alex!
+🎉 Bem-vindo(a) ao grupo, Alex!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
-
-Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
-
----
-
-**ARCKHÉTLGrupo** êÂ· 2026-04-01
-
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Victor Morais!
-
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
-
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-03-30
+**ARCKHÉ AITLGrupo** · 2026-04-01
 
-ê¢Åâ¦ Email cadastrado com sucesso!
+🎉 Bem-vindo(a) ao grupo, Victor Morais!
 
-ê°Å¸âÂ¤ Nome: Clayton Yoshizaki
-ê°Å¸âÂ§ Email: arqclayton@hotmail.com
+✅ Você foi cadastrado automaticamente no sistema.
 
-Use /status para mais informaêÂ§êÂµes.
-
----
-
-**ARCKHÉTLGrupo** êÂ· 2026-03-30
-
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Clayton!
-
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
-
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação
 
 ---
 
-**Bruno** êÂ· 2026-03-21
+**ARCKHÉ AITLGrupo** · 2026-03-30
+
+✅ Email cadastrado com sucesso!
+
+👤 Nome: Clayton Yoshizaki
+📧 Email: arqclayton@hotmail.com
+
+Use /status para mais informações.
+
+---
+
+**ARCKHÉ AITLGrupo** · 2026-03-30
+
+🎉 Bem-vindo(a) ao grupo, Clayton!
+
+✅ Você foi cadastrado automaticamente no sistema.
+
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
+
+Use /registrar para vincular seu email
+Use /status para verificar sua situação
+
+---
+
+**Bruno** · 2026-03-21
 
 /plugin
 
 ---
 
-**ARCKHÉTLGrupo** êÂ· 2026-03-18
+**ARCKHÉ AITLGrupo** · 2026-03-18
 
-ê°Å¸Å½â° Bem-vindo(a) ao grupo, Tom!
+🎉 Bem-vindo(a) ao grupo, Tom!
 
-ê¢Åâ¦ VocêÂª foi cadastrado automaticamente no sistema.
+✅ Você foi cadastrado automaticamente no sistema.
 
-ê¢Å¡Â ê¯Â¸Â IMPORTANTE: Para receber avisos sobre vencimento e renovaêÂ§êÂ£o, inicie uma conversa comigo:
-ê°Å¸ââ° @ARCKHÉTLGrupobot (clique e aperte INICIAR)
+⚠️ IMPORTANTE: Para receber avisos sobre vencimento e renovação, inicie uma conversa comigo:
+👉 @ARCKHÉ AITLGrupobot (clique e aperte INICIAR)
 
 Use /registrar para vincular seu email
-Use /status para verificar sua situaêÂ§êÂ£o
+Use /status para verificar sua situação

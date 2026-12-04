@@ -1,239 +1,239 @@
 # O NotebookLM Reimaginado (com API!)
 
-> TêÂ³pico 2501 êÂ· 15 mensagens êÂºteis de 41 totais
+> Tópico 2501 · 15 mensagens úteis de 41 totais
 
 ---
 
-**Monica** êÂ· 2026-01-16
+**Monica** · 2026-01-16
 
-EstêÂ¡ com erro https://github.com/linnoff88-dev/notebookLMx
-
----
-
-**ARCKHÉ** êÂ· 2026-01-16
-
-## ê°Å¸âË Documento 1 (jêÂ¡ criado)
-
-**NotebookLM Reimagined ê¢â¬â Documento Completo do Projeto**
-ê¢Å¾Â¡ê¯Â¸Â Foco **100% no projeto especêÂ­fico** que ele construiu (NotebookLM Reimagined)
-ê¢Å¾Â¡ê¯Â¸Â Serve como **PRD + arquitetura + referêÂªncia têÂ©cnica** desse caso real
+Está com erro https://github.com/inematds/notebookLMx
 
 ---
 
-## ê°Å¸ââ¢ Documento 2 (acabou de ser criado)
+**ARCKHÉ AI** · 2026-01-16
 
-**Guia Completo ê¢â¬â Como Criar um Projeto com Claude Code (MêÂ©todo do VêÂ­deo)**
-ê¢Å¾Â¡ê¯Â¸Â Foco **no Mêâ°TODO**, nêÂ£o no NotebookLM
-ê¢Å¾Â¡ê¯Â¸Â ContêÂ©m:
+## 📘 Documento 1 (já criado)
+
+**NotebookLM Reimagined – Documento Completo do Projeto**
+➡️ Foco **100% no projeto específico** que ele construiu (NotebookLM Reimagined)
+➡️ Serve como **PRD + arquitetura + referência técnica** desse caso real
+
+---
+
+## 📕 Documento 2 (acabou de ser criado)
+
+**Guia Completo – Como Criar um Projeto com Claude Code (Método do Vídeo)**
+➡️ Foco **no MÉTODO**, não no NotebookLM
+➡️ Contém:
 
 * mentalidade correta
-* documentos obrigatêÂ³rios (Vision, Spec, Implementation)
+* documentos obrigatórios (Vision, Spec, Implementation)
 * prompts exatos (Kickoff, Feature, DB, Bug, QC, UX, Exploration)
 * uso de MCPs
-* construêÂ§êÂ£o incremental
+* construção incremental
 * controle de qualidade
-* boas prêÂ¡ticas reais que ele aprendeu ê¢â¬Åna dorê¢â¬Â
+* boas práticas reais que ele aprendeu “na dor”
 
-ê°Å¸âÅ Esse segundo documento êÂ© um **playbook universal**:
-VocêÂª pode usar para **qualquer projeto** (SaaS, API, app interno, produto comercial).
-
----
+📌 Esse segundo documento é um **playbook universal**:
+Você pode usar para **qualquer projeto** (SaaS, API, app interno, produto comercial).
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+---
+
+**ARCKHÉ AI** · 2026-01-16
 
 Criei o **primeiro documento completo**  com **tudo o que temos sobre o projeto NotebookLM Reimagined**:
 
-* visêÂ£o e filosofia
-* princêÂ­pios de design (API-first, modular, incremental)
-* stack tecnolêÂ³gica
+* visão e filosofia
+* princípios de design (API-first, modular, incremental)
+* stack tecnológica
 * arquitetura RAG detalhada
-* todas as funcionalidades (chat, podcast, vêÂ­deo, pesquisa, estudo, exportaêÂ§êÂ£o etc.)
+* todas as funcionalidades (chat, podcast, vídeo, pesquisa, estudo, exportação etc.)
 * sistema de personas
-* API e integraêÂ§êÂµes
-* metodologia de construêÂ§êÂ£o passo a passo
-* controle de qualidade, correêÂ§êÂ£o de bugs e exploraêÂ§êÂ£o
-* documentaêÂ§êÂ£o e entrega
+* API e integrações
+* metodologia de construção passo a passo
+* controle de qualidade, correção de bugs e exploração
+* documentação e entrega
 * filosofia final do projeto
 
-ê°Å¸âÅ Esse documento funciona como:
+📌 Esse documento funciona como:
 
-* **PRD + arquitetura + guia têÂ©cnico** do NotebookLM Reimagined
+* **PRD + arquitetura + guia técnico** do NotebookLM Reimagined
 * Base para **replicar**, **adaptar** ou **evoluir** o projeto
 
-ê°Å¸ââ° PrêÂ³ximo passo (segundo documento, como vocêÂª pediu):
+👉 Próximo passo (segundo documento, como você pediu):
 Posso criar um **Documento 2** focado em:
 
 * **playbook operacional** (prompts prontos, comandos, ordem exata)
-* ou **guia de replicaêÂ§êÂ£o passo a passo** (do zero atêÂ© rodar)
-* ou **template genêÂ©rico** para aplicar esse mêÂ©todo a qualquer outro projeto
+* ou **guia de replicação passo a passo** (do zero até rodar)
+* ou **template genérico** para aplicar esse método a qualquer outro projeto
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-## ê°Å¸Å¡â¬ 1. PROJECT KICKOFF
+## 🚀 1. PROJECT KICKOFF
 
-**Execute o plano de implementaêÂ§êÂ£o em `CLAUDE.md` do inêÂ­cio ao fim.**
+**Execute o plano de implementação em `CLAUDE.md` do início ao fim.**
 
-VocêÂª tem autonomia total para:
+Você tem autonomia total para:
 
 * Configurar o banco de dados usando o **Supabase MCP**
 * Criar a estrutura inicial do **frontend**
 * Implementar todas as **funcionalidades principais**
 * Testar interagindo com o **localhost**
 
-ê°Å¸ââ° FaêÂ§a commits do progresso **incrementalmente**.
-ê°Å¸ââ° **Sinalize bloqueios imediatamente**.
+👉 Faça commits do progresso **incrementalmente**.
+👉 **Sinalize bloqueios imediatamente**.
 
 ---
 
-## ê°Å¸ââê¯Â¸Â 2. DATABASE & BACKEND
+## 🗄️ 2. DATABASE & BACKEND
 
 **Projete e implemente o esquema de banco de dados para [funcionalidade].**
 
 **Requisitos:**
 
-* Criar tabelas com **chaves estrangeiras** e **êÂ­ndices** adequados
-* Ativar polêÂ­ticas de **Row Level Security (RLS)**
+* Criar tabelas com **chaves estrangeiras** e **índices** adequados
+* Ativar políticas de **Row Level Security (RLS)**
 * Adicionar timestamps de **created_at / updated_at**
 * Criar os **endpoints de API** correspondentes
 * Testar com dados de exemplo via **Supabase MCP**
 
-ê°Å¸ââ° Use como referêÂªncia os **padrêÂµes existentes no cêÂ³digo**.
+👉 Use como referência os **padrões existentes no código**.
 
 ---
 
-## ê¢Â­Â 3. FEATURE REQUEST
+## ⭐ 3. FEATURE REQUEST
 
 **Implemente [nome da funcionalidade] com os seguintes requisitos:**
 
-**HistêÂ³ria do UsuêÂ¡rio:**
-Como usuêÂ¡rio, eu quero **[aêÂ§êÂ£o]** para que eu obtenha **[benefêÂ­cio]**.
+**História do Usuário:**
+Como usuário, eu quero **[ação]** para que eu obtenha **[benefício]**.
 
-**CritêÂ©rios de AceitaêÂ§êÂ£o:**
+**Critérios de Aceitação:**
 
-* [ ] A funcionalidade êÂ© acessêÂ­vel a partir de **[local]**
-* [ ] Os dados persistem entre sessêÂµes
-* [ ] Estados de carregamento sêÂ£o tratados corretamente
-* [ ] Erros exibem mensagens amigêÂ¡veis ao usuêÂ¡rio
+* [ ] A funcionalidade é acessível a partir de **[local]**
+* [ ] Os dados persistem entre sessões
+* [ ] Estados de carregamento são tratados corretamente
+* [ ] Erros exibem mensagens amigáveis ao usuário
 
-ê°Å¸ââ° Verifique **conflitos com o cêÂ³digo existente** antes de implementar.
-
----
-
-## ê°Å¸Å½Â¨ 4. UI/UX FEEDBACK
-
-**A interface atual precisa de melhorias. Problemas especêÂ­ficos:**
-
-1. **[Componente]** parece poluêÂ­do ê¢â¬â simplifique o layout
-2. Estados de carregamento sêÂ£o bruscos ê¢â¬â use **transiêÂ§êÂµes sutis**
-3. êÂcones parecem genêÂ©ricos ê¢â¬â considere **Phosphor** ou **Lucide**
-4. EspaêÂ§amento inconsistente ê¢â¬â revise **padding/margens**
-
-ê°Å¸ââ° Crie uma **especificaêÂ§êÂ£o de reformulaêÂ§êÂ£o da UI** com *antes/depois*.
-ê°Å¸ââ° Use **[concorrente]** como referêÂªncia para **[padrêÂ£o especêÂ­fico]**.
+👉 Verifique **conflitos com o código existente** antes de implementar.
 
 ---
 
-## ê°Å¸âÂ 5. QUALITY CONTROL
+## 🎨 4. UI/UX FEEDBACK
 
-**Audite [funcionalidade/sistema] para prontidêÂ£o em produêÂ§êÂ£o.**
+**A interface atual precisa de melhorias. Problemas específicos:**
+
+1. **[Componente]** parece poluído — simplifique o layout
+2. Estados de carregamento são bruscos — use **transições sutis**
+3. Ícones parecem genéricos — considere **Phosphor** ou **Lucide**
+4. Espaçamento inconsistente — revise **padding/margens**
+
+👉 Crie uma **especificação de reformulação da UI** com *antes/depois*.
+👉 Use **[concorrente]** como referência para **[padrão específico]**.
+
+---
+
+## 🔍 5. QUALITY CONTROL
+
+**Audite [funcionalidade/sistema] para prontidão em produção.**
 
 **Verifique:**
 
 * [ ] Todos os endpoints retornam **dados reais** (sem mocks/placeholders)
 * [ ] Tratamento de erros cobre **casos extremos**
-* [ ] Respostas da API batem com a **documentaêÂ§êÂ£o**
-* [ ] Consultas ao banco estêÂ£o **otimizadas**
-* [ ] **AutenticaêÂ§êÂ£o** êÂ© aplicada corretamente
+* [ ] Respostas da API batem com a **documentação**
+* [ ] Consultas ao banco estão **otimizadas**
+* [ ] **Autenticação** é aplicada corretamente
 
-ê°Å¸ââ° Teste cada endpoint **programaticamente** e **relate os resultados**.
+👉 Teste cada endpoint **programaticamente** e **relate os resultados**.
 
 ---
 
-## ê°Å¸Ââº 6. BUG FIX
+## 🐛 6. BUG FIX
 
-**[Funcionalidade] nêÂ£o estêÂ¡ funcionando como esperado.**
+**[Funcionalidade] não está funcionando como esperado.**
 
 **Comportamento atual:**
-ê¢â¬â o que acontece
+– o que acontece
 
 **Comportamento esperado:**
-ê¢â¬â o que deveria acontecer
+– o que deveria acontecer
 
 **Passos para reproduzir:**
 
 1. passo 1
 2. passo 2
 
-ê°Å¸ââ° Investigue a **causa raiz** antes de corrigir.
-ê°Å¸ââ° Verifique componentes relacionados.
-ê°Å¸ââ° Adicione **logs de erro** para evitar falhas silenciosas.
+👉 Investigue a **causa raiz** antes de corrigir.
+👉 Verifique componentes relacionados.
+👉 Adicione **logs de erro** para evitar falhas silenciosas.
 
 ---
 
-## ê°Å¸âÂ¬ 7. EXPLORATION
+## 🔬 7. EXPLORATION
 
-**Analise [concorrente/referêÂªncia] para entender a abordagem.**
+**Analise [concorrente/referência] para entender a abordagem.**
 
-**êÂreas de foco:**
+**Áreas de foco:**
 
-1. Fluxo do usuêÂ¡rio do **[inêÂ­cio] ao [fim]**
-2. Como lidam com **[funcionalidade especêÂ­fica]**
-3. PadrêÂµes de UI que valem adotar
+1. Fluxo do usuário do **[início] ao [fim]**
+2. Como lidam com **[funcionalidade específica]**
+3. Padrões de UI que valem adotar
 4. Funcionalidades ausentes
 
-ê°Å¸ââ° Use o **Chrome MCP** para interagir com o produto ao vivo.
-ê°Å¸ââ° Documente achados com **screenshots** e **recomendaêÂ§êÂµes**.
+👉 Use o **Chrome MCP** para interagir com o produto ao vivo.
+👉 Documente achados com **screenshots** e **recomendações**.
 
 ---
 
-### ê°Å¸Â§Â© VisêÂ£o geral
+### 🧩 Visão geral
 
 Esses 7 cards formam um **playbook completo de desenvolvimento com IA**, indo de:
-**ideia ê¢â â implementaêÂ§êÂ£o ê¢â â UX ê¢â â QA ê¢â â correêÂ§êÂ£o ê¢â â pesquisa ê¢â â evoluêÂ§êÂ£o**.
+**ideia → implementação → UX → QA → correção → pesquisa → evolução**.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-InstruêÂ§êÂµes:
+Instruções:
 
 1. **PROJECT KICKOFF**
-   ê¢â¬â InêÂ­cio do projeto / execuêÂ§êÂ£o do plano em `CLAUDE.md`
+   – Início do projeto / execução do plano em `CLAUDE.md`
 
 2. **DATABASE & BACKEND**
-   ê¢â¬â Design e implementaêÂ§êÂ£o do banco de dados e backend
+   – Design e implementação do banco de dados e backend
 
 3. **FEATURE REQUEST**
-   ê¢â¬â SolicitaêÂ§êÂ£o e especificaêÂ§êÂ£o de nova funcionalidade (user story + critêÂ©rios)
+   – Solicitação e especificação de nova funcionalidade (user story + critérios)
 
 4. **UI/UX FEEDBACK**
-   ê¢â¬â Feedback e melhorias de interface e experiêÂªncia do usuêÂ¡rio
+   – Feedback e melhorias de interface e experiência do usuário
 
 5. **QUALITY CONTROL**
-   ê¢â¬â Auditoria de qualidade e prontidêÂ£o para produêÂ§êÂ£o
+   – Auditoria de qualidade e prontidão para produção
 
 6. **BUG FIX**
-   ê¢â¬â CorreêÂ§êÂ£o de bugs com comportamento atual, esperado e passos
+   – Correção de bugs com comportamento atual, esperado e passos
 
 7. **EXPLORATION**
-   ê¢â¬â ExploraêÂ§êÂ£o/anêÂ¡lise de concorrentes ou referêÂªncias
+   – Exploração/análise de concorrentes ou referências
 
-ê°Å¸ââ° Em conjunto, essas imagens formam um **framework completo de desenvolvimento com IA**, cobrindo:
+👉 Em conjunto, essas imagens formam um **framework completo de desenvolvimento com IA**, cobrindo:
 
 * planejamento
-* implementaêÂ§êÂ£o
+* implementação
 * UX
 * qualidade
-* correêÂ§êÂµes
+* correções
 * pesquisa de mercado
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
 etc.)
 
@@ -241,47 +241,47 @@ etc.)
 
 ## 7) API-first de verdade: 50 endpoints + request builder
 
-Ele nêÂ£o sêÂ³ criou endpoints; ele criou dentro da UI:
+Ele não só criou endpoints; ele criou dentro da UI:
 
 * **API documentation tab** (GET/POST/PATCH/DELETE explicados)
 * **API Request Builder**
 
-  * escolhe operaêÂ§êÂ£o (chat, listar sources, gerar podcastê¢â¬Â¦)
-  * ele **auto-preenche** a requisiêÂ§êÂ£o HTTP
-  * vocêÂª sêÂ³ cola a API key e dispara (inclui templates para n8n/Make/Zapier)
+  * escolhe operação (chat, listar sources, gerar podcast…)
+  * ele **auto-preenche** a requisição HTTP
+  * você só cola a API key e dispara (inclui templates para n8n/Make/Zapier)
 
-Esse êÂ© o ê¢â¬Åprodutoê¢â¬Â que transforma o app em infraestrutura reutilizêÂ¡vel.
+Esse é o “produto” que transforma o app em infraestrutura reutilizável.
 
 ---
 
-## 8) Qualidade, bugs e ê¢â¬Åcomo pedir correêÂ§êÂ£oê¢â¬Â
+## 8) Qualidade, bugs e “como pedir correção”
 
-Ele alerta que o Claude pode ê¢â¬Åmentirê¢â¬Â com mock/fake data, entêÂ£o ele recomenda:
+Ele alerta que o Claude pode “mentir” com mock/fake data, então ele recomenda:
 
-* abrir sessêÂ£o sêÂ³ de QA
+* abrir sessão só de QA
 * checar se endpoints retornam dados reais
-* testar no localhost (e atêÂ© usar Claude + Chrome para verificar UI)
+* testar no localhost (e até usar Claude + Chrome para verificar UI)
 
-Para bug reports, ele dêÂ¡ um formato bem claro:
+Para bug reports, ele dá um formato bem claro:
 
 * **Comportamento atual**
 * **Comportamento esperado**
 * **Passos para reproduzir**
-* ê¢â¬ÅInvestigue a causa antes de corrigirê¢â¬Â
-* ê¢â¬ÅDiga quais arquivos serêÂ£o afetadosê¢â¬Â
+* “Investigue a causa antes de corrigir”
+* “Diga quais arquivos serão afetados”
 
 ---
 
-## 9) PrêÂ¡ticas que ele recomenda (e diz que usou)
+## 9) Práticas que ele recomenda (e diz que usou)
 
-* **Commits incrementais** no GitHub (checkpoints pra voltar atrêÂ¡s)
+* **Commits incrementais** no GitHub (checkpoints pra voltar atrás)
 * **Checklist no Implementation Guide** (porque o contexto estoura)
 * Ler documentos na ordem:
 
   1. Vision
   2. Spec
   3. Implementation Guide
-* ê¢â¬ÅFalar como humanoê¢â¬Â com Claude: explicar o *porquêÂª*, nêÂ£o sêÂ³ lista de tasks
+* “Falar como humano” com Claude: explicar o *porquê*, não só lista de tasks
 
 ---
 
@@ -292,44 +292,44 @@ Ele montou como um produto real:
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-Ele montou o projeto como um **processo bem ê¢â¬Åproduto + engenhariaê¢â¬Â**, guiado por documentos e construêÂ§êÂ£o incremental (nêÂ£o foi ê¢â¬Åum prompt mêÂ¡gicoê¢â¬Â). Aqui estêÂ¡ o **jeito que ele descreve que fez**, em formato de passo a passo:
+Ele montou o projeto como um **processo bem “produto + engenharia”**, guiado por documentos e construção incremental (não foi “um prompt mágico”). Aqui está o **jeito que ele descreve que fez**, em formato de passo a passo:
 
-## 1) Ideia e princêÂ­pio central
+## 1) Ideia e princípio central
 
-A ideia nasceu de uma frustraêÂ§êÂ£o: **NotebookLM êÂ© bom, mas nêÂ£o êÂ© API-first**.
-EntêÂ£o o objetivo virou:
+A ideia nasceu de uma frustração: **NotebookLM é bom, mas não é API-first**.
+Então o objetivo virou:
 
-* **Replicar as funêÂ§êÂµes do NotebookLM**
+* **Replicar as funções do NotebookLM**
 * **Adicionar o que power users pedem**
-* Fazer tudo **API-first** (a UI êÂ© sêÂ³ mais um cliente)
-* Permitir uso por **API + MCP + automaêÂ§êÂµes** (n8n/Zapier/Make)
+* Fazer tudo **API-first** (a UI é só mais um cliente)
+* Permitir uso por **API + MCP + automações** (n8n/Zapier/Make)
 
-Isso vira o ê¢â¬Ånorteê¢â¬Â do projeto: *cada feature precisa existir como endpoint*.
+Isso vira o “norte” do projeto: *cada feature precisa existir como endpoint*.
 
 ---
 
-## 2) PreparaêÂ§êÂ£o: ê¢â¬Åcare packageê¢â¬Â de documentaêÂ§êÂ£o
+## 2) Preparação: “care package” de documentação
 
 Antes de sair codando, ele criou um pacote de guias para o Claude Code seguir:
 
-* **Vision document** (visêÂ£o, princêÂ­pios, o ê¢â¬ÅporquêÂªê¢â¬Â)
-* **Project specification** (especificaêÂ§êÂ£o têÂ©cnica)
-* **Implementation guide** (ordem e checklist de implementaêÂ§êÂ£o)
+* **Vision document** (visão, princípios, o “porquê”)
+* **Project specification** (especificação técnica)
+* **Implementation guide** (ordem e checklist de implementação)
 
-Ele diz que usou **Perplexity Pro (Labs)** para buscar documentaêÂ§êÂ£o atualizada (Supabase, Vercel, Gemini etc.) e gerar markdown **otimizado para Claude Code**, e depois fez vêÂ¡rias iteraêÂ§êÂµes (e atêÂ© ê¢â¬Åreverse promptingê¢â¬Â depois que o projeto jêÂ¡ existia).
+Ele diz que usou **Perplexity Pro (Labs)** para buscar documentação atualizada (Supabase, Vercel, Gemini etc.) e gerar markdown **otimizado para Claude Code**, e depois fez várias iterações (e até “reverse prompting” depois que o projeto já existia).
 
 ---
 
-## 3) PrêÂ©-requisitos (o setup que ele pede primeiro)
+## 3) Pré-requisitos (o setup que ele pede primeiro)
 
 Nos docs, ele instrui o Claude (e quem vai replicar) a configurar:
 
 1. **Supabase**
 
    * banco (Postgres), auth, storage
-   * usado como ê¢â¬Åcentroê¢â¬Â do app (ele diz que 99% vive ali)
+   * usado como “centro” do app (ele diz que 99% vive ali)
 2. **Vercel**
 
    * hospeda o frontend e os endpoints (API)
@@ -338,30 +338,30 @@ Nos docs, ele instrui o Claude (e quem vai replicar) a configurar:
    * File Search (RAG), TTS (podcast multi-voz), research
 4. **Atlas/Alibaba (opcional)**
 
-   * vêÂ­deo via Wan 2.5 (porque Veo êÂ© caro)
+   * vídeo via Wan 2.5 (porque Veo é caro)
 
 Ele recomenda usar **MCPs** para acelerar:
 
 * Supabase MCP (criar tabelas, policies, storage etc.)
 * Vercel MCP (deploy/config)
 
-E comenta um padrêÂ£o bem prêÂ¡tico:
+E comenta um padrão bem prático:
 
-* pegar o ê¢â¬Åcomando one-linerê¢â¬Â de instalaêÂ§êÂ£o do MCP (com token) via pesquisa e colar no Claude Code
-* reiniciar a sessêÂ£o e verificar `/mcp` para garantir que conectou
+* pegar o “comando one-liner” de instalação do MCP (com token) via pesquisa e colar no Claude Code
+* reiniciar a sessão e verificar `/mcp` para garantir que conectou
 
 ---
 
-## 4) Estrutura do projeto (organizaêÂ§êÂ£o que ele seguiu)
+## 4) Estrutura do projeto (organização que ele seguiu)
 
-Ele descreve uma arquitetura têÂ­pica:
+Ele descreve uma arquitetura típica:
 
 * **Frontend:** Next.js
 * **Backend:** FastAPI
 * **Supabase:** dados, login, storage
 * **Vercel:** hosting + endpoints
 
-E ele enfatiza a organizaêÂ§êÂ£o por ê¢â¬Åroutersê¢â¬Â no backend:
+E ele enfatiza a organização por “routers” no backend:
 
 * `routers/notebooks`
 * `routers/sources`
@@ -371,30 +371,30 @@ E ele enfatiza a organizaêÂ§êÂ£o por ê¢â¬Åroutersê¢â¬Â
 * `routers/study_materials`
   etc.
 
-Isso jêÂ¡ ê¢â¬Åmoldaê¢â¬Â as features como endpoints desde o comeêÂ§o.
+Isso já “molda” as features como endpoints desde o começo.
 
 ---
 
-## 5) ConstruêÂ§êÂ£o incremental (o mêÂ©todo ê¢â¬Å1 feature por vezê¢â¬Â)
+## 5) Construção incremental (o método “1 feature por vez”)
 
-Ele bate muito nessa tecla: **nêÂ£o dêÂ¡ pra oneshot**.
+Ele bate muito nessa tecla: **não dá pra oneshot**.
 
 O fluxo foi algo assim:
 
-1. **Scaffold / fundaêÂ§êÂ£o**
+1. **Scaffold / fundação**
 
    * criar o esqueleto do Next.js e do FastAPI
-   * autenticaêÂ§êÂ£o e modelo de dados bêÂ¡sico
+   * autenticação e modelo de dados básico
 2. **Notebooks e Sources**
 
    * criar notebook, listar, atualizar
    * adicionar fontes (PDF/DOCX/URLs/YouTube)
    * salvar no Supabase Storage
-3. **RAG (chat com citaêÂ§êÂµes)**
+3. **RAG (chat com citações)**
 
    * enviar fonte para Gemini File Search API
-   * query -> embeddings/vetores -> chunks -> resposta + citaêÂ§êÂµes
-4. **Recursos ê¢â¬Åderivadosê¢â¬Â**
+   * query -> embeddings/vetores -> chunks -> resposta + citações
+4. **Recursos “derivados”**
 
    * flashcards/quizzes/study guide/FAQ (tudo via prompt + JSON)
    * mindmap via Mermaid
@@ -403,12 +403,12 @@ O fluxo foi algo assim:
    * slide deck -> JSON -> gerar PPTX (libs JS)
    * report -> JSON -> DOCX
    * tabela -> CSV/Excel
-   * infogrêÂ¡fico via Nano Banana
+   * infográfico via Nano Banana
 6. **Podcast**
 
    * Gemini gera roteiro (duas vozes)
    * Gemini TTS multi-speaker -> MP3
-7. **VêÂ­deo**
+7. **Vídeo**
 
    * Gemini cria cenas curtas
    * envia para Wan 2.5 (Alibaba) -> MP4
@@ -417,164 +417,164 @@ O fluxo foi algo assim:
    * juntar tudo do Supabase (chats, assets, fontes)
    * empacotar ZIP
 
-Regra dele: **cada feature costuma virar uma ê¢â¬ÅsessêÂ£oê¢â¬Â separada** com o Claude, para nêÂ£o misturar contexto e quebrar coisas.
+Regra dele: **cada feature costuma virar uma “sessão” separada** com o Claude, para não misturar contexto e quebrar coisas.
 
 ---
 
-## 6) A ê¢â¬Åcolaê¢â¬Â que faz tudo se comportar igual: Settings/Persona
+## 6) A “cola” que faz tudo se comportar igual: Settings/Persona
 
-Ele implementou um sistema de **persona** e preferêÂªncias:
+Ele implementou um sistema de **persona** e preferências:
 
-* Simple explainer, critical reviewer, technical expert, creative thinker, customê¢â¬Â¦
+* Simple explainer, critical reviewer, technical expert, creative thinker, custom…
 * tamanho da resposta, tom, estilo
 
-Tecnicamente, isso êÂ© ê¢â¬Åprompt manipulationê¢â¬Â:
+Tecnicamente, isso é “prompt manipulation”:
 
-* o app monta instruêÂ§êÂµes da persona
+* o app monta instruções da persona
 * injeta isso em **todas** as chamadas relevantes (chat, flashcards,
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-êâtima pergunta ê¢â¬â essa êÂ© **a chave do projeto**.
-Resposta curta: **ele nêÂ£o copiou o NotebookLM por dentro**.
-Resposta correta: **ele recriou as funcionalidades usando APIs pêÂºblicas e arquitetura prêÂ³pria**.
+Ótima pergunta — essa é **a chave do projeto**.
+Resposta curta: **ele não copiou o NotebookLM por dentro**.
+Resposta correta: **ele recriou as funcionalidades usando APIs públicas e arquitetura própria**.
 
-Vou explicar **passo a passo, em linguagem clara**, como ele conseguiu ê¢â¬Åcopiarê¢â¬Â as funcionalidades do NotebookLM ê°Å¸ââ¡
-
----
-
-## 1ê¯Â¸Âê¢ÆÂ£ Ele NêÆO teve acesso ao cêÂ³digo do NotebookLM
-
-Isso êÂ© importante deixar claro:
-
-* ê¢ÂÅ NêÂ£o usou cêÂ³digo do Google
-* ê¢ÂÅ NêÂ£o fez engenharia reversa ilegal
-* ê¢ÂÅ NêÂ£o acessou sistemas internos
-
-ê¢Å¾Â¡ê¯Â¸Â Ele **reproduziu o comportamento**, nêÂ£o a implementaêÂ§êÂ£o.
-
-Exatamente como alguêÂ©m recria um ê¢â¬ÅGoogle Docsê¢â¬Â usando outras tecnologias.
+Vou explicar **passo a passo, em linguagem clara**, como ele conseguiu “copiar” as funcionalidades do NotebookLM 👇
 
 ---
 
-## 2ê¯Â¸Âê¢ÆÂ£ O segredo: NotebookLM êÂ© ê¢â¬ÅsêÂ³ê¢â¬Â RAG + UI
+## 1️⃣ Ele NÃO teve acesso ao código do NotebookLM
 
-Por trêÂ¡s do NotebookLM, existem blocos bem conhecidos:
+Isso é importante deixar claro:
 
-| FunêÂ§êÂ£o do NotebookLM | Como ele recriou           |
+* ❌ Não usou código do Google
+* ❌ Não fez engenharia reversa ilegal
+* ❌ Não acessou sistemas internos
+
+➡️ Ele **reproduziu o comportamento**, não a implementação.
+
+Exatamente como alguém recria um “Google Docs” usando outras tecnologias.
+
+---
+
+## 2️⃣ O segredo: NotebookLM é “só” RAG + UI
+
+Por trás do NotebookLM, existem blocos bem conhecidos:
+
+| Função do NotebookLM | Como ele recriou           |
 | -------------------- | -------------------------- |
 | Upload de documentos | Supabase Storage           |
 | Busca nos documentos | Gemini File Search API     |
 | Chat com fontes      | RAG via embeddings         |
-| CitaêÂ§êÂµes             | Retorno estruturado da API |
-| HistêÂ³rico            | Banco de dados             |
+| Citações             | Retorno estruturado da API |
+| Histórico            | Banco de dados             |
 | UI                   | Next.js                    |
 
 Ou seja:
-ê°Å¸âÅ **Nada ali êÂ© mêÂ¡gico ou exclusivo** ê¢â¬â sêÂ³ bem integrado.
+📌 **Nada ali é mágico ou exclusivo** — só bem integrado.
 
 ---
 
-## 3ê¯Â¸Âê¢ÆÂ£ Como ele recriou o ê¢â¬Åchat com documentosê¢â¬Â
+## 3️⃣ Como ele recriou o “chat com documentos”
 
-Este êÂ© o coraêÂ§êÂ£o do NotebookLM.
+Este é o coração do NotebookLM.
 
 ### Passo a passo:
 
-1. UsuêÂ¡rio faz upload de PDF / DOCX / texto / link
+1. Usuário faz upload de PDF / DOCX / texto / link
 2. Arquivo vai para o **Supabase Storage**
-3. O arquivo êÂ© enviado para a **Gemini File Search API**
+3. O arquivo é enviado para a **Gemini File Search API**
 4. A API:
 
-   * quebra o conteêÂºdo em *chunks*
+   * quebra o conteúdo em *chunks*
    * cria embeddings
    * indexa semanticamente
-5. Quando o usuêÂ¡rio pergunta algo:
+5. Quando o usuário pergunta algo:
 
    * a pergunta vira um vetor
-   * a API busca os trechos mais prêÂ³ximos
-   * Gemini gera a resposta **com citaêÂ§êÂµes**
+   * a API busca os trechos mais próximos
+   * Gemini gera a resposta **com citações**
 
-ê¢Å¾Â¡ê¯Â¸Â Isso êÂ© exatamente o que o NotebookLM faz.
+➡️ Isso é exatamente o que o NotebookLM faz.
 
 ---
 
-## 4ê¯Â¸Âê¢ÆÂ£ Como ele recriou podcasts multi-pessoa
+## 4️⃣ Como ele recriou podcasts multi-pessoa
 
 NotebookLM gera aquele podcast famoso.
 
 Ele fez assim:
 
 1. Gemini analisa as fontes
-2. Gera um **roteiro de diêÂ¡logo** (ex: Alex e Sam)
+2. Gera um **roteiro de diálogo** (ex: Alex e Sam)
 3. Usa **Gemini Text-to-Speech multi-speaker**
-4. Cada ê¢â¬Åvozê¢â¬Â vira uma faixa
+4. Cada “voz” vira uma faixa
 5. Junta tudo em um **MP3**
 
-ê°Å¸âÅ NêÂ£o êÂ© ê¢â¬ÅgravaêÂ§êÂ£oê¢â¬Â: êÂ© **script + TTS inteligente**.
+📌 Não é “gravação”: é **script + TTS inteligente**.
 
 ---
 
-## 5ê¯Â¸Âê¢ÆÂ£ Como ele recriou vêÂ­deos explicativos
+## 5️⃣ Como ele recriou vídeos explicativos
 
-NotebookLM agora gera vêÂ­deos.
+NotebookLM agora gera vídeos.
 
 Ele fez:
 
-1. Gemini gera **descriêÂ§êÂ£o das cenas**
+1. Gemini gera **descrição das cenas**
 2. Envia isso para o **Wan 2.5 (Alibaba)**
 3. O modelo gera um **MP4**
-4. Arquivo êÂ© salvo no Supabase
-5. UI sêÂ³ reproduz o vêÂ­deo
+4. Arquivo é salvo no Supabase
+5. UI só reproduz o vídeo
 
-ê¢Å¾Â¡ê¯Â¸Â Ele escolheu Alibaba porque:
+➡️ Ele escolheu Alibaba porque:
 
-* êÂ© 10êâ mais barato que Gemini Veo
+* é 10× mais barato que Gemini Veo
 * qualidade suficiente para explicadores
 
 ---
 
-## 6ê¯Â¸Âê¢ÆÂ£ Flashcards, quizzes, FAQs, pesquisas
+## 6️⃣ Flashcards, quizzes, FAQs, pesquisas
 
-Aqui o truque êÂ© simples, mas poderoso:
+Aqui o truque é simples, mas poderoso:
 
-* Tudo comeêÂ§a no **mesmo contexto RAG**
-* Ele muda **o prompt**, nêÂ£o o sistema
+* Tudo começa no **mesmo contexto RAG**
+* Ele muda **o prompt**, não o sistema
 
 Exemplo:
 
-* ê¢â¬ÅExpliqueê¢â¬Â ê¢â â resposta narrativa
-* ê¢â¬ÅCrie 10 flashcardsê¢â¬Â ê¢â â JSON estruturado
-* ê¢â¬ÅCrie quizê¢â¬Â ê¢â â perguntas + alternativas
-* ê¢â¬ÅPesquisa profundaê¢â¬Â ê¢â â Gemini Research API
+* “Explique” → resposta narrativa
+* “Crie 10 flashcards” → JSON estruturado
+* “Crie quiz” → perguntas + alternativas
+* “Pesquisa profunda” → Gemini Research API
 
-ê°Å¸âÅ Mesma base, mêÂºltiplos outputs.
+📌 Mesma base, múltiplos outputs.
 
 ---
 
-## 7ê¯Â¸Âê¢ÆÂ£ ExportaêÂ§êÂ£o total (o que o Google nêÂ£o fez)
+## 7️⃣ Exportação total (o que o Google não fez)
 
-NotebookLM **nêÂ£o permite exportar tudo**.
+NotebookLM **não permite exportar tudo**.
 
 Ele resolveu assim:
 
 * Tudo fica no Supabase:
 
   * chats
-  * êÂ¡udios
-  * vêÂ­deos
+  * áudios
+  * vídeos
   * imagens
   * slides
 * Um endpoint junta tudo
-* Exporta como **ZIP navegêÂ¡vel**
+* Exporta como **ZIP navegável**
 
-ê¢Å¾Â¡ê¯Â¸Â Isso foi pedido no Reddit e nunca entregue pelo Google.
+➡️ Isso foi pedido no Reddit e nunca entregue pelo Google.
 
 ---
 
-## 8ê¯Â¸Âê¢ÆÂ£ O diferencial REAL: API-first
+## 8️⃣ O diferencial REAL: API-first
 
 O Google fez:
 
@@ -584,68 +584,68 @@ Ele fez:
 
 > NotebookLM Reimagined = **API primeiro**
 
-Tudo êÂ©:
+Tudo é:
 
 * um endpoint
 * documentado
-* acessêÂ­vel externamente
+* acessível externamente
 
-A interface web êÂ© **sêÂ³ um cliente**.
+A interface web é **só um cliente**.
 
 ---
 
-## 9ê¯Â¸Âê¢ÆÂ£ Por que isso êÂ© legal (e legalmente OK)
+## 9️⃣ Por que isso é legal (e legalmente OK)
 
 Ele:
 
-* usou **APIs pêÂºblicas**
+* usou **APIs públicas**
 * usou **modelos comerciais**
-* construiu **infra prêÂ³pria**
-* escreveu **todo o cêÂ³digo**
+* construiu **infra própria**
+* escreveu **todo o código**
 
-Isso êÂ©:
-ê¢Åâ¦ legal
-ê¢Åâ¦ comum em software
-ê¢Åâ¦ replicêÂ¡vel
+Isso é:
+✅ legal
+✅ comum em software
+✅ replicável
 
-O Google **nêÂ£o pode impedir** isso.
-
----
-
-## ê°Å¸ââ Resumo final (em uma frase)
-
-Ele conseguiu ê¢â¬Åcopiarê¢â¬Â o NotebookLM porque o NotebookLM êÂ©, no fundo, **RAG + boas decisêÂµes de produto**, e hoje **qualquer pessoa com APIs, tempo e arquitetura certa consegue recriar isso**.
+O Google **não pode impedir** isso.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+## 🔑 Resumo final (em uma frase)
 
-**Resumo  ê¢â¬ÅClaude Code acabou de construir meu prêÂ³prio NotebookLMê¢â¬Â**
+Ele conseguiu “copiar” o NotebookLM porque o NotebookLM é, no fundo, **RAG + boas decisões de produto**, e hoje **qualquer pessoa com APIs, tempo e arquitetura certa consegue recriar isso**.
 
-O autor explica por que decidiu **recriar o NotebookLM do Google do zero**: como *power user*, ele queria algo totalmente **customizêÂ¡vel, API-first** e utilizêÂ¡vel fora do navegador (via APIs, MCP, n8n, Zapier etc.). Em vez de esperar o Google, ele construiu sua prêÂ³pria versêÂ£o usando **Claude Code**, ampliando todas as funcionalidades existentes e adicionando muitas novas.
+---
+
+**ARCKHÉ AI** · 2026-01-16
+
+**Resumo  “Claude Code acabou de construir meu próprio NotebookLM”**
+
+O autor explica por que decidiu **recriar o NotebookLM do Google do zero**: como *power user*, ele queria algo totalmente **customizável, API-first** e utilizável fora do navegador (via APIs, MCP, n8n, Zapier etc.). Em vez de esperar o Google, ele construiu sua própria versão usando **Claude Code**, ampliando todas as funcionalidades existentes e adicionando muitas novas.
 
 ### O que ele construiu
 
 * Um **NotebookLM Reimaginado** com:
 
   * Chat com documentos (RAG)
-  * GeraêÂ§êÂ£o de **podcasts multi-pessoa** (resumo, deep dive, debate)
-  * **VêÂ­deos explicativos** (usando modelo da Alibaba, bem mais barato)
+  * Geração de **podcasts multi-pessoa** (resumo, deep dive, debate)
+  * **Vídeos explicativos** (usando modelo da Alibaba, bem mais barato)
   * **Pesquisa profunda** com Gemini
   * Materiais de estudo (flashcards, quizzes, FAQs, guias)
-  * Slides, relatêÂ³rios, tabelas de dados, infogrêÂ¡ficos
-  * **ExportaêÂ§êÂ£o completa** do notebook (ZIP com tudo)
-* Tudo êÂ© **rêÂ¡pido**, persistente e organizado por conta de usuêÂ¡rio.
+  * Slides, relatórios, tabelas de dados, infográficos
+  * **Exportação completa** do notebook (ZIP com tudo)
+* Tudo é **rápido**, persistente e organizado por conta de usuário.
 
 ### Grande diferencial
 
-ê¢Å¾Â¡ê¯Â¸Â **Tudo êÂ© API-first**
-A interface web êÂ© sêÂ³ um cliente.
+➡️ **Tudo é API-first**
+A interface web é só um cliente.
 Ele criou:
 
 * **50+ endpoints de API**
 * Um **API Request Builder** visual (gera chamadas HTTP prontas)
-* Possibilidade de usar o sistema em qualquer lugar, nêÂ£o sêÂ³ no browser.
+* Possibilidade de usar o sistema em qualquer lugar, não só no browser.
 
 ### Arquitetura e stack
 
@@ -653,202 +653,202 @@ Ele criou:
 * **Backend:** FastAPI
 * **Infra:** Vercel (deploy + APIs)
 * **Dados/Auth/Storage:** Supabase
-* **IA:** Gemini (RAG, TTS, pesquisa) + Alibaba Wan 2.5 (vêÂ­deo)
+* **IA:** Gemini (RAG, TTS, pesquisa) + Alibaba Wan 2.5 (vídeo)
 
-### Como funciona por dentro (alto nêÂ­vel)
+### Como funciona por dentro (alto nível)
 
-* Uploads vêÂ£o para o **Supabase Storage**
-* ConteêÂºdo êÂ© indexado via **Gemini File Search API**
-* Perguntas viram vetores ê¢â â busca semêÂ¢ntica ê¢â â resposta com **citaêÂ§êÂµes**
-* êÂudio: Gemini gera roteiro + TTS multi-speaker ê¢â â MP3
-* VêÂ­deo: Gemini descreve cenas ê¢â â Alibaba gera MP4
-* Outputs (slides, docs, CSV) sêÂ£o gerados a partir de **JSON**
+* Uploads vão para o **Supabase Storage**
+* Conteúdo é indexado via **Gemini File Search API**
+* Perguntas viram vetores → busca semântica → resposta com **citações**
+* Áudio: Gemini gera roteiro + TTS multi-speaker → MP3
+* Vídeo: Gemini descreve cenas → Alibaba gera MP4
+* Outputs (slides, docs, CSV) são gerados a partir de **JSON**
 
-### ConfiguraêÂ§êÂµes avanêÂ§adas
+### Configurações avançadas
 
-* Personas de resposta (explicador simples, crêÂ­tico, têÂ©cnico, criativo ou custom)
-* PreferêÂªncias de tom, tamanho, estilo
-* Tudo isso êÂ© injetado nos prompts automaticamente em cada chamada de API.
+* Personas de resposta (explicador simples, crítico, técnico, criativo ou custom)
+* Preferências de tom, tamanho, estilo
+* Tudo isso é injetado nos prompts automaticamente em cada chamada de API.
 
-### Processo de construêÂ§êÂ£o (liêÂ§êÂµes principais)
+### Processo de construção (lições principais)
 
-* NêÂ£o dêÂ¡ para ê¢â¬Åone-shotê¢â¬Â um app desses: êÂ© **incremental**, feature por feature
-* Cada funcionalidade merece seu prêÂ³prio ciclo de prompts
+* Não dá para “one-shot” um app desses: é **incremental**, feature por feature
+* Cada funcionalidade merece seu próprio ciclo de prompts
 * Planejamento forte com:
 
   * **PRD / Vision Doc**
-  * EspecificaêÂ§êÂ£o têÂ©cnica
-  * Guia de implementaêÂ§êÂ£o
-* Uso de checklists para nêÂ£o se perder no contexto do Claude Code
+  * Especificação técnica
+  * Guia de implementação
+* Uso de checklists para não se perder no contexto do Claude Code
 * Commits frequentes no GitHub para evitar retrabalho
 
 ### Filosofia
 
-* Mundo modular: construa uma base sêÂ³lida e **troque serviêÂ§os quando quiser**
+* Mundo modular: construa uma base sólida e **troque serviços quando quiser**
 * Priorizar custo, flexibilidade e controle
-* Pensar desde o inêÂ­cio em **uso externo via API**, nêÂ£o sêÂ³ UI
+* Pensar desde o início em **uso externo via API**, não só UI
 
 ### Encerramento
 
 Ele disponibiliza:
 
-* CêÂ³digo completo
-* DocumentaêÂ§êÂ£o
+* Código completo
+* Documentação
 * Diagramas
 * Prompts iniciais
 
 Tudo para quem quiser **recriar, adaptar ou evoluir** o projeto.
-Finaliza pedindo apoio ao vêÂ­deo, pois o projeto levou **40ê¢â¬â50 horas** entre planejamento, construêÂ§êÂ£o e explicaêÂ§êÂ£o.
+Finaliza pedindo apoio ao vídeo, pois o projeto levou **40–50 horas** entre planejamento, construção e explicação.
 
-ê°Å¸ââ° Em resumo:
-êâ° um **NotebookLM open, extensêÂ­vel e profissional**, pensado para quem quer **controle total, automaêÂ§êÂ£o e integraêÂ§êÂ£o real via API**.
-
----
-
-**ARCKHÉ** êÂ· 2026-01-16
-
-https://github.com/linnoff88-dev/notebookLMx
+👉 Em resumo:
+É um **NotebookLM open, extensível e profissional**, pensado para quem quer **controle total, automação e integração real via API**.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-ê°Å¸âÂ¦ **DescriêÂ§êÂ£o do projeto**
-Este êÂ© um projeto open-source chamado **NotebookLM Reimagined** ê¢â¬â uma plataforma de *inteligêÂªncia de pesquisa* construêÂ­da como alternativa aberta ao Google NotebookLM, com foco em ser **API-first, auto-hospedêÂ¡vel, e pronta para automaêÂ§êÂ£o**. 
+https://github.com/inematds/notebookLMx
 
-ê°Å¸âÅ **Principais caracterêÂ­sticas**
+---
+
+**ARCKHÉ AI** · 2026-01-16
+
+📦 **Descrição do projeto**
+Este é um projeto open-source chamado **NotebookLM Reimagined** — uma plataforma de *inteligência de pesquisa* construída como alternativa aberta ao Google NotebookLM, com foco em ser **API-first, auto-hospedável, e pronta para automação**. 
+
+📌 **Principais características**
 
 * Open-source e licenciado sob **MIT**. 
-* Pode ser usado via **API REST completa** com muitos endpoints (ex.: criaêÂ§êÂ£o de cadernos, adicionar fontes, chat, geraêÂ§êÂ£o de podcast, vêÂ­deos, flashcards, quizzes, exportaêÂ§êÂ£o etc.). 
-* Permite **auto-hospedar** usando Vercel, Supabase e outras infraestruturas ou usar a versêÂ£o hospedada do deploy. 
-* Suporte a mêÂºltiplos tipos de conteêÂºdo: PDFs, URLs, vêÂ­deos do YouTube, textos, etc. 
+* Pode ser usado via **API REST completa** com muitos endpoints (ex.: criação de cadernos, adicionar fontes, chat, geração de podcast, vídeos, flashcards, quizzes, exportação etc.). 
+* Permite **auto-hospedar** usando Vercel, Supabase e outras infraestruturas ou usar a versão hospedada do deploy. 
+* Suporte a múltiplos tipos de conteúdo: PDFs, URLs, vídeos do YouTube, textos, etc. 
 
-ê°Å¸âºÂ  **Stack tecnolêÂ³gico**
+🛠 **Stack tecnológico**
 
 * **Frontend:** Next.js, React, TypeScript, Tailwind CSS. 
 * **Backend:** Python (FastAPI). 
-* **Banco de dados & autenticaêÂ§êÂ£o:** Supabase (PostgreSQL + row-level security). 
-* **Modelos de IA:** Google Gemini (chat, TTS, geraêÂ§êÂ£o de vêÂ­deo). 
+* **Banco de dados & autenticação:** Supabase (PostgreSQL + row-level security). 
+* **Modelos de IA:** Google Gemini (chat, TTS, geração de vídeo). 
 
-ê°Å¸âÅ¡ **O que vocêÂª encontra no repositêÂ³rio**
+📚 **O que você encontra no repositório**
 
-* CêÂ³digo completo (frontend + backend).
-* Documentos de projeto (VisêÂ£o, EspecificaêÂ§êÂ£o, Guia de ImplementaêÂ§êÂ£o). 
+* Código completo (frontend + backend).
+* Documentos de projeto (Visão, Especificação, Guia de Implementação). 
 * Guias e templates como `CLAUDE.md`, `additional_features.md`, e `nano-banana-pro-prompting-guide.md`. 
 
-ê¢ÅÂ¨ **Destaques de uso**
-VocêÂª pode:
+✨ **Destaques de uso**
+Você pode:
 
 * Criar cadernos e adicionar fontes programaticamente. 
-* Fazer perguntas via API e receber respostas com citaêÂ§êÂµes.
-* Gerar conteêÂºdos derivados (audio, vêÂ­deo, flashcards, quizzes, FAQs, relatêÂ³rios, slides e infogrêÂ¡ficos). 
+* Fazer perguntas via API e receber respostas com citações.
+* Gerar conteúdos derivados (audio, vídeo, flashcards, quizzes, FAQs, relatórios, slides e infográficos). 
 * Exportar notebooks inteiros em JSON ou ZIP.
 
-ê°Å¸âÅ **DiferenêÂ§a em relaêÂ§êÂ£o ao Google NotebookLM**
+📌 **Diferença em relação ao Google NotebookLM**
 
-* **Google NotebookLM** êÂ© uma ferramenta proprietêÂ¡ria que analisa seus documentos com IA e permite chat com seus conteêÂºdos ê¢â¬â mas nêÂ£o tem uma API pêÂºblica nem êÂ© auto-hospedêÂ¡vel.
-* **NotebookLM Reimagined** fornece **API acessêÂ­vel**, suporte a workflows, automaêÂ§êÂµes (n8n, Zapier etc.), e vocêÂª pode rodêÂ¡-lo na sua prêÂ³pria infra.
+* **Google NotebookLM** é uma ferramenta proprietária que analisa seus documentos com IA e permite chat com seus conteúdos — mas não tem uma API pública nem é auto-hospedável.
+* **NotebookLM Reimagined** fornece **API acessível**, suporte a workflows, automações (n8n, Zapier etc.), e você pode rodá-lo na sua própria infra.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-**Notebook LM Reimaginado ê°Å¸ââ**
+**Notebook LM Reimaginado 📓**
 
-ReconstruêÂ­ o NotebookLM do Google do zero usando Claude Code ê¢â¬â mas o tornei realmente êÂºtil para *power users*.
+Reconstruí o NotebookLM do Google do zero usando Claude Code — mas o tornei realmente útil para *power users*.
 
 **O que ele faz:**
 
 * Chat com seus documentos baseado em RAG (PDFs, DOCX, sites, YouTube)
-* GeraêÂ§êÂ£o de podcasts com mêÂºltiplas pessoas (modos: aprofundado, resumo, debate)
-* VêÂ­deos explicativos via Wan 2.5 da Alibaba (10êâ mais barato que o Veo)
+* Geração de podcasts com múltiplas pessoas (modos: aprofundado, resumo, debate)
+* Vídeos explicativos via Wan 2.5 da Alibaba (10× mais barato que o Veo)
 * Modo de pesquisa profunda usando a API de pesquisa do Gemini
 * Materiais de estudo: flashcards, quizzes, guias de estudo, FAQs
-* ApresentaêÂ§êÂµes, relatêÂ³rios e tabelas de dados ê¢â¬â tudo exportêÂ¡vel
-* API REST completa com 50 endpoints ê¢â¬â use no n8n, Zapier, em qualquer lugar
+* Apresentações, relatórios e tabelas de dados — tudo exportável
+* API REST completa com 50 endpoints — use no n8n, Zapier, em qualquer lugar
 
-**A principal diferenêÂ§a:**
-Tudo êÂ© *API-first*. A interface web êÂ© apenas mais um cliente. A infraestrutura êÂ© sua.
+**A principal diferença:**
+Tudo é *API-first*. A interface web é apenas mais um cliente. A infraestrutura é sua.
 
-**Stack tecnolêÂ³gica:**
+**Stack tecnológica:**
 
-* Supabase (banco de dados, autenticaêÂ§êÂ£o, armazenamento)
+* Supabase (banco de dados, autenticação, armazenamento)
 * Vercel (hospedagem)
 * API do Gemini (RAG, TTS, pesquisa)
 * Backend em FastAPI + frontend em Next.js
 
-**No repositêÂ³rio vocêÂª encontra:**
+**No repositório você encontra:**
 
-* Base de cêÂ³digo completa (frontend + backend)
-* 3 documentos de PRD (VisêÂ£o, EspecificaêÂ§êÂ£o, Guia de ImplementaêÂ§êÂ£o)
+* Base de código completa (frontend + backend)
+* 3 documentos de PRD (Visão, Especificação, Guia de Implementação)
 * 28 diagramas de arquitetura
-* 8 templates de prompt para cada fase de construêÂ§êÂ£o
+* 8 templates de prompt para cada fase de construção
 
 **GitHub:** NotebookLM Reimaginado
 
-Assista ao walkthrough completo da construêÂ§êÂ£o no meu canal se quiser ver como tudo se conecta.
+Assista ao walkthrough completo da construção no meu canal se quiser ver como tudo se conecta.
 
 **Recursos**
 
 * Diagramas de Estrutura do Sistema
-* Documento de VisêÂ£o
-* EspecificaêÂ§êÂ£o do Projeto
-* Guia de ImplementaêÂ§êÂ£o
+* Documento de Visão
+* Especificação do Projeto
+* Guia de Implementação
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
 https://www.youtube.com/watch?v=3bGdg9hTvws
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
-ê°Å¸âÂ¬ **O NotebookLM Reimaginado ê¢â¬â Sistema Claude Code (com API!)**
+🔬 **O NotebookLM Reimaginado – Sistema Claude Code (com API!)**
 
 Mais de 40 horas  reconstruindo o Notebook LM do zero.
 
-NêÂ£o porque o original seja ruim ê¢â¬â ele êÂ© êÂ³timo para dar sentido a transcriêÂ§êÂµes bagunêÂ§adas e documentos longos. Mas eu nêÂ£o conseguia usêÂ¡-lo via API, o que significava que nêÂ£o podia integrêÂ¡-lo aos meus fluxos de trabalho, automaêÂ§êÂµes ou a qualquer coisa alêÂ©m do navegador.
-EntêÂ£o eu consertei isso.
+Não porque o original seja ruim — ele é ótimo para dar sentido a transcrições bagunçadas e documentos longos. Mas eu não conseguia usá-lo via API, o que significava que não podia integrá-lo aos meus fluxos de trabalho, automações ou a qualquer coisa além do navegador.
+Então eu consertei isso.
 
-Isso êÂ© exclusivo para a comunidade. Para o mundo externo, vai apenas um PRD e alguns diagramas de arquitetura. VocêÂªs recebem o repositêÂ³rio completo. Por favor, sejam egoêÂ­stas com esse. (pedem para mim pq fechei o git por solicitaêÂ§êÂ£o do Autor)
+Isso é exclusivo para a comunidade. Para o mundo externo, vai apenas um PRD e alguns diagramas de arquitetura. Vocês recebem o repositório completo. Por favor, sejam egoístas com esse. (pedem para mim pq fechei o git por solicitação do Autor)
 
 ---
 
-### **O que eu construêÂ­**
+### **O que eu construí**
 
-Tudo o que o Notebook LM faz ê¢â¬â e mais:
+Tudo o que o Notebook LM faz — e mais:
 
-* Chat com seus documentos (Google File Search API por baixo do capêÂ´)
-* GeraêÂ§êÂ£o de podcast em êÂ¡udio
-* GeraêÂ§êÂ£o de vêÂ­deo (usando Wan, da Alibaba ê¢â¬â muito barato)
-* InfogrêÂ¡ficos (Nano Banana)
-* ApresentaêÂ§êÂµes de slides (escolha o nêÂºmero de slides e clique em gerar)
-* Materiais de estudo em cartêÂµes/fichas (Gemini)
-* ExportaêÂ§êÂ£o do seu notebook inteiro ê¢â¬â fontes, chats, anotaêÂ§êÂµes, PDFs, tudo
+* Chat com seus documentos (Google File Search API por baixo do capô)
+* Geração de podcast em áudio
+* Geração de vídeo (usando Wan, da Alibaba — muito barato)
+* Infográficos (Nano Banana)
+* Apresentações de slides (escolha o número de slides e clique em gerar)
+* Materiais de estudo em cartões/fichas (Gemini)
+* Exportação do seu notebook inteiro — fontes, chats, anotações, PDFs, tudo
 
-Esse êÂºltimo veio do Reddit. As pessoas pediam isso o tempo todo. O Google nunca entregou. EntêÂ£o eu fiz.
+Esse último veio do Reddit. As pessoas pediam isso o tempo todo. O Google nunca entregou. Então eu fiz.
 
 ---
 
 ### **A parte da qual eu realmente me orgulho**
 
-VêÂ¡ em **ConfiguraêÂ§êÂµes**. VocêÂª vai ver uma **chave de API**.
+Vá em **Configurações**. Você vai ver uma **chave de API**.
 
-Essa chave permite usar tudo isso em qualquer lugar: n8n, Make, seus prêÂ³prios scripts, MCP se quiser. Todos os endpoints estêÂ£o hospedados na Vercel. No nêÂºcleo, êÂ© um app Vercel + Supabase ê¢â¬â 99% da funcionalidade vive no Supabase, construêÂ­do quase inteiramente com o Supabase MCP.
+Essa chave permite usar tudo isso em qualquer lugar: n8n, Make, seus próprios scripts, MCP se quiser. Todos os endpoints estão hospedados na Vercel. No núcleo, é um app Vercel + Supabase — 99% da funcionalidade vive no Supabase, construído quase inteiramente com o Supabase MCP.
 
-Eu ainda construêÂ­ um **construtor de requisiêÂ§êÂµes de API** dentro do app. Escolha o que vocêÂª quer fazer ê¢â¬â gerar êÂ¡udio, conversar com um notebook, qualquer coisa ê¢â¬â e ele preenche automaticamente a requisiêÂ§êÂ£o HTTP. êâ° sêÂ³ colar sua chave de API e enviar.
+Eu ainda construí um **construtor de requisições de API** dentro do app. Escolha o que você quer fazer — gerar áudio, conversar com um notebook, qualquer coisa — e ele preenche automaticamente a requisição HTTP. É só colar sua chave de API e enviar.
 
 ---
 
-### **A realidade têÂ©cnica**
+### **A realidade técnica**
 
 Vai ter bugs? Garantido.
-Talvez vocêÂª adicione cinco livros e tudo exploda. Talvez algum caso extremo que eu nêÂ£o testei quebre algo. Se vocêÂª encontrar um bug gritante ê¢â¬â tipo adicionar duas fontes e uma nêÂ£o funcionar ê¢â¬â êÂ© sêÂ³ me avisar. Quero que isso seja algo com que vocêÂª possa **construir**, **vender** e **recriar** conforme suas prêÂ³prias necessidades.
+Talvez você adicione cinco livros e tudo exploda. Talvez algum caso extremo que eu não testei quebre algo. Se você encontrar um bug gritante — tipo adicionar duas fontes e uma não funcionar — é só me avisar. Quero que isso seja algo com que você possa **construir**, **vender** e **recriar** conforme suas próprias necessidades.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-01-16
+**ARCKHÉ AI** · 2026-01-16
 
 https://chatgpt.com/c/6969daf2-d390-8331-a74e-27226df7274d

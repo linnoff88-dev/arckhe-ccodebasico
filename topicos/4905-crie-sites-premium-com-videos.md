@@ -1,142 +1,142 @@
 # Crie Sites Premium com Videos
 
-> TêÂ³pico 4905 êÂ· 8 mensagens êÂºteis de 22 totais
+> Tópico 4905 · 8 mensagens úteis de 22 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
-Aqui estêÂ£o os **principais prompts usados no processo**, organizados por etapa (reescritos de forma clara e direta):
+Aqui estão os **principais prompts usados no processo**, organizados por etapa (reescritos de forma clara e direta):
 
 ---
 
-# ê°Å¸Â§Â  1. Prompt para gerar a IMAGEM (base do vêÂ­deo)
+# 🧠 1. Prompt para gerar a IMAGEM (base do vídeo)
 
 Exemplo usado:
 
-> ê¢â¬ÅPreciso de uma imagem de um blueprint (planta) em papel de rascunho. Deve ser um arranha-cêÂ©u que esteja cerca de 75% desenhado.ê¢â¬Â
+> “Preciso de uma imagem de um blueprint (planta) em papel de rascunho. Deve ser um arranha-céu que esteja cerca de 75% desenhado.”
 
-ê°Å¸âÂ¹ Ideia:
+🔹 Ideia:
 
-* Criar uma imagem inicial que depois serêÂ¡ animada
-* JêÂ¡ pensar no formato (16:9)
-
----
-
-# ê°Å¸Å½Â¬ 2. Prompt principal para gerar o VêÂDEO
-
-Esse êÂ© o mais importante ê¢â¬â criado com ajuda da skill:
-
-> ê¢â¬ÅAnalise a imagem de referêÂªncia (blueprint).
-> Quero um vêÂ­deo em loop contêÂ­nuo para um site.
-> O desenho deve comeêÂ§ar sendo completado com novas linhas.
-> Depois deve fazer transiêÂ§êÂ£o para uma cidade real, mostrando o prêÂ©dio sendo construêÂ­do.
-> A construêÂ§êÂ£o deve evoluir atêÂ© ficar pronta.
-> Durante o processo, deve aparecer um texto grande: ê¢â¬ËTurn your ideas into realityê¢â¬â¢.
-> O texto deve ser bem visêÂ­vel e permanecer tempo suficiente para leitura.
-> No final, o vêÂ­deo deve dar zoom out e voltar ao blueprint inicial.ê¢â¬Â
-
-ê°Å¸âÂ¹ Ideia:
-
-* ComeêÂ§o ê¢â â desenho
-* Meio ê¢â â construêÂ§êÂ£o real
-* Texto ê¢â â mensagem principal
-* Final ê¢â â volta ao inêÂ­cio (loop)
+* Criar uma imagem inicial que depois será animada
+* Já pensar no formato (16:9)
 
 ---
 
-# ê¢Å¡â¢ê¯Â¸Â 3. Prompt para o Claude gerar o prompt de vêÂ­deo (uso da skill)
+# 🎬 2. Prompt principal para gerar o VÍDEO
 
-> ê¢â¬ÅOlhe a imagem chamada blueprint.jpg.
-> Me ajude a criar um prompt de vêÂ­deo em loop para meu site.ê¢â¬Â
+Esse é o mais importante — criado com ajuda da skill:
 
-ê°Å¸âÂ¹ Ideia:
+> “Analise a imagem de referência (blueprint).
+> Quero um vídeo em loop contínuo para um site.
+> O desenho deve começar sendo completado com novas linhas.
+> Depois deve fazer transição para uma cidade real, mostrando o prédio sendo construído.
+> A construção deve evoluir até ficar pronta.
+> Durante o processo, deve aparecer um texto grande: ‘Turn your ideas into reality’.
+> O texto deve ser bem visível e permanecer tempo suficiente para leitura.
+> No final, o vídeo deve dar zoom out e voltar ao blueprint inicial.”
+
+🔹 Ideia:
+
+* Começo → desenho
+* Meio → construção real
+* Texto → mensagem principal
+* Final → volta ao início (loop)
+
+---
+
+# ⚙️ 3. Prompt para o Claude gerar o prompt de vídeo (uso da skill)
+
+> “Olhe a imagem chamada blueprint.jpg.
+> Me ajude a criar um prompt de vídeo em loop para meu site.”
+
+🔹 Ideia:
 
 * Delegar a escrita do prompt detalhado para a IA
 
 ---
 
-# ê°Å¸ÅÂ 4. Prompt para CRIAR O SITE
+# 🌐 4. Prompt para CRIAR O SITE
 
-> ê¢â¬ÅTe enviei um vêÂ­deo que serêÂ¡ usado no site.
-> Quero que a seêÂ§êÂ£o principal (hero) seja sêÂ³ esse vêÂ­deo.
+> “Te enviei um vídeo que será usado no site.
+> Quero que a seção principal (hero) seja só esse vídeo.
 > Sem texto no hero.
-> O site êÂ© para uma empresa de arquitetura.
-> Deve parecer profissional, moderno e confiêÂ¡vel.
-> Depois do vêÂ­deo, complete o restante do site automaticamente.ê¢â¬Â
+> O site é para uma empresa de arquitetura.
+> Deve parecer profissional, moderno e confiável.
+> Depois do vídeo, complete o restante do site automaticamente.”
 
 ---
 
-# ê°Å¸Â§Â© 5. Prompt de PLANEJAMENTO (definir estilo)
+# 🧩 5. Prompt de PLANEJAMENTO (definir estilo)
 
-> ê¢â¬ÅFaêÂ§a perguntas sobre o negêÂ³cio e o estilo do site.
-> NêÂ£o comece a construir atêÂ© ter 95% de certeza do que quero.ê¢â¬Â
+> “Faça perguntas sobre o negócio e o estilo do site.
+> Não comece a construir até ter 95% de certeza do que quero.”
 
-ê°Å¸âÂ¹ Isso faz a IA:
+🔹 Isso faz a IA:
 
 * perguntar nome da empresa
 * estilo visual
 * tipo de arquitetura
-* sensaêÂ§êÂ£o da marca
+* sensação da marca
 
 ---
 
-# ê°Å¸Ââê¯Â¸Â 6. Respostas usadas no planejamento
+# 🏗️ 6. Respostas usadas no planejamento
 
 Exemplos:
 
-* ê¢â¬ÅNêÂ£o tenho branding ainda, crie tudo do zero.ê¢â¬Â
-* ê¢â¬ÅFoco em arquitetura comercial de prêÂ©dios altos.ê¢â¬Â
-* ê¢â¬ÅQuero um site completo.ê¢â¬Â
-* ê¢â¬ÅEstilo claro e minimalista.ê¢â¬Â
-* ê¢â¬ÅSensaêÂ§êÂ£o: prestigioso e estabelecido.ê¢â¬Â
+* “Não tenho branding ainda, crie tudo do zero.”
+* “Foco em arquitetura comercial de prédios altos.”
+* “Quero um site completo.”
+* “Estilo claro e minimalista.”
+* “Sensação: prestigioso e estabelecido.”
 
 ---
 
-# ê°Å¸Å½Â¨ 7. Prompt para ADICIONAR vêÂ­deos em outras partes
+# 🎨 7. Prompt para ADICIONAR vídeos em outras partes
 
-> ê¢â¬ÅAdicione esse vêÂ­deo abaixo deste texto e acima dessas estatêÂ­sticas.
-> NêÂ£o deixe em tela cheia, apenas como complemento visual.ê¢â¬Â
-
----
-
-# ê°Å¸ââ 8. Prompt para REDESIGN baseado em referêÂªncia
-
-> ê¢â¬ÅPegue essa imagem de referêÂªncia e faêÂ§a o design da parte abaixo do vêÂ­deo ficar parecido com esse estilo.ê¢â¬Â
+> “Adicione esse vídeo abaixo deste texto e acima dessas estatísticas.
+> Não deixe em tela cheia, apenas como complemento visual.”
 
 ---
 
-# ê°Å¸Å¡â¬ 9. Prompt para PUBLICAR (GitHub)
+# 🔄 8. Prompt para REDESIGN baseado em referência
 
-> ê¢â¬ÅMe ajude a criar um repositêÂ³rio no GitHub, privado, e enviar todo o projeto para lêÂ¡.ê¢â¬Â
+> “Pegue essa imagem de referência e faça o design da parte abaixo do vídeo ficar parecido com esse estilo.”
 
 ---
 
-# ê°Å¸âºÂ ê¯Â¸Â 10. Prompt para ALTERAêâ¡êâ¢ES futuras
+# 🚀 9. Prompt para PUBLICAR (GitHub)
+
+> “Me ajude a criar um repositório no GitHub, privado, e enviar todo o projeto para lá.”
+
+---
+
+# 🛠️ 10. Prompt para ALTERAÇÕES futuras
 
 Exemplo:
 
-> ê¢â¬ÅMude o texto de 58 anos para 60 anos.ê¢â¬Â
+> “Mude o texto de 58 anos para 60 anos.”
 
 ---
 
-# ê°Å¸Â§Â  RESUMO DOS TIPOS DE PROMPT
+# 🧠 RESUMO DOS TIPOS DE PROMPT
 
 No processo inteiro, ele usa basicamente 5 tipos:
 
-1. **Imagem** ê¢â â cria base visual
-2. **VêÂ­deo** ê¢â â transforma imagem em animaêÂ§êÂ£o
-3. **Site** ê¢â â gera layout e estrutura
-4. **Design** ê¢â â ajusta estilo
-5. **EdiêÂ§êÂ£o** ê¢â â pequenas mudanêÂ§as depois
+1. **Imagem** → cria base visual
+2. **Vídeo** → transforma imagem em animação
+3. **Site** → gera layout e estrutura
+4. **Design** → ajusta estilo
+5. **Edição** → pequenas mudanças depois
 
 -
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
-Os produtos e serviêÂ§os citados no conteêÂºdo foram estes:
+Os produtos e serviços citados no conteúdo foram estes:
 
 ## Ferramentas principais
 
@@ -169,27 +169,27 @@ Os produtos e serviêÂ§os citados no conteêÂºdo foram estes:
   Usado para procurar e baixar o Visual Studio Code.
 
 * **Visual Studio Code**
-  Para instalar o editor e usar a extensêÂ£o.
+  Para instalar o editor e usar a extensão.
 
 * **Kie.ai**
-  Para gerar imagem e vêÂ­deo e acessar os modelos.
+  Para gerar imagem e vídeo e acessar os modelos.
 
 * **GitHub**
-  Para criar o repositêÂ³rio privado e versionar o projeto.
+  Para criar o repositório privado e versionar o projeto.
 
 * **Vercel**
   Para publicar o site na web.
 
 * **Dribbble**
-  Para buscar referêÂªncias visuais de design.
+  Para buscar referências visuais de design.
 
 * **Awwwards**
-  TambêÂ©m citado como fonte de referêÂªncia de design.
+  Também citado como fonte de referência de design.
 
 
-## ExtensêÂµes / comandos / integraêÂ§êÂµes mencionados
+## Extensões / comandos / integrações mencionados
 
-* ExtensêÂ£o **Claude Code** no VS Code
+* Extensão **Claude Code** no VS Code
 * Comando **/plugins**
 * Comando **/reload**** plugins**
 * Comando **/frontend****-design**
@@ -199,265 +199,265 @@ Os produtos e serviêÂ§os citados no conteêÂºdo foram estes:
 
 * **VS Code**: ambiente de trabalho
 * **Claude Code**: ajuda a planejar e construir o site
-* **Kie.ai**: gera imagem e vêÂ­deo
-* **Seedance**: cria o vêÂ­deo animado
+* **Kie.ai**: gera imagem e vídeo
+* **Seedance**: cria o vídeo animado
 * **Nano Banana 2**: cria a imagem base
-* **GitHub**: guarda o cêÂ³digo
+* **GitHub**: guarda o código
 * **Vercel**: publica o site
-* **Dribbble / Awwwards**: servem de inspiraêÂ§êÂ£o visual
+* **Dribbble / Awwwards**: servem de inspiração visual
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
-em uma seêÂ§êÂ£o especêÂ­fica da pêÂ¡gina.
+em uma seção específica da página.
 
-## 20. Uso de referêÂªncias visuais
+## 20. Uso de referências visuais
 
-TambêÂ©m êÂ© possêÂ­vel usar referêÂªncias de design para alterar o estilo do site.
-Basta mostrar uma imagem de inspiraêÂ§êÂ£o e pedir que a pêÂ¡gina siga aquela linguagem visual.
+Também é possível usar referências de design para alterar o estilo do site.
+Basta mostrar uma imagem de inspiração e pedir que a página siga aquela linguagem visual.
 
-## 21. Redesign com base em referêÂªncia
+## 21. Redesign com base em referência
 
-Com isso, a pêÂ¡gina pode ganhar:
+Com isso, a página pode ganhar:
 
 * novas formas,
-* novo estilo grêÂ¡fico,
-* composiêÂ§êÂ£o mais refinada,
+* novo estilo gráfico,
+* composição mais refinada,
 * visual mais alinhado com o tipo de marca desejada.
 
-## 22. PublicaêÂ§êÂ£o do site
+## 22. Publicação do site
 
-Depois de aprovado, o site deixa de existir sêÂ³ localmente e passa a ser publicado online.
+Depois de aprovado, o site deixa de existir só localmente e passa a ser publicado online.
 
-## 23. Fluxo de publicaêÂ§êÂ£o
+## 23. Fluxo de publicação
 
-A publicaêÂ§êÂ£o segue este caminho:
+A publicação segue este caminho:
 
-* o projeto êÂ© enviado para um repositêÂ³rio privado,
-* a plataforma de hospedagem se conecta a esse repositêÂ³rio,
-* o site êÂ© colocado no ar automaticamente.
+* o projeto é enviado para um repositório privado,
+* a plataforma de hospedagem se conecta a esse repositório,
+* o site é colocado no ar automaticamente.
 
-## 24. AtualizaêÂ§êÂµes futuras
+## 24. Atualizações futuras
 
-ApêÂ³s isso, qualquer mudanêÂ§a no projeto pode ser enviada novamente, e o site online pode ser atualizado sem precisar refazer tudo do zero.
+Após isso, qualquer mudança no projeto pode ser enviada novamente, e o site online pode ser atualizado sem precisar refazer tudo do zero.
 
-## 25. Mensagem central do conteêÂºdo
+## 25. Mensagem central do conteúdo
 
-A mensagem principal êÂ© que hoje êÂ© possêÂ­vel criar sites visualmente fortes, modernos e com aparêÂªncia cara usando IA, prompts bem feitos e ferramentas de cêÂ³digo, com muito menos tempo, custo e esforêÂ§o do que antes.
+A mensagem principal é que hoje é possível criar sites visualmente fortes, modernos e com aparência cara usando IA, prompts bem feitos e ferramentas de código, com muito menos tempo, custo e esforço do que antes.
 
 ## 26. Resumo final em uma frase
 
-O conteêÂºdo ensina um fluxo completo para criar, refinar e publicar um site moderno usando IA para gerar os visuais e uma ferramenta de cêÂ³digo para transformar esses materiais em uma experiêÂªncia web pronta para uso.
+O conteúdo ensina um fluxo completo para criar, refinar e publicar um site moderno usando IA para gerar os visuais e uma ferramenta de código para transformar esses materiais em uma experiência web pronta para uso.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
-Resumo mais **estruturado por têÂ³picos**:
+Resumo mais **estruturado por tópicos**:
 
 ## 1. Objetivo geral
 
-Mostrar como criar um site com aparêÂªncia sofisticada e profissional usando IA para gerar os elementos visuais e uma ferramenta de cêÂ³digo para montar a pêÂ¡gina.
+Mostrar como criar um site com aparência sofisticada e profissional usando IA para gerar os elementos visuais e uma ferramenta de código para montar a página.
 
 ## 2. Ideia principal
 
-A proposta êÂ© substituir produêÂ§êÂµes caras e demoradas por um processo rêÂ¡pido, em que:
+A proposta é substituir produções caras e demoradas por um processo rápido, em que:
 
-* uma imagem êÂ© criada com IA,
-* essa imagem vira um vêÂ­deo,
-* o vêÂ­deo vira a base visual do site,
-* e a ferramenta de cêÂ³digo monta o site a partir desse material.
+* uma imagem é criada com IA,
+* essa imagem vira um vídeo,
+* o vídeo vira a base visual do site,
+* e a ferramenta de código monta o site a partir desse material.
 
 ## 3. Tipo de site proposto
 
-O foco estêÂ¡ em sites:
+O foco está em sites:
 
 * modernos,
 * visuais,
 * mais imersivos,
-* com animaêÂ§êÂµes e movimento,
-* pensados para prender a atenêÂ§êÂ£o do visitante.
+* com animações e movimento,
+* pensados para prender a atenção do visitante.
 
 ## 4. Ferramentas usadas no processo
 
 O fluxo apresentado combina:
 
-* um editor de cêÂ³digo,
-* uma extensêÂ£o de assistente de cêÂ³digo,
+* um editor de código,
+* uma extensão de assistente de código,
 * uma skill para gerar prompts melhores,
 * um gerador de imagem,
-* um gerador de vêÂ­deo,
+* um gerador de vídeo,
 * uma plataforma para hospedar o site,
-* e um repositêÂ³rio para guardar o projeto.
+* e um repositório para guardar o projeto.
 
-## 5. PreparaêÂ§êÂ£o do ambiente
+## 5. Preparação do ambiente
 
-Antes de criar o site, êÂ© feita a configuraêÂ§êÂ£o inicial:
+Antes de criar o site, é feita a configuração inicial:
 
 * instalar o editor,
-* instalar a extensêÂ£o,
+* instalar a extensão,
 * abrir uma pasta vazia,
-* criar a estrutura bêÂ¡sica do projeto,
+* criar a estrutura básica do projeto,
 * adicionar a skill que ajuda a escrever os prompts.
 
-## 6. FunêÂ§êÂ£o da skill
+## 6. Função da skill
 
-A skill serve para orientar a criaêÂ§êÂ£o de prompts de vêÂ­deo de forma mais eficaz.
-Ela funciona como um conjunto de instruêÂ§êÂµes prontas para ajudar a gerar vêÂ­deos com melhor resultado visual.
+A skill serve para orientar a criação de prompts de vídeo de forma mais eficaz.
+Ela funciona como um conjunto de instruções prontas para ajudar a gerar vídeos com melhor resultado visual.
 
-## 7. CriaêÂ§êÂ£o do material visual
+## 7. Criação do material visual
 
-O processo visual comeêÂ§a com uma imagem-base.
-Essa imagem êÂ© pensada jêÂ¡ no formato ideal para servir de referêÂªncia ao vêÂ­deo que serêÂ¡ usado no site.
+O processo visual começa com uma imagem-base.
+Essa imagem é pensada já no formato ideal para servir de referência ao vídeo que será usado no site.
 
-## 8. TransformaêÂ§êÂ£o da imagem em vêÂ­deo
+## 8. Transformação da imagem em vídeo
 
-Depois, essa imagem êÂ© transformada em um vêÂ­deo em loop, ou seja:
+Depois, essa imagem é transformada em um vídeo em loop, ou seja:
 
-* o vêÂ­deo comeêÂ§a de um ponto,
+* o vídeo começa de um ponto,
 * evolui visualmente,
 * e volta ao estado inicial,
-* criando uma repetiêÂ§êÂ£o suave.
+* criando uma repetição suave.
 
 ## 9. Exemplo mostrado
 
 No exemplo:
 
-* comeêÂ§a com um desenho têÂ©cnico de um prêÂ©dio,
+* começa com um desenho técnico de um prédio,
 * esse desenho evolui para uma cena realista,
 * aparece um texto de destaque,
-* o prêÂ©dio êÂ© concluêÂ­do,
-* e depois tudo volta ao esboêÂ§o inicial.
+* o prédio é concluído,
+* e depois tudo volta ao esboço inicial.
 
 ## 10. Ajustes e testes
 
-O conteêÂºdo destaca que nêÂ£o basta gerar uma vez.
-êâ° preciso testar e ajustar:
+O conteúdo destaca que não basta gerar uma vez.
+É preciso testar e ajustar:
 
-* duraêÂ§êÂ£o,
+* duração,
 * ritmo,
 * clareza do texto,
 * qualidade visual,
-* custo de geraêÂ§êÂ£o.
+* custo de geração.
 
-## 11. Escolha da melhor versêÂ£o
+## 11. Escolha da melhor versão
 
-SêÂ£o comparadas versêÂµes diferentes do vêÂ­deo para decidir qual funciona melhor.
+São comparadas versões diferentes do vídeo para decidir qual funciona melhor.
 A escolha considera velocidade, impacto visual e custo.
 
-## 12. Uso do vêÂ­deo no site
+## 12. Uso do vídeo no site
 
-Depois de pronto, o vêÂ­deo vira o elemento principal da pêÂ¡gina inicial.
-Ele ocupa o hero da pêÂ¡gina e fica rodando continuamente como fundo principal.
+Depois de pronto, o vídeo vira o elemento principal da página inicial.
+Ele ocupa o hero da página e fica rodando continuamente como fundo principal.
 
 ## 13. Planejamento do site
 
-Antes da construêÂ§êÂ£o automêÂ¡tica, a ferramenta de cêÂ³digo entra em modo de planejamento e faz perguntas sobre:
+Antes da construção automática, a ferramenta de código entra em modo de planejamento e faz perguntas sobre:
 
 * nome da empresa,
 * estilo da marca,
-* êÂ¡rea de atuaêÂ§êÂ£o,
-* sensaêÂ§êÂ£o desejada,
-* seêÂ§êÂµes que o site deve ter.
+* área de atuação,
+* sensação desejada,
+* seções que o site deve ter.
 
-## 14. ConstruêÂ§êÂ£o da identidade
+## 14. Construção da identidade
 
-Como nêÂ£o havia marca pronta, o processo tambêÂ©m inclui criar:
+Como não havia marca pronta, o processo também inclui criar:
 
-* nome fictêÂ­cio da empresa,
-* direêÂ§êÂ£o visual,
+* nome fictício da empresa,
+* direção visual,
 * posicionamento,
-* sensaêÂ§êÂ£o de confianêÂ§a e sofisticaêÂ§êÂ£o.
+* sensação de confiança e sofisticação.
 
 ## 15. Estrutura do site
 
 A partir das respostas, a ferramenta monta um site com:
 
-* seêÂ§êÂ£o principal com vêÂ­deo,
-* menu de navegaêÂ§êÂ£o,
+* seção principal com vídeo,
+* menu de navegação,
 * textos institucionais,
-* mêÂ©tricas ou nêÂºmeros da empresa,
-* êÂ¡reas de serviêÂ§os,
+* métricas ou números da empresa,
+* áreas de serviços,
 * blocos de credibilidade,
 * contato.
 
 ## 16. Papel da skill de front-end
 
-Uma skill especêÂ­fica de front-end êÂ© usada para melhorar o design da pêÂ¡gina.
-Ela ajuda a ferramenta a gerar um layout com mais qualidade estêÂ©tica e mais coerêÂªncia visual.
+Uma skill específica de front-end é usada para melhorar o design da página.
+Ela ajuda a ferramenta a gerar um layout com mais qualidade estética e mais coerência visual.
 
-## 17. Primeira versêÂ£o do resultado
+## 17. Primeira versão do resultado
 
-Mesmo com pouca informaêÂ§êÂ£o, a primeira versêÂ£o do site jêÂ¡ entrega:
+Mesmo com pouca informação, a primeira versão do site já entrega:
 
-* aparêÂªncia profissional,
+* aparência profissional,
 * identidade consistente,
-* sensaêÂ§êÂ£o de empresa sêÂ©ria,
+* sensação de empresa séria,
 * base pronta para refinamento.
 
-## 18. IteraêÂ§êÂµes posteriores
+## 18. Iterações posteriores
 
-Depois da primeira versêÂ£o, o site pode ser melhorado aos poucos com:
+Depois da primeira versão, o site pode ser melhorado aos poucos com:
 
-* novas seêÂ§êÂµes,
-* novos vêÂ­deos,
-* mudanêÂ§as de texto,
+* novas seções,
+* novos vídeos,
+* mudanças de texto,
 * ajustes visuais,
-* elementos mais dinêÂ¢micos.
+* elementos mais dinâmicos.
 
-## 19. AdiêÂ§êÂ£o de novos vêÂ­deos
+## 19. Adição de novos vídeos
 
-O mêÂ©todo pode ser repetido para criar outros blocos animados no site.
+O método pode ser repetido para criar outros blocos animados no site.
 Por exemplo:
 
 * gerar uma nova imagem,
-* transformar em vêÂ­deo,
-* inserir esse vêÂ­deo
+* transformar em vídeo,
+* inserir esse vídeo
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
-O conteêÂºdo mostra como criar sites com aparêÂªncia premium, moderna e altamente visual usando IA para gerar os elementos visuais e uma ferramenta de cêÂ³digo para transformar isso em um site funcional. A ideia central êÂ© substituir produêÂ§êÂµes caras e demoradas por um fluxo muito mais rêÂ¡pido, usando imagens, vêÂ­deos e prompts.
+O conteúdo mostra como criar sites com aparência premium, moderna e altamente visual usando IA para gerar os elementos visuais e uma ferramenta de código para transformar isso em um site funcional. A ideia central é substituir produções caras e demoradas por um fluxo muito mais rápido, usando imagens, vídeos e prompts.
 
-Primeiro, êÂ© apresentada a proposta de criar pêÂ¡ginas mais envolventes com fundos animados, efeitos de movimento e seêÂ§êÂµes visuais que prendem mais a atenêÂ§êÂ£o do usuêÂ¡rio e ajudam na conversêÂ£o. Em vez de gravar cenas reais, a abordagem usa IA para gerar tudo isso.
+Primeiro, é apresentada a proposta de criar páginas mais envolventes com fundos animados, efeitos de movimento e seções visuais que prendem mais a atenção do usuário e ajudam na conversão. Em vez de gravar cenas reais, a abordagem usa IA para gerar tudo isso.
 
-Depois, êÂ© explicado o fluxo principal: usar uma ferramenta de cêÂ³digo para ajudar a escrever prompts de vêÂ­deo, enviar esses prompts para um gerador de vêÂ­deo, pegar o material gerado e pedir que a ferramenta transforme isso em um site completo.
+Depois, é explicado o fluxo principal: usar uma ferramenta de código para ajudar a escrever prompts de vídeo, enviar esses prompts para um gerador de vídeo, pegar o material gerado e pedir que a ferramenta transforme isso em um site completo.
 
-Em seguida, mostra-se a configuraêÂ§êÂ£o inicial do ambiente de trabalho. Isso inclui instalar o editor, adicionar a extensêÂ£o necessêÂ¡ria, abrir uma pasta vazia e organizar um espaêÂ§o onde serêÂ£o colocados arquivos, configuraêÂ§êÂµes e uma skill, que funciona como um conjunto de instruêÂ§êÂµes em linguagem natural para orientar a criaêÂ§êÂ£o dos prompts.
+Em seguida, mostra-se a configuração inicial do ambiente de trabalho. Isso inclui instalar o editor, adicionar a extensão necessária, abrir uma pasta vazia e organizar um espaço onde serão colocados arquivos, configurações e uma skill, que funciona como um conjunto de instruções em linguagem natural para orientar a criação dos prompts.
 
-ApêÂ³s isso, o processo passa para a geraêÂ§êÂ£o do material visual. Primeiro, cria-se uma imagem-base no formato ideal para o site. Depois, essa imagem êÂ© usada para gerar um vêÂ­deo em loop contêÂ­nuo, pensado para funcionar como fundo do hero da pêÂ¡gina. O exemplo mostrado parte de um esboêÂ§o de arranha-cêÂ©u, evolui para uma construêÂ§êÂ£o real, exibe um texto de destaque e termina retornando êÂ  imagem inicial para dar sensaêÂ§êÂ£o de loop sem interrupêÂ§êÂ£o.
+Após isso, o processo passa para a geração do material visual. Primeiro, cria-se uma imagem-base no formato ideal para o site. Depois, essa imagem é usada para gerar um vídeo em loop contínuo, pensado para funcionar como fundo do hero da página. O exemplo mostrado parte de um esboço de arranha-céu, evolui para uma construção real, exibe um texto de destaque e termina retornando à imagem inicial para dar sensação de loop sem interrupção.
 
-TambêÂ©m êÂ© destacada a importêÂ¢ncia de iterar no prompt e ajustar detalhes como duraêÂ§êÂ£o do vêÂ­deo, ritmo, legibilidade do texto e custo de geraêÂ§êÂ£o. O conteêÂºdo compara versêÂµes de 15 e 10 segundos e escolhe a mais rêÂ¡pida por funcionar melhor visualmente e custar menos.
+Também é destacada a importância de iterar no prompt e ajustar detalhes como duração do vídeo, ritmo, legibilidade do texto e custo de geração. O conteúdo compara versões de 15 e 10 segundos e escolhe a mais rápida por funcionar melhor visualmente e custar menos.
 
-Com o vêÂ­deo pronto, ele êÂ© levado de volta para a ferramenta de cêÂ³digo, que passa a ser usada para planejar o site. Antes de construir, a ferramenta faz perguntas sobre nome da empresa, identidade visual, êÂ¡rea de atuaêÂ§êÂ£o, seêÂ§êÂµes desejadas e sensaêÂ§êÂ£o que a marca deve transmitir. A partir dessas respostas, ela monta um plano do site.
+Com o vídeo pronto, ele é levado de volta para a ferramenta de código, que passa a ser usada para planejar o site. Antes de construir, a ferramenta faz perguntas sobre nome da empresa, identidade visual, área de atuação, seções desejadas e sensação que a marca deve transmitir. A partir dessas respostas, ela monta um plano do site.
 
-Na etapa de design, êÂ© usada uma skill de front-end para melhorar o nêÂ­vel estêÂ©tico da pêÂ¡gina. O site gerado tem um hero com vêÂ­deo em loop, navegaêÂ§êÂ£o simples, textos institucionais, mêÂ©tricas da empresa, seêÂ§êÂµes de prêÂ¡tica, reconhecimento e contato. Mesmo com poucas informaêÂ§êÂµes iniciais, o resultado jêÂ¡ apresenta aparêÂªncia profissional.
+Na etapa de design, é usada uma skill de front-end para melhorar o nível estético da página. O site gerado tem um hero com vídeo em loop, navegação simples, textos institucionais, métricas da empresa, seções de prática, reconhecimento e contato. Mesmo com poucas informações iniciais, o resultado já apresenta aparência profissional.
 
-O conteêÂºdo tambêÂ©m mostra como enriquecer o site depois da primeira versêÂ£o. êâ° possêÂ­vel adicionar novos vêÂ­deos em seêÂ§êÂµes especêÂ­ficas, como animaêÂ§êÂµes menores entre blocos de texto, e ir refinando a experiêÂªncia visual conforme necessêÂ¡rio.
+O conteúdo também mostra como enriquecer o site depois da primeira versão. É possível adicionar novos vídeos em seções específicas, como animações menores entre blocos de texto, e ir refinando a experiência visual conforme necessário.
 
-Outro ponto abordado êÂ© o uso de referêÂªncias de design externas para ajustar o estilo da pêÂ¡gina. Basta fornecer uma imagem de referêÂªncia e pedir que a parte inferior do site siga aquela linguagem visual, preservando a identidade jêÂ¡ criada. Isso permite adaptar o layout para um visual mais geomêÂ©trico, sofisticado ou alinhado com determinado padrêÂ£o de mercado.
+Outro ponto abordado é o uso de referências de design externas para ajustar o estilo da página. Basta fornecer uma imagem de referência e pedir que a parte inferior do site siga aquela linguagem visual, preservando a identidade já criada. Isso permite adaptar o layout para um visual mais geométrico, sofisticado ou alinhado com determinado padrão de mercado.
 
-Por fim, êÂ© explicado como publicar o site. O projeto êÂ© enviado para um repositêÂ³rio privado, e depois conectado a uma plataforma de deploy que coloca o site no ar em um domêÂ­nio real. A vantagem desse fluxo êÂ© que, sempre que o cêÂ³digo for atualizado no repositêÂ³rio, o site publicado tambêÂ©m pode ser atualizado automaticamente.
+Por fim, é explicado como publicar o site. O projeto é enviado para um repositório privado, e depois conectado a uma plataforma de deploy que coloca o site no ar em um domínio real. A vantagem desse fluxo é que, sempre que o código for atualizado no repositório, o site publicado também pode ser atualizado automaticamente.
 
-Em resumo, os têÂ³picos principais sêÂ£o:
-criaêÂ§êÂ£o de sites premium com IA, geraêÂ§êÂ£o de imagens e vêÂ­deos, uso de prompts com skills, planejamento guiado do site, construêÂ§êÂ£o automêÂ¡tica do front-end, iteraêÂ§êÂ£o visual com referêÂªncias, adiêÂ§êÂ£o de novos elementos animados e publicaêÂ§êÂ£o online com integraêÂ§êÂ£o entre repositêÂ³rio e deploy.
-
----
-
-**ARCKHÉ** êÂ· 2026-04-12
-
-Simples, mas deixo aqui o q o Nate  Compartilhou, pois êÂ© bem basico para iniciantes
+Em resumo, os tópicos principais são:
+criação de sites premium com IA, geração de imagens e vídeos, uso de prompts com skills, planejamento guiado do site, construção automática do front-end, iteração visual com referências, adição de novos elementos animados e publicação online com integração entre repositório e deploy.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
+
+Simples, mas deixo aqui o q o Nate  Compartilhou, pois é bem basico para iniciantes
+
+---
+
+**ARCKHÉ AI** · 2026-04-12
 
 https://www.youtube.com/watch?v=NvxiSG34mPU
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-12
+**ARCKHÉ AI** · 2026-04-12
 
 https://chatgpt.com/c/69db2bd4-a8f8-832e-91fd-05de887d499d

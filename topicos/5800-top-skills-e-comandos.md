@@ -1,31 +1,31 @@
 # TOP SKILLs e Comandos
 
-> TêÂ³pico 5800 êÂ· 2 mensagens êÂºteis de 12 totais
+> Tópico 5800 · 2 mensagens úteis de 12 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ** · 2026-05-14
 
 1. Skill Creator
-   Cria outras skills a partir de instruêÂ§êÂµes em linguagem natural.
+   Cria outras skills a partir de instruções em linguagem natural.
 
 2. Superpowers
-   ForêÂ§a o Claude Code a trabalhar com planejamento, testes e revisêÂ£o, como um desenvolvedor sêÂªnior.
+   Força o Claude Code a trabalhar com planejamento, testes e revisão, como um desenvolvedor sênior.
 
-3. GSD ê¢â¬â Get Shit Done
-   Usa subagentes com contexto limpo para executar tarefas sem degradar a sessêÂ£o.
+3. GSD — Get Shit Done
+   Usa subagentes com contexto limpo para executar tarefas sem degradar a sessão.
 
 4. /review
-   RevisêÂ£o local rêÂ¡pida de cêÂ³digo para encontrar bugs, edge cases e problemas de design.
+   Revisão local rápida de código para encontrar bugs, edge cases e problemas de design.
 
 5. /ultra-review
-   RevisêÂ£o avanêÂ§ada em sandbox na nuvem com vêÂ¡rios agentes revisores.
+   Revisão avançada em sandbox na nuvem com vários agentes revisores.
 
 6. Context Mode
-   MantêÂ©m a sessêÂ£o limpa, reduz lixo no contexto e reconstrêÂ³i o estado da sessêÂ£o.
+   Mantém a sessão limpa, reduz lixo no contexto e reconstrói o estado da sessão.
 
 7. Claude Mem
-   Cria memêÂ³ria entre sessêÂµes, salvando decisêÂµes, ediêÂ§êÂµes, bugs corrigidos e comandos.
+   Cria memória entre sessões, salvando decisões, edições, bugs corrigidos e comandos.
 
 8. Frontend Design
    Melhora o visual de sites, interfaces, slides e artefatos criados no Claude Code.
@@ -52,6 +52,6 @@ npx get-shit-done-cc --claude --global
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-14
+**ARCKHÉ** · 2026-05-14
 
 https://chatgpt.com/c/69fc62cb-5490-8333-9591-adb2539e61de

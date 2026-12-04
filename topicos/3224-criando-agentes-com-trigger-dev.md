@@ -1,42 +1,42 @@
 # Criando Agentes com TRIGGER DEV
 
-> TêÂ³pico 3224 êÂ· 3 mensagens êÂºteis de 14 totais
+> Tópico 3224 · 3 mensagens úteis de 14 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-20
+**ARCKHÉ AI** · 2026-02-20
 
-No vêÂ­deo **ele nêÂ£o mostra rodando `npx` ou `npm` manualmente**, mas sim ê¢â¬â **por baixo dos panos isso existe**.
+No vídeo **ele não mostra rodando `npx` ou `npm` manualmente**, mas sim — **por baixo dos panos isso existe**.
 
 Deixa eu explicar melhor:
 
 ---
 
-# ê°Å¸Â§Â  O que estêÂ¡ acontecendo de verdade
+# 🧠 O que está acontecendo de verdade
 
-Quando vocêÂª usa **Cloud Code (Claude Code)**:
+Quando você usa **Cloud Code (Claude Code)**:
 
 * Ele cria o projeto
 * Ele gera os arquivos TypeScript
-* Ele instala dependêÂªncias automaticamente
+* Ele instala dependências automaticamente
 * Ele roda o servidor local
 
 Ou seja:
 
-ê°Å¸ââ° **O Cloud Code executa os comandos npm/npx para vocêÂª.**
+👉 **O Cloud Code executa os comandos npm/npx para você.**
 
-VocêÂª nêÂ£o vêÂª ele digitando:
+Você não vê ele digitando:
 
 ```npm install
 npx trigger dev```
 
-Mas isso estêÂ¡ acontecendo internamente.
+Mas isso está acontecendo internamente.
 
 ---
 
-# ê°Å¸âÂ¹ Se vocêÂª fosse fazer manualmente (sem Cloud Code)
+# 🔹 Se você fosse fazer manualmente (sem Cloud Code)
 
-VocêÂª precisaria algo como:
+Você precisaria algo como:
 
 ```npm init -y
 npm install @trigger.dev/sdk
@@ -46,138 +46,138 @@ E depois conectar ao projeto com o Project Ref.
 
 ---
 
-# ê°Å¸âÂ¹ Por que no vêÂ­deo nêÂ£o aparece?
+# 🔹 Por que no vídeo não aparece?
 
-Porque o foco êÂ©:
+Porque o foco é:
 
-> ê¢â¬ÅVocêÂª nêÂ£o precisa mais escrever cêÂ³digo nem configurar tudo manualmente.ê¢â¬Â
+> “Você não precisa mais escrever código nem configurar tudo manualmente.”
 
 O Cloud Code abstrai:
 
 * Setup de projeto
-* InstalaêÂ§êÂ£o de dependêÂªncias
+* Instalação de dependências
 * Estrutura de pastas
-* ConfiguraêÂ§êÂ£o inicial
+* Configuração inicial
 
 ---
 
-# ê°Å¸âÂ¥ Resumo direto
+# 🔥 Resumo direto
 
-Ele nêÂ£o digita `npm` ou `npx` no vêÂ­deo
-Mas sim ê¢â¬â o projeto depende de Node.js e esses comandos estêÂ£o rodando por trêÂ¡s.
-
----
-
-**ARCKHÉ** êÂ· 2026-02-20
-
-* **Claude Code** ê¢â â para transformar instruêÂ§êÂµes em inglêÂªs simples em cêÂ³digo TypeScript.
-* **Trigger.dev** ê¢â â para rodar esse cêÂ³digo automaticamente na nuvem (com agendamento, retries e monitoramento).
-
-Aqui estêÂ¡ o resumo direto ao ponto:
+Ele não digita `npm` ou `npx` no vídeo
+Mas sim — o projeto depende de Node.js e esses comandos estão rodando por trás.
 
 ---
 
-## ê°Å¸âÂ¹ Ideia Principal
+**ARCKHÉ AI** · 2026-02-20
 
-VocêÂª descreve uma automaêÂ§êÂ£o em linguagem natural ê¢â â
-Claude Code escreve o cêÂ³digo ê¢â â
-VocêÂª envia para o Trigger.dev ê¢â â
-A automaêÂ§êÂ£o roda 24/7 na nuvem sozinha.
+* **Claude Code** → para transformar instruções em inglês simples em código TypeScript.
+* **Trigger.dev** → para rodar esse código automaticamente na nuvem (com agendamento, retries e monitoramento).
+
+Aqui está o resumo direto ao ponto:
+
+---
+
+## 🔹 Ideia Principal
+
+Você descreve uma automação em linguagem natural →
+Claude Code escreve o código →
+Você envia para o Trigger.dev →
+A automação roda 24/7 na nuvem sozinha.
 
 Sem precisar deixar seu computador ligado.
 
 ---
 
-## ê°Å¸âÂ¹ Por que usar Trigger.dev?
+## 🔹 Por que usar Trigger.dev?
 
 Ele permite:
 
-* ê¢ÂÂ° Rodar tarefas em horêÂ¡rios programados (cron)
-* ê°Å¸âÂ Repetir automaticamente se der erro
-* ê°Å¸Â§Â© Dividir workflows complexos em partes
-* ê°Å¸ââ¬ Monitorar execuêÂ§êÂµes em tempo real
-* ê°Å¸Â§Âª Separar ambiente de desenvolvimento e produêÂ§êÂ£o
+* ⏰ Rodar tarefas em horários programados (cron)
+* 🔁 Repetir automaticamente se der erro
+* 🧩 Dividir workflows complexos em partes
+* 👀 Monitorar execuções em tempo real
+* 🧪 Separar ambiente de desenvolvimento e produção
 
 ---
 
-## ê°Å¸âÂ¹ Exemplos mostrados no guia
+## 🔹 Exemplos mostrados no guia
 
-### 1ê¯Â¸Âê¢ÆÂ£ AI News Digest
+### 1️⃣ AI News Digest
 
-* Verifica se um canal do YouTube postou vêÂ­deo novo
-* Se sim, gera resumo, conceitos, quotes e estatêÂ­sticas
-* Se nêÂ£o, nêÂ£o faz nada
+* Verifica se um canal do YouTube postou vídeo novo
+* Se sim, gera resumo, conceitos, quotes e estatísticas
+* Se não, não faz nada
 
 ---
 
-### 2ê¯Â¸Âê¢ÆÂ£ Company Research Agent (com ClickUp)
+### 2️⃣ Company Research Agent (com ClickUp)
 
 Um agente que:
 
 * Fica monitorando uma lista no ClickUp
-* Quando uma nova empresa êÂ© adicionada:
+* Quando uma nova empresa é adicionada:
 
   * Faz pesquisa na web
-  * Gera um relatêÂ³rio detalhado
+  * Gera um relatório detalhado
   * Responde perguntas adicionais depois
 
-Esse êÂ© um agente ê¢â¬ÅnêÂ£o determinêÂ­sticoê¢â¬Â, ou seja:
+Esse é um agente “não determinístico”, ou seja:
 Ele decide sozinho quais ferramentas usar e quando parar a pesquisa.
 
 ---
 
-## ê°Å¸âÂ¹ Estrutura do Projeto
+## 🔹 Estrutura do Projeto
 
 O projeto fica mais ou menos assim:
 
-```.env                 ê¢â â chaves de API
-CLAUDE.md            ê¢â â instruêÂ§êÂµes para o Claude
-trigger-ref.md       ê¢â â referêÂªncia da API do Trigger
-src/trigger/         ê¢â â tarefas em TypeScript```
+```.env                 → chaves de API
+CLAUDE.md            → instruções para o Claude
+trigger-ref.md       → referência da API do Trigger
+src/trigger/         → tarefas em TypeScript```
 
-Cada arquivo `.ts` êÂ© uma automaêÂ§êÂ£o ou agente.
+Cada arquivo `.ts` é uma automação ou agente.
 
 ---
 
-## ê°Å¸âÂ¹ Passo a passo resumido
+## 🔹 Passo a passo resumido
 
 1. Criar projeto no VS Code
-2. Baixar arquivos de configuraêÂ§êÂ£o (CLAUDE.md e trigger-ref.md)
+2. Baixar arquivos de configuração (CLAUDE.md e trigger-ref.md)
 3. Dar um prompt para o Claude Code
 4. Revisar o plano que ele cria
-5. Configurar variêÂ¡veis de ambiente (.env)
+5. Configurar variáveis de ambiente (.env)
 6. Conectar ao Trigger.dev
 7. Testar no ambiente de desenvolvimento
-8. Publicar para produêÂ§êÂ£o (via GitHub recomendado)
+8. Publicar para produção (via GitHub recomendado)
 
 ---
 
-## ê°Å¸âÂ¹ Conceitos importantes
+## 🔹 Conceitos importantes
 
-### ê¢Åâ¦ DeterminêÂ­stico
+### ✅ Determinístico
 
-Fluxo fixo: passo 1 ê¢â â 2 ê¢â â 3 ê¢â â 4
+Fluxo fixo: passo 1 → 2 → 3 → 4
 
-### ê°Å¸Â¤â NêÂ£o determinêÂ­stico (Agente)
+### 🤖 Não determinístico (Agente)
 
-Tem mêÂºltiplas ferramentas e decide o que fazer.
+Tem múltiplas ferramentas e decide o que fazer.
 
 ---
 
-## ê°Å¸âÂ¹ Mensagem final do guia
+## 🔹 Mensagem final do guia
 
-VocêÂª nêÂ£o precisa mais escrever cêÂ³digo manualmente.
-Seu papel agora êÂ©:
+Você não precisa mais escrever código manualmente.
+Seu papel agora é:
 
-* Dar instruêÂ§êÂµes claras
+* Dar instruções claras
 * Revisar o plano
 * Testar
 * Garantir qualidade
 
-O ê¢â¬Åskillê¢â¬Â agora êÂ© saber orientar a IA corretamente.
+O “skill” agora é saber orientar a IA corretamente.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-20
+**ARCKHÉ AI** · 2026-02-20
 
 https://www.youtube.com/watch?v=SlNqHexxFl4

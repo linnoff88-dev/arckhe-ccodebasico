@@ -1,14 +1,14 @@
 # Times de Agentes
 
-> TêÂ³pico 4234 êÂ· 3 mensagens êÂºteis de 13 totais
+> Tópico 4234 · 3 mensagens úteis de 13 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-25
+**ARCKHÉ** · 2026-03-25
 
 Direto ao ponto.
 
-**1) Verifique a versêÂ£o**
+**1) Verifique a versão**
 Agent Teams requer **Claude Code v2.1.32 ou superior**. ([Claude][1])
 
 ```claude --version```
@@ -16,7 +16,7 @@ Agent Teams requer **Claude Code v2.1.32 ou superior**. ([Claude][1])
 **2) Habilite o recurso**
 A Anthropic diz para ativar `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` no ambiente ou no `settings.json`. ([Claude][1])
 
-OpêÂ§êÂ£o rêÂ¡pida no terminal atual:
+Opção rápida no terminal atual:
 
 ```export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1```
 
@@ -36,29 +36,29 @@ EOF```
 ```claude```
 
 **4) Pedir um time de agentes**
-Dentro do Claude Code, use linguagem natural. Exemplo prêÂ¡tico: ([Claude][1])
+Dentro do Claude Code, use linguagem natural. Exemplo prático: ([Claude][1])
 
 ```Crie um agent team com 3 teammates usando Sonnet.
 Objetivo: construir uma landing page de startup de IA.
 
 Teammate 1: Front-end developer
-- cuidar de layout, componentes e animaêÂ§êÂµes
+- cuidar de layout, componentes e animações
 - entregar interface pronta
 
 Teammate 2: Back-end developer
-- cuidar de API mock, estrutura de dados e integraêÂ§êÂµes
-- entregar serviêÂ§os necessêÂ¡rios para a UI
+- cuidar de API mock, estrutura de dados e integrações
+- entregar serviços necessários para a UI
 
 Teammate 3: QA agent
-- validar fluxo, achar bugs e devolver correêÂ§êÂµes para os devs
-- sêÂ³ marcar como concluêÂ­do quando os problemas crêÂ­ticos forem resolvidos
+- validar fluxo, achar bugs e devolver correções para os devs
+- só marcar como concluído quando os problemas críticos forem resolvidos
 
-EntregêÂ¡veis finais:
+Entregáveis finais:
 - app rodando localmente
-- relatêÂ³rio de testes
+- relatório de testes
 - resumo do que foi feito```
 
-**5) ForêÂ§ar modo simples no mesmo terminal**
+**5) Forçar modo simples no mesmo terminal**
 Se quiser evitar split panes:
 
 ```claude --teammate-mode in-process```
@@ -73,28 +73,28 @@ Exemplo:
 ```tmux
 claude```
 
-Se precisar limpar sessêÂ£o travada depois:
+Se precisar limpar sessão travada depois:
 
 ```tmux ls
 tmux kill-session -t NOME_DA_SESSAO```
 
 ([Claude][1])
 
-**7) Comandos êÂºteis em linguagem natural**
-Durante a execuêÂ§êÂ£o, vocêÂª pode pedir coisas assim: ([Claude][1])
+**7) Comandos úteis em linguagem natural**
+Durante a execução, você pode pedir coisas assim: ([Claude][1])
 
 ```Use Sonnet para cada teammate.```
 
-```Exija aprovaêÂ§êÂ£o de plano antes de implementar.```
+```Exija aprovação de plano antes de implementar.```
 
-```PeêÂ§a para o researcher teammate encerrar.```
+```Peça para o researcher teammate encerrar.```
 
 ```Clean up the team```
 
 **8) Quando usar**
-Use quando houver trabalho em paralelo, como frontend + backend + testes, pesquisa em paralelo, ou hipêÂ³teses concorrentes de debug. Para tarefas sequenciais, simples, ou com muita ediêÂ§êÂ£o no mesmo arquivo, a prêÂ³pria doc recomenda sessêÂ£o êÂºnica ou subagents. ([Claude][1])
+Use quando houver trabalho em paralelo, como frontend + backend + testes, pesquisa em paralelo, ou hipóteses concorrentes de debug. Para tarefas sequenciais, simples, ou com muita edição no mesmo arquivo, a própria doc recomenda sessão única ou subagents. ([Claude][1])
 
-**Setup mêÂ­nimo completo**
+**Setup mínimo completo**
 
 ```mkdir -p .claude
 cat > .claude/settings.local.json <<'EOF'
@@ -107,7 +107,7 @@ EOF
 
 claude --teammate-mode in-process```
 
-Depois, jêÂ¡ dentro do Claude:
+Depois, já dentro do Claude:
 
 ```Crie um agent team com 3 teammates usando Sonnet: front-end, back-end e QA. Objetivo: construir uma landing page completa e validar tudo antes de encerrar.```
 
@@ -117,73 +117,73 @@ Posso te passar agora um **template de prompt pronto** para usar em projeto Reac
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-25
+**ARCKHÉ** · 2026-03-25
 
-**Agent Teams no Claude Code** para obter resultados melhores do que com um êÂºnico agente ou com subagentes simples.
+**Agent Teams no Claude Code** para obter resultados melhores do que com um único agente ou com subagentes simples.
 
-**Resumo do conteêÂºdo:**
+**Resumo do conteúdo:**
 
-Um **agent team** êÂ© formado por vêÂ¡rios agentes especializados trabalhando juntos sob coordenaêÂ§êÂ£o de um agente principal. No exemplo, um time com **front-end**, **back-end** e **QA**. Esses agentes trabalham **em paralelo**, compartilham uma lista de tarefas e podem **conversar entre si**, o que permite ciclos de revisêÂ£o: os devs entregam para o QA, o QA encontra erros, e o trabalho volta para correêÂ§êÂ£o atêÂ© ficar bom.
+Um **agent team** é formado por vários agentes especializados trabalhando juntos sob coordenação de um agente principal. No exemplo, um time com **front-end**, **back-end** e **QA**. Esses agentes trabalham **em paralelo**, compartilham uma lista de tarefas e podem **conversar entre si**, o que permite ciclos de revisão: os devs entregam para o QA, o QA encontra erros, e o trabalho volta para correção até ficar bom.
 
-A principal diferenêÂ§a em relaêÂ§êÂ£o a **subagentes** êÂ© que subagentes trabalham mais isolados e retornam resultados ao agente principal, enquanto **agent teams colaboram entre si diretamente**, como uma equipe real com funêÂ§êÂµes complementares.
+A principal diferença em relação a **subagentes** é que subagentes trabalham mais isolados e retornam resultados ao agente principal, enquanto **agent teams colaboram entre si diretamente**, como uma equipe real com funções complementares.
 
-**Como ativar a funêÂ§êÂ£o**, jêÂ¡ que ela êÂ© experimental: basta adicionar uma variêÂ¡vel/configuraêÂ§êÂ£o no `settings.local.json` do projeto. Depois disso, recomenda-se criar uma **documentaêÂ§êÂ£o local de referêÂªncia** sobre agent teams dentro do projeto, para que o Claude consulte esse material com mais rapidez no futuro.
+**Como ativar a função**, já que ela é experimental: basta adicionar uma variável/configuração no `settings.local.json` do projeto. Depois disso, recomenda-se criar uma **documentação local de referência** sobre agent teams dentro do projeto, para que o Claude consulte esse material com mais rapidez no futuro.
 
 Na parte de **prompting**, sugere-se uma estrutura clara:
 
 * definir primeiro o **objetivo geral**;
-* informar **quantos agentes** haverêÂ¡;
+* informar **quantos agentes** haverá;
 * escolher o **modelo**;
 * descrever o papel de cada agente;
 * dizer com quem cada um deve falar;
-* e deixar explêÂ­citos os **entregêÂ¡veis finais**.
+* e deixar explícitos os **entregáveis finais**.
 
-Algumas boas prêÂ¡ticas:
+Algumas boas práticas:
 
-* cada agente deve ter **responsabilidade sobre arquivos ou entregas especêÂ­ficas**;
-* êÂ© importante dar **contexto completo**, porque os agentes nêÂ£o comeêÂ§am com histêÂ³rico;
+* cada agente deve ter **responsabilidade sobre arquivos ou entregas específicas**;
+* é importante dar **contexto completo**, porque os agentes não começam com histórico;
 * vale manter equipes pequenas, em geral **de 3 a 5 agentes**;
-* e êÂ© melhor evitar agentes demais, porque isso aumenta custo e lentidêÂ£o.
+* e é melhor evitar agentes demais, porque isso aumenta custo e lentidão.
 
-No terminal com **tmux**, fica mais fêÂ¡cil acompanhar visualmente o que cada agente estêÂ¡ fazendo e atêÂ© interagir com agentes especêÂ­ficos individualmente. Isso ajuda muito no monitoramento e correêÂ§êÂ£o de rumo.
+No terminal com **tmux**, fica mais fácil acompanhar visualmente o que cada agente está fazendo e até interagir com agentes específicos individualmente. Isso ajuda muito no monitoramento e correção de rumo.
 
-Regras prêÂ¡ticas para melhorar o uso:
+Regras práticas para melhorar o uso:
 
-* agentes devem ter **territêÂ³rios bem definidos**;
-* comunicaêÂ§êÂ£o direta entre agentes êÂ© uma das maiores vantagens;
-* o trabalho deve acontecer em **paralelo**, nêÂ£o apenas em sequêÂªncia;
-* todos herdam permissêÂµes, arquivos, skills e MCPs da sessêÂ£o principal;
-* e êÂ© possêÂ­vel usar um modo de **aprovaêÂ§êÂ£o de planos** antes da execuêÂ§êÂ£o.
+* agentes devem ter **territórios bem definidos**;
+* comunicação direta entre agentes é uma das maiores vantagens;
+* o trabalho deve acontecer em **paralelo**, não apenas em sequência;
+* todos herdam permissões, arquivos, skills e MCPs da sessão principal;
+* e é possível usar um modo de **aprovação de planos** antes da execução.
 
-Lista problemas comuns e soluêÂ§êÂµes:
+Lista problemas comuns e soluções:
 
-* muitas interrupêÂ§êÂµes por permissêÂ£o ê¢â â prêÂ©-aprovar ferramentas/comandos;
-* entregas confusas ê¢â â definir donos de arquivos;
-* agente ocioso ê¢â â atribuir tarefas e dependêÂªncias mais claras;
-* custo alto ê¢â â usar menos agentes;
-* perda de trabalho ê¢â â salvar resultados em arquivos temporêÂ¡rios;
-* aprovaêÂ§êÂµes ruins ê¢â â deixar o humano aprovar atêÂ© entender melhor o fluxo.
+* muitas interrupções por permissão → pré-aprovar ferramentas/comandos;
+* entregas confusas → definir donos de arquivos;
+* agente ocioso → atribuir tarefas e dependências mais claras;
+* custo alto → usar menos agentes;
+* perda de trabalho → salvar resultados em arquivos temporários;
+* aprovações ruins → deixar o humano aprovar até entender melhor o fluxo.
 
 Por fim,  **quando usar agent teams**:
 
-* quando o projeto êÂ© **complexo**;
-* quando hêÂ¡ êÂ¡reas especializadas diferentes;
+* quando o projeto é **complexo**;
+* quando há áreas especializadas diferentes;
 * quando tarefas precisam ser feitas **ao mesmo tempo**;
 * quando agentes precisam **reagir uns aos outros**;
 * e quando se busca maior qualidade.
 
-E quando **nêÂ£o usar**:
+E quando **não usar**:
 
 * em tarefas simples;
-* quando tudo êÂ© sequencial;
+* quando tudo é sequencial;
 * quando todos precisam mexer no mesmo arquivo;
 * ou quando o custo/tokens importa muito.
 
 **Ideia central:**
-Agent Teams sêÂ£o muito poderosos para trabalhos complexos e colaborativos, mas sêÂ³ entregam bem quando vocêÂª define claramente **papêÂ©is, contexto, comunicaêÂ§êÂ£o e entregêÂ¡veis**. Eles custam mais e sêÂ£o mais lentos, entêÂ£o devem ser usados com critêÂ©rio.
+Agent Teams são muito poderosos para trabalhos complexos e colaborativos, mas só entregam bem quando você define claramente **papéis, contexto, comunicação e entregáveis**. Eles custam mais e são mais lentos, então devem ser usados com critério.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-25
+**ARCKHÉ** · 2026-03-25
 
 https://chatgpt.com/c/69c35600-82d0-8325-b55d-4b3af3f1e35c

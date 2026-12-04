@@ -1,12 +1,12 @@
-# AGENT VIEW - GestêÂ£o de Terminais
+# AGENT VIEW - Gestão de Terminais
 
-> TêÂ³pico 5683 êÂ· 3 mensagens êÂºteis de 13 totais
+> Tópico 5683 · 3 mensagens úteis de 13 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
-No **Agent View**, vocêÂª tem dois grupos de comandos: os **comandos de shell** para gerenciar sessêÂµes e os **atalhos dentro da tela**.
+No **Agent View**, você tem dois grupos de comandos: os **comandos de shell** para gerenciar sessões e os **atalhos dentro da tela**.
 
 ## Comandos no shell
 
@@ -16,33 +16,33 @@ Abre o Agent View.
 
 ```claude --bg "sua tarefa aqui"```
 
-Cria uma sessêÂ£o em background direto do terminal.  
+Cria uma sessão em background direto do terminal.  
 
 ```claude attach <id>```
 
-Entra/anexa em uma sessêÂ£o especêÂ­fica.
+Entra/anexa em uma sessão específica.
 
 ```claude logs <id>```
 
-Mostra a saêÂ­da recente da sessêÂ£o.
+Mostra a saída recente da sessão.
 
 ```claude stop <id>```
 
-Para uma sessêÂ£o. TambêÂ©m aceita `claude kill`.
+Para uma sessão. Também aceita `claude kill`.
 
 ```claude respawn <id>```
 
-Reinicia uma sessêÂ£o parada mantendo a conversa.
+Reinicia uma sessão parada mantendo a conversa.
 
 ```claude respawn --all```
 
-Reinicia todas as sessêÂµes paradas.
+Reinicia todas as sessões paradas.
 
 ```claude rm <id>```
 
-Remove a sessêÂ£o da lista. ([Claude][1])
+Remove a sessão da lista. ([Claude][1])
 
-## Comandos dentro de uma sessêÂ£o Claude Code
+## Comandos dentro de uma sessão Claude Code
 
 ```/bg```
 
@@ -50,9 +50,9 @@ ou
 
 ```/background```
 
-Manda a sessêÂ£o atual para o background e faz ela aparecer no Agent View.
+Manda a sessão atual para o background e faz ela aparecer no Agent View.
 
-TambêÂ©m pode mandar uma êÂºltima instruêÂ§êÂ£o antes de backgroundar:
+Também pode mandar uma última instrução antes de backgroundar:
 
 ```/bg run the tests and fix any failures```
 
@@ -60,21 +60,21 @@ TambêÂ©m pode mandar uma êÂºltima instruêÂ§êÂ£o antes de bac
 
 ## Atalhos dentro do Agent View
 
-| Atalho                    | AêÂ§êÂ£o                                                                              |
+| Atalho                    | Ação                                                                              |
 | ------------------------- | --------------------------------------------------------------------------------- |
-| `ê¢â â` / `ê¢â â`                 | navegar entre sessêÂµes                                                             |
-| `Enter`                   | anexar na sessêÂ£o selecionada ou disparar uma nova tarefa se houver texto no input |
-| `Space`                   | abrir/fechar preview da sessêÂ£o                                                    |
-| `Shift + Enter`           | disparar uma nova sessêÂ£o e jêÂ¡ anexar nela                                         |
-| `ê¢â â`                       | anexar na sessêÂ£o selecionada                                                      |
-| `Alt + 1` atêÂ© `Alt + 9`   | anexar direto na NêÂª sessêÂ£o do grupo                                               |
-| `Tab`                     | navegar por subagents ou aplicar sugestêÂ£o                                         |
-| `Ctrl + S`                | alternar agrupamento por status ou diretêÂ³rio                                      |
-| `Ctrl + T`                | fixar/desfixar sessêÂ£o                                                             |
-| `Ctrl + R`                | renomear sessêÂ£o                                                                   |
+| `↑` / `↓`                 | navegar entre sessões                                                             |
+| `Enter`                   | anexar na sessão selecionada ou disparar uma nova tarefa se houver texto no input |
+| `Space`                   | abrir/fechar preview da sessão                                                    |
+| `Shift + Enter`           | disparar uma nova sessão e já anexar nela                                         |
+| `→`                       | anexar na sessão selecionada                                                      |
+| `Alt + 1` até `Alt + 9`   | anexar direto na Nª sessão do grupo                                               |
+| `Tab`                     | navegar por subagents ou aplicar sugestão                                         |
+| `Ctrl + S`                | alternar agrupamento por status ou diretório                                      |
+| `Ctrl + T`                | fixar/desfixar sessão                                                             |
+| `Ctrl + R`                | renomear sessão                                                                   |
 | `Ctrl + G`                | abrir o prompt no editor `$EDITOR`                                                |
-| `Ctrl + X`                | parar sessêÂ£o; apertar de novo em atêÂ© 2s deleta                                    |
-| `Shift + ê¢â â` / `Shift + ê¢â â` | reordenar sessêÂ£o                                                                  |
+| `Ctrl + X`                | parar sessão; apertar de novo em até 2s deleta                                    |
+| `Shift + ↑` / `Shift + ↓` | reordenar sessão                                                                  |
 | `Esc`                     | fechar preview, limpar input ou sair                                              |
 | `Ctrl + C`                | limpar input; apertar duas vezes sai                                              |
 | `?`                       | mostrar todos os atalhos                                                          |
@@ -83,11 +83,11 @@ TambêÂ©m pode mandar uma êÂºltima instruêÂ§êÂ£o antes de bac
 
 ## Filtros no input do Agent View
 
-VocêÂª tambêÂ©m pode digitar filtros no campo de input:
+Você também pode digitar filtros no campo de input:
 
 ```a:<nome>```
 
-Mostra sessêÂµes rodando com aquele agent.
+Mostra sessões rodando com aquele agent.
 
 ```s:<estado>```
 
@@ -95,19 +95,19 @@ Filtra por estado, por exemplo:
 
 ```s:blocked```
 
-Mostra sessêÂµes que precisam de input.
+Mostra sessões que precisam de input.
 
-```#<nêÂºmero>```
+```#<número>```
 
-ou uma URL de PR para encontrar a sessêÂ£o trabalhando naquele pull request.
+ou uma URL de PR para encontrar a sessão trabalhando naquele pull request.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
-Para ativar o **Agent View** no Claude Code, faêÂ§a assim:
+Para ativar o **Agent View** no Claude Code, faça assim:
 
-1. **Atualize o Claude Code** e confira se estêÂ¡ na versêÂ£o exigida:
+1. **Atualize o Claude Code** e confira se está na versão exigida:
 
 ```claude --version```
 
@@ -117,19 +117,19 @@ O Agent View exige **Claude Code v2.1.139 ou superior**.
 
 ```claude agents```
 
-Isso abre a tela central onde aparecem as sessêÂµes em background. Se estiver vazio, êÂ© normal: ele sêÂ³ mostra sessêÂµes depois que vocêÂª cria ou envia alguma para background. 
+Isso abre a tela central onde aparecem as sessões em background. Se estiver vazio, é normal: ele só mostra sessões depois que você cria ou envia alguma para background. 
 
-3. **Crie uma nova sessêÂ£o direto no Agent View:**
+3. **Crie uma nova sessão direto no Agent View:**
 
 Dentro da tela do `claude agents`, digite uma tarefa no campo de input e pressione `Enter`.
 
 Exemplo:
 
-```investigue os testes quebrando e proponha correêÂ§êÂµes```
+```investigue os testes quebrando e proponha correções```
 
-4. **Ou envie uma sessêÂ£o atual para o Agent View:**
+4. **Ou envie uma sessão atual para o Agent View:**
 
-Dentro de uma sessêÂ£o normal do Claude Code, rode:
+Dentro de uma sessão normal do Claude Code, rode:
 
 ```/bg```
 
@@ -137,27 +137,27 @@ ou:
 
 ```/bg rode os testes e corrija as falhas```
 
-TambêÂ©m dêÂ¡ para iniciar direto do shell:
+Também dá para iniciar direto do shell:
 
-```claude --bg "investigue o teste instêÂ¡vel"```
+```claude --bg "investigue o teste instável"```
 
-Depois disso, a sessêÂ£o aparece no `claude agents`. 
+Depois disso, a sessão aparece no `claude agents`. 
 
 Atalhos principais dentro do Agent View:
 
-```ê¢â â / ê¢â â       navegar entre sessêÂµes
+```↑ / ↓       navegar entre sessões
 Space       ver preview ou responder
-Enter / ê¢â â   entrar na sessêÂ£o
-ê¢â Â           voltar para a lista
+Enter / →   entrar na sessão
+←           voltar para a lista
 Esc         sair do Agent View
 ?           ver todos os atalhos```
 
-ObservaêÂ§êÂ£o importante: se o Agent View nêÂ£o abrir, pode ser por versêÂ£o antiga ou porque ele foi desativado na configuraêÂ§êÂ£o com `disableAgentView` ou pela variêÂ¡vel `CLAUDE_CODE_DISABLE_AGENT_VIEW`.  
+Observação importante: se o Agent View não abrir, pode ser por versão antiga ou porque ele foi desativado na configuração com `disableAgentView` ou pela variável `CLAUDE_CODE_DISABLE_AGENT_VIEW`.  
 
 [1]: https://code.claude.com/docs/en/agent-view "Manage multiple agents with agent view - Claude Code Docs"
 
 ---
 
-**ARCKHÉ** êÂ· 2026-05-12
+**ARCKHÉ AI** · 2026-05-12
 
 https://chatgpt.com/c/6a0288db-bdd0-832a-b94e-9b61fb262296

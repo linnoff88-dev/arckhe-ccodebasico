@@ -1,62 +1,62 @@
 # Agente Orquestrador Analitico - AOA
 
-> TêÂ³pico 3252 êÂ· 7 mensagens êÂºteis de 20 totais
+> Tópico 3252 · 7 mensagens úteis de 20 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
-Aqui estêÂ£o os documentos individuais de cada plano:
+Aqui estão os documentos individuais de cada plano:
 
-1ê¯Â¸Âê¢ÆÂ£ **Plano 1 ê¢â¬â Conselho Simples**
-
-
-2ê¯Â¸Âê¢ÆÂ£ **Plano 2 ê¢â¬â Global + Local (Profissional)**
+1️⃣ **Plano 1 — Conselho Simples**
 
 
-3ê¯Â¸Âê¢ÆÂ£ **Plano 3 ê¢â¬â Enterprise (Logs por SessêÂ£o)**
+2️⃣ **Plano 2 — Global + Local (Profissional)**
 
 
-4ê¯Â¸Âê¢ÆÂ£ **Plano 4 ê¢â¬â Guia como DocumentaêÂ§êÂ£o**
+3️⃣ **Plano 3 — Enterprise (Logs por Sessão)**
 
 
-5ê¯Â¸Âê¢ÆÂ£ **Plano 5 ê¢â¬â Guia como Agente-Orquestrador**
+4️⃣ **Plano 4 — Guia como Documentação**
 
 
-6ê¯Â¸Âê¢ÆÂ£ **Plano 6 ê¢â¬â Arquitetura Completa do Conselho**
+5️⃣ **Plano 5 — Guia como Agente-Orquestrador**
+
+
+6️⃣ **Plano 6 — Arquitetura Completa do Conselho**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
 o Guia Pode ser transformado em um agente ou incluido como regras no claude. md
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
 o Arquivo shared_reasoning md ou o nome q quiser dar, pode ser colocado no projeto local para evitar q mais de uma sessao grave sobre ele
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
 Esses sao copiados para o .claude\agents\
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
 Arquiteturas
 
 
-# ê°Å¸âÅ¡ PLANOS  CRIADOS
+# 📚 PLANOS  CRIADOS
 
 ---
 
-## 1ê¯Â¸Âê¢ÆÂ£ Plano Base ê¢â¬â Conselho Simples
+## 1️⃣ Plano Base – Conselho Simples
 
-**Objetivo:** Criar um sistema funcional mêÂ­nimo.
+**Objetivo:** Criar um sistema funcional mínimo.
 
 **Componentes:**
 
@@ -75,11 +75,11 @@ Projeto/.claude/shared_reasoning.md
 `
 ---
 
-## 2ê¯Â¸Âê¢ÆÂ£ Plano Profissional ê¢â¬â Global + Local
+## 2️⃣ Plano Profissional – Global + Local
 
-**Objetivo:** Evitar conflito entre mêÂºltiplas instêÂ¢ncias.
+**Objetivo:** Evitar conflito entre múltiplas instâncias.
 
-Pr**incêÂ­pio-chave:
+Pr**incípio-chave:
 
 *** Identidade global
 * Estado local
@@ -100,9 +100,9 @@ Reg`ra **de ouro:
 
 ---
 
-## 3ê¯Â¸Âê¢ÆÂ£ Plano Enterprise ê¢â¬â Logs por SessêÂ£o
+## 3️⃣ Plano Enterprise – Logs por Sessão
 
-Obje**tivo: Aud**itoria e rastreabilidade avanêÂ§ada.
+Obje**tivo: Aud**itoria e rastreabilidade avançada.
 
 Estru**tura:
 
@@ -112,11 +112,11 @@ Pro**j`eto/
       2024-01-10_15-32.md
       2024-01-11_09-10.md
 
-Ca`da reuniêÂ£o cria um arquivo novo.
+Ca`da reunião cria um arquivo novo.
 
 ---
 
-## 4ê¯Â¸Âê¢ÆÂ£ Plano Guia como DocumentaêÂ§êÂ£o
+## 4️⃣ Plano Guia como Documentação
 
 Objetivo**: Manter **o Guia como manual humano.
 
@@ -124,15 +124,15 @@ Arquivo:
 
 * Guia de Prompts 
 
-FunêÂ§êÂ£o:
+Função:
 
-* NêÂ£o êÂ© regra ativa
-* NêÂ£o êÂ© carregado automaticamente
-* Serve como padrêÂ£o operacional
+* Não é regra ativa
+* Não é carregado automaticamente
+* Serve como padrão operacional
 
 ---
 
-## 5ê¯Â¸Âê¢ÆÂ£ Plano Guia como Agente-Orquestrador (Mais AvanêÂ§ado)
+## 5️⃣ Plano Guia como Agente-Orquestrador (Mais Avançado)
 
 Objetivo**: Transfo**rmar o guia em agente controlador.
 
@@ -147,54 +147,54 @@ Ele:
 * Consolida resultado
 
 Documento criado:
-ê°Å¸âË Plano Guia como Agente-Orquestrador
+📘 Plano Guia como Agente-Orquestrador
 /mnt/d`ata/Plano_Guia_Como_Agente_Orquestrador.md
 
 ---
 `
-## 6ê¯Â¸Âê¢ÆÂ£ Plano Arquitetura Completa do Conselho
+## 6️⃣ Plano Arquitetura Completa do Conselho
 
 Documento geral que resume tudo:
 
-ê°Å¸âË Guia Sistema Conselho Completo
+📘 Guia Sistema Conselho Completo
 /mnt/da`ta/Guia_Sistema_Conselho_Completo.md
 
-ContêÂ©`m:
+Conté`m:
 
 * Estrutura
-* OpêÂ§êÂµes de arquitetura
-* Boas prêÂ¡ticas
+* Opções de arquitetura
+* Boas práticas
 * Fluxo operacional
 * Modelos simples e enterprise
 
 ---
 
-# ê°Å¸Â§Â  Resumo Final
+# 🧠 Resumo Final
 
 | Plano                | Complexidade  | Quando usar                    |
 | -------------------- | ------------- | ------------------------------ |
-| Base                 | Baixa         | Testes rêÂ¡pidos                 |
-| Global + Local       | MêÂ©dia         | Uso real em mêÂºltiplos projetos |
-| Enterprise           | Alta          | Auditoria e histêÂ³rico forte    |
-| Guia DocumentaêÂ§êÂ£o    | Informacional | Manual humano                  |
-| Guia como Agente     | AvanêÂ§ado      | Sistema encapsulado e modular  |
-| Arquitetura Completa | EstratêÂ©gico   | ImplementaêÂ§êÂ£o definitiva       |
+| Base                 | Baixa         | Testes rápidos                 |
+| Global + Local       | Média         | Uso real em múltiplos projetos |
+| Enterprise           | Alta          | Auditoria e histórico forte    |
+| Guia Documentação    | Informacional | Manual humano                  |
+| Guia como Agente     | Avançado      | Sistema encapsulado e modular  |
+| Arquitetura Completa | Estratégico   | Implementação definitiva       |
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
-Arquitetura de Agentes. Com varias opêÂ§êÂµes:
+Arquitetura de Agentes. Com varias opções:
 
-1. **Plano Base ê¢â¬â Conselho Simples**
+1. **Plano Base – Conselho Simples**
 2. **Plano Global + Local (Arquitetura Profissional)**
-3. **Plano Enterprise ê¢â¬â Logs por SessêÂ£o**
-4. **Plano Guia como DocumentaêÂ§êÂ£o**
+3. **Plano Enterprise – Logs por Sessão**
+4. **Plano Guia como Documentação**
 5. **Plano Guia como Agente-Orquestrador**
 6. **Plano Arquitetura Completa do Conselho**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-21
+**ARCKHÉ AI** · 2026-02-21
 
 https://chatgpt.com/c/6974445f-bf04-832c-8355-a9a7263babf8

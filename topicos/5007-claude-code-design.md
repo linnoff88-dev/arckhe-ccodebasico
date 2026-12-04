@@ -1,187 +1,187 @@
 # Claude Code Design
 
-> TêÂ³pico 5007 êÂ· 4 mensagens êÂºteis de 16 totais
+> Tópico 5007 · 4 mensagens úteis de 16 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-14
+**ARCKHÉ AI** · 2026-04-14
 
 Aqui vai um **resumo direto dos 5 passos para um projeto**:
 ---
 
-## ê¢Åâ¦ 1. Escolher o formato
+## ✅ 1. Escolher o formato
 
-Defina o que vocêÂª quer criar:
+Defina o que você quer criar:
 
 * site
-* apresentaêÂ§êÂ£o
+* apresentação
 * post
-* relatêÂ³rio
+* relatório
 
-ê°Å¸ââ° Comece pelo que mais impacta seu trabalho.
+👉 Comece pelo que mais impacta seu trabalho.
 
 ---
 
-## ê°Å¸âÅ 2. Conectar ferramentas
+## 🔌 2. Conectar ferramentas
 
 Adicione recursos que ajudam a IA:
 
 * pesquisa (ex: scraping)
-* dados (marca, conteêÂºdo, reuniêÂµes)
-* APIs e integraêÂ§êÂµes
+* dados (marca, conteúdo, reuniões)
+* APIs e integrações
 
-ê°Å¸ââ° Quanto mais contexto, melhor o resultado.
+👉 Quanto mais contexto, melhor o resultado.
 
 ---
 
-## ê°Å¸Å½Â¨ 3. Definir o estilo (referêÂªncias)
+## 🎨 3. Definir o estilo (referências)
 
-Mostre exemplos do que êÂ© ê¢â¬Åbom designê¢â¬Â:
+Mostre exemplos do que é “bom design”:
 
 * layouts
 * cores
 * tipografia
 * imagens
 
-ê°Å¸ââ° A IA aprende o padrêÂ£o visual a seguir.
+👉 A IA aprende o padrão visual a seguir.
 
 ---
 
-## ê¢Å¡Â¡ 4. Gerar a primeira versêÂ£o
+## ⚡ 4. Gerar a primeira versão
 
-PeêÂ§a para a IA criar o projeto completo:
+Peça para a IA criar o projeto completo:
 
-* jêÂ¡ funcional
-* jêÂ¡ com design aplicado
+* já funcional
+* já com design aplicado
 
-ê°Å¸ââ° êâ° um rascunho avanêÂ§ado (80% pronto).
+👉 É um rascunho avançado (80% pronto).
 
 ---
 
-## ê°Å¸âÂ§ 5. Refinar e padronizar
+## 🔧 5. Refinar e padronizar
 
-Ajuste atêÂ© ficar perfeito:
+Ajuste até ficar perfeito:
 
 * corrigir detalhes
-* melhorar estêÂ©tica
+* melhorar estética
 * alinhar com objetivo
 
 Depois:
-ê°Å¸ââ° transforme isso em um **sistema reutilizêÂ¡vel (skill)**
+👉 transforme isso em um **sistema reutilizável (skill)**
 
 ---
 
-## ê°Å¸Â§Â  Em uma frase:
+## 🧠 Em uma frase:
 
-VocêÂª **define ê¢â â ensina ê¢â â gera ê¢â â melhora ê¢â â automatiza**
+Você **define → ensina → gera → melhora → automatiza**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-14
+**ARCKHÉ AI** · 2026-04-14
 
-## ê°Å¸Å½Â¨ Claude Code Design acabou de se tornar IMPARêÂVEL
+## 🎨 Claude Code Design acabou de se tornar IMPARÁVEL
 
 
 
-A tendêÂªncia de design ê¢â¬ÅAI-firstê¢â¬Â (centrado em IA) estêÂ¡ explodindo 
+A tendência de design “AI-first” (centrado em IA) está explodindo 
 
-Design, na verdade, êÂ© cêÂ³digo.
+Design, na verdade, é código.
 
-êâ° por isso que conseguimos fazer geraêÂ§êÂ£o de imagens em nêÂ­veis nunca vistos antes.
+É por isso que conseguimos fazer geração de imagens em níveis nunca vistos antes.
 
 Um Sistema de design do Claude Code.
 
-VocêÂª pode usar isso para qualquer tipo de design no seu negêÂ³cio.
+Você pode usar isso para qualquer tipo de design no seu negócio.
 
-TambêÂ©m inclui um repositêÂ³rio novo que estêÂ¡ viralizando agora.
+Também inclui um repositório novo que está viralizando agora.
 
 ---
 
-## ê°Å¸Â§Â© O que vocêÂª vai ver:
+## 🧩 O que você vai ver:
 
-ê°Å¸ââê¯Â¸Â Awesome Design MD
-(55 sistemas de marca a partir de um êÂºnico repositêÂ³rio no GitHub)
+🗂️ Awesome Design MD
+(55 sistemas de marca a partir de um único repositório no GitHub)
 
-ê°Å¸âÂ¥ê¯Â¸Â Websites gerados de uma vez (one-shot)
+🖥️ Websites gerados de uma vez (one-shot)
 inspirados em Stripe, Spotify, SpaceX e outros
 
-ê°Å¸âÅ  ApresentaêÂ§êÂµes HTML totalmente interativas
-(arquivos completos em um sêÂ³ arquivo)
+📊 Apresentações HTML totalmente interativas
+(arquivos completos em um só arquivo)
 
-ê°Å¸Å½Â¨ Como transformar seu estilo de design em cêÂ³digo
+🎨 Como transformar seu estilo de design em código
 (Claude reproduz exatamente igual toda vez)
 
-ê¢Å¡â¢ê¯Â¸Â Um processo em 5 etapas
-para sistematizar o design em todo o seu negêÂ³cio
+⚙️ Um processo em 5 etapas
+para sistematizar o design em todo o seu negócio
 
-ê°Å¸âÂ¥ ExtraêÂ§êÂ£o (scraping) de ativos reais de marcas
+🔥 Extração (scraping) de ativos reais de marcas
 e diretrizes de design
 
 ---
 
-## ê°Å¸Â§Â° Softwares principais
+## 🧰 Softwares principais
 
-ê¢ËÂê¯Â¸Â Claude: [https://claude.ai/](https://claude.ai/)
+☁️ Claude: [https://claude.ai/](https://claude.ai/)
 
-ê°Å¸Å¡â¬ AntiGravity: [https://antigravity.google/](https://antigravity.google/)
+🚀 AntiGravity: [https://antigravity.google/](https://antigravity.google/)
 
-ê°Å¸âÂ GitHub: [https://github.com/](https://github.com/)
+📁 GitHub: [https://github.com/](https://github.com/)
 
-ê°Å¸âÂ¥ Firecrawl: [https://www.firecrawl.dev/](https://www.firecrawl.dev/)
+🔥 Firecrawl: [https://www.firecrawl.dev/](https://www.firecrawl.dev/)
 
-ê°Å¸âÅ¡ Kie: [https://kie.ai/](https://kie.ai/)
+📚 Kie: [https://kie.ai/](https://kie.ai/)
 
-ê°Å¸âÅ  Higgsfield: [https://higgsfield.ai/](https://higgsfield.ai/)
+👊 Higgsfield: [https://higgsfield.ai/](https://higgsfield.ai/)
 
-ê°Å¸Â§âê¢â¬Âê°Å¸âÂ» Godly: [https://godly.website/](https://godly.website/)
-
----
-
-**ARCKHÉ** êÂ· 2026-04-14
+🧑‍💻 Godly: [https://godly.website/](https://godly.website/)
 
 ---
 
-## ê°Å¸Â§Â  Ferramentas
+**ARCKHÉ AI** · 2026-04-14
+
+---
+
+## 🧠 Ferramentas
 
 * [Firecrawl (site oficial)](https://www.firecrawl.dev/?utm_source=chatgpt.com)
 * [Firecrawl no GitHub](https://github.com/firecrawl/firecrawl?utm_source=chatgpt.com)
 
-ê°Å¸ââ° êâ° a ferramenta que ele usa para extrair dados de sites (cores, logos, etc.) 
+👉 É a ferramenta que ele usa para extrair dados de sites (cores, logos, etc.) 
 
 ---
 
-## ê°Å¸âÅ Plugin / integraêÂ§êÂ£o com IA
+## 🔌 Plugin / integração com IA
 
 * [Firecrawl plugin para Claude](https://claude.com/plugins/firecrawl?utm_source=chatgpt.com)
 
-ê°Å¸ââ° Permite que a IA navegue, pesquise e extraia conteêÂºdo da web automaticamente 
+👉 Permite que a IA navegue, pesquise e extraia conteúdo da web automaticamente 
 
 ---
 
-## ê°Å¸âÂ¦ RepositêÂ³rios relacionados (IA + design / prompts)
+## 📦 Repositórios relacionados (IA + design / prompts)
 
-* [Awesome Claude Plugins (coleêÂ§êÂ£o de plugins)](https://awesomeclaudeplugins.com/?utm_source=chatgpt.com)
+* [Awesome Claude Plugins (coleção de plugins)](https://awesomeclaudeplugins.com/?utm_source=chatgpt.com)
 
 * [Awesome Nano Banana Prompts (imagens IA)](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts?utm_source=chatgpt.com)
 
-* [Awesome Nano Banana (explicaêÂ§êÂ£o do modelo)](https://github.com/JimmyLv/awesome-nano-banana?utm_source=chatgpt.com)
+* [Awesome Nano Banana (explicação do modelo)](https://github.com/JimmyLv/awesome-nano-banana?utm_source=chatgpt.com)
 
 ---
 
-## ê¢Å¡â¢ê¯Â¸Â Outros repositêÂ³rios do Firecrawl (ecossistema)
+## ⚙️ Outros repositórios do Firecrawl (ecossistema)
 
-* [Firecrawl CLI (automaêÂ§êÂ£o e agentes)](https://github.com/firecrawl/cli/?utm_source=chatgpt.com)
+* [Firecrawl CLI (automação e agentes)](https://github.com/firecrawl/cli/?utm_source=chatgpt.com)
 * [Firecrawl Examples (projetos de exemplo)](https://github.com/firecrawl/firecrawl-app-examples?utm_source=chatgpt.com)
 
 ---
 
-## ê¢Ââ Importante
+## ❗ Importante
 
 
-* **ê¢â¬ÅAwesome Designê¢â¬Â (GitHub)** ê¢â â https://github.com/VoltAgent/awesome-design-md
+* **“Awesome Design” (GitHub)** → https://github.com/VoltAgent/awesome-design-md
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-14
+**ARCKHÉ AI** · 2026-04-14
 
 Claude Code Design

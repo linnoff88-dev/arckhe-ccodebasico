@@ -1,32 +1,32 @@
 # Remote Control
 
-> TêÂ³pico 3382 êÂ· 6 mensagens êÂºteis de 18 totais
+> Tópico 3382 · 6 mensagens úteis de 18 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
-Para **desativar o Remote Control depois de conectado**, vocêÂª tem algumas opêÂ§êÂµes simples:
+Para **desativar o Remote Control depois de conectado**, você tem algumas opções simples:
 
 ---
 
-# ê¢Åâ¦ 1ê¯Â¸Âê¢ÆÂ£ Encerrar a sessêÂ£o no terminal (forma principal)
+# ✅ 1️⃣ Encerrar a sessão no terminal (forma principal)
 
-No terminal onde o Claude Code estêÂ¡ rodando:
+No terminal onde o Claude Code está rodando:
 
-### ê°Å¸ââ° OpêÂ§êÂ£o A: Fechar a sessêÂ£o
+### 👉 Opção A: Fechar a sessão
 
 Pressione:
 
 ```Ctrl + C```
 
-Isso encerra a sessêÂ£o completamente ê¢â¬â o remote morre junto.
+Isso encerra a sessão completamente — o remote morre junto.
 
 ---
 
-### ê°Å¸ââ° OpêÂ§êÂ£o B: Usar comando dentro da sessêÂ£o
+### 👉 Opção B: Usar comando dentro da sessão
 
-Se estiver dentro da interface do Claude Code, vocêÂª pode tentar:
+Se estiver dentro da interface do Claude Code, você pode tentar:
 
 ```/exit```
 
@@ -34,105 +34,105 @@ ou simplesmente fechar o processo.
 
 ---
 
-# ê¢Åâ¦ 2ê¯Â¸Âê¢ÆÂ£ Fechar o terminal
+# ✅ 2️⃣ Fechar o terminal
 
-Se vocêÂª:
+Se você:
 
 * Fechar o terminal
 * Encerrar o processo do Claude
 * Desligar o computador
-* Perder conexêÂ£o por ~10 minutos
+* Perder conexão por ~10 minutos
 
-ê°Å¸ââ° A sessêÂ£o remota serêÂ¡ automaticamente desconectada.
+👉 A sessão remota será automaticamente desconectada.
 
 ---
 
-# ê¢Åâ¦ 3ê¯Â¸Âê¢ÆÂ£ Encerrar pelo navegador/app
+# ✅ 3️⃣ Encerrar pelo navegador/app
 
 Na interface web ou no celular:
 
-* Saia da sessêÂ£o
+* Saia da sessão
 * Ou feche a aba
 
-ê¢Å¡Â ê¯Â¸Â Isso sêÂ³ desconecta o cliente remoto.
-Se o terminal continuar rodando, a sessêÂ£o ainda existe.
+⚠️ Isso só desconecta o cliente remoto.
+Se o terminal continuar rodando, a sessão ainda existe.
 
 ---
 
-# ê°Å¸âÂ Importante (seguranêÂ§a)
+# 🔐 Importante (segurança)
 
-Se vocêÂª compartilhou o link ou QR code por engano:
+Se você compartilhou o link ou QR code por engano:
 
-ê°Å¸ââ° **Encerre o processo no terminal imediatamente (Ctrl + C)**
-Isso invalida a sessêÂ£o.
+👉 **Encerre o processo no terminal imediatamente (Ctrl + C)**
+Isso invalida a sessão.
 
 ---
 
-# ê°Å¸Å½Â¯ Resumo rêÂ¡pido
+# 🎯 Resumo rápido
 
 Quer matar o Remote Control de vez?
 
-ê¢Å¾Â¡ê¯Â¸Â **Ctrl + C no terminal onde ele foi iniciado.**
+➡️ **Ctrl + C no terminal onde ele foi iniciado.**
 
 Pronto.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
-### ê°Å¸âÅ O que êÂ© o *Remote Control*
+### 📌 O que é o *Remote Control*
 
-*Remote Control* êÂ© um recurso que permite **continuar uma sessêÂ£o do Claude Code rodando localmente no seu computador a partir de outro dispositivo** (telefone, tablet ou navegador) ê¢â¬â mantendo tudo sincronizado. Ele funciona pela **interface web do Claude ou app mêÂ³vel**, mas a execuêÂ§êÂ£o do cêÂ³digo continua acontecendo **na sua mêÂ¡quina**. 
+*Remote Control* é um recurso que permite **continuar uma sessão do Claude Code rodando localmente no seu computador a partir de outro dispositivo** (telefone, tablet ou navegador) — mantendo tudo sincronizado. Ele funciona pela **interface web do Claude ou app móvel**, mas a execução do código continua acontecendo **na sua máquina**. 
 
-### ê°Å¸Â§Â  Principais ideias
+### 🧠 Principais ideias
 
 **Como funciona**
 
-* VocêÂª inicia uma sessêÂ£o com `claude remote-control` ou usando o comando interno `/remote-control` dentro de uma sessêÂ£o existente no Claude Code CLI.
-* O terminal mostra um **URL de sessêÂ£o e um QR code** que permite conectar de outro dispositivo.
-* Ao conectar, a sessêÂ£o aparece na interface do **claude.ai/code** ou no **app do Claude (iOS/Android)** e vocêÂª pode enviar mensagens, ver saêÂ­das e interagir. 
+* Você inicia uma sessão com `claude remote-control` ou usando o comando interno `/remote-control` dentro de uma sessão existente no Claude Code CLI.
+* O terminal mostra um **URL de sessão e um QR code** que permite conectar de outro dispositivo.
+* Ao conectar, a sessão aparece na interface do **claude.ai/code** ou no **app do Claude (iOS/Android)** e você pode enviar mensagens, ver saídas e interagir. 
 **O que isso permite**
 
 * Continuar tarefas iniciadas no computador no seu **celular ou outro dispositivo**. 
-* A sessêÂ£o fica **sincronizada** entre terminal e dispositivo remoto. ([Claude][1])
-* Os processos continuam rodando **na sua mêÂ¡quina**, usando seu ambiente local (filesystem, ferramentas, etc.). 
+* A sessão fica **sincronizada** entre terminal e dispositivo remoto. ([Claude][1])
+* Os processos continuam rodando **na sua máquina**, usando seu ambiente local (filesystem, ferramentas, etc.). 
 
-### ê¢Å¡â¢ê¯Â¸Â Requisitos e condiêÂ§êÂµes
+### ⚙️ Requisitos e condições
 
-* DisponêÂ­vel como **prêÂ©via de pesquisa** para planos **Pro e Max** (nêÂ£o estêÂ¡ disponêÂ­vel em todos os planos). 
-* Sua mêÂ¡quina deve continuar conectada êÂ  internet e o terminal com o Claude Code em execuêÂ§êÂ£o.
+* Disponível como **prévia de pesquisa** para planos **Pro e Max** (não está disponível em todos os planos). 
+* Sua máquina deve continuar conectada à internet e o terminal com o Claude Code em execução.
 
-### ê°Å¸âÂ SeguranêÂ§a & ConexêÂ£o
+### 🔐 Segurança & Conexão
 
-* A conexêÂ£o remota êÂ© feita **sem abrir portas no seu computador**; o terminal faz **requisiêÂ§êÂµes HTTPS de saêÂ­da** e a Anthropic gerencia o têÂºnel seguro entre o cliente remoto e sua sessêÂ£o local. 
+* A conexão remota é feita **sem abrir portas no seu computador**; o terminal faz **requisições HTTPS de saída** e a Anthropic gerencia o túnel seguro entre o cliente remoto e sua sessão local. 
 
-### ê°Å¸âÅ  DiferenêÂ§a para Claude Code na web
+### 📊 Diferença para Claude Code na web
 
-* **Remote Control** mantêÂ©m tudo rodando localmente no seu computador, com acesso remoto para interaêÂ§êÂ£o.
-* **Claude Code on the web** roda na infraestrutura da Anthropic no cloud, nêÂ£o na sua mêÂ¡quina. 
+* **Remote Control** mantém tudo rodando localmente no seu computador, com acesso remoto para interação.
+* **Claude Code on the web** roda na infraestrutura da Anthropic no cloud, não na sua máquina. 
 
-Se vocêÂª quiser, posso tambêÂ©m te dar os **comandos exatos para comeêÂ§ar uma sessêÂ£o remota** ou explicar as **limitaêÂ§êÂµes** desse recurso!
+Se você quiser, posso também te dar os **comandos exatos para começar uma sessão remota** ou explicar as **limitações** desse recurso!
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
 claude remote-control
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
 https://venturebeat.com/orchestration/anthropic-just-released-a-mobile-version-of-claude-code-called-remote
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
 https://code.claude.com/docs/en/remote-control
 
 ---
 
-**ARCKHÉ** êÂ· 2026-02-25
+**ARCKHÉ AI** · 2026-02-25
 
 Remote Control CC

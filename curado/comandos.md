@@ -1,6 +1,6 @@
-# Comandos ExtraêÂ­dos ê¢â¬â Claude Code (ARCKHÉ)
+# Comandos Extraídos — Claude Code (ARCKHÉ)
 
-> 75 comandos êÂºnicos
+> 75 comandos únicos
 
 ```bash
 /context
@@ -19,7 +19,7 @@
 ```
 
 ```bash
-git commit -m "Fase X: descriêÂ§êÂ£o clara do marco"
+git commit -m "Fase X: descrição clara do marco"
 ```
 
 ```bash
@@ -295,7 +295,7 @@ npx get-shit-done-cc --claude --global
 ```
 
 ```bash
-/compact`: resume histêÂ³rico antigo;
+/compact`: resume histórico antigo;
 ```
 
 ```bash

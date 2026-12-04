@@ -1,40 +1,40 @@
 # Claude COWORK
 
-> TêÂ³pico 3694 êÂ· 11 mensagens êÂºteis de 37 totais
+> Tópico 3694 · 11 mensagens úteis de 37 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-11
+**ARCKHÉ AI** · 2026-03-11
 
 https://youtu.be/SidTS76YJtc
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
-Aqui vai uma **explicaêÂ§êÂ£o prêÂ¡tica de cada um dos 11 capêÂ­tulos**, focando **no que vocêÂª realmente faz na prêÂ¡tica**, nêÂ£o na teoria. ê°Å¸Å¡â¬
+Aqui vai uma **explicação prática de cada um dos 11 capítulos**, focando **no que você realmente faz na prática**, não na teoria. 🚀
 
 ---
 
 # 1. Quando usar cada ferramenta (Chat vs Cowork vs Code vs Anti-Gravity)
 
 **Chat**
-Use quando quiser **respostas ou ideias rêÂ¡pidas**.
+Use quando quiser **respostas ou ideias rápidas**.
 
 Exemplos:
 
 * escrever texto
-* tirar dêÂºvidas
+* tirar dúvidas
 * brainstorming
 
 **Cowork**
-Use quando quiser **executar tarefas e automaêÂ§êÂµes**.
+Use quando quiser **executar tarefas e automações**.
 
 Exemplos:
 
 * organizar arquivos
 * analisar emails
-* criar relatêÂ³rios
+* criar relatórios
 * conectar apps
 
 **Code**
@@ -44,10 +44,10 @@ Exemplo:
 
 * criar software
 * APIs
-* automaêÂ§êÂµes avanêÂ§adas
+* automações avançadas
 
 **Anti-Gravity (IDE)**
-Ambiente completo para **desenvolver aplicaêÂ§êÂµes com IA**.
+Ambiente completo para **desenvolver aplicações com IA**.
 
 Exemplo:
 
@@ -57,7 +57,7 @@ Exemplo:
 
 ---
 
-# 2. Planos e preêÂ§os
+# 2. Planos e preços
 
 Claude tem:
 
@@ -73,7 +73,7 @@ Praticamente:
 
 **Pro**
 
-* melhor custo-benefêÂ­cio
+* melhor custo-benefício
 
 **Max**
 
@@ -81,35 +81,35 @@ Praticamente:
 
 A mentalidade dele:
 
-ê°Å¸ââ° pense em IA como **funcionêÂ¡rio digital**
+👉 pense em IA como **funcionário digital**
 
-VocêÂª paga tokens em vez de salêÂ¡rio.
+Você paga tokens em vez de salário.
 
 ---
 
-# 3. ConfiguraêÂ§êÂ£o inicial e Global Instructions
+# 3. Configuração inicial e Global Instructions
 
-VocêÂª configura:
+Você configura:
 
-* tom de comunicaêÂ§êÂ£o
+* tom de comunicação
 * estilo de resposta
 * contexto pessoal
 
-Exemplo de instruêÂ§êÂ£o:
+Exemplo de instrução:
 
 ```Responda de forma direta
 sem linguagem corporativa
-priorize soluêÂ§êÂµes prêÂ¡ticas```
+priorize soluções práticas```
 
 Resultado:
 
-A IA passa a **agir do jeito que vocêÂª prefere**.
+A IA passa a **agir do jeito que você prefere**.
 
 ---
 
 # 4. Primeiras 3 tarefas no Cowork
 
-Ele recomenda fazer **vitêÂ³rias rêÂ¡pidas**.
+Ele recomenda fazer **vitórias rápidas**.
 
 Exemplo 1
 Organizar downloads.
@@ -126,7 +126,7 @@ Prompt:
 ```Analise esse recibo e resuma os dados```
 
 Exemplo 3
-Criar relatêÂ³rios.
+Criar relatórios.
 
 Prompt:
 
@@ -134,21 +134,21 @@ Prompt:
 
 ---
 
-# 5. Connectors (integraêÂ§êÂµes)
+# 5. Connectors (integrações)
 
-VocêÂª conecta apps como:
+Você conecta apps como:
 
 * Gmail
 * Notion
 * Slack
 * Google Drive
-* CalendêÂ¡rio
+* Calendário
 * banco
 * GitHub
 
 Depois pode pedir coisas como:
 
-```Mostre meus prêÂ³ximos compromissos```
+```Mostre meus próximos compromissos```
 
 ou
 
@@ -160,19 +160,19 @@ Isso transforma a IA em **assistente operacional**.
 
 # 6. Como funcionam as Skills
 
-Skills sêÂ£o **tarefas automatizadas reutilizêÂ¡veis**.
+Skills são **tarefas automatizadas reutilizáveis**.
 
 Em vez de explicar tudo sempre:
 
-VocêÂª cria uma skill.
+Você cria uma skill.
 
 Exemplo:
 
-Skill ê¢â â criar infogrêÂ¡fico.
+Skill → criar infográfico.
 
 Depois basta dizer:
 
-```crie um infogrêÂ¡fico sobre marketing digital```
+```crie um infográfico sobre marketing digital```
 
 E ele segue o processo automaticamente.
 
@@ -180,11 +180,11 @@ E ele segue o processo automaticamente.
 
 # 7. Criando Skills personalizadas
 
-VocêÂª descreve o que quer automatizar.
+Você descreve o que quer automatizar.
 
 Exemplo:
 
-```Crie uma skill que gere infogrêÂ¡ficos com meu estilo visual```
+```Crie uma skill que gere infográficos com meu estilo visual```
 
 Ele cria:
 
@@ -199,21 +199,21 @@ Depois essa habilidade fica **salva para sempre**.
 
 # 8. Plugins
 
-Plugins sêÂ£o **processos completos**.
+Plugins são **processos completos**.
 
-DiferenêÂ§a:
+Diferença:
 
 Skill
 = uma tarefa.
 
 Plugin
-= um sistema com vêÂ¡rias etapas.
+= um sistema com várias etapas.
 
 Exemplo de plugin:
 
-Workflow de conteêÂºdo:
+Workflow de conteúdo:
 
-1. pegar vêÂ­deo do YouTube
+1. pegar vídeo do YouTube
 2. pegar transcript
 3. criar post LinkedIn
 4. criar post Twitter
@@ -225,39 +225,39 @@ Tudo com **um comando**.
 
 # 9. Scheduled tasks
 
-AutomaêÂ§êÂ£o com horêÂ¡rio.
+Automação com horário.
 
 Exemplo:
 
 Daily briefing:
 
-```todo dia êÂ s 8h
+```todo dia às 8h
 resuma meus emails
 agenda
 clima
-notêÂ­cias```
+notícias```
 
 Outro exemplo:
 
-```todo mêÂªs
-gere relatêÂ³rio financeiro```
+```todo mês
+gere relatório financeiro```
 
 Resultado:
 
-IA trabalha **sem vocêÂª pedir**.
+IA trabalha **sem você pedir**.
 
 ---
 
 # 10. Claude Cowork vs Anti-Gravity
 
-Regra prêÂ¡tica:
+Regra prática:
 
 Use **Cowork** para:
 
 * tarefas
-* automaêÂ§êÂµes
-* relatêÂ³rios
-* integraêÂ§êÂµes
+* automações
+* relatórios
+* integrações
 
 Use **Anti-Gravity + Code** para:
 
@@ -275,22 +275,22 @@ Code = engenheiro
 
 Ele mostra prompts prontos como:
 
-### anêÂ¡lise de concorrentes
+### análise de concorrentes
 
 ```analise esse site
 identifique pontos de melhoria```
 
-### preparaêÂ§êÂ£o de reuniêÂ£o
+### preparação de reunião
 
 ```analise esses emails
-prepare briefing da reuniêÂ£o```
+prepare briefing da reunião```
 
-### automaêÂ§êÂ£o de inbox
+### automação de inbox
 
 ```classifique meus emails
 gere respostas rascunho```
 
-### relatêÂ³rio estratêÂ©gico
+### relatório estratégico
 
 ```analise dados do mercado
 gere insights```
@@ -299,9 +299,9 @@ gere insights```
 
 # Ideia principal do curso
 
-A visêÂ£o dele:
+A visão dele:
 
-VocêÂª passa de
+Você passa de
 
 **trabalhador**
 
@@ -312,77 +312,77 @@ para
 Seu trabalho vira:
 
 * desenhar sistemas
-* criar automaêÂ§êÂµes
+* criar automações
 * supervisionar resultados
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
-Baseado na ApresentaêÂ§êÂ£o:
+Baseado na Apresentação:
 
 1. **Quando usar cada ferramenta** (Claude Chat, Claude Cowork, Claude Code e Anti-Gravity)
-2. **PreêÂ§os e planos** do Claude
-3. **ConfiguraêÂ§êÂ£o inicial e global instructions**
+2. **Preços e planos** do Claude
+3. **Configuração inicial e global instructions**
 4. **Primeiras 3 tarefas no Claude Cowork**
-5. **Connectors e casos de uso prêÂ¡ticos**
+5. **Connectors e casos de uso práticos**
 6. **Como funcionam as Skills no Claude**
 7. **Criando Skills personalizadas ao vivo**
 8. **Plugins no Claude e workflows multi-etapas**
-9. **Scheduled tasks (automaêÂ§êÂµes programadas)**
+9. **Scheduled tasks (automações programadas)**
 10. **Claude Cowork vs Google Anti-Gravity**
 11. **Prompts testados para ganhar vantagem competitiva**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
-1. IntroduêÂ§êÂ£o ao Claude Cowork
+1. Introdução ao Claude Cowork
 2. Quando usar Claude Chat vs Cowork vs Code vs Anti-Gravity
-3. Planos e preêÂ§os do Claude
+3. Planos e preços do Claude
 4. Como funcionam os tokens e custos
-5. ConfiguraêÂ§êÂ£o inicial do Claude Desktop
-6. PreferêÂªncias globais e instruêÂ§êÂµes do usuêÂ¡rio
-7. ImportaêÂ§êÂ£o de memêÂ³ria de outras IAs
-8. ConfiguraêÂ§êÂµes de seguranêÂ§a e permissêÂµes
-9. CriaêÂ§êÂ£o da pasta sandbox
-10. CriaêÂ§êÂ£o do arquivo ê¢â¬ÅBusiness Brainê¢â¬Â (contexto do negêÂ³cio)
-11. ConfiguraêÂ§êÂ£o das Global Instructions
+5. Configuração inicial do Claude Desktop
+6. Preferências globais e instruções do usuário
+7. Importação de memória de outras IAs
+8. Configurações de segurança e permissões
+9. Criação da pasta sandbox
+10. Criação do arquivo “Business Brain” (contexto do negócio)
+11. Configuração das Global Instructions
 12. Primeiras tarefas no Claude Cowork
-13. AutomaêÂ§êÂ£o de tarefas no computador
-14. Uso de connectors (integraêÂ§êÂµes com apps)
-15. Exemplos de automaêÂ§êÂµes com conectores
-16. CriaêÂ§êÂ£o do Morning Brief automêÂ¡tico
-17. AutomaêÂ§êÂ£o de relatêÂ³rios de reuniêÂµes
-18. AutomaêÂ§êÂ£o de anêÂ¡lise de emails e dados
-19. Uso do Claude para navegaêÂ§êÂ£o e anêÂ¡lise de sites
-20. Pesquisa e relatêÂ³rios automêÂ¡ticos
-21. IntroduêÂ§êÂ£o êÂ s Claude Skills
-22. CriaêÂ§êÂ£o de Skills personalizadas
+13. Automação de tarefas no computador
+14. Uso de connectors (integrações com apps)
+15. Exemplos de automações com conectores
+16. Criação do Morning Brief automático
+17. Automação de relatórios de reuniões
+18. Automação de análise de emails e dados
+19. Uso do Claude para navegação e análise de sites
+20. Pesquisa e relatórios automáticos
+21. Introdução às Claude Skills
+22. Criação de Skills personalizadas
 23. Teste e refinamento das Skills
-24. Skill para geraêÂ§êÂ£o de infogrêÂ¡ficos
-25. Skill para extrair transcript de vêÂ­deos
+24. Skill para geração de infográficos
+25. Skill para extrair transcript de vídeos
 26. Gerenciamento de Skills
-27. IntroduêÂ§êÂ£o aos Plugins
-28. DiferenêÂ§a entre Skill e Plugin
-29. CriaêÂ§êÂ£o de Plugin de workflow
-30. Plugin de repurpose de conteêÂºdo
+27. Introdução aos Plugins
+28. Diferença entre Skill e Plugin
+29. Criação de Plugin de workflow
+30. Plugin de repurpose de conteúdo
 31. Teste de plugins
 32. Scheduled Tasks (tarefas agendadas)
-33. AutomaêÂ§êÂ£o diêÂ¡ria e mensal
+33. Automação diária e mensal
 34. Uso do Claude com Anti-Gravity
-35. DiferenêÂ§a entre Cowork e desenvolvimento de software
-36. Exemplos de prompts e automaêÂ§êÂµes êÂºteis
-37. EstratêÂ©gia de ê¢â¬ÅAI employee dayê¢â¬Â para automaêÂ§êÂ£o
-38. ConclusêÂ£o e prêÂ³ximos passos para automaêÂ§êÂ£o.
+35. Diferença entre Cowork e desenvolvimento de software
+36. Exemplos de prompts e automações úteis
+37. Estratégia de “AI employee day” para automação
+38. Conclusão e próximos passos para automação.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
 digital**.
 
-VocêÂª passa de:
+Você passa de:
 
 * trabalhar sozinho
   para
@@ -390,107 +390,107 @@ VocêÂª passa de:
 
 ---
 
-# 14. Exemplos de automaêÂ§êÂµes sugeridas
+# 14. Exemplos de automações sugeridas
 
 Alguns prompts sugeridos:
 
 * transformar screenshots em faturas
-* criar conteêÂºdo a partir de vêÂ­deos
-* anêÂ¡lise de concorrentes
-* preparaêÂ§êÂ£o para reuniêÂµes
-* revisêÂ£o de contratos
-* geraêÂ§êÂ£o de SOPs
-* automaêÂ§êÂ£o de emails
+* criar conteúdo a partir de vídeos
+* análise de concorrentes
+* preparação para reuniões
+* revisão de contratos
+* geração de SOPs
+* automação de emails
 * onboarding de clientes.
 
 ---
 
-# ConclusêÂ£o
+# Conclusão
 
 Claude Cowork permite:
 
 * conectar todas as ferramentas
 * automatizar tarefas
-* criar habilidades reutilizêÂ¡veis
+* criar habilidades reutilizáveis
 * construir fluxos completos
 * agendar processos
-* transformar IA em **funcionêÂ¡rios digitais**.
+* transformar IA em **funcionários digitais**.
 
-A recomendaêÂ§êÂ£o final do vêÂ­deo:
+A recomendação final do vídeo:
 
-ê°Å¸ââ° **automatize pelo menos uma tarefa do seu trabalho hoje.**
+👉 **automatize pelo menos uma tarefa do seu trabalho hoje.**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
-# Resumo ê¢â¬â Claude Cowork FULL COURSE (Automate Everything)
+# Resumo – Claude Cowork FULL COURSE (Automate Everything)
 
-## 1. VisêÂ£o geral do Claude Ecosystem
+## 1. Visão geral do Claude Ecosystem
 
-O Claude possui **trêÂªs modos principais**:
+O Claude possui **três modos principais**:
 
-* **Claude Chat** ê¢â â para perguntas e conversas simples.
-* **Claude Co-work** ê¢â â para automaêÂ§êÂµes, tarefas e workflows conectados êÂ s suas ferramentas.
-* **Claude Code** ê¢â â para desenvolver software ou scripts.
-* **Google ê¢â¬ÅAnti-gravityê¢â¬Â (IDE)** ê¢â â ambiente para programar usando Claude Code.
+* **Claude Chat** → para perguntas e conversas simples.
+* **Claude Co-work** → para automações, tarefas e workflows conectados às suas ferramentas.
+* **Claude Code** → para desenvolver software ou scripts.
+* **Google “Anti-gravity” (IDE)** → ambiente para programar usando Claude Code.
 
-ê°Å¸âÅ Ideia central:
+📌 Ideia central:
 **Chat = perguntas**
-**Cowork = automaêÂ§êÂ£o de tarefas**
+**Cowork = automação de tarefas**
 **Code = desenvolvimento**
 
 ---
 
 # 2. Planos, custos e uso de tokens
 
-Existem trêÂªs planos:
+Existem três planos:
 
 * Free
-* Pro (~$20/mêÂªs)
-* Max (~$100ê¢â¬â200)
+* Pro (~$20/mês)
+* Max (~$100–200)
 
 Conceito importante:
 
-ê°Å¸ââ° **IA deve ser vista como um funcionêÂ¡rio digital**, nêÂ£o como uma assinatura de software.
+👉 **IA deve ser vista como um funcionário digital**, não como uma assinatura de software.
 
 ### Dicas para economizar tokens
 
 * Use **novas conversas para tarefas diferentes**
 * Limite o **contexto carregado**
-* Use modelos mais leves quando possêÂ­vel
+* Use modelos mais leves quando possível
 * Reserve o modelo mais poderoso para tarefas importantes.
 
 ---
 
-# 3. ConfiguraêÂ§êÂ£o inicial do Claude Cowork
+# 3. Configuração inicial do Claude Cowork
 
-ConfiguraêÂ§êÂµes importantes:
+Configurações importantes:
 
-* Definir **preferêÂªncias de comunicaêÂ§êÂ£o**
-* Ajustar **notificaêÂ§êÂµes e privacidade**
+* Definir **preferências de comunicação**
+* Ajustar **notificações e privacidade**
 * Ver **uso de tokens**
-* Importar **memêÂ³ria de outras IAs (ex: ChatGPT)**
+* Importar **memória de outras IAs (ex: ChatGPT)**
 
-Isso permite que o Claude entenda melhor vocêÂª e seu negêÂ³cio.
+Isso permite que o Claude entenda melhor você e seu negócio.
 
 ---
 
-# 4. Criar contexto do seu negêÂ³cio (Business Brain)
+# 4. Criar contexto do seu negócio (Business Brain)
 
-Criar um arquivo com informaêÂ§êÂµes como:
+Criar um arquivo com informações como:
 
-* o que seu negêÂ³cio faz
-* pêÂºblico-alvo
+* o que seu negócio faz
+* público-alvo
 * modelo de receita
 * principais problemas resolvidos
 * objetivos e canais
 
-Esse arquivo ajuda o Claude a dar respostas **mais estratêÂ©gicas e personalizadas**.
+Esse arquivo ajuda o Claude a dar respostas **mais estratégicas e personalizadas**.
 
 ---
 
-# 5. AutomaêÂ§êÂ£o bêÂ¡sica de tarefas
+# 5. Automação básica de tarefas
 
 Claude Cowork pode executar tarefas diretamente no computador:
 
@@ -500,15 +500,15 @@ Exemplos:
 * ler recibos ou documentos
 * criar arquivos
 * mover arquivos
-* gerar relatêÂ³rios
+* gerar relatórios
 
 Ele funciona como **um assistente que opera no seu computador**.
 
 ---
 
-# 6. Conectores (integraêÂ§êÂ£o com ferramentas)
+# 6. Conectores (integração com ferramentas)
 
-VocêÂª pode conectar o Claude a vêÂ¡rios serviêÂ§os:
+Você pode conectar o Claude a vários serviços:
 
 Exemplos:
 
@@ -526,45 +526,45 @@ Isso permite que a IA **controle todo o seu ecossistema digital**.
 
 ---
 
-# 7. Exemplos de automaêÂ§êÂµes prêÂ¡ticas
+# 7. Exemplos de automações práticas
 
-Alguns exemplos mostrados no vêÂ­deo:
+Alguns exemplos mostrados no vídeo:
 
-### Morning Brief automêÂ¡tico
+### Morning Brief automático
 
 Todo dia a IA envia:
 
 * agenda do dia
 * emails importantes
 * clima
-* notêÂ­cias relevantes
-* atualizaêÂ§êÂµes da indêÂºstria
+* notícias relevantes
+* atualizações da indústria
 
 ---
 
-### Resumo de reuniêÂµes
+### Resumo de reuniões
 
 A IA:
 
-* pega reuniêÂµes gravadas
+* pega reuniões gravadas
 * gera resumo
-* cria lista de aêÂ§êÂµes
+* cria lista de ações
 * salva no Notion.
 
 ---
 
-### AnêÂ¡lise de emails e dados
+### Análise de emails e dados
 
 Exemplo:
 
 * buscar emails do Gumroad
 * analisar dados
 * criar dashboards
-* gerar grêÂ¡ficos.
+* gerar gráficos.
 
 ---
 
-# 8. AutomaêÂ§êÂ£o de navegaêÂ§êÂ£o web
+# 8. Automação de navegação web
 
 Claude pode:
 
@@ -573,35 +573,35 @@ Claude pode:
 * avaliar copywriting
 * sugerir melhorias.
 
-Exemplo do vêÂ­deo:
-anêÂ¡lise de uma pêÂ¡gina de vendas.
+Exemplo do vídeo:
+análise de uma página de vendas.
 
 ---
 
 # 9. Skills (habilidades personalizadas)
 
-Skills sêÂ£o **instruêÂ§êÂµes reutilizêÂ¡veis + scripts** que transformam a IA em um especialista.
+Skills são **instruções reutilizáveis + scripts** que transformam a IA em um especialista.
 
 Exemplo de skill:
 
-* gerar infogrêÂ¡ficos automaticamente
-* extrair transcript de vêÂ­deos
-* criar grêÂ¡ficos
+* gerar infográficos automaticamente
+* extrair transcript de vídeos
+* criar gráficos
 * pesquisar dados.
 
 Ideia central:
 
-ê°Å¸ââ° Se vocêÂª faz algo **mais de 2 vezes por semana**, transforme em **skill**.
+👉 Se você faz algo **mais de 2 vezes por semana**, transforme em **skill**.
 
 ---
 
 # 10. Plugins
 
-Plugins sêÂ£o **fluxos mais complexos que combinam vêÂ¡rias skills**.
+Plugins são **fluxos mais complexos que combinam várias skills**.
 
 Exemplo mostrado:
 
-Workflow para vêÂ­deo do YouTube:
+Workflow para vídeo do YouTube:
 
 1. pegar transcript
 2. gerar resumo
@@ -609,23 +609,23 @@ Workflow para vêÂ­deo do YouTube:
 4. criar post para X (Twitter)
 5. salvar tudo no Notion.
 
-Plugins permitem **automatizar processos completos do negêÂ³cio**.
+Plugins permitem **automatizar processos completos do negócio**.
 
 ---
 
-# 11. Scheduled tasks (tarefas automêÂ¡ticas)
+# 11. Scheduled tasks (tarefas automáticas)
 
-VocêÂª pode agendar automaêÂ§êÂµes.
+Você pode agendar automações.
 
 Exemplos:
 
 * organizar downloads diariamente
-* gerar relatêÂ³rio financeiro mensal
-* relatêÂ³rios de mercado
-* relatêÂ³rios de clientes.
+* gerar relatório financeiro mensal
+* relatórios de mercado
+* relatórios de clientes.
 
-ObservaêÂ§êÂ£o:
-se o computador estiver desligado, a tarefa nêÂ£o roda.
+Observação:
+se o computador estiver desligado, a tarefa não roda.
 
 ---
 
@@ -636,8 +636,8 @@ Regra simples:
 Use **Cowork** para:
 
 * tarefas
-* automaêÂ§êÂµes
-* integraêÂ§êÂ£o entre apps.
+* automações
+* integração entre apps.
 
 Use **Claude Code / IDE** para:
 
@@ -648,59 +648,59 @@ Use **Claude Code / IDE** para:
 
 ---
 
-# 13. Mentalidade de ê¢â¬ÅAI Employeeê¢â¬Â
+# 13. Mentalidade de “AI Employee”
 
-A ideia principal do vêÂ­deo:
+A ideia principal do vídeo:
 
-ê°Å¸ââ° Cada automaêÂ§êÂ£o equivale a **contratar um funcionêÂ¡rio
-
----
-
-**ARCKHÉ** êÂ· 2026-03-10
-
-Aqui estêÂ¡ um **resumo de todos os têÂ³picos**:
-
-* ê¢Å¡â¢ê¯Â¸Â **ConfiguraêÂ§êÂ£o e hacks:** como configurar o Claude Cowork e usar truques para aproveitar melhor a ferramenta.
-* ê°Å¸âÅ **Conectores:** integrar o Cowork com todas as suas ferramentas e aplicativos.
-* ê°Å¸âºÂ ê¯Â¸Â **Skills personalizadas:** criar habilidades que funcionam como membros especializados de uma equipe de IA.
-* ê°Å¸ââ¹ **Plugins para negêÂ³cios:** usar plugins para aumentar a produtividade e escalar o negêÂ³cio.
-* ê¢ÂÂ° **AutomaêÂ§êÂµes programadas:** criar tarefas automêÂ¡ticas que rodam em horêÂ¡rios definidos.
-* ê°Å¸âÂ¬ **Quando usar Chat, Cowork ou Code:** entender qual modo usar para cada tipo de tarefa.
-* ê°Å¸âÂ° **ReduêÂ§êÂ£o de custos de tokens:** estratêÂ©gias para gastar menos ao usar IA.
-* ê°Å¸âÂ¨ê¢â¬Âê°Å¸âÂ¼ **IA como funcionêÂ¡rio:** visêÂ£o de usar IA como se fosse um colaborador da empresa, nêÂ£o apenas um software.
+👉 Cada automação equivale a **contratar um funcionário
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
+
+Aqui está um **resumo de todos os tópicos**:
+
+* ⚙️ **Configuração e hacks:** como configurar o Claude Cowork e usar truques para aproveitar melhor a ferramenta.
+* 🔌 **Conectores:** integrar o Cowork com todas as suas ferramentas e aplicativos.
+* 🛠️ **Skills personalizadas:** criar habilidades que funcionam como membros especializados de uma equipe de IA.
+* 📋 **Plugins para negócios:** usar plugins para aumentar a produtividade e escalar o negócio.
+* ⏰ **Automações programadas:** criar tarefas automáticas que rodam em horários definidos.
+* 💬 **Quando usar Chat, Cowork ou Code:** entender qual modo usar para cada tipo de tarefa.
+* 💰 **Redução de custos de tokens:** estratégias para gastar menos ao usar IA.
+* 👨‍💼 **IA como funcionário:** visão de usar IA como se fosse um colaborador da empresa, não apenas um software.
+
+---
+
+**ARCKHÉ AI** · 2026-03-10
 
 Agora um anos depois eles tambem vem para o Claude
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
-**Claude Cowork CURSO COMPLETO (Construa FuncionêÂ¡rios de IA)**
+**Claude Cowork CURSO COMPLETO (Construa Funcionários de IA)**
 
-Claude Cowork êÂ© **êâ°PICO**.
+Claude Cowork é **ÉPICO**.
 
-Este êÂ© **O guia definitivo** para usêÂ¡-lo para **automatizar tudo**.
+Este é **O guia definitivo** para usá-lo para **automatizar tudo**.
 
-ê¢Å¡â¢ê¯Â¸Â **ConfiguraêÂ§êÂ£o completa e hacks**
-ê°Å¸âÅ **Conectores para TODAS as suas ferramentas**
-ê°Å¸âºÂ ê¯Â¸Â **Habilidades personalizadas** que funcionam como membros especializados de uma equipe de IA
-ê°Å¸ââ¹ **Plugins para multiplicar seu negêÂ³cio por 10**
-ê¢ÂÂ° **AutomaêÂ§êÂµes programadas**
+⚙️ **Configuração completa e hacks**
+🔌 **Conectores para TODAS as suas ferramentas**
+🛠️ **Habilidades personalizadas** que funcionam como membros especializados de uma equipe de IA
+📋 **Plugins para multiplicar seu negócio por 10**
+⏰ **Automações programadas**
 
-TambêÂ©m explico **quando usar Chat vs Cowork vs Code**, **como minimizar custos de tokens**, e **por que vejo isso como salêÂ¡rio de funcionêÂ¡rio em vez de assinatura de software**. ê°Å¸Å¡â¬
+Também explico **quando usar Chat vs Cowork vs Code**, **como minimizar custos de tokens**, e **por que vejo isso como salário de funcionário em vez de assinatura de software**. 🚀
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
 Claude COWORK
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-10
+**ARCKHÉ AI** · 2026-03-10
 
 https://chatgpt.com/c/69b09957-eb40-8331-ade3-755600db0841

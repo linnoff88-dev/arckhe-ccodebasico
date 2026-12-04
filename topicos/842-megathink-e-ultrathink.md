@@ -1,44 +1,44 @@
 # MEGAThink e ULTRAThink
 
-> TêÂ³pico 842 êÂ· 2 mensagens êÂºteis de 8 totais
+> Tópico 842 · 2 mensagens úteis de 8 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-11
+**ARCKHÉ** · 2025-09-11
 
-Claude Code - Controle o orêÂ§amento de raciocêÂ­nio com palavras/frases de gatilho
+Claude Code - Controle o orçamento de raciocínio com palavras/frases de gatilho
 
-Se vocêÂª enfrentar um problema especialmente difêÂ­cil com o Claude Code, êÂ© possêÂ­vel aumentar o orêÂ§amento de raciocêÂ­nio.
-Estas sêÂ£o as palavras de gatilho confirmadas (definidas no prêÂ³prio Claude Code).
+Se você enfrentar um problema especialmente difícil com o Claude Code, é possível aumentar o orçamento de raciocínio.
+Estas são as palavras de gatilho confirmadas (definidas no próprio Claude Code).
 
-ê°Å¸Â§Â  OrêÂ§amentos de raciocêÂ­nio do Claude Code
-Um panorama rêÂ¡pido dos modos de raciocêÂ­nio mais profundo do Claude ê¢â¬â como acionêÂ¡-los e quando usar.
+🧠 Orçamentos de raciocínio do Claude Code
+Um panorama rápido dos modos de raciocínio mais profundo do Claude — como acioná-los e quando usar.
 
 ---
 
-ê°Å¸Å¸Â  MegaThink
+🟠 MegaThink
 
 * Gatilhos: megathink, think about it, think a lot, think deeply, think hard, think more
-* OrêÂ§amento: \~10.000 tokens
-* Uso: refatoraêÂ§êÂµes mêÂ©dias/grandes, documentos de design, planejamento estruturado
+* Orçamento: \~10.000 tokens
+* Uso: refatorações médias/grandes, documentos de design, planejamento estruturado
 
 ---
 
-ê°Å¸âÂ´ UltraThink
+🔴 UltraThink
 
 * Gatilhos: ultrathink, think harder, think intensely, think longer, think really hard, think super hard, think very hard
-* OrêÂ§amento: \~31.999 tokens
-* Uso: auditorias completas de arquitetura, planejamento profundo em mêÂºltiplas etapas
+* Orçamento: \~31.999 tokens
+* Uso: auditorias completas de arquitetura, planejamento profundo em múltiplas etapas
 
 ---
 
-ê¢Åâ¦ Dica prêÂ¡tica:
-Use frases de gatilho para aumentar intencionalmente a profundidade de raciocêÂ­nio do Claude.
-Diga ULTRATHINK quando quiser um plano profundo e em vêÂ¡rias etapas.
-Diga MEGATHINK para refatoraêÂ§êÂµes detalhadas ou decomposiêÂ§êÂµes estruturadas.
+✅ Dica prática:
+Use frases de gatilho para aumentar intencionalmente a profundidade de raciocínio do Claude.
+Diga ULTRATHINK quando quiser um plano profundo e em várias etapas.
+Diga MEGATHINK para refatorações detalhadas ou decomposições estruturadas.
 
 ---
 
-**ARCKHÉ** êÂ· 2025-09-11
+**ARCKHÉ** · 2025-09-11
 
 https://chatgpt.com/c/68c2307d-025c-832f-a985-86fe47b29666

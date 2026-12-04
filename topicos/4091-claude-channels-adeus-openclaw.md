@@ -1,10 +1,10 @@
 # Claude + Channels - Adeus OpenClaw
 
-> TêÂ³pico 4091 êÂ· 13 mensagens êÂºteis de 30 totais
+> Tópico 4091 · 13 mensagens úteis de 30 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 Claude Code Channels Docs: [https://code.claude.com/docs/en/channels](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa1JHTk1NMFJaYTA1Uko4bmFuWHBJaUFzWXFFQXxBQ3Jtc0trSW5ZNmF5X05jOGpMdXloWHd3T3ZLcWZGQ3lUcTRmWENBQ2Jma2pUUjNGc2x6VVQ0VXd1VlUtaTl6bE5xQTl5dXJsclJTcDNoNi1aS0wxREpCRmY4MHhfOEd0ZzNnNmI5VGM2cXVCZXFMaUw3dXJRbw&q=https%3A%2F%2Fcode.claude.com%2Fdocs%2Fen%2Fchannels&v=RUyqEAXt2YQ)
 
@@ -14,21 +14,21 @@ Telegram Plugin Setup: [https://github.com/anthropics/claude-plugins-official/bl
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 https://www.youtube.com/watch?v=RUyqEAXt2YQ
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 Slack
 
-Use quando vocêÂª quer detectar:
+Use quando você quer detectar:
 
 * segredo exposto
-* pacote vulnerêÂ¡vel
-* configuraêÂ§êÂ£o insegura
+* pacote vulnerável
+* configuração insegura
 
 ### SLA & Uptime Monitor
 
@@ -36,52 +36,52 @@ Configure para rodar 24/7 em intervalos curtos.
 
 Ele deve ter acesso a:
 
-* endpoints de produêÂ§êÂ£o
+* endpoints de produção
 * logs recentes
-* mêÂ©tricas de erro
-* dependêÂªncias externas
+* métricas de erro
+* dependências externas
 * Slack de incidentes
 
-Use quando vocêÂª quer detectar:
+Use quando você quer detectar:
 
 * API fora do ar
 * timeout
 * pico de 5xx
-* lentidêÂ£o
+* lentidão
 
 ### Post-Deploy Watchdog
 
-Configure para rodar apêÂ³s deploy ou em janela noturna.
+Configure para rodar após deploy ou em janela noturna.
 
 Ele deve ter acesso a:
 
 * status do deploy
 * CI/CD
 * logs
-* endpoints crêÂ­ticos
+* endpoints críticos
 * Slack de deploys
 
-Use quando vocêÂª quer detectar:
+Use quando você quer detectar:
 
 * deploy quebrado
-* regressêÂ£o
-* falha logo apêÂ³s release
+* regressão
+* falha logo após release
 
 ---
 
 ## O que precisa ser personalizado
 
-Esses templates ainda estêÂ£o genêÂ©ricos. Antes de usar, troque:
+Esses templates ainda estão genéricos. Antes de usar, troque:
 
 * `main branch` pelo nome real da branch
 * canais Slack pelos seus canais reais
-* endpoints genêÂ©ricos pelos endpoints reais
-* ê¢â¬Årecent logsê¢â¬Â pela fonte real de logs
-* critêÂ©rios vagos por limites concretos, como:
+* endpoints genéricos pelos endpoints reais
+* “recent logs” pela fonte real de logs
+* critérios vagos por limites concretos, como:
 
   * resposta abaixo de 800 ms
   * erro 5xx acima de 2%
-  * falha de healthcheck por 2 execuêÂ§êÂµes seguidas
+  * falha de healthcheck por 2 execuções seguidas
 
 Sem isso, o resultado tende a ficar superficial.
 
@@ -89,41 +89,41 @@ Sem isso, o resultado tende a ficar superficial.
 
 ## Resumo do processo
 
-VocêÂª pega o prompt, adapta ao seu projeto, cria uma execuêÂ§êÂ£o em background com agenda, conecta Slack/logs/endpoints e deixa o Claude rodando automaticamente. O suporte oficial a execuêÂ§êÂ£o em background com GitHub Actions êÂ© a base mais confiêÂ¡vel para isso hoje. ([Anthropic][1])
+Você pega o prompt, adapta ao seu projeto, cria uma execução em background com agenda, conecta Slack/logs/endpoints e deixa o Claude rodando automaticamente. O suporte oficial a execução em background com GitHub Actions é a base mais confiável para isso hoje. ([Anthropic][1])
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
-VocêÂª configura isso em **duas camadas**:
+Você configura isso em **duas camadas**:
 
 1. **o prompt da tarefa**, que define o que o Claude deve checar
-2. **o agendamento/execuêÂ§êÂ£o**, para isso rodar sozinho na nuvem
+2. **o agendamento/execução**, para isso rodar sozinho na nuvem
 
-O ponto mais sêÂ³lido, hoje, êÂ© que o **Claude Code suporta tarefas em background via GitHub Actions**, entêÂ£o a forma mais confiêÂ¡vel de colocar isso ê¢â¬Åno arê¢â¬Â êÂ© ligar esses prompts a um workflow agendado no repositêÂ³rio. Anthropic tambêÂ©m destaca que Claude Code vem ganhando mais autonomia para tarefas longas e uso em background. ([Anthropic][1])
+O ponto mais sólido, hoje, é que o **Claude Code suporta tarefas em background via GitHub Actions**, então a forma mais confiável de colocar isso “no ar” é ligar esses prompts a um workflow agendado no repositório. Anthropic também destaca que Claude Code vem ganhando mais autonomia para tarefas longas e uso em background. ([Anthropic][1])
 
-## Como configurar na prêÂ¡tica
+## Como configurar na prática
 
-### 1) Escolha qual automaêÂ§êÂ£o vocêÂª quer ativar
+### 1) Escolha qual automação você quer ativar
 
 Use um prompt por finalidade:
 
-* **Overnight Security Scan** ê¢â â seguranêÂ§a do repositêÂ³rio
-* **SLA & Uptime Monitor** ê¢â â disponibilidade e saêÂºde de produêÂ§êÂ£o
-* **Post-Deploy Watchdog** ê¢â â vigiar comportamento depois de deploy
+* **Overnight Security Scan** → segurança do repositório
+* **SLA & Uptime Monitor** → disponibilidade e saúde de produção
+* **Post-Deploy Watchdog** → vigiar comportamento depois de deploy
 
 ### 2) Cole o prompt no lugar onde o Claude vai executar
 
-VocêÂª pode usar esse texto como instruêÂ§êÂ£o principal da tarefa.
-O ideal êÂ© adaptar partes como:
+Você pode usar esse texto como instrução principal da tarefa.
+O ideal é adaptar partes como:
 
-* nome dos serviêÂ§os/endpoints crêÂ­ticos
+* nome dos serviços/endpoints críticos
 * branch principal
 * canal do Slack
 * severidade esperada
-* arquivos de dependêÂªncia reais do projeto (`package.json`, `requirements.txt`, etc.)
+* arquivos de dependência reais do projeto (`package.json`, `requirements.txt`, etc.)
 
-Exemplo de adaptaêÂ§êÂ£o do **Post-Deploy Watchdog**:
+Exemplo de adaptação do **Post-Deploy Watchdog**:
 
 ```Check the latest deployment on the main branch for project X.
 
@@ -144,11 +144,11 @@ If everything looks healthy, confirm with a short "all clear" summary.
 
 Post the results to Slack in #deployments.```
 
-### 3) Configure a execuêÂ§êÂ£o em background
+### 3) Configure a execução em background
 
-A maneira mais segura e repetêÂ­vel êÂ©:
+A maneira mais segura e repetível é:
 
-* conectar o repositêÂ³rio ao fluxo de automaêÂ§êÂ£o
+* conectar o repositório ao fluxo de automação
 * rodar Claude Code por **GitHub Actions**
 * colocar o agendamento no workflow
 
@@ -156,47 +156,47 @@ A Anthropic anunciou explicitamente suporte de **background tasks via GitHub Act
 
 ### 4) Defina o cronograma
 
-VocêÂª traduz os horêÂ¡rios recomendados dos textos para agenda:
+Você traduz os horários recomendados dos textos para agenda:
 
-* **Overnight Security Scan** ê¢â â diêÂ¡rio êÂ s 3h
-* **SLA & Uptime Monitor** ê¢â â a cada 30 ou 60 min
-* **Post-Deploy Watchdog** ê¢â â a cada 2h no perêÂ­odo noturno, ou diêÂ¡rio êÂ s 6h
+* **Overnight Security Scan** → diário às 3h
+* **SLA & Uptime Monitor** → a cada 30 ou 60 min
+* **Post-Deploy Watchdog** → a cada 2h no período noturno, ou diário às 6h
 
-### 5) Conecte as saêÂ­das
+### 5) Conecte as saídas
 
-VocêÂª precisa definir para onde o resultado vai:
+Você precisa definir para onde o resultado vai:
 
 * Slack `#security`
 * Slack `#security-daily`
 * Slack `#incidents`
 * Slack `#deployments`
 
-Na prêÂ¡tica, isso exige credenciais/configuraêÂ§êÂ£o do Slack no ambiente onde a tarefa roda.
+Na prática, isso exige credenciais/configuração do Slack no ambiente onde a tarefa roda.
 
 ### 6) Garanta acesso aos dados certos
 
 Cada tarefa precisa conseguir acessar o que vai inspecionar:
 
-* repositêÂ³rio
+* repositório
 * logs
 * pipeline CI/CD
-* endpoints de produêÂ§êÂ£o
-* banco ou mêÂ©tricas
-* serviêÂ§os de terceiros, quando aplicêÂ¡vel
+* endpoints de produção
+* banco ou métricas
+* serviços de terceiros, quando aplicável
 
-Sem isso, o prompt fica bonito, mas nêÂ£o executa de verdade.
+Sem isso, o prompt fica bonito, mas não executa de verdade.
 
 ---
 
-## Estrutura mêÂ­nima de configuraêÂ§êÂ£o
+## Estrutura mínima de configuração
 
-### A. RepositêÂ³rio
+### A. Repositório
 
-Seu projeto precisa estar versionado e acessêÂ­vel ao Claude Code.
+Seu projeto precisa estar versionado e acessível ao Claude Code.
 
 ### B. Workflow agendado
 
-VocêÂª cria um workflow no GitHub Actions com agenda definida.
+Você cria um workflow no GitHub Actions com agenda definida.
 
 Exemplo simplificado:
 
@@ -217,25 +217,25 @@ jobs:
         run: |
           echo "Aqui entra a chamada do Claude Code com o prompt configurado"```
 
-### C. Segredos e variêÂ¡veis
+### C. Segredos e variáveis
 
-VocêÂª normalmente vai precisar configurar no repositêÂ³rio:
+Você normalmente vai precisar configurar no repositório:
 
-* token/autenticaêÂ§êÂ£o do Claude
+* token/autenticação do Claude
 * webhook/token do Slack
-* URLs de produêÂ§êÂ£o
+* URLs de produção
 * chaves de leitura de logs/monitoramento
 
 ### D. Prompt final
 
-O prompt entra como instruêÂ§êÂ£o da tarefa.
-TambêÂ©m vale salvar cada prompt em arquivo, por exemplo:
+O prompt entra como instrução da tarefa.
+Também vale salvar cada prompt em arquivo, por exemplo:
 
 * `.claude/prompts/overnight-security-scan.md`
 * `.claude/prompts/uptime-monitor.md`
 * `.claude/prompts/post-deploy-watchdog.md`
 
-Isso facilita manutenêÂ§êÂ£o e versionamento.
+Isso facilita manutenção e versionamento.
 
 ---
 
@@ -247,135 +247,135 @@ Configure para rodar 1 vez por dia.
 
 Ele deve ter acesso a:
 
-* cêÂ³digo do repositêÂ³rio
-* arquivos de dependêÂªncia
-* histêÂ³rico recente de commits
+* código do repositório
+* arquivos de dependência
+* histórico recente de commits
 *
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
-Esses conteêÂºdos sêÂ£o **modelos de automaêÂ§êÂ£o para Claude Code na nuvem**. Em outras palavras, sêÂ£o **prompts prontos** para configurar o Claude como um ê¢â¬Åvigia automêÂ¡ticoê¢â¬Â do seu projeto, rodando sozinho em horêÂ¡rios definidos e enviando alertas ou resumos no Slack.
+Esses conteúdos são **modelos de automação para Claude Code na nuvem**. Em outras palavras, são **prompts prontos** para configurar o Claude como um “vigia automático” do seu projeto, rodando sozinho em horários definidos e enviando alertas ou resumos no Slack.
 
 ### O significado de cada um
 
 **1. Overnight Security Scan**
-êâ° uma automaêÂ§êÂ£o de **varredura de seguranêÂ§a noturna**.
+É uma automação de **varredura de segurança noturna**.
 
-O objetivo êÂ©:
+O objetivo é:
 
-* procurar segredos expostos no cêÂ³digo, como chaves de API, tokens e senhas;
-* identificar dependêÂªncias com vulnerabilidades conhecidas;
+* procurar segredos expostos no código, como chaves de API, tokens e senhas;
+* identificar dependências com vulnerabilidades conhecidas;
 * apontar bibliotecas muito desatualizadas;
-* verificar permissêÂµes inseguras e configuraêÂ§êÂµes frêÂ¡geis;
-* revisar commits recentes em busca de riscos de seguranêÂ§a.
+* verificar permissões inseguras e configurações frágeis;
+* revisar commits recentes em busca de riscos de segurança.
 
-**Na prêÂ¡tica:** todo dia de madrugada o Claude roda essa checagem e deixa um relatêÂ³rio pronto pela manhêÂ£.
-Se encontrar algo grave, ele alerta o canal de seguranêÂ§a imediatamente.
+**Na prática:** todo dia de madrugada o Claude roda essa checagem e deixa um relatório pronto pela manhã.
+Se encontrar algo grave, ele alerta o canal de segurança imediatamente.
 
-**Significado operacional:** êÂ© um ê¢â¬Åguarda de seguranêÂ§aê¢â¬Â automêÂ¡tico do repositêÂ³rio.
+**Significado operacional:** é um “guarda de segurança” automático do repositório.
 
 ---
 
 **2. SLA & Uptime Monitor**
-êâ° uma automaêÂ§êÂ£o de **monitoramento de disponibilidade e saêÂºde dos serviêÂ§os**.
+É uma automação de **monitoramento de disponibilidade e saúde dos serviços**.
 
-O objetivo êÂ©:
+O objetivo é:
 
-* testar se APIs e endpoints estêÂ£o no ar;
+* testar se APIs e endpoints estão no ar;
 * verificar aumento de erros 5xx e timeouts;
-* checar problemas de conexêÂ£o com banco;
-* validar dependêÂªncias externas e serviêÂ§os de terceiros.
+* checar problemas de conexão com banco;
+* validar dependências externas e serviços de terceiros.
 
-**Na prêÂ¡tica:** ele roda de tempos em tempos, como a cada 30 minutos ou 1 hora, 24/7.
+**Na prática:** ele roda de tempos em tempos, como a cada 30 minutos ou 1 hora, 24/7.
 Se algo estiver degradado ou fora do ar, publica alerta no Slack com severidade e contexto.
 
-**Significado operacional:** êÂ© um ê¢â¬Åmonitor de produêÂ§êÂ£oê¢â¬Â que detecta incidentes rapidamente.
+**Significado operacional:** é um “monitor de produção” que detecta incidentes rapidamente.
 
 ---
 
 **3. Post-Deploy Watchdog**
-êâ° uma automaêÂ§êÂ£o de **vigilêÂ¢ncia pêÂ³s-deploy**.
+É uma automação de **vigilância pós-deploy**.
 
-O objetivo êÂ©:
+O objetivo é:
 
 * analisar erros que surgiram depois do deploy;
-* confirmar se build, testes e pipeline estêÂ£o OK;
-* verificar saêÂºde da API apêÂ³s a atualizaêÂ§êÂ£o.
+* confirmar se build, testes e pipeline estão OK;
+* verificar saúde da API após a atualização.
 
-**Na prêÂ¡tica:** ele acompanha o sistema depois de uma publicaêÂ§êÂ£o, especialmente êÂ  noite, quando ninguêÂ©m estêÂ¡ olhando.
-Se encontrar problema, resume a falha, sugere causa provêÂ¡vel e possêÂ­vel correêÂ§êÂ£o ou rollback.
+**Na prática:** ele acompanha o sistema depois de uma publicação, especialmente à noite, quando ninguém está olhando.
+Se encontrar problema, resume a falha, sugere causa provável e possível correção ou rollback.
 
-**Significado operacional:** êÂ© um ê¢â¬Åvigia de deployê¢â¬Â para pegar problemas logo apêÂ³s colocar algo novo em produêÂ§êÂ£o.
+**Significado operacional:** é um “vigia de deploy” para pegar problemas logo após colocar algo novo em produção.
 
 ---
 
-### O que esses trêÂªs conteêÂºdos têÂªm em comum
+### O que esses três conteúdos têm em comum
 
-Todos seguem a mesma lêÂ³gica:
+Todos seguem a mesma lógica:
 
-* sêÂ£o **prompts prontos para copiar e colar no Claude Code**;
+* são **prompts prontos para copiar e colar no Claude Code**;
 * servem para criar **tarefas agendadas na nuvem**;
 * substituem checagens manuais repetitivas;
 * enviam resultado automaticamente para **Slack**;
-* ajudam a detectar problema **antes do time ou dos usuêÂ¡rios perceberem**.
+* ajudam a detectar problema **antes do time ou dos usuários perceberem**.
 
 ---
 
-### Por que aparece ê¢â¬ÅWhy Cloud Matters Hereê¢â¬Â
+### Por que aparece “Why Cloud Matters Here”
 
 Essa parte explica por que isso faz mais sentido **na nuvem** do que localmente.
 
-A ideia êÂ© simples:
+A ideia é simples:
 
-* se a automaêÂ§êÂ£o depende do seu notebook, ela falha quando o computador estêÂ¡ desligado;
-* se roda na nuvem, ela executa sempre no horêÂ¡rio certo, inclusive de madrugada.
+* se a automação depende do seu notebook, ela falha quando o computador está desligado;
+* se roda na nuvem, ela executa sempre no horário certo, inclusive de madrugada.
 
-Ou seja, o valor principal desses prompts êÂ© **confiabilidade**.
+Ou seja, o valor principal desses prompts é **confiabilidade**.
 
 ---
 
 ### Resumindo o significado em uma frase
 
-Esses conteêÂºdos sêÂ£o **templates de tarefas automêÂ¡ticas para monitorar seguranêÂ§a, disponibilidade e deploys de um sistema usando Claude Code na nuvem**.
+Esses conteúdos são **templates de tarefas automáticas para monitorar segurança, disponibilidade e deploys de um sistema usando Claude Code na nuvem**.
 
 Se quiser, eu posso transformar isso em:
-**ê¢â¬ÅexplicaêÂ§êÂ£o para leigoê¢â¬Â**, **ê¢â¬ÅversêÂ£o têÂ©cnicaê¢â¬Â** ou **ê¢â¬Åqual deles usar primeiro no seu projetoê¢â¬Â**.
+**“explicação para leigo”**, **“versão técnica”** ou **“qual deles usar primeiro no seu projeto”**.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
-# ê¢ËÂê¯Â¸Â Cloud Task Prompt: Overnight Security Scan
+# ☁️ Cloud Task Prompt: Overnight Security Scan
 
-# ê°Å¸ââ Overnight Security Scan
+# 🔒 Overnight Security Scan
 
 Scans your codebase every night for exposed secrets, vulnerable dependencies, and new CVEs. Report is waiting for you every morning without fail.
 
 ---
 
-## ê¢Åâê¯Â¸Â Prompt ê¢â¬â Copy & Paste Into Claude Code
+## ✂️ Prompt — Copy & Paste Into Claude Code
 
 ```Run a comprehensive security audit of this repository. Check the following:
 
-1. Exposed secrets ê¢â¬â scan all files for hardcoded API keys, tokens, passwords, private keys, or credentials that should be in environment variables
-2. Dependency vulnerabilities ê¢â¬â check package.json / requirements.txt / Cargo.toml for packages with known CVEs or security advisories
-3. Outdated dependencies ê¢â¬â flag any critical dependencies more than 2 major versions behind
-4. Permission issues ê¢â¬â check for overly permissive file permissions, open CORS policies, or misconfigured auth middleware
-5. Recent commits ê¢â¬â review commits from the last 24 hours for any changes that introduce security risks
+1. Exposed secrets — scan all files for hardcoded API keys, tokens, passwords, private keys, or credentials that should be in environment variables
+2. Dependency vulnerabilities — check package.json / requirements.txt / Cargo.toml for packages with known CVEs or security advisories
+3. Outdated dependencies — flag any critical dependencies more than 2 major versions behind
+4. Permission issues — check for overly permissive file permissions, open CORS policies, or misconfigured auth middleware
+5. Recent commits — review commits from the last 24 hours for any changes that introduce security risks
 
 Generate a report with:
-- CRITICAL ê¢â¬â must fix immediately (exposed secrets, known exploits)
-- WARNING ê¢â¬â should fix soon (outdated deps, weak patterns)
-- INFO ê¢â¬â worth noting (minor improvements, best practice suggestions)
+- CRITICAL — must fix immediately (exposed secrets, known exploits)
+- WARNING — should fix soon (outdated deps, weak patterns)
+- INFO — worth noting (minor improvements, best practice suggestions)
 
 If any Critical issues are found, post to Slack #security immediately.
 Otherwise, post the daily summary to Slack #security-daily.```
 
 ---
 
-## ê¢ÂÂ° Recommended Schedule
+## ⏰ Recommended Schedule
 
 | Setting | Value |
 | --- | --- |
@@ -384,30 +384,30 @@ Otherwise, post the daily summary to Slack #security-daily.```
 
 ---
 
-## ê°Å¸âÂ¡ Why Cloud Matters Here
+## 💡 Why Cloud Matters Here
 
 Security scans need to run every single day without gaps. Not "whenever you open your laptop." A missed day could mean an exposed API key sits in your repo for 48 hours instead of 8.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
-# ê¢ËÂê¯Â¸Â Cloud Task Prompt: SLA & Uptime Monitor
+# ☁️ Cloud Task Prompt: SLA & Uptime Monitor
 
-# ê°Å¸Å¡Â¨ SLA & Uptime Monitor
+# 🚨 SLA & Uptime Monitor
 
 Continuously checks your API and services for downtime, errors, or performance degradation. Catches outages at 2am so you find out in minutes, not hours.
 
 ---
 
-## ê¢Åâê¯Â¸Â Prompt ê¢â¬â Copy & Paste Into Claude Code
+## ✂️ Prompt — Copy & Paste Into Claude Code
 
 ```Monitor the health of our production services. Check the following:
 
-1. API availability ê¢â¬â hit all critical endpoints and confirm they return 200 status codes within acceptable response times
-2. Error rate ê¢â¬â review recent logs for any spike in 5xx errors or timeout patterns
-3. Database connections ê¢â¬â check for connection pool exhaustion or slow query warnings
-4. Third-party dependencies ê¢â¬â verify external APIs and services we depend on are responding
+1. API availability — hit all critical endpoints and confirm they return 200 status codes within acceptable response times
+2. Error rate — review recent logs for any spike in 5xx errors or timeout patterns
+3. Database connections — check for connection pool exhaustion or slow query warnings
+4. Third-party dependencies — verify external APIs and services we depend on are responding
 
 If any service is degraded or down:
 - Post immediately to Slack #incidents with severity level (P1/P2/P3)
@@ -418,38 +418,38 @@ If everything is healthy, log a brief "all systems operational" confirmation.```
 
 ---
 
-## ê¢ÂÂ° Recommended Schedule
+## ⏰ Recommended Schedule
 
 | Setting | Value |
 | --- | --- |
 | **Frequency** | Every 30 minutes or every hour |
-| **Active Window** | 24/7 ê¢â¬â this is the whole point |
+| **Active Window** | 24/7 — this is the whole point |
 
 ---
 
-## ê°Å¸âÂ¡ Why Cloud Matters Here
+## 💡 Why Cloud Matters Here
 
 The difference between a 20-minute outage and a 6-hour one. Your laptop being closed at 2am shouldn't mean your users discover the problem before you do.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
-# ê¢ËÂê¯Â¸Â Cloud Task Prompt: Post-Deploy Watchdog
+# ☁️ Cloud Task Prompt: Post-Deploy Watchdog
 
-# ê°Å¸âºÂ¡ê¯Â¸Â Post-Deploy Watchdog
+# 🛡️ Post-Deploy Watchdog
 
 Monitors your app after deployment while your laptop is closed. Checks error rates, build status, and API health on a recurring schedule overnight.
 
 ---
 
-## ê¢Åâê¯Â¸Â Prompt ê¢â¬â Copy & Paste Into Claude Code
+## ✂️ Prompt — Copy & Paste Into Claude Code
 
 ```Check the latest deployment on the main branch. Review the following:
 
-1. Error logs ê¢â¬â scan for any new errors, exceptions, or stack traces that appeared after the most recent deploy
-2. Build status ê¢â¬â confirm CI/CD pipeline is green and no tests are failing
-3. API health ê¢â¬â check response times and status codes for critical endpoints
+1. Error logs — scan for any new errors, exceptions, or stack traces that appeared after the most recent deploy
+2. Build status — confirm CI/CD pipeline is green and no tests are failing
+3. API health — check response times and status codes for critical endpoints
 
 If anything looks wrong:
 - Summarise the issue in 2-3 sentences
@@ -462,128 +462,128 @@ Post the results to Slack in #deployments.```
 
 ---
 
-## ê¢ÂÂ° Recommended Schedule
+## ⏰ Recommended Schedule
 
 | Setting | Value |
 | --- | --- |
 | **Frequency** | Every 2 hours |
-| **Active Window** | 6pm ê¢â â 8am (overnight after deploy) |
+| **Active Window** | 6pm → 8am (overnight after deploy) |
 | **Alternative** | Daily at 6am for a morning health report |
 
 ---
 
-## ê°Å¸âÂ¡ Why Cloud Matters Here
+## 💡 Why Cloud Matters Here
 
-You deploy at 5pm and close your laptop. Local tasks can't fire. Cloud runs at 6pm, 8pm, 10pm, midnight ê¢â¬â catching issues before your users do.
+You deploy at 5pm and close your laptop. Local tasks can't fire. Cloud runs at 6pm, 8pm, 10pm, midnight — catching issues before your users do.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 # Claude Code x Telegram
 
 ---
 
-### Step 0 ê°Å¸ââ: Update Claude Code
+### Step 0 🔄: Update Claude Code
 
 ```npm update -g @anthropic-ai/claude-code```
 
 ---
 
-### Step 1 ê°Å¸Å¡â¬: Open Claude Code
+### Step 1 🚀: Open Claude Code
 
 ---
 
-### Step 2 ê°Å¸âÂ¦: Install the Telegram Plugin
+### Step 2 📦: Install the Telegram Plugin
 
 ```/plugin install telegram@claude-plugins-official```
 
 ---
 
-### Step 3 ê°Å¸Â¤â: Create Your Telegram Bot
+### Step 3 🤖: Create Your Telegram Bot
 
 Head to [@BotFather](https://t.me/botfather) on Telegram, send `/newbot`, and follow the prompts. Copy the bot token it gives you.
 
 ---
 
-### Step 4 ê¢Å¡â¢ê¯Â¸Â: Configure with Your Bot Token
+### Step 4 ⚙️: Configure with Your Bot Token
 
 ```/telegram:configure YOUR_BOT_TOKEN_HERE```
 
 ---
 
-### Step 5 ê°Å¸ËÂ: Whitelist
+### Step 5 😍: Whitelist
 
 grab your id by messaging @userinfobot on telegram
 
 ```/telegram:access allow 123456789```
 
-### Step 6 a ê°Å¸Å¡â¬: Launch (Dangerous)
+### Step 6 a 🚀: Launch (Dangerous)
 
 ```pkill -f "claude-plugins-official/telegram" 2>/dev/null
 claude --channels plugin:telegram@claude-plugins-official --dangerously-skip-permissions```
 
-### Step 6 b ê°Å¸ÂÂ£: Launch (Safe)
+### Step 6 b 🐣: Launch (Safe)
 
 ```pkill -f "claude-plugins-official/telegram" 2>/dev/null
 claude --channels plugin:telegram@claude-plugins-official```
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 **Novidades principais **
 
-Duas novidades centrais do Claude. A primeira êÂ© o **Claude Code com tarefas agendadas na nuvem**, que permite programar aêÂ§êÂµes recorrentes em repositêÂ³rios sem depender do computador ligado. Isso torna a automaêÂ§êÂ£o mais confiêÂ¡vel, porque as tarefas podem rodar no horêÂ¡rio certo mesmo com o laptop fechado.
+Duas novidades centrais do Claude. A primeira é o **Claude Code com tarefas agendadas na nuvem**, que permite programar ações recorrentes em repositórios sem depender do computador ligado. Isso torna a automação mais confiável, porque as tarefas podem rodar no horário certo mesmo com o laptop fechado.
 
-A segunda novidade êÂ© o **Claude Channels**, que permite usar o Claude por **Telegram ou Discord**. Na prêÂ¡tica, isso abre a possibilidade de interagir com o Claude pelo celular e fazer com que ele execute aêÂ§êÂµes no computador remotamente.
+A segunda novidade é o **Claude Channels**, que permite usar o Claude por **Telegram ou Discord**. Na prática, isso abre a possibilidade de interagir com o Claude pelo celular e fazer com que ele execute ações no computador remotamente.
 
-AlêÂ©m disso, o sistema pode:
+Além disso, o sistema pode:
 
 * executar tarefas no desktop, como criar arquivos e consultar projetos;
-* usar conectores jêÂ¡ configurados, como email e Slack;
-* ganhar suporte a **mensagens de voz**, desde que sejam instalados plugins e ferramentas de transcriêÂ§êÂ£o.
+* usar conectores já configurados, como email e Slack;
+* ganhar suporte a **mensagens de voz**, desde que sejam instalados plugins e ferramentas de transcrição.
 
-O ponto principal êÂ© que o Claude estêÂ¡ ficando mais prêÂ³ximo de um **agente prêÂ¡tico e operacional**, combinando **automaêÂ§êÂ£o na nuvem**, **controle remoto** e **execuêÂ§êÂ£o de tarefas reais**.
+O ponto principal é que o Claude está ficando mais próximo de um **agente prático e operacional**, combinando **automação na nuvem**, **controle remoto** e **execução de tarefas reais**.
 
-**LimitaêÂ§êÂ£o importante:** no caso do Claude Channels, a mêÂ¡quina precisa continuar ligada, porque essa parte nêÂ£o roda na nuvem.
+**Limitação importante:** no caso do Claude Channels, a máquina precisa continuar ligada, porque essa parte não roda na nuvem.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 As novidades:
 
-* **Claude Code com tarefas agendadas na nuvem**: agora dêÂ¡ para programar aêÂ§êÂµes recorrentes em repositêÂ³rios sem depender do laptop ligado.
+* **Claude Code com tarefas agendadas na nuvem**: agora dá para programar ações recorrentes em repositórios sem depender do laptop ligado.
 
-* **Mais confiêÂ¡vel que agendamento local**: roda no horêÂ¡rio certo mesmo com o computador fechado.
+* **Mais confiável que agendamento local**: roda no horário certo mesmo com o computador fechado.
 
 * **Claude Channels**: usar Claude via **Telegram ou Discord**.
 
 * **Uso remoto pelo celular**: mandar mensagens para o Claude e ele agir no seu computador.
 
-* **CompatêÂ­vel com plano Pro/Max**: usando a assinatura do Claude.
+* **Compatível com plano Pro/Max**: usando a assinatura do Claude.
 
 * **Suporte a comandos no desktop**: criar arquivos, consultar projetos e executar tarefas.
 
-* **Possibilidade de adicionar voz**: com plugins/transcriêÂ§êÂ£o, ele passa a entender notas de voz.
+* **Possibilidade de adicionar voz**: com plugins/transcrição, ele passa a entender notas de voz.
 
-* **IntegraêÂ§êÂ£o com conectores**: pode mandar email, Slack e usar recursos jêÂ¡ ligados no ecossistema.
+* **Integração com conectores**: pode mandar email, Slack e usar recursos já ligados no ecossistema.
 
-* **LimitaêÂ§êÂ£o importante**: Channels dependem da sua mêÂ¡quina ficar ligada; isso nêÂ£o roda na nuvem.
+* **Limitação importante**: Channels dependem da sua máquina ficar ligada; isso não roda na nuvem.
 
-* **Ideia central**: Claude ficou mais ê¢â¬Åagenteê¢â¬Â, combinando **cloud automation + controle remoto + execuêÂ§êÂ£o prêÂ¡tica**.
+* **Ideia central**: Claude ficou mais “agente”, combinando **cloud automation + controle remoto + execução prática**.
 
-Em uma linha: **a grande novidade êÂ© Claude automatizando tarefas na nuvem e sendo controlado por Telegram/Discord, inclusive com voz e aêÂ§êÂµes no computador.**
+Em uma linha: **a grande novidade é Claude automatizando tarefas na nuvem e sendo controlado por Telegram/Discord, inclusive com voz e ações no computador.**
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 Claude + Channels - Adeus OpenClaw
 
 ---
 
-**ARCKHÉ** êÂ· 2026-03-22
+**ARCKHÉ AI** · 2026-03-22
 
 https://chatgpt.com/c/69bf6ea7-ac64-8325-b8ce-794cad191538

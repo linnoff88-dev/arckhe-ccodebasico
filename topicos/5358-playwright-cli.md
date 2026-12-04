@@ -1,104 +1,104 @@
 # Playwright CLI
 
-> TêÂ³pico 5358 êÂ· 4 mensagens êÂºteis de 12 totais
+> Tópico 5358 · 4 mensagens úteis de 12 totais
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-26
+**ARCKHÉ AI** · 2026-04-26
 
 rio principal para escolher uma ferramenta seria equilibrar:
 
-* eficiêÂªncia de tokens;
+* eficiência de tokens;
 * capacidade de clicar e navegar corretamente;
-* facilidade de integraêÂ§êÂ£o com Claude Code;
-* qualidade da automaêÂ§êÂ£o;
+* facilidade de integração com Claude Code;
+* qualidade da automação;
 * capacidade de melhorar scripts com base em falhas.
 
-O autor diz que, no momento, tem usado principalmente Playwright CLI, mas pretende testar outras opêÂ§êÂµes.
+O autor diz que, no momento, tem usado principalmente Playwright CLI, mas pretende testar outras opções.
 
 ---
 
 ## 15. Mensagem principal
 
-A mensagem central êÂ© que browser automation com Claude Code e Playwright CLI permite criar agentes capazes de executar tarefas reais no navegador.
+A mensagem central é que browser automation com Claude Code e Playwright CLI permite criar agentes capazes de executar tarefas reais no navegador.
 
-O processo mais importante êÂ©:
+O processo mais importante é:
 
-1. criar um script de automaêÂ§êÂ£o;
+1. criar um script de automação;
 2. rodar no navegador;
 3. observar falhas;
 4. corrigir o script;
 5. repetir;
 6. transformar o fluxo em uma skill;
-7. agendar a execuêÂ§êÂ£o quando fizer sentido.
+7. agendar a execução quando fizer sentido.
 
-A grande vantagem nêÂ£o estêÂ¡ apenas em automatizar cliques, mas em criar processos reutilizêÂ¡veis, iterativos e cada vez mais confiêÂ¡veis.
+A grande vantagem não está apenas em automatizar cliques, mas em criar processos reutilizáveis, iterativos e cada vez mais confiáveis.
 
 ---
 
 ## Resumo final em uma frase
 
-Claude Code com Playwright CLI pode automatizar testes, coleta de dados, interaêÂ§êÂµes em sites logados e tarefas recorrentes no navegador, desde que os scripts sejam refinados por ciclos de tentativa, erro e melhoria contêÂ­nua.
+Claude Code com Playwright CLI pode automatizar testes, coleta de dados, interações em sites logados e tarefas recorrentes no navegador, desde que os scripts sejam refinados por ciclos de tentativa, erro e melhoria contínua.
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-26
+**ARCKHÉ AI** · 2026-04-26
 
-ativa nêÂ£o foi perfeita. O Google bloqueou parte da automaêÂ§êÂ£o, entêÂ£o o script mudou a estratêÂ©gia e passou a usar DuckDuckGo.
+ativa não foi perfeita. O Google bloqueou parte da automação, então o script mudou a estratégia e passou a usar DuckDuckGo.
 
-Depois de algumas iteraêÂ§êÂµes, a automaêÂ§êÂ£o conseguiu encontrar nêÂºmeros de telefone de clêÂ­nicas odontolêÂ³gicas. O autor ressalta que esse tipo de automaêÂ§êÂ£o melhora conforme o script aprende com as falhas anteriores.
+Depois de algumas iterações, a automação conseguiu encontrar números de telefone de clínicas odontológicas. O autor ressalta que esse tipo de automação melhora conforme o script aprende com as falhas anteriores.
 
 ---
 
-## 8. AutomaêÂ§êÂ£o em sites onde o usuêÂ¡rio estêÂ¡ logado
+## 8. Automação em sites onde o usuário está logado
 
-O terceiro caso de uso responde a uma pergunta importante: êÂ© possêÂ­vel automatizar aêÂ§êÂµes em sites que exigem login?
+O terceiro caso de uso responde a uma pergunta importante: é possível automatizar ações em sites que exigem login?
 
-A resposta demonstrada êÂ© sim.
+A resposta demonstrada é sim.
 
-Algumas abordagens possêÂ­veis:
+Algumas abordagens possíveis:
 
 * usar um perfil persistente do navegador;
-* fazer login manual uma vez e reaproveitar a sessêÂ£o;
-* conectar a automaêÂ§êÂ£o a um navegador jêÂ¡ aberto;
-* salvar cookies e dados de sessêÂ£o.
+* fazer login manual uma vez e reaproveitar a sessão;
+* conectar a automação a um navegador já aberto;
+* salvar cookies e dados de sessão.
 
-Testa isso com uma comunidade na plataforma Skool. Ele faz login manualmente uma vez, e depois o navegador automatizado consegue abrir a plataforma jêÂ¡ autenticado.
+Testa isso com uma comunidade na plataforma Skool. Ele faz login manualmente uma vez, e depois o navegador automatizado consegue abrir a plataforma já autenticado.
 
 ---
 
 ## 9. Curtir posts automaticamente em uma comunidade
 
-Depois de persistir a sessêÂ£o logada, o autor pede para o agente entrar em um canal chamado ê¢â¬Åwinsê¢â¬Â e curtir posts.
+Depois de persistir a sessão logada, o autor pede para o agente entrar em um canal chamado “wins” e curtir posts.
 
 A primeira tentativa tem problemas:
 
-* o bot clica vêÂ¡rias vezes no botêÂ£o de curtir;
+* o bot clica várias vezes no botão de curtir;
 * ele acaba curtindo e descurtindo o mesmo post;
-* recebe aviso de estar curtindo rêÂ¡pido demais;
-* tem dificuldade para identificar corretamente o estado do botêÂ£o.
+* recebe aviso de estar curtindo rápido demais;
+* tem dificuldade para identificar corretamente o estado do botão.
 
-Depois, o autor dêÂ¡ instruêÂ§êÂµes mais especêÂ­ficas:
+Depois, o autor dá instruções mais específicas:
 
 * entrar no canal correto;
 * ordenar os posts por mais recentes;
-* verificar se o êÂ­cone de curtida estêÂ¡ amarelo ou cinza;
-* pular posts que jêÂ¡ foram curtidos;
-* curtir apenas os que ainda nêÂ£o foram.
+* verificar se o ícone de curtida está amarelo ou cinza;
+* pular posts que já foram curtidos;
+* curtir apenas os que ainda não foram.
 
-Com essas orientaêÂ§êÂµes, a automaêÂ§êÂ£o melhora e passa a funcionar corretamente.
+Com essas orientações, a automação melhora e passa a funcionar corretamente.
 
 ---
 
-## 10. As automaêÂ§êÂµes nêÂ£o sêÂ£o perfeitas de primeira
+## 10. As automações não são perfeitas de primeira
 
-Um tema recorrente êÂ© que browser automations normalmente falham nas primeiras tentativas.
+Um tema recorrente é que browser automations normalmente falham nas primeiras tentativas.
 
-Elas podem errar seletores, clicar no botêÂ£o errado, confundir estados da interface, repetir aêÂ§êÂµes, travar ou nêÂ£o entender exatamente onde estêÂ£o os elementos.
+Elas podem errar seletores, clicar no botão errado, confundir estados da interface, repetir ações, travar ou não entender exatamente onde estão os elementos.
 
-Mas o ponto defendido êÂ© que isso êÂ© normal. O valor aparece quando o agente observa o erro, ajusta o script e tenta novamente.
+Mas o ponto defendido é que isso é normal. O valor aparece quando o agente observa o erro, ajusta o script e tenta novamente.
 
-Cada execuêÂ§êÂ£o melhora o processo.
+Cada execução melhora o processo.
 
 ---
 
@@ -106,43 +106,43 @@ Cada execuêÂ§êÂ£o melhora o processo.
 
 Na parte final, o autor conecta browser automation com tarefas agendadas.
 
-Ele mostra que êÂ© possêÂ­vel criar automaêÂ§êÂµes que rodam diariamente ou em horêÂ¡rios especêÂ­ficos, especialmente usando o aplicativo desktop.
+Ele mostra que é possível criar automações que rodam diariamente ou em horários específicos, especialmente usando o aplicativo desktop.
 
 Exemplos mencionados:
 
 * engajar diariamente com posts da comunidade;
-* publicar resumos de notêÂ­cias de IA;
-* responder notificaêÂ§êÂµes;
-* responder comentêÂ¡rios em posts;
-* fazer posts automêÂ¡ticos;
+* publicar resumos de notícias de IA;
+* responder notificações;
+* responder comentários em posts;
+* fazer posts automáticos;
 * interagir como um bot dentro de uma comunidade.
 
-O autor mostra um bot chamado ê¢â¬ÅAIS agentê¢â¬Â, que publica e responde dentro da comunidade de forma autêÂ´noma.
+O autor mostra um bot chamado “AIS agent”, que publica e responde dentro da comunidade de forma autônoma.
 
 ---
 
 ## 12. Agentes que criam novas ferramentas durante o uso
 
-Um ponto interessante êÂ© que o agente pode encontrar novas situaêÂ§êÂµes e criar scripts adicionais para lidar com elas.
+Um ponto interessante é que o agente pode encontrar novas situações e criar scripts adicionais para lidar com elas.
 
-Exemplo: alguêÂ©m pediu para o bot votar em uma enquete. O agente nêÂ£o sabia inicialmente como votar, entêÂ£o precisou descobrir onde clicar, entender a interface e transformar esse novo comportamento em uma ferramenta reaproveitêÂ¡vel.
+Exemplo: alguém pediu para o bot votar em uma enquete. O agente não sabia inicialmente como votar, então precisou descobrir onde clicar, entender a interface e transformar esse novo comportamento em uma ferramenta reaproveitável.
 
-Isso mostra uma evoluêÂ§êÂ£o do sistema: a automaêÂ§êÂ£o comeêÂ§a simples, mas vai acumulando capacidades conforme encontra novos cenêÂ¡rios.
+Isso mostra uma evolução do sistema: a automação começa simples, mas vai acumulando capacidades conforme encontra novos cenários.
 
 ---
 
-## 13. LimitaêÂ§êÂµes e cuidados
+## 13. Limitações e cuidados
 
-O autor deixa claro que esse tipo de automaêÂ§êÂ£o ainda nêÂ£o êÂ© perfeito.
+O autor deixa claro que esse tipo de automação ainda não é perfeito.
 
 Problemas citados ou demonstrados:
 
 * o bot pode responder pessoas duas vezes;
-* pode esquecer de marcar notificaêÂ§êÂµes como lidas;
-* pode clicar rêÂ¡pido demais;
+* pode esquecer de marcar notificações como lidas;
+* pode clicar rápido demais;
 * pode curtir e descurtir sem perceber;
-* pode precisar de vêÂ¡rias iteraêÂ§êÂµes atêÂ© funcionar bem;
-* algumas plataformas sêÂ£o pouco amigêÂ¡veis para automaêÂ§êÂ£o;
+* pode precisar de várias iterações até funcionar bem;
+* algumas plataformas são pouco amigáveis para automação;
 * sites podem bloquear bots;
 * a interface pode mudar e quebrar os scripts.
 
@@ -150,40 +150,40 @@ Mesmo assim, ele considera a abordagem poderosa porque o agente consegue aprende
 
 ---
 
-## 14. ComparaêÂ§êÂ£o entre ferramentas de automaêÂ§êÂ£o
+## 14. Comparação entre ferramentas de automação
 
-O vêÂ­deo menciona que Playwright CLI nêÂ£o êÂ© a êÂºnica opêÂ§êÂ£o. Existem outras ferramentas e CLIs para automaêÂ§êÂ£o de navegador ou computador.
+O vídeo menciona que Playwright CLI não é a única opção. Existem outras ferramentas e CLIs para automação de navegador ou computador.
 
-O critêÂ©
+O crité
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-26
+**ARCKHÉ AI** · 2026-04-26
 
-Como combinar **Claude Code** com **Playwright CLI** para automatizar aêÂ§êÂµes em um navegador, criando scripts capazes de testar sites, coletar dados, interagir com pêÂ¡ginas logadas e transformar esses fluxos em processos repetêÂ­veis usando skills.
+Como combinar **Claude Code** com **Playwright CLI** para automatizar ações em um navegador, criando scripts capazes de testar sites, coletar dados, interagir com páginas logadas e transformar esses fluxos em processos repetíveis usando skills.
 
 ### 1. Ideia central
 
-A proposta principal êÂ© que, ao dar ao Claude Code acesso a um navegador por meio do Playwright CLI, ele passa a conseguir automatizar praticamente qualquer tarefa feita manualmente em sites.
+A proposta principal é que, ao dar ao Claude Code acesso a um navegador por meio do Playwright CLI, ele passa a conseguir automatizar praticamente qualquer tarefa feita manualmente em sites.
 
 Exemplos citados:
 
-* testar aplicaêÂ§êÂµes web;
+* testar aplicações web;
 * tirar screenshots;
-* baixar relatêÂ³rios de sites sem API;
+* baixar relatórios de sites sem API;
 * buscar contatos na internet;
-* interagir com plataformas onde o usuêÂ¡rio jêÂ¡ estêÂ¡ logado;
-* responder notificaêÂ§êÂµes;
+* interagir com plataformas onde o usuário já está logado;
+* responder notificações;
 * curtir posts;
-* criar rotinas automêÂ¡ticas recorrentes.
+* criar rotinas automáticas recorrentes.
 
-A ideia nêÂ£o êÂ© apenas executar uma automaêÂ§êÂ£o uma vez, mas criar scripts que possam ser melhorados com o tempo e reaproveitados como skills.
+A ideia não é apenas executar uma automação uma vez, mas criar scripts que possam ser melhorados com o tempo e reaproveitados como skills.
 
 ---
 
 ## 2. Por que usar Playwright CLI em vez de MCP de navegador
 
-O autor comenta que inicialmente testou outras abordagens, como Chrome DevTools MCP, mas percebeu que ferramentas MCP de navegador podem consumir muitos tokens porque expêÂµem muitas ferramentas e descriêÂ§êÂµes ao modelo.
+O autor comenta que inicialmente testou outras abordagens, como Chrome DevTools MCP, mas percebeu que ferramentas MCP de navegador podem consumir muitos tokens porque expõem muitas ferramentas e descrições ao modelo.
 
 O Playwright CLI aparece como uma alternativa mais leve e eficiente em termos de contexto. Ele permite controlar o navegador por scripts, sem carregar tantos recursos no prompt.
 
@@ -193,17 +193,17 @@ O fluxo inicial foi:
 2. pedir ao Claude Code para instalar o Playwright CLI;
 3. inicializar o projeto;
 4. criar um script de teste;
-5. abrir uma pêÂ¡gina;
+5. abrir uma página;
 6. tirar screenshot;
-7. confirmar que a automaêÂ§êÂ£o funcionava.
+7. confirmar que a automação funcionava.
 
 ---
 
-## 3. AutomaêÂ§êÂ£o de QA em uma aplicaêÂ§êÂ£o web
+## 3. Automação de QA em uma aplicação web
 
-O primeiro caso de uso êÂ© a criaêÂ§êÂ£o e teste automêÂ¡tico de uma aplicaêÂ§êÂ£o web.
+O primeiro caso de uso é a criação e teste automático de uma aplicação web.
 
-Pede ao Claude Code para construir um site de formulêÂ¡rio de onboarding, com uma pergunta por pêÂ¡gina. O formulêÂ¡rio inclui campos como:
+Pede ao Claude Code para construir um site de formulário de onboarding, com uma pergunta por página. O formulário inclui campos como:
 
 * nome;
 * sobrenome;
@@ -213,61 +213,61 @@ Pede ao Claude Code para construir um site de formulêÂ¡rio de onboarding, c
 * cargo;
 * tamanho da empresa;
 * setor;
-* fonte de indicaêÂ§êÂ£o;
+* fonte de indicação;
 * objetivo principal;
 * site;
-* observaêÂ§êÂµes finais.
+* observações finais.
 
-Depois que o site êÂ© criado, o autor nêÂ£o testa manualmente. Ele pede ao Claude Code para usar o navegador automatizado para preencher o formulêÂ¡rio, avanêÂ§ar pelas etapas, detectar bugs e corrigir o prêÂ³prio cêÂ³digo.
+Depois que o site é criado, o autor não testa manualmente. Ele pede ao Claude Code para usar o navegador automatizado para preencher o formulário, avançar pelas etapas, detectar bugs e corrigir o próprio código.
 
 ---
 
 ## 4. Headed browser vs headless browser
 
-DiferenêÂ§a entre dois modos de execuêÂ§êÂ£o do navegador:
+Diferença entre dois modos de execução do navegador:
 
-**Headed browser** êÂ© quando o navegador aparece na tela, permitindo assistir ao bot clicando, digitando e navegando.
+**Headed browser** é quando o navegador aparece na tela, permitindo assistir ao bot clicando, digitando e navegando.
 
-**Headless browser** êÂ© quando a automaêÂ§êÂ£o roda em segundo plano, sem abrir uma janela visêÂ­vel.
+**Headless browser** é quando a automação roda em segundo plano, sem abrir uma janela visível.
 
-No exemplo de QA, usa headed browser para acompanhar visualmente o que o agente estêÂ¡ fazendo.
+No exemplo de QA, usa headed browser para acompanhar visualmente o que o agente está fazendo.
 
 ---
 
 ## 5. O ciclo de testar, detectar erro, corrigir e testar de novo
 
-Durante o teste do formulêÂ¡rio, o bot preenche os campos, avanêÂ§a pelas pêÂ¡ginas e tira screenshots. Ele encontra alguns problemas, como:
+Durante o teste do formulário, o bot preenche os campos, avança pelas páginas e tira screenshots. Ele encontra alguns problemas, como:
 
-* o campo de texto final nêÂ£o avanêÂ§ava corretamente ao pressionar Enter;
-* a pêÂ¡gina de revisêÂ£o nêÂ£o carregava;
-* alguns botêÂµes eram interceptados por sobreposiêÂ§êÂµes antigas da interface.
+* o campo de texto final não avançava corretamente ao pressionar Enter;
+* a página de revisão não carregava;
+* alguns botões eram interceptados por sobreposições antigas da interface.
 
-Depois disso, o Claude Code usa as evidêÂªncias do prêÂ³prio teste para corrigir o site. Em seguida, ele roda o teste novamente para validar se os bugs foram resolvidos.
+Depois disso, o Claude Code usa as evidências do próprio teste para corrigir o site. Em seguida, ele roda o teste novamente para validar se os bugs foram resolvidos.
 
-Esse êÂ© um ponto central do vêÂ­deo: a automaêÂ§êÂ£o nêÂ£o apenas executa aêÂ§êÂµes, mas tambêÂ©m pode criar um ciclo iterativo de melhoria.
+Esse é um ponto central do vídeo: a automação não apenas executa ações, mas também pode criar um ciclo iterativo de melhoria.
 
 ---
 
-## 6. Transformar automaêÂ§êÂµes em skills
+## 6. Transformar automações em skills
 
-Depois que uma automaêÂ§êÂ£o funciona bem, o prêÂ³ximo passo êÂ© transformêÂ¡-la em uma skill.
+Depois que uma automação funciona bem, o próximo passo é transformá-la em uma skill.
 
-A lêÂ³gica seria algo como:
+A lógica seria algo como:
 
 1. quando quiser fazer QA, rode o script de teste;
 2. colete os erros e screenshots;
 3. analise os problemas;
-4. corrija o cêÂ³digo;
+4. corrija o código;
 5. rode o teste novamente;
-6. repita atêÂ© passar.
+6. repita até passar.
 
-Com isso, uma tarefa que antes era manual vira um processo consistente e reutilizêÂ¡vel.
+Com isso, uma tarefa que antes era manual vira um processo consistente e reutilizável.
 
 ---
 
-## 7. Busca automêÂ¡tica de dentistas e contatos
+## 7. Busca automática de dentistas e contatos
 
-O segundo exemplo êÂ© uma automaêÂ§êÂ£o para buscar dentistas na internet e capturar nêÂºmeros de telefone.
+O segundo exemplo é uma automação para buscar dentistas na internet e capturar números de telefone.
 
 O plano inicial era:
 
@@ -275,13 +275,13 @@ O plano inicial era:
 2. pesquisar por dentistas;
 3. acessar resultados;
 4. visitar sites;
-5. procurar informaêÂ§êÂµes de contato;
+5. procurar informações de contato;
 6. coletar telefones.
 
 A primeira
 
 ---
 
-**ARCKHÉ** êÂ· 2026-04-26
+**ARCKHÉ AI** · 2026-04-26
 
 https://chatgpt.com/c/69ee9497-4a50-8327-bed6-7453fbc35602
