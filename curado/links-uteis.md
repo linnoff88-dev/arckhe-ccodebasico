@@ -1127,7 +1127,7 @@
 - [*O vazamento também revela o **" **KAIROS ](](https://en.wikipedia.org/wiki/Kairos)
   > Tópico: Vazamento CLI 2026 - Fontes · 2026-03-31
 
-- [CLAUDE-CODE Manual](https://inematds.github.io/claudecode-manual/)
+- [CLAUDE-CODE Manual](https://linnoff88-dev.github.io/arckhe-claudecode-manual/)
   > Tópico: CLAUDE-CODE Manual · 2026-04-02
 
 - [Otimize seu CCODE com 2 Comandos](https://youtu.be/5Tuyg6NMw20)
@@ -1364,7 +1364,7 @@
 - [MultiAgentes](https://chatgpt.com/c/69f6c421-9854-832c-b6ad-24afdf6cde38)
   > Tópico: MultiAgentes · 2026-05-03
 
-- [DeepClaudex](https://inematds.github.io/deepclaudex/)
+- [DeepClaudex](https://linnoff88-dev.github.io/arckhe-deepclaudex/)
   > Tópico: DeepClaudex · 2026-05-03
 
 - [DeepClaudex](https://chatgpt.com/c/69f4cde9-0544-8327-bb59-07a9a0515216)
@@ -1397,13 +1397,13 @@
 - [Filmes com ADOBE e CC](https://chatgpt.com/c/6a07e440-5eb0-832c-9c5e-4c9803942437)
   > Tópico: Filmes com ADOBE e CC · 2026-05-16
 
-- [Ensinando Cowork](https://inematds.github.io/cccoworkexec/)
+- [Ensinando Cowork](https://linnoff88-dev.github.io/arckhe-cccoworkexec/)
   > Tópico: Ensinando Cowork · 2026-05-19
 
 - [Ensinando Cowork](https://chatgpt.com/c/6a0b987e-2b24-832e-8421-13885a831fc9)
   > Tópico: Ensinando Cowork · 2026-05-19
 
-- [Cowork Marketing](https://inematds.github.io/cccowork/)
+- [Cowork Marketing](https://linnoff88-dev.github.io/arckhe-cccowork/)
   > Tópico: Cowork Marketing · 2026-05-19
 
 - [Cowork Marketing](https://chatgpt.com/c/6a0b8fd4-ebbc-8331-b276-ef15b9372602)

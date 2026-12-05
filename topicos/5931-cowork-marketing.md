@@ -62,7 +62,7 @@ Também mostro como transformar isso em habilidades reutilizáveis e configurar 
 
 **ARCKHÉ AI** · 2026-05-19
 
-https://inematds.github.io/cccowork/
+https://linnoff88-dev.github.io/arckhe-cccowork/
 
 ---
 

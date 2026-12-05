@@ -108,7 +108,7 @@ Exemplo:
 abrir pasta conteudo-ia/
 
 Se vou falar sobre Espaço ARCKHÉ AI:
-abrir pasta espaco-inema/
+abrir pasta espaco-arckhé/
 
 Se vou falar sobre um cliente:
 abrir pasta clientes/nome-do-cliente/```
@@ -152,7 +152,7 @@ A ideia é que cada projeto tenha seu próprio contexto.
       session-summaries.md
       bugs-and-risks.md
 
-  espaco-inema/
+  espaco-arckhé/
     CLAUDE.md
     memory/
       project-brief.md
@@ -276,7 +276,7 @@ Cada área pode virar uma pasta ou projeto separado.
 Exemplo:
 
 ```/projetos/
-  espaco-inema/
+  espaco-arckhé/
   conteudo-ia/
   clientes/
   produtos-digitais/```
