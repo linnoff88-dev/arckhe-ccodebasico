@@ -81,7 +81,7 @@ se disser “sim, porta 5433, nome ONG Pets”, eu já te devolvo o kit completo
 
 | área             | nomes sugeridos                                                                                                            |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| produto          | ONG Pets, ARCKHé Pets Hub, PetSinal, PataFácil                                                                              |
+| produto          | ONG Pets, ARCKHÉ Pets Hub, PetSinal, PataFácil                                                                              |
 | backend/api      | PetsCore API, PetBridge, PataAPI                                                                                           |
 | web app          | Painel PataDesk, Console ONG Pets                                                                                          |
 | whatsapp         | ChatPets WA (instância Evolution), Fluxo Resgate Rápido                                                                    |
