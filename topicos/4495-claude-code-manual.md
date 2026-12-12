@@ -12,7 +12,7 @@
 
 **ARCKH�** · 2026-04-02
 
-https://linnoff88-dev.github.io/
+https://linnoff88-dev.github.io/arckhe-ccodebasico/
 
 ---
 

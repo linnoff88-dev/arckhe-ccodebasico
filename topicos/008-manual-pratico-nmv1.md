@@ -4,7 +4,7 @@
 
 ---
 
-**ARCKHÉ** · 2025-08-21
+**ARCKHÉ AI** · 2025-08-21
 
 **📄 PDF de 289 Páginas Totalmente Incorporado**
 Conteúdo técnico completo integrado
@@ -12,7 +12,7 @@ Documentação oficial incluída
 Especificações técnicas detalhadas
 Guias de referência completos
 
-**ê°Å¸ÅÂ Material Online Detalhado**
+**🌐 Material Online Detalhado**
 Documentação oficial da Anthropic
 Guias da comunidade
 Melhores práticas atualizadas
@@ -81,6 +81,6 @@ Integração com ferramentas DevOps
 
 ---
 
-**ARCKHÉ** · 2025-08-21
+**ARCKHÉ AI** · 2025-08-21
 
 https://chatgpt.com/g/g-p-68a6ca69cc6881919b45d9e9324404d4/c/68a6e4c3-b4a0-8331-a7f1-be53866cd11a?project_id=g-p-68a6ca69cc6881919b45d9e9324404d4&owner_user_id=user-1VmQ5Y44WADGR854KZlri19n

@@ -88,7 +88,7 @@ A mensagem central é que usar vários modelos juntos pode entregar um fluxo pod
 
 **ARCKH�** · 2026-05-03
 
-https://linnoff88-dev.github.io/
+https://linnoff88-dev.github.io/arckhe-ccodebasico/
 
 ---
 

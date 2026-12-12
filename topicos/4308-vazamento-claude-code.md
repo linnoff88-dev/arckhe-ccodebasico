@@ -14,7 +14,7 @@ O agente do Codex de IA é quem está fazendo a "cópia em ambiente controlado",
 
 **ARCKHÉ AI** · 2026-03-31
 
-https://github.com/inematds/claw-code
+https://github.com/linnoff88-dev/arckhe-claw-code
 
 ---
 
@@ -111,13 +111,13 @@ Resumindo em uma frase:
 
 **ARCKHÉ AI** · 2026-03-31
 
-https://github.com/inematds/claude-code-kuber
+https://github.com/linnoff88-dev/arckhe-claude-code-kuber
 
 ---
 
 **ARCKHÉ AI** · 2026-03-31
 
-https://github.com/inematds/claude-code
+https://github.com/linnoff88-dev/arckhe-claude-code
 
 ---
 

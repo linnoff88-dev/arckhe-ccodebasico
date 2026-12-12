@@ -1334,7 +1334,7 @@ O repositório propõe um **sistema automatizado de gestão de conhecimento pess
 
 **ARCKHÉ AI** · 2026-03-16
 
-https://github.com/inematds/second-brain
+https://github.com/linnoff88-dev/arckhe-second-brain
 
 ---
 

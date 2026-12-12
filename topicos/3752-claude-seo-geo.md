@@ -71,7 +71,7 @@ Tem um detalhe curioso: embora o repositório seja `linnoff88-dev/claude-seo`, o
 
 **ARCKHÉ AI** · 2026-03-12
 
-https://github.com/inematds/claude-seo
+https://github.com/linnoff88-dev/arckhe-claude-seo
 
 ---
 

@@ -6,7 +6,7 @@
 
 **ARCKHÉ AI** · 2026-05-19
 
-https://linnoff88-dev.github.io/arckhe-cccoworkexec/
+https://linnoff88-dev.github.io/arckhe-ccodebasico/arckhe-cccoworkexec/
 
 ---
 
